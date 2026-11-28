@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T15:57:51.015Z",
+ "stand": "2026-11-28T16:00:48.704Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -205,7 +205,7 @@
   }
  ],
  "filial": {
-  "stand": "2026-11-28T15:45:54.819Z",
+  "stand": "2026-11-28T16:00:52.708Z",
   "filialen": 148,
   "produkte": [
    {
@@ -296,7 +296,7 @@
       "km": 7.4,
       "lat": 50.0158924,
       "lon": 8.4247531,
-      "menge": 7
+      "menge": 6
      },
      {
       "name": "dm Bad Soden am Taunus",
@@ -368,14 +368,6 @@
     "begriff": "adventskalender",
     "vorrat": [
      {
-      "name": "dm Kriftel",
-      "adresse": "Kapellenstraße 48, 65830 Kriftel",
-      "km": 2.5,
-      "lat": 50.0815926,
-      "lon": 8.4565918,
-      "menge": 1
-     },
-     {
       "name": "dm Liederbach am Taunus",
       "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
       "km": 5.8,
@@ -413,7 +405,7 @@
       "km": 10.3,
       "lat": 49.984061,
       "lon": 8.430174,
-      "menge": 6
+      "menge": 5
      },
      {
       "name": "dm Eschborn",
@@ -421,7 +413,7 @@
       "km": 10.4,
       "lat": 50.1401538,
       "lon": 8.5824016,
-      "menge": 4
+      "menge": 3
      },
      {
       "name": "dm Hochheim am Main",
@@ -430,6 +422,14 @@
       "lat": 50.0155817,
       "lon": 8.3658454,
       "menge": 8
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 6, 60327 Frankfurt am Main",
+      "km": 12.7,
+      "lat": 50.1091183,
+      "lon": 8.6538929,
+      "menge": 2
      }
     ]
    },
@@ -443,19 +443,11 @@
     "vorrat": [
      {
       "name": "dm Kriftel",
-      "adresse": "Beyerbachstraße 2-6, 65830 Kriftel",
-      "km": 1.3,
-      "lat": 50.0769272,
-      "lon": 8.4731447,
-      "menge": 1
-     },
-     {
-      "name": "dm Kriftel",
       "adresse": "Kapellenstraße 48, 65830 Kriftel",
       "km": 2.5,
       "lat": 50.0815926,
       "lon": 8.4565918,
-      "menge": 6
+      "menge": 3
      },
      {
       "name": "dm Frankfurt am Main",
@@ -463,7 +455,7 @@
       "km": 5.6,
       "lat": 50.1014043,
       "lon": 8.5485073,
-      "menge": 13
+      "menge": 7
      },
      {
       "name": "dm Liederbach am Taunus",
@@ -471,7 +463,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 20
+      "menge": 21
      },
      {
       "name": "dm Flörsheim am Main",
@@ -479,7 +471,7 @@
       "km": 7.4,
       "lat": 50.0158924,
       "lon": 8.4247531,
-      "menge": 9
+      "menge": 7
      },
      {
       "name": "dm Frankfurt am Main",
@@ -495,7 +487,7 @@
       "km": 9.6,
       "lat": 50.0122615,
       "lon": 8.5865417,
-      "menge": 5
+      "menge": 4
      },
      {
       "name": "dm Rüsselsheim am Main",
@@ -503,7 +495,15 @@
       "km": 10.3,
       "lat": 49.984061,
       "lon": 8.430174,
-      "menge": 2
+      "menge": 1
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 8
      }
     ]
    },
@@ -521,7 +521,7 @@
       "km": 1.3,
       "lat": 50.0769272,
       "lon": 8.4731447,
-      "menge": 15
+      "menge": 12
      },
      {
       "name": "dm Kelsterbach",
@@ -529,7 +529,7 @@
       "km": 2.6,
       "lat": 50.0589893,
       "lon": 8.5198272,
-      "menge": 4
+      "menge": 1
      },
      {
       "name": "dm Frankfurt am Main",
@@ -537,7 +537,7 @@
       "km": 5.6,
       "lat": 50.1014043,
       "lon": 8.5485073,
-      "menge": 8
+      "menge": 7
      },
      {
       "name": "dm Liederbach am Taunus",
@@ -553,7 +553,7 @@
       "km": 6.3,
       "lat": 50.1202634,
       "lon": 8.5251147,
-      "menge": 4
+      "menge": 3
      },
      {
       "name": "dm Flörsheim am Main",
@@ -591,19 +591,11 @@
     "vorrat": [
      {
       "name": "dm Kriftel",
-      "adresse": "Beyerbachstraße 2-6, 65830 Kriftel",
-      "km": 1.3,
-      "lat": 50.0769272,
-      "lon": 8.4731447,
-      "menge": 4
-     },
-     {
-      "name": "dm Kriftel",
       "adresse": "Kapellenstraße 48, 65830 Kriftel",
       "km": 2.5,
       "lat": 50.0815926,
       "lon": 8.4565918,
-      "menge": 9
+      "menge": 5
      },
      {
       "name": "dm Frankfurt am Main",
@@ -611,7 +603,7 @@
       "km": 5.6,
       "lat": 50.1014043,
       "lon": 8.5485073,
-      "menge": 13
+      "menge": 12
      },
      {
       "name": "dm Liederbach am Taunus",
@@ -619,7 +611,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 45
+      "menge": 44
      },
      {
       "name": "dm Flörsheim am Main",
@@ -627,7 +619,7 @@
       "km": 7.4,
       "lat": 50.0158924,
       "lon": 8.4247531,
-      "menge": 7
+      "menge": 5
      },
      {
       "name": "dm Bad Soden am Taunus",
@@ -652,6 +644,14 @@
       "lat": 50.1237366,
       "lon": 8.5865988,
       "menge": 9
+     },
+     {
+      "name": "dm Mörfelden-Walldorf",
+      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
+      "km": 9.6,
+      "lat": 50.0122615,
+      "lon": 8.5865417,
+      "menge": 13
      }
     ]
    }
