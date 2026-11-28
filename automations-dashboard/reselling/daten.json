@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T20:30:35.467Z",
+ "stand": "2026-11-28T20:33:38.277Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -200,7 +200,7 @@
   }
  ],
  "filial": {
-  "stand": "2026-11-28T20:18:47.194Z",
+  "stand": "2026-11-28T20:33:41.615Z",
   "filialen": 148,
   "produkte": [
    {
@@ -456,7 +456,7 @@
       "km": 8.3,
       "lat": 50.1434547,
       "lon": 8.5023642,
-      "menge": 2
+      "menge": 1
      },
      {
       "name": "dm Frankfurt am Main",
@@ -522,7 +522,7 @@
       "km": 6.3,
       "lat": 50.1202634,
       "lon": 8.5251147,
-      "menge": 3
+      "menge": 2
      },
      {
       "name": "dm Flörsheim am Main",
@@ -530,7 +530,7 @@
       "km": 7.4,
       "lat": 50.0158924,
       "lon": 8.4247531,
-      "menge": 14
+      "menge": 13
      },
      {
       "name": "dm Bad Soden am Taunus",
@@ -676,14 +676,6 @@
       "menge": 20
      },
      {
-      "name": "dm Flörsheim am Main",
-      "adresse": "Wickerer Straße 50, 65439 Flörsheim am Main",
-      "km": 7.4,
-      "lat": 50.0158924,
-      "lon": 8.4247531,
-      "menge": 1
-     },
-     {
       "name": "dm Eschborn",
       "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
       "km": 8.8,
@@ -697,7 +689,7 @@
       "km": 9.3,
       "lat": 50.1237366,
       "lon": 8.5865988,
-      "menge": 2
+      "menge": 1
      },
      {
       "name": "dm Rüsselsheim am Main",
@@ -730,6 +722,14 @@
       "lat": 50.1091183,
       "lon": 8.6538929,
       "menge": 2
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Leipziger Straße 28, 60487 Frankfurt am Main",
+      "km": 12.9,
+      "lat": 50.121564,
+      "lon": 8.648177,
+      "menge": 5
      }
     ]
    },
@@ -747,7 +747,7 @@
       "km": 2.5,
       "lat": 50.0815926,
       "lon": 8.4565918,
-      "menge": 4
+      "menge": 3
      },
      {
       "name": "dm Frankfurt am Main",
@@ -1334,24 +1334,36 @@
   "ware": [],
   "top": [
    {
-    "titel": "yanik spalt",
+    "titel": "marie luise marjan",
+    "menge": "500+"
+   },
+   {
+    "titel": "obdachlosigkeit",
     "menge": "200+"
+   },
+   {
+    "titel": "псж – лорьян",
+    "menge": "100+"
+   },
+   {
+    "titel": "zachenhuber",
+    "menge": "500+"
    },
    {
     "titel": "berkshire hathaway",
     "menge": "200+"
    },
    {
-    "titel": "survivor series 2026",
-    "menge": "100+"
-   },
-   {
     "titel": "palmeiras",
     "menge": "100+"
    },
    {
-    "titel": "simon zachenhuber",
-    "menge": "500+"
+    "titel": "survivor series 2026",
+    "menge": "100+"
+   },
+   {
+    "titel": "yanik spalt",
+    "menge": "200+"
    },
    {
     "titel": "kevin allein in new york",
@@ -1360,18 +1372,6 @@
    {
     "titel": "inter vs genoa",
     "menge": "100+"
-   },
-   {
-    "titel": "geesthacht",
-    "menge": "100+"
-   },
-   {
-    "titel": "patrick lindner",
-    "menge": "10000+"
-   },
-   {
-    "titel": "nürnberger christkind",
-    "menge": "500+"
    }
   ]
  },
@@ -1878,15 +1878,6 @@
     "verfuegbar": true,
     "url": "https://www.overkillshop.com/products/nike-air-force-1-07-cw2288-111-white-white",
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/CW2288-111_1_ab7621cd-ac0f-4726-abe1-c18686d747f1.jpg?v=1730107192",
-    "laden": "overkillshop.com",
-    "begriff": "dunk"
-   },
-   {
-    "titel": "Air Force 1 '07",
-    "preis": 119,
-    "verfuegbar": true,
-    "url": "https://www.overkillshop.com/products/nike-air-force-1-07-cw2288-001-black-black",
-    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/CW2288-001_1.jpg?v=1728638361",
     "laden": "overkillshop.com",
     "begriff": "dunk"
    },
