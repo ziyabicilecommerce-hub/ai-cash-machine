@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-21T14:37:09.722Z",
+ "stand": "2026-11-28T14:45:02.071Z",
  "filialen": [
   {
    "nummer": "1501",
@@ -152,16 +152,6 @@
    "km": 10.6
   },
   {
-   "nummer": "1433",
-   "id": "D2BH",
-   "name": "dm Wiesbaden",
-   "adresse": "Borsigstraße 9, 65205 Wiesbaden",
-   "ort": "Wiesbaden",
-   "lat": 50.057082,
-   "lon": 8.33478,
-   "km": 10.9
-  },
-  {
    "nummer": "2040",
    "id": "D3D0",
    "name": "dm Frankfurt am Main",
@@ -169,6 +159,16 @@
    "ort": "Frankfurt am Main",
    "lat": 50.1086268,
    "lon": 8.6273783,
+   "km": 10.9
+  },
+  {
+   "nummer": "1433",
+   "id": "D2BH",
+   "name": "dm Wiesbaden",
+   "adresse": "Borsigstraße 9, 65205 Wiesbaden",
+   "ort": "Wiesbaden",
+   "lat": 50.057082,
+   "lon": 8.33478,
    "km": 10.9
   },
   {
@@ -242,16 +242,6 @@
    "km": 14.2
   },
   {
-   "nummer": "1052",
-   "id": "D1JK",
-   "name": "dm Frankfurt am Main",
-   "adresse": "Schweizer Platz 62, 60594 Frankfurt am Main",
-   "ort": "Frankfurt am Main",
-   "lat": 50.101611,
-   "lon": 8.68044,
-   "km": 14.3
-  },
-  {
    "nummer": "927",
    "id": "D1EF",
    "name": "dm Frankfurt am Main",
@@ -269,6 +259,16 @@
    "ort": "Frankfurt am Main",
    "lat": 50.1570945,
    "lon": 8.6340124,
+   "km": 14.3
+  },
+  {
+   "nummer": "1052",
+   "id": "D1JK",
+   "name": "dm Frankfurt am Main",
+   "adresse": "Schweizer Platz 62, 60594 Frankfurt am Main",
+   "ort": "Frankfurt am Main",
+   "lat": 50.101611,
+   "lon": 8.68044,
    "km": 14.3
   },
   {
@@ -512,13 +512,13 @@
    "km": 17.6
   },
   {
-   "nummer": "667",
-   "id": "D13J",
-   "name": "dm Wiesbaden",
-   "adresse": "Langgasse 19, 65183 Wiesbaden",
-   "ort": "Wiesbaden",
-   "lat": 50.083781,
-   "lon": 8.239718,
+   "nummer": "1430",
+   "id": "D2BE",
+   "name": "dm Groß-Gerau",
+   "adresse": "Helvetiastraße 3, 64521 Groß-Gerau",
+   "ort": "Groß-Gerau",
+   "lat": 49.9109414,
+   "lon": 8.4954303,
    "km": 17.7
   },
   {
@@ -532,24 +532,14 @@
    "km": 17.7
   },
   {
-   "nummer": "1430",
-   "id": "D2BE",
-   "name": "dm Groß-Gerau",
-   "adresse": "Helvetiastraße 3, 64521 Groß-Gerau",
-   "ort": "Groß-Gerau",
-   "lat": 49.9109414,
-   "lon": 8.4954303,
-   "km": 17.7
-  },
-  {
-   "nummer": "1261",
-   "id": "D24D",
+   "nummer": "667",
+   "id": "D13J",
    "name": "dm Wiesbaden",
-   "adresse": "Kirchgasse 6, 65185 Wiesbaden",
+   "adresse": "Langgasse 19, 65183 Wiesbaden",
    "ort": "Wiesbaden",
-   "lat": 50.078785,
-   "lon": 8.2378583,
-   "km": 17.8
+   "lat": 50.083781,
+   "lon": 8.239718,
+   "km": 17.7
   },
   {
    "nummer": "643",
@@ -559,6 +549,16 @@
    "ort": "Egelsbach",
    "lat": 49.962379,
    "lon": 8.671062,
+   "km": 17.8
+  },
+  {
+   "nummer": "1261",
+   "id": "D24D",
+   "name": "dm Wiesbaden",
+   "adresse": "Kirchgasse 6, 65185 Wiesbaden",
+   "ort": "Wiesbaden",
+   "lat": 50.078785,
+   "lon": 8.2378583,
    "km": 17.8
   },
   {
@@ -632,16 +632,6 @@
    "km": 19.6
   },
   {
-   "nummer": "2146",
-   "id": "D3HA",
-   "name": "dm Bad Homburg v. d. Höhe",
-   "adresse": "Louisenstraße 14-16, 61348 Bad Homburg v. d. Höhe",
-   "ort": "Bad Homburg v. d. Höhe",
-   "lat": 50.2287063,
-   "lon": 8.6128755,
-   "km": 19.8
-  },
-  {
    "nummer": "1074",
    "id": "D1KI",
    "name": "dm Bad Homburg v. d. Höhe",
@@ -649,6 +639,16 @@
    "ort": "Bad Homburg v. d. Höhe",
    "lat": 50.226678,
    "lon": 8.616663,
+   "km": 19.8
+  },
+  {
+   "nummer": "2146",
+   "id": "D3HA",
+   "name": "dm Bad Homburg v. d. Höhe",
+   "adresse": "Louisenstraße 14-16, 61348 Bad Homburg v. d. Höhe",
+   "ort": "Bad Homburg v. d. Höhe",
+   "lat": 50.2287063,
+   "lon": 8.6128755,
    "km": 19.8
   },
   {
@@ -672,16 +672,6 @@
    "km": 20.2
   },
   {
-   "nummer": "3016",
-   "id": "D55G",
-   "name": "dm Wiesbaden",
-   "adresse": "Flachstraße 5a, 65199 Wiesbaden",
-   "ort": "Wiesbaden",
-   "lat": 50.0796217,
-   "lon": 8.201893,
-   "km": 20.4
-  },
-  {
    "nummer": "1016",
    "id": "D1I8",
    "name": "dm Frankfurt am Main",
@@ -692,14 +682,14 @@
    "km": 20.4
   },
   {
-   "nummer": "517",
-   "id": "D0LD",
-   "name": "dm Offenbach am Main",
-   "adresse": "Hartmannstraße 16, 63071 Offenbach am Main",
-   "ort": "Offenbach am Main",
-   "lat": 50.0890642,
-   "lon": 8.7725265,
-   "km": 20.5
+   "nummer": "3016",
+   "id": "D55G",
+   "name": "dm Wiesbaden",
+   "adresse": "Flachstraße 5a, 65199 Wiesbaden",
+   "ort": "Wiesbaden",
+   "lat": 50.0796217,
+   "lon": 8.201893,
+   "km": 20.4
   },
   {
    "nummer": "2004",
@@ -709,6 +699,16 @@
    "ort": "Frankfurt am Main",
    "lat": 50.1445197,
    "lon": 8.748975,
+   "km": 20.5
+  },
+  {
+   "nummer": "517",
+   "id": "D0LD",
+   "name": "dm Offenbach am Main",
+   "adresse": "Hartmannstraße 16, 63071 Offenbach am Main",
+   "ort": "Offenbach am Main",
+   "lat": 50.0890642,
+   "lon": 8.7725265,
    "km": 20.5
   },
   {
@@ -952,13 +952,13 @@
    "km": 28.4
   },
   {
-   "nummer": "2586",
-   "id": "D4BI",
-   "name": "dm Hanau",
-   "adresse": "Otto-Hahn Straße 18, 63456 Hanau",
-   "ort": "Hanau",
-   "lat": 50.1126668,
-   "lon": 8.8954827,
+   "nummer": "2482",
+   "id": "D47A",
+   "name": "dm Usingen",
+   "adresse": "Neuer Marktplatz 2, 61250 Usingen",
+   "ort": "Usingen",
+   "lat": 50.334467,
+   "lon": 8.5334832,
    "km": 29.6
   },
   {
@@ -972,13 +972,13 @@
    "km": 29.6
   },
   {
-   "nummer": "2482",
-   "id": "D47A",
-   "name": "dm Usingen",
-   "adresse": "Neuer Marktplatz 2, 61250 Usingen",
-   "ort": "Usingen",
-   "lat": 50.334467,
-   "lon": 8.5334832,
+   "nummer": "2586",
+   "id": "D4BI",
+   "name": "dm Hanau",
+   "adresse": "Otto-Hahn Straße 18, 63456 Hanau",
+   "ort": "Hanau",
+   "lat": 50.1126668,
+   "lon": 8.8954827,
    "km": 29.6
   },
   {
@@ -1112,16 +1112,6 @@
    "km": 34.3
   },
   {
-   "nummer": "2078",
-   "id": "D3EE",
-   "name": "dm Friedberg (Hessen)",
-   "adresse": "Kaiserstraße 64-66, 61169 Friedberg (Hessen)",
-   "ort": "Friedberg (Hessen)",
-   "lat": 50.3376097,
-   "lon": 8.7542159,
-   "km": 35.4
-  },
-  {
    "nummer": "2474",
    "id": "D472",
    "name": "dm Friedberg (Hessen)",
@@ -1129,6 +1119,16 @@
    "ort": "Friedberg (Hessen)",
    "lat": 50.3359916,
    "lon": 8.7605015,
+   "km": 35.4
+  },
+  {
+   "nummer": "2078",
+   "id": "D3EE",
+   "name": "dm Friedberg (Hessen)",
+   "adresse": "Kaiserstraße 64-66, 61169 Friedberg (Hessen)",
+   "ort": "Friedberg (Hessen)",
+   "lat": 50.3376097,
+   "lon": 8.7542159,
    "km": 35.4
   },
   {
@@ -1402,16 +1402,6 @@
    "km": 47.9
   },
   {
-   "nummer": "824",
-   "id": "D1A8",
-   "name": "dm Worms",
-   "adresse": "Mainzer Straße 94-96, 67547 Worms",
-   "ort": "Worms",
-   "lat": 49.644546,
-   "lon": 8.362839,
-   "km": 48.1
-  },
-  {
    "nummer": "1088",
    "id": "D1L8",
    "name": "dm Aschaffenburg",
@@ -1419,6 +1409,16 @@
    "ort": "Aschaffenburg",
    "lat": 49.9819163,
    "lon": 9.1457671,
+   "km": 48.1
+  },
+  {
+   "nummer": "824",
+   "id": "D1A8",
+   "name": "dm Worms",
+   "adresse": "Mainzer Straße 94-96, 67547 Worms",
+   "ort": "Worms",
+   "lat": 49.644546,
+   "lon": 8.362839,
    "km": 48.1
   },
   {
@@ -1482,6 +1482,6 @@
    "km": 49.8
   }
  ],
- "suche": 1,
+ "suche": 0,
  "idArt": "id"
 }
