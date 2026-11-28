@@ -1,10 +1,30 @@
 {
- "stand": "2026-11-28T13:57:17.775Z",
+ "stand": "2026-11-28T14:00:12.834Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118151:1501",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: trend !t up Adventskalender 2026 Days of Glow, 24 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0769272,8.4731447",
+   "shop": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
+   "text": "28,95 € · dm Kriftel (1,3 km) · 1 Stück\nBeyerbachstraße 2-6, 65830 Kriftel\nIm Umkreis in 21 Filiale(n) vorrätig.",
+   "zeit": "2026-11-28T14:00:12.834Z"
+  },
+  {
+   "schluessel": "filiale:3118686:1364",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: ebelin Adventskalender Beauty & Hair 2026, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0815926,8.4565918",
+   "shop": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
+   "text": "32,95 € · dm Kriftel (2,5 km) · 1 Stück\nKapellenstraße 48, 65830 Kriftel\nIm Umkreis in 13 Filiale(n) vorrätig.",
+   "zeit": "2026-11-28T14:00:12.834Z"
+  },
   {
    "schluessel": "filiale:3118151:1501",
    "art": "Filiale",
@@ -182,30 +202,10 @@
    "shop": "https://www.dm.de/p/d/3118178/share-adventskalender-2026-teilen-macht-gluecklich",
    "text": "49,95 € · dm Sulzbach (Taunus) (6,3 km) · 2 Stück\nMain-Taunus-Zentrum 59, 65843 Sulzbach (Taunus)\nIm Umkreis in 19 Filiale(n) vorrätig.",
    "zeit": "2026-11-27T17:10:53.335Z"
-  },
-  {
-   "schluessel": "filiale:3118196:1433",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.057082,8.33478",
-   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "text": "24,95 € · dm Wiesbaden (10,9 km) · 1 Stück\nBorsigstraße 9, 65205 Wiesbaden\nIm Umkreis in 22 Filiale(n) vorrätig.",
-   "zeit": "2026-11-27T17:10:53.335Z"
-  },
-  {
-   "schluessel": "filiale:3118196:1433",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.057082,8.33478",
-   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "text": "24,95 € · dm Wiesbaden (10,9 km) · 1 Stück\nBorsigstraße 9, 65205 Wiesbaden\nIm Umkreis in 22 Filiale(n) vorrätig.",
-   "zeit": "2026-11-27T16:26:15.880Z"
   }
  ],
  "filial": {
-  "stand": "2026-11-28T13:45:34.689Z",
+  "stand": "2026-11-28T14:00:16.870Z",
   "filialen": 148,
   "produkte": [
    {
@@ -246,7 +246,7 @@
       "km": 10.5,
       "lat": 50.0155817,
       "lon": 8.3658454,
-      "menge": 6
+      "menge": 7
      },
      {
       "name": "dm Frankfurt am Main",
@@ -268,11 +268,19 @@
     "vorrat": [
      {
       "name": "dm Kriftel",
+      "adresse": "Beyerbachstraße 2-6, 65830 Kriftel",
+      "km": 1.3,
+      "lat": 50.0769272,
+      "lon": 8.4731447,
+      "menge": 1
+     },
+     {
+      "name": "dm Kriftel",
       "adresse": "Kapellenstraße 48, 65830 Kriftel",
       "km": 2.5,
       "lat": 50.0815926,
       "lon": 8.4565918,
-      "menge": 4
+      "menge": 5
      },
      {
       "name": "dm Frankfurt am Main",
@@ -280,7 +288,7 @@
       "km": 5.6,
       "lat": 50.1014043,
       "lon": 8.5485073,
-      "menge": 9
+      "menge": 13
      },
      {
       "name": "dm Liederbach am Taunus",
@@ -288,7 +296,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 21
+      "menge": 20
      },
      {
       "name": "dm Flörsheim am Main",
@@ -296,7 +304,7 @@
       "km": 7.4,
       "lat": 50.0158924,
       "lon": 8.4247531,
-      "menge": 8
+      "menge": 9
      },
      {
       "name": "dm Frankfurt am Main",
@@ -312,7 +320,7 @@
       "km": 9.6,
       "lat": 50.0122615,
       "lon": 8.5865417,
-      "menge": 4
+      "menge": 5
      },
      {
       "name": "dm Rüsselsheim am Main",
@@ -321,14 +329,6 @@
       "lat": 49.984061,
       "lon": 8.430174,
       "menge": 1
-     },
-     {
-      "name": "dm Eschborn",
-      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
-      "km": 10.4,
-      "lat": 50.1401538,
-      "lon": 8.5824016,
-      "menge": 9
      }
     ]
    },
@@ -370,7 +370,7 @@
       "km": 7.4,
       "lat": 50.0158924,
       "lon": 8.4247531,
-      "menge": 6
+      "menge": 7
      },
      {
       "name": "dm Bad Soden am Taunus",
@@ -420,7 +420,7 @@
       "km": 1.3,
       "lat": 50.0769272,
       "lon": 8.4731447,
-      "menge": 13
+      "menge": 15
      },
      {
       "name": "dm Kelsterbach",
@@ -428,7 +428,7 @@
       "km": 2.6,
       "lat": 50.0589893,
       "lon": 8.5198272,
-      "menge": 2
+      "menge": 4
      },
      {
       "name": "dm Frankfurt am Main",
@@ -516,6 +516,14 @@
     "begriff": "adventskalender",
     "vorrat": [
      {
+      "name": "dm Kriftel",
+      "adresse": "Kapellenstraße 48, 65830 Kriftel",
+      "km": 2.5,
+      "lat": 50.0815926,
+      "lon": 8.4565918,
+      "menge": 1
+     },
+     {
       "name": "dm Liederbach am Taunus",
       "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
       "km": 5.8,
@@ -570,14 +578,6 @@
       "lat": 50.0155817,
       "lon": 8.3658454,
       "menge": 8
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 6, 60327 Frankfurt am Main",
-      "km": 12.7,
-      "lat": 50.1091183,
-      "lon": 8.6538929,
-      "menge": 2
      }
     ]
    },
@@ -595,7 +595,7 @@
       "km": 1.3,
       "lat": 50.0769272,
       "lon": 8.4731447,
-      "menge": 2
+      "menge": 4
      },
      {
       "name": "dm Kriftel",
@@ -603,7 +603,7 @@
       "km": 2.5,
       "lat": 50.0815926,
       "lon": 8.4565918,
-      "menge": 8
+      "menge": 9
      },
      {
       "name": "dm Frankfurt am Main",
@@ -619,7 +619,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 44
+      "menge": 45
      },
      {
       "name": "dm Flörsheim am Main",
@@ -627,7 +627,7 @@
       "km": 7.4,
       "lat": 50.0158924,
       "lon": 8.4247531,
-      "menge": 6
+      "menge": 7
      },
      {
       "name": "dm Bad Soden am Taunus",
@@ -3155,11 +3155,11 @@
     "begriff": "jordan"
    },
    {
-    "titel": "Air Jordan 4 Retro \"Comic\"",
+    "titel": "Air Jordan 3 Retro \"True Blue\"",
     "preis": 147,
     "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-4-retro-comic-ja1135-100",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/JA1135-100_1.jpg?v=1783931481",
+    "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-3-retro-true-blue-if4396-104",
+    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/IF4396-104_01.jpg?v=1783592529",
     "laden": "sneakersnstuff.com",
     "begriff": "jordan"
    },
@@ -3313,6 +3313,15 @@
     "verfuegbar": true,
     "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-3-retro-fireside-ck9246-200",
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/CK9246-200_01.jpg?v=1791969600",
+    "laden": "sneakersnstuff.com",
+    "begriff": "jordan"
+   },
+   {
+    "titel": "Air Jordan 5 Retro \"Sunset\"",
+    "preis": 168,
+    "verfuegbar": true,
+    "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-5-retro-sunset-iv5678-102",
+    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/IV5678-102_01.jpg?v=1785762646",
     "laden": "sneakersnstuff.com",
     "begriff": "jordan"
    },
@@ -3638,15 +3647,6 @@
     "url": "https://www.asphaltgold.com/products/nike-x-j-balvin-air-jordan-4-retro-lemonade-lemonade-multicolor",
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/IW2872_20700-Nike-x-J-Balvin-Air-Jordan-4-Retro-Lemonade-Lemonade-Multicolor-os-1.jpg?v=1790172674",
     "laden": "asphaltgold.com",
-    "begriff": "jordan"
-   },
-   {
-    "titel": "Air Jordan 14 Low “Black Pack”",
-    "preis": 240,
-    "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-14-low-black-pack-iz3884-001",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/IZ3884-001_01.jpg?v=1794385000",
-    "laden": "sneakersnstuff.com",
     "begriff": "jordan"
    },
    {
