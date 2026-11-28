@@ -1,10 +1,20 @@
 {
- "stand": "2026-11-28T20:15:53.039Z",
+ "stand": "2026-11-28T20:18:44.847Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118686:1561",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: ebelin Adventskalender Beauty & Hair 2026, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0158924,8.4247531",
+   "shop": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
+   "text": "32,95 € · dm Flörsheim am Main (7,4 km) · 1 Stück\nWickerer Straße 50, 65439 Flörsheim am Main\nIm Umkreis in 11 Filiale(n) vorrätig.",
+   "zeit": "2026-11-28T20:18:44.847Z"
+  },
   {
    "schluessel": "filiale:3118148:1831",
    "art": "Filiale",
@@ -187,20 +197,10 @@
    "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
    "text": "19,95 € · dm Kelsterbach (2,6 km) · 4 Stück\nAm Graf-de-Chardonnet-Platz 1-11, 65451 Kelsterbach\nIm Umkreis in 23 Filiale(n) vorrätig.",
    "zeit": "2026-11-28T16:48:06.743Z"
-  },
-  {
-   "schluessel": "filiale:3118151:2292",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: trend !t up Adventskalender 2026 Days of Glow, 24 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0815275,8.6343098",
-   "shop": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
-   "text": "28,95 € · dm Frankfurt am Main (10,6 km) · 1 Stück\nHahnstraße 39a, 60528 Frankfurt am Main\nIm Umkreis in 20 Filiale(n) vorrätig.",
-   "zeit": "2026-11-28T16:48:06.743Z"
   }
  ],
  "filial": {
-  "stand": "2026-11-28T20:03:53.870Z",
+  "stand": "2026-11-28T20:18:47.194Z",
   "filialen": 148,
   "produkte": [
    {
@@ -252,6 +252,15 @@
       "menge": 2
      }
     ]
+   },
+   {
+    "dan": "3118150",
+    "name": "essence Adventskalender 2026 Baked With Love, 1 St",
+    "preis": 29.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1779239321/assets/pas/images/e545b6b0-1c2a-4151-bd65-cd5106e14c0e/essence-adventskalender-2026-baked-with-love",
+    "link": "https://www.dm.de/p/d/3118150/essence-adventskalender-2026-baked-with-love",
+    "begriff": "adventskalender",
+    "vorrat": []
    },
    {
     "dan": "3118151",
@@ -324,6 +333,80 @@
       "lat": 50.0155817,
       "lon": 8.3658454,
       "menge": 1
+     }
+    ]
+   },
+   {
+    "dan": "3118201",
+    "name": "Dein Bestes Adventskalender 2026 - merry christmas für Hunde, 1 St",
+    "preis": 16.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787555270/assets/pas/images/5a32cdab-0120-4c77-bcc9-160de67cf462/dein-bestes-adventskalender-2026-merry-christmas-fuer-hunde",
+    "link": "https://www.dm.de/p/d/3118201/dein-bestes-adventskalender-2026-merry-christmas-fuer-hunde",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Kriftel",
+      "adresse": "Kapellenstraße 48, 65830 Kriftel",
+      "km": 2.5,
+      "lat": 50.0815926,
+      "lon": 8.4565918,
+      "menge": 1
+     },
+     {
+      "name": "dm Kelsterbach",
+      "adresse": "Am Graf-de-Chardonnet-Platz 1-11, 65451 Kelsterbach",
+      "km": 2.6,
+      "lat": 50.0589893,
+      "lon": 8.5198272,
+      "menge": 2
+     },
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 1
+     },
+     {
+      "name": "dm Flörsheim am Main",
+      "adresse": "Wickerer Straße 50, 65439 Flörsheim am Main",
+      "km": 7.4,
+      "lat": 50.0158924,
+      "lon": 8.4247531,
+      "menge": 1
+     },
+     {
+      "name": "dm Mörfelden-Walldorf",
+      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
+      "km": 9.6,
+      "lat": 50.0122615,
+      "lon": 8.5865417,
+      "menge": 1
+     },
+     {
+      "name": "dm Rüsselsheim am Main",
+      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
+      "km": 10.3,
+      "lat": 49.984061,
+      "lon": 8.430174,
+      "menge": 1
+     },
+     {
+      "name": "dm Hochheim am Main",
+      "adresse": "Holger-Crafoord-Straße 2, 65239 Hochheim am Main",
+      "km": 10.5,
+      "lat": 50.0155817,
+      "lon": 8.3658454,
+      "menge": 6
+     },
+     {
+      "name": "dm Wiesbaden",
+      "adresse": "Berliner Straße 279, 65205 Wiesbaden",
+      "km": 13.4,
+      "lat": 50.0537018,
+      "lon": 8.3006459,
+      "menge": 3
      }
     ]
    },
@@ -439,7 +522,7 @@
       "km": 6.3,
       "lat": 50.1202634,
       "lon": 8.5251147,
-      "menge": 2
+      "menge": 3
      },
      {
       "name": "dm Flörsheim am Main",
@@ -447,7 +530,7 @@
       "km": 7.4,
       "lat": 50.0158924,
       "lon": 8.4247531,
-      "menge": 13
+      "menge": 14
      },
      {
       "name": "dm Bad Soden am Taunus",
@@ -476,6 +559,80 @@
     ]
    },
    {
+    "dan": "3118178",
+    "name": "share Adventskalender 2026 Teilen macht glücklich, 1 St",
+    "preis": 49.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1779260728/assets/pas/images/11789cd3-4ff2-4ea6-b978-f8afef2eac0b/share-adventskalender-2026-teilen-macht-gluecklich",
+    "link": "https://www.dm.de/p/d/3118178/share-adventskalender-2026-teilen-macht-gluecklich",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Kriftel",
+      "adresse": "Kapellenstraße 48, 65830 Kriftel",
+      "km": 2.5,
+      "lat": 50.0815926,
+      "lon": 8.4565918,
+      "menge": 3
+     },
+     {
+      "name": "dm Kelsterbach",
+      "adresse": "Am Graf-de-Chardonnet-Platz 1-11, 65451 Kelsterbach",
+      "km": 2.6,
+      "lat": 50.0589893,
+      "lon": 8.5198272,
+      "menge": 2
+     },
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 14
+     },
+     {
+      "name": "dm Bad Soden am Taunus",
+      "adresse": "Königsteiner Straße 76, 65812 Bad Soden am Taunus",
+      "km": 8.3,
+      "lat": 50.1434547,
+      "lon": 8.5023642,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
+      "km": 9.3,
+      "lat": 50.1237366,
+      "lon": 8.5865988,
+      "menge": 8
+     },
+     {
+      "name": "dm Mörfelden-Walldorf",
+      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
+      "km": 9.6,
+      "lat": 50.0122615,
+      "lon": 8.5865417,
+      "menge": 2
+     },
+     {
+      "name": "dm Rüsselsheim am Main",
+      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
+      "km": 10.3,
+      "lat": 49.984061,
+      "lon": 8.430174,
+      "menge": 6
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 16
+     }
+    ]
+   },
+   {
     "dan": "3135923",
     "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
     "preis": 29.95,
@@ -494,12 +651,21 @@
     "vorrat": []
    },
    {
+    "dan": "3135928",
+    "name": "essie Adventskalender 2026 Nagellack & Pflege, 1 St",
+    "preis": 59.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788560074/assets/pas/images/f90cd809-6da4-420a-97fd-02178bcfcb40/essie-adventskalender-2026-nagellack-und-pflege",
+    "link": "https://www.dm.de/p/d/3135928/essie-adventskalender-2026-nagellack-und-pflege",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
     "dan": "3118686",
     "name": "ebelin Adventskalender Beauty & Hair 2026, 1 St",
     "preis": 32.95,
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
     "link": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
-    "begriff": "adventskalender",
+    "begriff": "beauty adventskalender",
     "vorrat": [
      {
       "name": "dm Liederbach am Taunus",
@@ -508,6 +674,14 @@
       "lat": 50.1216443,
       "lon": 8.479672,
       "menge": 20
+     },
+     {
+      "name": "dm Flörsheim am Main",
+      "adresse": "Wickerer Straße 50, 65439 Flörsheim am Main",
+      "km": 7.4,
+      "lat": 50.0158924,
+      "lon": 8.4247531,
+      "menge": 1
      },
      {
       "name": "dm Eschborn",
@@ -523,7 +697,7 @@
       "km": 9.3,
       "lat": 50.1237366,
       "lon": 8.5865988,
-      "menge": 1
+      "menge": 2
      },
      {
       "name": "dm Rüsselsheim am Main",
@@ -556,14 +730,6 @@
       "lat": 50.1091183,
       "lon": 8.6538929,
       "menge": 2
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Leipziger Straße 28, 60487 Frankfurt am Main",
-      "km": 12.9,
-      "lat": 50.121564,
-      "lon": 8.648177,
-      "menge": 5
      }
     ]
    },
@@ -581,7 +747,7 @@
       "km": 2.5,
       "lat": 50.0815926,
       "lon": 8.4565918,
-      "menge": 3
+      "menge": 4
      },
      {
       "name": "dm Frankfurt am Main",
@@ -1500,6 +1666,15 @@
     "begriff": "new balance"
    },
    {
+    "titel": "U740BM2",
+    "preis": 90,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/new-balance-u740bm2-black-silver-metallic",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/U740BM2_1.jpg?v=1737122996",
+    "laden": "overkillshop.com",
+    "begriff": "new balance"
+   },
+   {
     "titel": "MR530EWB",
     "preis": 90,
     "verfuegbar": true,
@@ -1561,6 +1736,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/IR6333-100_01.jpg?v=1778490795",
     "laden": "sneakersnstuff.com",
     "begriff": "dunk"
+   },
+   {
+    "titel": "Adidas Samba OG W *Pony Hair Snake*",
+    "preis": 97,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/adidas-samba-og-w-pony-hair-snake-core-black-core-black-off-white",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/oo85sqxuami-IH9149_Adidas_Samba-OG-W-Ponyhair-Croc-Core-Black-Core-Black-Off-White_os-1.jpg?v=1768399587",
+    "laden": "asphaltgold.com",
+    "begriff": "samba"
    },
    {
     "titel": "Wmns Air Jordan 3 Retro Starfish",
@@ -1793,15 +1977,6 @@
     "verfuegbar": true,
     "url": "https://www.asphaltgold.com/products/adidas-samba-og-w-snake-crew-white-earth-strata-maroon",
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/cp3zilo9k2t-IH3980_Adidas_Samba-OG-W_Snake_Crew-White-Earth-Strata-Maroon_os-1.jpg?v=1765978912",
-    "laden": "asphaltgold.com",
-    "begriff": "samba"
-   },
-   {
-    "titel": "Adidas Samba OG W",
-    "preis": 119,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/adidas-samba-og-w-silver-metallic-cloud-white-core-white",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/yosALS2hW6yOY11LVFJ8_JR0035-Adidas-Samba-OG-W-Silver-Metallic-Cloud-White-Core-White-OS-1.jpg?v=1748610522",
     "laden": "asphaltgold.com",
     "begriff": "samba"
    },
@@ -2040,15 +2215,6 @@
     "begriff": "new balance"
    },
    {
-    "titel": "U9060GRY",
-    "preis": 142,
-    "verfuegbar": true,
-    "url": "https://www.overkillshop.com/products/new-balance-u9060gry-37-grey-u9060gry",
-    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/u9060gry_1.jpg?v=1715976291",
-    "laden": "overkillshop.com",
-    "begriff": "new balance"
-   },
-   {
     "titel": "Air Jordan 1 High OG 'Royal'",
     "preis": 143.99,
     "verfuegbar": true,
@@ -2067,11 +2233,11 @@
     "begriff": "jordan"
    },
    {
-    "titel": "Air Jordan 3 Retro \"True Blue\"",
+    "titel": "Air Jordan 4 Retro \"Comic\"",
     "preis": 147,
     "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-3-retro-true-blue-if4396-104",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/IF4396-104_01.jpg?v=1783592529",
+    "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-4-retro-comic-ja1135-100",
+    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/JA1135-100_1.jpg?v=1783931481",
     "laden": "sneakersnstuff.com",
     "begriff": "jordan"
    },
