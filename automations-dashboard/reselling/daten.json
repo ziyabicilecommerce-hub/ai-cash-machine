@@ -1,10 +1,20 @@
 {
- "stand": "2026-11-29T18:27:52.729Z",
+ "stand": "2026-11-29T18:30:46.587Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118151:1364",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: trend !t up Adventskalender 2026 Days of Glow, 24 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0815926,8.4565918",
+   "shop": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
+   "text": "28,95 € · dm Kriftel (2,5 km) · 1 Stück\nKapellenstraße 48, 65830 Kriftel\nIm Umkreis in 17 Filiale(n) vorrätig.",
+   "zeit": "2026-11-29T18:30:46.587Z"
+  },
   {
    "schluessel": "filiale:3118151:1364",
    "art": "Filiale",
@@ -193,20 +203,10 @@
    "shop": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
    "text": "28,95 € · dm Kriftel (1,3 km) · 1 Stück\nBeyerbachstraße 2-6, 65830 Kriftel\nIm Umkreis in 21 Filiale(n) vorrätig.",
    "zeit": "2026-11-28T18:48:00.800Z"
-  },
-  {
-   "schluessel": "filiale:3117665:2092",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787558077/assets/pas/images/260614bb-a00b-4ec8-b592-8e533005cf0e/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0589893,8.5198272",
-   "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
-   "text": "19,95 € · dm Kelsterbach (2,6 km) · 1 Stück\nAm Graf-de-Chardonnet-Platz 1-11, 65451 Kelsterbach\nIm Umkreis in 23 Filiale(n) vorrätig.",
-   "zeit": "2026-11-28T18:02:38.620Z"
   }
  ],
  "filial": {
-  "stand": "2026-11-29T18:15:52.421Z",
+  "stand": "2026-11-29T18:30:52.150Z",
   "filialen": 148,
   "produkte": [
    {
@@ -268,6 +268,14 @@
     "begriff": "adventskalender",
     "vorrat": [
      {
+      "name": "dm Kriftel",
+      "adresse": "Kapellenstraße 48, 65830 Kriftel",
+      "km": 2.5,
+      "lat": 50.0815926,
+      "lon": 8.4565918,
+      "menge": 1
+     },
+     {
       "name": "dm Frankfurt am Main",
       "adresse": "Königsteiner Straße 11-13, 65929 Frankfurt am Main",
       "km": 5.6,
@@ -322,14 +330,6 @@
       "lat": 50.0155817,
       "lon": 8.3658454,
       "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
-      "km": 10.9,
-      "lat": 50.1086268,
-      "lon": 8.6273783,
-      "menge": 50
      }
     ]
    },
