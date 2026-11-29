@@ -66,7 +66,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -136,6 +136,18 @@ jobs:
         with:
           path: '_site'
 
+      # 29.11. (täglicher Check): Der Deploy findet das eben hochgeladene Paket manchmal noch nicht ("Found 0 artifact(s)") -
+      # GitHub braucht ein paar Sekunden, bis es sichtbar ist. Dann einmal warten und erneut versuchen statt rot zu enden.
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Kurz warten (Paket noch nicht sichtbar)
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+
+      - name: Deploy to GitHub Pages (zweiter Versuch)
+        id: deployment2
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
