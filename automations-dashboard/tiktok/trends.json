@@ -1,91 +1,90 @@
 {
- "stand": "2026-11-28T11:36:49.312Z",
+ "stand": "2026-11-29T11:49:48.453Z",
  "themen": [
   {
-   "thema": "Vollmondnacht, der Hund heult",
-   "quelle": "wikipedia",
-   "anstieg": 1.67,
-   "inspiration": ""
-  },
-  {
-   "thema": "Etwas imitiert die Stimme meiner Mutter im Wald",
-   "quelle": "welt (China, Paris)",
-   "inspiration": ""
-  },
-  {
-   "thema": "winter storm warning",
+   "thema": "Novembernebel auf der Landstraße",
    "inspiration": "",
-   "quelle": "google-trends"
+   "quelle": "saison"
+  },
+  {
+   "thema": "Laternenumzug, eine Laterne zu viel",
+   "inspiration": "",
+   "quelle": "saison"
+  },
+  {
+   "thema": "Erster Frost am Fenster, von innen",
+   "inspiration": "",
+   "quelle": "saison"
   }
  ],
  "radar": {
   "wiki": [
    {
-    "name": "Vollmond",
-    "thema": "Vollmondnacht, der Hund heult",
-    "anstieg": 1.67,
-    "proTag": 826
-   },
-   {
     "name": "Slender Man",
     "thema": "Eine sehr große Gestalt am Waldrand",
-    "anstieg": 1.13,
-    "proTag": 1220
-   },
-   {
-    "name": "Friedhof",
-    "thema": "Ein frisches Grab mit meinem Namen",
-    "anstieg": 1.03,
-    "proTag": 270
+    "anstieg": 1.12,
+    "proTag": 1222
    },
    {
     "name": "Uncanny Valley",
     "thema": "Ein Gesicht, das fast menschlich ist",
-    "anstieg": 0.97,
-    "proTag": 1603
+    "anstieg": 1.03,
+    "proTag": 1673
+   },
+   {
+    "name": "Friedhof",
+    "thema": "Ein frisches Grab mit meinem Namen",
+    "anstieg": 1.02,
+    "proTag": 263
    },
    {
     "name": "Geister",
     "thema": "Jemand steht am Fußende des Bettes",
-    "anstieg": 0.96,
-    "proTag": 965
+    "anstieg": 1,
+    "proTag": 995
    },
    {
-    "name": "Moderne Sagen",
-    "thema": "Die Sage aus meiner Kindheit stimmt",
-    "anstieg": 0.95,
-    "proTag": 600
+    "name": "Ouija",
+    "thema": "Das Brett bewegt sich ohne Finger",
+    "anstieg": 0.97,
+    "proTag": 795
    },
    {
     "name": "Skinwalker",
     "thema": "Etwas imitiert die Stimme meiner Mutter im Wald",
-    "anstieg": 0.94,
-    "proTag": 1458
-   },
-   {
-    "name": "Exorzismus",
-    "thema": "Eine Stimme, die nicht zu meinem Mund passt",
-    "anstieg": 0.94,
-    "proTag": 459
-   },
-   {
-    "name": "Nahtoderfahrung",
-    "thema": "Am Ende des Tunnels wartet jemand",
-    "anstieg": 0.94,
-    "proTag": 507
+    "anstieg": 0.97,
+    "proTag": 1514
    },
    {
     "name": "Polarlicht",
     "thema": "Polarlicht über Deutschland - und etwas darin",
+    "anstieg": 0.97,
+    "proTag": 1989
+   },
+   {
+    "name": "Schlafparalyse",
+    "thema": "Schlafparalyse: jemand sitzt nachts auf meiner Brust",
+    "anstieg": 0.95,
+    "proTag": 963
+   },
+   {
+    "name": "Schattenmenschen",
+    "thema": "Ein Schatten ohne Menschen dazu",
+    "anstieg": 0.94,
+    "proTag": 449
+   },
+   {
+    "name": "Moderne Sagen",
+    "thema": "Die Sage aus meiner Kindheit stimmt",
     "anstieg": 0.93,
-    "proTag": 1926
+    "proTag": 582
    }
   ],
   "himmel": {
    "vollmond": false,
-   "kp": 3.33,
+   "kp": 2.33,
    "polarlicht": false,
-   "nasa": "NASA Science"
+   "nasa": ""
   },
   "youtube": {
    "an": false,
@@ -93,28 +92,28 @@
    "en": []
   },
   "trendsDE": [
-   "hertha – ksc",
-   "holstein – fck",
-   "ethan hawke",
-   "hartz rot gold",
-   "sprengung kraftwerk voerde",
-   "heidelberger druckmaschinen",
-   "fachkräftemangel",
-   "qantas airways",
-   "ceuta",
-   "qualifying"
+   "spiel",
+   "polizei nordrhein-westfalen",
+   "florian neuhaus",
+   "eilenburg",
+   "nino de angelo florian silbereisen",
+   "bautzen",
+   "radsport",
+   "everton – liverpool",
+   "playstation 5",
+   "oranienburg"
   ],
   "trendsUS": [
-   "nicole scherzinger",
-   "heather locklear",
-   "taiwan election results",
-   "pedro pascal",
-   "wmur",
-   "alex bowman",
-   "gta 6 graphics downgrade",
-   "osu vs michigan",
-   "jetblue new fort lauderdale routes",
-   "winter storm warning"
+   "udinese vs fiorentina",
+   "j.j. mccarthy",
+   "everton vs liverpool",
+   "nvidia stock price prediction 2030",
+   "allegiant air new routes 2027",
+   "wind advisory",
+   "taylor sheridan",
+   "immigration",
+   "reacher neagley spin off series",
+   "michigan lottery"
   ],
   "welt": [
    {
@@ -122,103 +121,113 @@
     "flagge": "🇨🇳",
     "horror": [
      {
+      "name": "Schlafparalyse",
+      "anstieg": 1.49,
+      "proTag": 76
+     },
+     {
       "name": "Vollmond",
-      "anstieg": 1.59,
-      "proTag": 29
+      "anstieg": 1.31,
+      "proTag": 25
      },
      {
       "name": "Skinwalker",
-      "anstieg": 1.21,
-      "proTag": 30
-     },
-     {
-      "name": "Schlafparalyse",
-      "anstieg": 1.15,
-      "proTag": 60
-     },
-     {
-      "name": "Geister",
-      "anstieg": 1.14,
-      "proTag": 56
+      "anstieg": 1.13,
+      "proTag": 29
      },
      {
       "name": "Moderne Sagen",
-      "anstieg": 1.07,
-      "proTag": 46
+      "anstieg": 1.11,
+      "proTag": 48
+     },
+     {
+      "name": "Creepypasta",
+      "anstieg": 1.03,
+      "proTag": 21
      }
     ],
     "trends": [
-     "从河长制看河长治",
-     "泄露身份证后四位有多危险",
-     "人民日报评论：英语科目何去何从",
-     "今年前10个月物流业总收入12.3万亿元",
-     "警方提级调查50人采摘蜜桔仅留10元"
+     "弦歌不辍 薪火相传",
+     "大学生开始主动戒手机",
+     "超1.1万个充电宝被召回！将全额退款",
+     "神舟飞船这些年都有哪些变化",
+     "央视曝光后 湖北成立联合调查组"
     ],
     "quelle": [
      "wikipedia-zh",
      "baidu"
     ],
-    "gemessen": 15
+    "gemessen": 17
    },
    {
     "name": "Indien",
     "flagge": "🇮🇳",
     "horror": [
      {
+      "name": "Nebel",
+      "anstieg": 1.72,
+      "proTag": 6
+     },
+     {
+      "name": "Exorzismus",
+      "anstieg": 1.23,
+      "proTag": 5
+     },
+     {
       "name": "Geister",
-      "anstieg": 0.66,
-      "proTag": 20
+      "anstieg": 0.63,
+      "proTag": 18
      }
     ],
     "trends": [
-     "al-hazem vs al-nassr",
-     "డిసెంబర్",
-     "sherfane rutherford",
-     "ಪುನೀತ್ ರಾಜ್ಕುಮಾರ್",
-     "vice-chancellor"
+     "isl live",
+     "budgam",
+     "దాదా",
+     "everton vs liverpool",
+     "udinese vs fiorentina"
     ],
     "quelle": [
      "wikipedia-hi",
      "google-trends"
     ],
-    "gemessen": 1
+    "gemessen": 3
    },
    {
     "name": "Tokio",
     "flagge": "🇯🇵",
     "horror": [
      {
-      "name": "Vollmond",
-      "anstieg": 1.98,
-      "proTag": 93
-     },
-     {
       "name": "Klartraum",
-      "anstieg": 1.27,
-      "proTag": 226
+      "anstieg": 1.29,
+      "proTag": 239
      },
      {
-      "name": "Zeitschleife",
-      "anstieg": 1.12,
-      "proTag": 34
+      "name": "Polarlicht",
+      "anstieg": 1.21,
+      "proTag": 279
      },
      {
       "name": "Ouija",
-      "anstieg": 1.1,
-      "proTag": 39
+      "anstieg": 1.19,
+      "proTag": 43
      },
      {
-      "name": "Nahtoderfahrung",
-      "anstieg": 0.98,
-      "proTag": 59
+      "name": "Zeitschleife",
+      "anstieg": 1.08,
+      "proTag": 34
+     },
+     {
+      "name": "Nebel",
+      "anstieg": 1.07,
+      "proTag": 71
      }
     ],
     "trends": [
-     "橋本環奈",
-     "吉川愛",
-     "流行語大賞 2026",
-     "mufg国立競技場",
-     "pl学園"
+     "三田友梨佳",
+     "everton vs liverpool",
+     "エヴァートン 対 リヴァプール",
+     "風船おじさん",
+     "北斗晶"
     ],
     "quelle": [
      "wikipedia-ja",
@@ -232,79 +241,79 @@
     "horror": [
      {
       "name": "Skinwalker",
-      "anstieg": 1.68,
-      "proTag": 77
+      "anstieg": 1.42,
+      "proTag": 71
      },
      {
-      "name": "Nebel",
-      "anstieg": 1.29,
-      "proTag": 49
+      "name": "Klartraum",
+      "anstieg": 1.12,
+      "proTag": 51
      },
      {
       "name": "Moderne Sagen",
-      "anstieg": 1.18,
-      "proTag": 48
+      "anstieg": 1.08,
+      "proTag": 42
+     },
+     {
+      "name": "Bloody Mary",
+      "anstieg": 1.07,
+      "proTag": 35
      },
      {
       "name": "Mothman",
-      "anstieg": 1.14,
-      "proTag": 43
-     },
-     {
-      "name": "Vollmond",
-      "anstieg": 1.1,
-      "proTag": 60
+      "anstieg": 1.04,
+      "proTag": 40
      }
     ],
     "trends": [
-     "assurance",
-     "dro fernandez",
-     "couëron",
-     "luka doncic",
-     "andy farrell"
+     "ecosse argentine",
+     "guerre france",
+     "fermeture administrative",
+     "nico williams",
+     "everton – liverpool"
     ],
     "quelle": [
      "wikipedia-fr",
      "google-trends"
     ],
-    "gemessen": 23
+    "gemessen": 24
    },
    {
     "name": "New York",
     "flagge": "🇺🇸",
     "horror": [
      {
-      "name": "Vollmond",
-      "anstieg": 1.72,
-      "proTag": 725
-     },
-     {
       "name": "Slender Man",
-      "anstieg": 1.17,
-      "proTag": 1151
+      "anstieg": 1.16,
+      "proTag": 1150
      },
      {
       "name": "Friedhof",
-      "anstieg": 1.05,
-      "proTag": 233
+      "anstieg": 1.04,
+      "proTag": 230
      },
      {
       "name": "Uncanny Valley",
-      "anstieg": 0.97,
-      "proTag": 1451
+      "anstieg": 1.02,
+      "proTag": 1514
      },
      {
       "name": "Geister",
+      "anstieg": 1.01,
+      "proTag": 963
+     },
+     {
+      "name": "Ouija",
       "anstieg": 0.97,
-      "proTag": 932
+      "proTag": 794
      }
     ],
     "trends": [
-     "p. j. gallagher",
-     "jim caviezel",
-     "united fidelity bank",
-     "gonzaga basketball",
-     "chris pratt"
+     "everton vs liverpool",
+     "macys nyc",
+     "alabama college football standings",
+     "el niño",
+     "hawaii football"
     ],
     "quelle": [
      "wikipedia-en",
@@ -315,18 +324,27 @@
   ],
   "weltweit": [
    {
-    "name": "Vollmond",
+    "name": "Schlafparalyse",
     "wo": [
-     "China",
-     "Tokio",
-     "New York"
+     "China"
     ]
    },
    {
-    "name": "Skinwalker",
+    "name": "Vollmond",
     "wo": [
-     "China",
-     "Paris"
+     "China"
+    ]
+   },
+   {
+    "name": "Nebel",
+    "wo": [
+     "Indien"
+    ]
+   },
+   {
+    "name": "Exorzismus",
+    "wo": [
+     "Indien"
     ]
    },
    {
@@ -336,7 +354,13 @@
     ]
    },
    {
-    "name": "Nebel",
+    "name": "Polarlicht",
+    "wo": [
+     "Tokio"
+    ]
+   },
+   {
+    "name": "Skinwalker",
     "wo": [
      "Paris"
     ]
