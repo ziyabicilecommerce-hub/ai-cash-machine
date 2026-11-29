@@ -1,23 +1,11 @@
 {
- "stand": "2026-11-29T07:54:50.389Z",
+ "stand": "2026-11-29T18:13:49.420Z",
  "gesamt": {
-  "posts": 92,
-  "aufrufe": 26397,
-  "vorherAufrufe": 43423
+  "posts": 89,
+  "aufrufe": 24750,
+  "vorherAufrufe": 41804
  },
  "konten": {
-  "@zyx_7851": {
-   "n": 17,
-   "schnitt": 202,
-   "sehdauer": 4.1,
-   "vorher": 220
-  },
-  "@futureflowx3": {
-   "n": 21,
-   "schnitt": 492,
-   "sehdauer": 3.4,
-   "vorher": 682
-  },
   "@desk.rebel": {
    "n": 14,
    "schnitt": 119,
@@ -26,7 +14,7 @@
   },
   "@giyuuu sama": {
    "n": 14,
-   "schnitt": 202,
+   "schnitt": 204,
    "sehdauer": 0,
    "vorher": 397
   },
@@ -36,42 +24,54 @@
    "sehdauer": 8.5,
    "vorher": 114
   },
+  "@zyx_7851": {
+   "n": 16,
+   "schnitt": 200,
+   "sehdauer": 4.2,
+   "vorher": 219
+  },
   "@futureflowxx": {
    "n": 12,
    "schnitt": 568,
    "sehdauer": 4.3,
-   "vorher": 482
+   "vorher": 460
+  },
+  "@futureflowx3": {
+   "n": 19,
+   "schnitt": 468,
+   "sehdauer": 3.3,
+   "vorher": 677
   }
  },
  "formate": {
   "horror": {
-   "n": 68,
-   "schnitt": 295,
-   "sehdauer": 5.8
+   "n": 64,
+   "schnitt": 284,
+   "sehdauer": 5.9
   },
   "quiz": {
-   "n": 24,
-   "schnitt": 265,
-   "sehdauer": 0.8
+   "n": 25,
+   "schnitt": 264,
+   "sehdauer": 0.9
   }
  },
  "muster": {
   "akte": {
-   "n": 60,
-   "schnitt": 307,
+   "n": 58,
+   "schnitt": 293,
    "sehdauer": 6.1
   }
  },
  "zeiten": {
-  "abends": {
-   "n": 28,
-   "schnitt": 271,
-   "sehdauer": 2.5
-  },
   "nachts": {
    "n": 64,
    "schnitt": 294,
    "sehdauer": 5.4
+  },
+  "abends": {
+   "n": 25,
+   "schnitt": 236,
+   "sehdauer": 2.3
   }
  },
  "top": [
@@ -100,11 +100,11 @@
  "ab": {},
  "schritte": [
   "@futureflowxx läuft am besten (Ø 568) - neue Ideen dort zuerst testen.",
-  "Stärkstes Geschichten-Muster: „akte“ (Ø 307) - der Skript-Bot nimmt es automatisch öfter.",
+  "Stärkstes Geschichten-Muster: „akte“ (Ø 293) - der Skript-Bot nimmt es automatisch öfter.",
   "Beste Tageszeit: nachts (Ø 294).",
   "Ø Sehdauer nur 4.5 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
   "A/B-Test YouTube gestalt: mit Ø 961, ohne Ø 36 Aufrufe - wirkt, dort meist an.",
-  "Deckel: @futureflowxx (~678), @zyx_7851 (~218), @purivelle.785 (~122) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Deckel: @purivelle.785 (~122), @futureflowxx (~678), @zyx_7851 (~217) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
   "Ohne Aufrufe: @desk.rebel (6 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
@@ -114,7 +114,7 @@
   },
   "en": {
    "n": 11,
-   "schnitt": 252
+   "schnitt": 255
   }
  },
  "sprachTests": {
@@ -278,27 +278,6 @@
   }
  ],
  "deckel": {
-  "@futureflowxx": {
-   "posts": 18,
-   "tot": 1,
-   "median": 678,
-   "hoechst": 813,
-   "gedeckelt": true
-  },
-  "@futureflowx3": {
-   "posts": 29,
-   "tot": 2,
-   "median": 649,
-   "hoechst": 774,
-   "gedeckelt": false
-  },
-  "@zyx_7851": {
-   "posts": 25,
-   "tot": 0,
-   "median": 218,
-   "hoechst": 237,
-   "gedeckelt": true
-  },
   "@desk.rebel": {
    "posts": 18,
    "tot": 6,
@@ -309,7 +288,7 @@
   "@giyuuu sama": {
    "posts": 18,
    "tot": 1,
-   "median": 278,
+   "median": 292,
    "hoechst": 1087,
    "gedeckelt": false
   },
@@ -319,6 +298,27 @@
    "median": 122,
    "hoechst": 180,
    "gedeckelt": true
+  },
+  "@futureflowxx": {
+   "posts": 16,
+   "tot": 1,
+   "median": 678,
+   "hoechst": 813,
+   "gedeckelt": true
+  },
+  "@zyx_7851": {
+   "posts": 24,
+   "tot": 0,
+   "median": 217,
+   "hoechst": 237,
+   "gedeckelt": true
+  },
+  "@futureflowx3": {
+   "posts": 27,
+   "tot": 2,
+   "median": 638,
+   "hoechst": 774,
+   "gedeckelt": false
   }
  },
  "vorrat": {
