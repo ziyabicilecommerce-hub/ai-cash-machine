@@ -1,87 +1,80 @@
 {
- "stand": "2026-11-28T23:57:49.952Z",
+ "stand": "2026-11-29T07:54:50.389Z",
  "gesamt": {
-  "posts": 96,
-  "aufrufe": 29232,
-  "vorherAufrufe": 39164
+  "posts": 92,
+  "aufrufe": 26397,
+  "vorherAufrufe": 43423
  },
  "konten": {
-  "@futureflowxx": {
-   "n": 13,
-   "schnitt": 580,
-   "sehdauer": 4.4,
-   "vorher": 463
-  },
-  "@futureflowx3": {
-   "n": 22,
-   "schnitt": 502,
-   "sehdauer": 3.4,
-   "vorher": 683
-  },
   "@zyx_7851": {
-   "n": 19,
-   "schnitt": 204,
-   "sehdauer": 4,
+   "n": 17,
+   "schnitt": 202,
+   "sehdauer": 4.1,
    "vorher": 220
   },
-  "@giyuuu sama": {
-   "n": 14,
-   "schnitt": 279,
-   "sehdauer": 0,
-   "vorher": 343
+  "@futureflowx3": {
+   "n": 21,
+   "schnitt": 492,
+   "sehdauer": 3.4,
+   "vorher": 682
   },
   "@desk.rebel": {
    "n": 14,
-   "schnitt": 108,
-   "sehdauer": 6.9,
-   "vorher": 96
+   "schnitt": 119,
+   "sehdauer": 7.3,
+   "vorher": 89
+  },
+  "@giyuuu sama": {
+   "n": 14,
+   "schnitt": 202,
+   "sehdauer": 0,
+   "vorher": 397
   },
   "@purivelle.785": {
    "n": 14,
    "schnitt": 96,
    "sehdauer": 8.5,
-   "vorher": 123
+   "vorher": 114
+  },
+  "@futureflowxx": {
+   "n": 12,
+   "schnitt": 568,
+   "sehdauer": 4.3,
+   "vorher": 482
   }
  },
  "formate": {
   "horror": {
-   "n": 72,
-   "schnitt": 302,
-   "sehdauer": 5.6
+   "n": 68,
+   "schnitt": 295,
+   "sehdauer": 5.8
   },
   "quiz": {
    "n": 24,
-   "schnitt": 311,
+   "schnitt": 265,
    "sehdauer": 0.8
   }
  },
  "muster": {
   "akte": {
-   "n": 64,
-   "schnitt": 316,
-   "sehdauer": 5.9
+   "n": 60,
+   "schnitt": 307,
+   "sehdauer": 6.1
   }
  },
  "zeiten": {
-  "nachts": {
-   "n": 68,
-   "schnitt": 318,
-   "sehdauer": 5.2
-  },
   "abends": {
    "n": 28,
    "schnitt": 271,
    "sehdauer": 2.5
+  },
+  "nachts": {
+   "n": 64,
+   "schnitt": 294,
+   "sehdauer": 5.4
   }
  },
  "top": [
-  {
-   "konto": "@giyuuu sama",
-   "text": "📁 FILE 010 · If your mom says you are already home, never go home. 🎧 Watch with headphon",
-   "aufrufe": 1087,
-   "sehdauer": 0,
-   "link": "https://www.youtube.com/shorts/YksaKO3evqY"
-  },
   {
    "konto": "@giyuuu sama",
    "text": "📁 FILE 010 · I reported My Double. Tonight the file is open again. 🎧 Watch with headphon",
@@ -95,16 +88,23 @@
    "aufrufe": 774,
    "sehdauer": 5.1,
    "link": "https://www.tiktok.com/@futureflowx3/video/7710796455123881248?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  {
+   "konto": "@futureflowx3",
+   "text": "📁 AKTE 037 · Wenn nachts in deiner alten Schule Licht brennt, geh nie hinein. 👀 Seine Au",
+   "aufrufe": 772,
+   "sehdauer": 5.1,
+   "link": "https://tiktok.com/@futureflowx3/video/7710796455123881248"
   }
  ],
  "ab": {},
  "schritte": [
-  "@futureflowxx läuft am besten (Ø 580) - neue Ideen dort zuerst testen.",
-  "Stärkstes Geschichten-Muster: „akte“ (Ø 316) - der Skript-Bot nimmt es automatisch öfter.",
-  "Beste Tageszeit: nachts (Ø 318).",
-  "Ø Sehdauer nur 4.4 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
+  "@futureflowxx läuft am besten (Ø 568) - neue Ideen dort zuerst testen.",
+  "Stärkstes Geschichten-Muster: „akte“ (Ø 307) - der Skript-Bot nimmt es automatisch öfter.",
+  "Beste Tageszeit: nachts (Ø 294).",
+  "Ø Sehdauer nur 4.5 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
   "A/B-Test YouTube gestalt: mit Ø 961, ohne Ø 36 Aufrufe - wirkt, dort meist an.",
-  "Deckel: @futureflowxx (~678), @futureflowx3 (~666), @zyx_7851 (~219), @purivelle.785 (~123) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Deckel: @futureflowxx (~678), @zyx_7851 (~218), @purivelle.785 (~122) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
   "Ohne Aufrufe: @desk.rebel (6 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
@@ -113,14 +113,14 @@
    "schnitt": 24
   },
   "en": {
-   "n": 12,
-   "schnitt": 322
+   "n": 11,
+   "schnitt": 252
   }
  },
  "sprachTests": {
   "desk.rebel": {
    "de": {
-    "n": 11,
+    "n": 12,
     "schnitt": 138
    },
    "en": {
@@ -214,15 +214,22 @@
    "ueber": 72
   },
   {
+   "trick": "Wald",
+   "n": 20,
+   "faktor": 1.02,
+   "ohne": 1,
+   "ueber": 50
+  },
+  {
    "trick": "Uhrzeit (3 Uhr, 3:12)",
-   "n": 65,
+   "n": 66,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 45
+   "ueber": 44
   },
   {
    "trick": "Zahl im ersten Satz",
-   "n": 180,
+   "n": 185,
    "faktor": 1,
    "ohne": 1,
    "ueber": 44
@@ -243,7 +250,7 @@
   },
   {
    "trick": "Technik (Handy, Kamera, App …)",
-   "n": 92,
+   "n": 93,
    "faktor": 1,
    "ohne": 1,
    "ueber": 45
@@ -263,71 +270,64 @@
    "ueber": 39
   },
   {
-   "trick": "Wald",
-   "n": 19,
-   "faktor": 1,
-   "ohne": 1,
-   "ueber": 47
-  },
-  {
    "trick": "Familie (Mama, Oma, Kind)",
    "n": 34,
-   "faktor": 0.95,
+   "faktor": 0.96,
    "ohne": 1,
    "ueber": 38
   }
  ],
  "deckel": {
   "@futureflowxx": {
-   "posts": 19,
-   "tot": 2,
+   "posts": 18,
+   "tot": 1,
    "median": 678,
    "hoechst": 813,
    "gedeckelt": true
   },
   "@futureflowx3": {
-   "posts": 30,
-   "tot": 3,
-   "median": 666,
+   "posts": 29,
+   "tot": 2,
+   "median": 649,
    "hoechst": 774,
-   "gedeckelt": true
+   "gedeckelt": false
   },
   "@zyx_7851": {
-   "posts": 27,
-   "tot": 1,
-   "median": 219,
+   "posts": 25,
+   "tot": 0,
+   "median": 218,
    "hoechst": 237,
    "gedeckelt": true
-  },
-  "@giyuuu sama": {
-   "posts": 18,
-   "tot": 0,
-   "median": 231,
-   "hoechst": 1087,
-   "gedeckelt": false
   },
   "@desk.rebel": {
    "posts": 18,
    "tot": 6,
-   "median": 147,
+   "median": 151,
    "hoechst": 247,
+   "gedeckelt": false
+  },
+  "@giyuuu sama": {
+   "posts": 18,
+   "tot": 1,
+   "median": 278,
+   "hoechst": 1087,
    "gedeckelt": false
   },
   "@purivelle.785": {
    "posts": 18,
-   "tot": 4,
-   "median": 123,
+   "tot": 5,
+   "median": 122,
    "hoechst": 180,
    "gedeckelt": true
   }
  },
  "vorrat": {
   "de": {
-   "rest": 166,
+   "rest": 164,
    "tage": 18
   },
   "en": {
-   "rest": 105,
+   "rest": 104,
    "tage": 10
   }
  }
