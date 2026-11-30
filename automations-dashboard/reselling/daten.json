@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T19:55:52.792Z",
+ "stand": "2026-11-30T19:59:14.906Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -205,7 +205,7 @@
   }
  ],
  "filial": {
-  "stand": "2026-11-30T19:43:08.543Z",
+  "stand": "2026-11-30T19:59:18.207Z",
   "filialen": 148,
   "produkte": [
    {
@@ -434,24 +434,6 @@
     ]
    },
    {
-    "dan": "3143417",
-    "name": "Vito & Joe Adventskalender Stoff zum Hängen, weiß-rot-grün-gold (100x60 cm), 1 St",
-    "preis": 14.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790633218/assets/pas/images/09f57098-3fc1-4cde-ae28-1073a01907b1/vito-und-joe-adventskalender-stoff-zum-haengen-weiss-rot-gruen-gold-100x60-cm",
-    "link": "https://www.dm.de/p/d/3143417/vito-und-joe-adventskalender-stoff-zum-haengen-weiss-rot-gruen-gold-100x60-cm",
-    "begriff": "adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Kriftel",
-      "adresse": "Beyerbachstraße 2-6, 65830 Kriftel",
-      "km": 1.3,
-      "lat": 50.0769272,
-      "lon": 8.4731447,
-      "menge": 1
-     }
-    ]
-   },
-   {
     "dan": "3118151",
     "name": "trend !t up Adventskalender 2026 Days of Glow, 24 St",
     "preis": 28.95,
@@ -459,14 +441,6 @@
     "link": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
     "begriff": "adventskalender",
     "vorrat": [
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Königsteiner Straße 11-13, 65929 Frankfurt am Main",
-      "km": 5.6,
-      "lat": 50.1014043,
-      "lon": 8.5485073,
-      "menge": 1
-     },
      {
       "name": "dm Liederbach am Taunus",
       "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
@@ -521,7 +495,15 @@
       "km": 12.7,
       "lat": 50.1091183,
       "lon": 8.6538929,
-      "menge": 27
+      "menge": 19
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Leipziger Straße 41-43, 60487 Frankfurt am Main",
+      "km": 12.8,
+      "lat": 50.122246,
+      "lon": 8.6463548,
+      "menge": 1
      }
     ]
    },
@@ -547,7 +529,7 @@
       "km": 5.6,
       "lat": 50.1014043,
       "lon": 8.5485073,
-      "menge": 4
+      "menge": 3
      },
      {
       "name": "dm Liederbach am Taunus",
@@ -563,7 +545,7 @@
       "km": 7.4,
       "lat": 50.0158924,
       "lon": 8.4247531,
-      "menge": 13
+      "menge": 11
      },
      {
       "name": "dm Eschborn",
@@ -664,12 +646,12 @@
       "menge": 19
      },
      {
-      "name": "dm Hochheim am Main",
-      "adresse": "Holger-Crafoord-Straße 2, 65239 Hochheim am Main",
-      "km": 10.5,
-      "lat": 50.0155817,
-      "lon": 8.3658454,
-      "menge": 1
+      "name": "dm Frankfurt am Main",
+      "adresse": "Hahnstraße 39a, 60528 Frankfurt am Main",
+      "km": 10.6,
+      "lat": 50.0815275,
+      "lon": 8.6343098,
+      "menge": 2
      }
     ]
    }
@@ -1124,7 +1106,7 @@
     "url": "https://www.overkillshop.com/products/new-balance-u1906lae-silver",
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/U1906LAE_1.jpg?v=1746533291",
     "laden": "overkillshop.com",
-    "begriff": "new era"
+    "begriff": "new balance"
    },
    {
     "titel": "740",
@@ -1170,6 +1152,42 @@
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HP8257_1.jpg?v=1791271845",
     "laden": "overkillshop.com",
     "begriff": "samba"
+   },
+   {
+    "titel": "MR530SG",
+    "preis": 90,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/new-balance-mr530sg-mr530sg-white",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/mr530sg_1.jpg?v=1719153684",
+    "laden": "overkillshop.com",
+    "begriff": "new balance"
+   },
+   {
+    "titel": "U740WM2",
+    "preis": 90,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/new-balance-u740wm2-white-silver-metallic-reflection",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/U740WM2_1.jpg?v=1735819605",
+    "laden": "overkillshop.com",
+    "begriff": "new balance"
+   },
+   {
+    "titel": "MR530EWB",
+    "preis": 90,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/new-balance-mr530ewb-mr530ewb-white-black",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/mr530ewb_1.jpg?v=1715986430",
+    "laden": "overkillshop.com",
+    "begriff": "new balance"
+   },
+   {
+    "titel": "U740BM2",
+    "preis": 90,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/new-balance-u740bm2-black-silver-metallic",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/U740BM2_1.jpg?v=1737122996",
+    "laden": "overkillshop.com",
+    "begriff": "new balance"
    },
    {
     "titel": "Gel-Cumulus 16",
@@ -2072,6 +2090,15 @@
     "begriff": "jordan"
    },
    {
+    "titel": "U1300GY",
+    "preis": 209,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/new-balance-u1300gy-u1300gy-kool-gray-harbor-grey-white",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/U1300GY_1.jpg?v=1779433831",
+    "laden": "overkillshop.com",
+    "begriff": "new balance"
+   },
+   {
     "titel": "Nike Air Jordan 5 Retro OG *Halloween*",
     "preis": 209,
     "verfuegbar": true,
@@ -2178,6 +2205,24 @@
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/IW2872_20700-Nike-x-J-Balvin-Air-Jordan-4-Retro-Lemonade-Lemonade-Multicolor-os-1.jpg?v=1790172674",
     "laden": "asphaltgold.com",
     "begriff": "jordan"
+   },
+   {
+    "titel": "U990GR7",
+    "preis": 249,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/new-balance-u990gr7-u990gr7-kool-gray-calcium-light-arctic-grey",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/U990GR7_1.jpg?v=1793277202",
+    "laden": "overkillshop.com",
+    "begriff": "new balance"
+   },
+   {
+    "titel": "U991EC2",
+    "preis": 249,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/new-balance-u991ec2-u991ec2-turbulence-india-ink",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/U991EC2_1.jpg?v=1792648989",
+    "laden": "overkillshop.com",
+    "begriff": "new balance"
    },
    {
     "titel": "Air Jordan x Free The Youth 16 SP",
