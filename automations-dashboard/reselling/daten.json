@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T13:02:01.943Z",
+ "stand": "2026-11-30T13:05:07.151Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -204,7 +204,7 @@
   }
  ],
  "filial": {
-  "stand": "2026-11-30T12:50:16.234Z",
+  "stand": "2026-11-30T13:05:12.627Z",
   "filialen": 148,
   "produkte": [
    {
@@ -245,7 +245,7 @@
       "km": 10.5,
       "lat": 50.0155817,
       "lon": 8.3658454,
-      "menge": 5
+      "menge": 6
      },
      {
       "name": "dm Frankfurt am Main",
@@ -393,7 +393,7 @@
       "km": 10.3,
       "lat": 49.984061,
       "lon": 8.430174,
-      "menge": 4
+      "menge": 5
      },
      {
       "name": "dm Eschborn",
@@ -419,7 +419,7 @@
       "km": 1.3,
       "lat": 50.0769272,
       "lon": 8.4731447,
-      "menge": 8
+      "menge": 7
      },
      {
       "name": "dm Frankfurt am Main",
@@ -602,7 +602,7 @@
       "km": 5.6,
       "lat": 50.1014043,
       "lon": 8.5485073,
-      "menge": 10
+      "menge": 11
      },
      {
       "name": "dm Liederbach am Taunus",
@@ -618,7 +618,7 @@
       "km": 7.4,
       "lat": 50.0158924,
       "lon": 8.4247531,
-      "menge": 3
+      "menge": 4
      },
      {
       "name": "dm Bad Soden am Taunus",
@@ -1422,12 +1422,20 @@
   "ware": [],
   "top": [
    {
+    "titel": "toto wolff",
+    "menge": "5000+"
+   },
+   {
     "titel": "leo xiv.",
     "menge": "200+"
    },
    {
     "titel": "luisa schulze",
     "menge": "500+"
+   },
+   {
+    "titel": "swr",
+    "menge": "200+"
    },
    {
     "titel": "reisepass",
@@ -1452,14 +1460,6 @@
    {
     "titel": "busfahrer",
     "menge": "1000+"
-   },
-   {
-    "titel": "türkei",
-    "menge": "500+"
-   },
-   {
-    "titel": "biontech aktie",
-    "menge": "200+"
    }
   ]
  },
@@ -1700,6 +1700,15 @@
     "begriff": "new balance"
    },
    {
+    "titel": "Adidas Samba OG W",
+    "preis": 86,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/adidas-samba-og-w-sand-strata-magic-beige-gum-3",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/kKj7q2Yd8yZgU5oqMFYp-JR9446-Adidas-Samba-OG-W-Sand-Strata-Magic-Beige-Gum-3-os-1.jpg?v=1753868877",
+    "laden": "asphaltgold.com",
+    "begriff": "samba"
+   },
+   {
     "titel": "Carhartt WIP OG Cargo Pant",
     "preis": 89.99,
     "verfuegbar": true,
@@ -1862,15 +1871,6 @@
     "begriff": "jordan"
    },
    {
-    "titel": "Adidas Samba OG W",
-    "preis": 99,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/adidas-samba-og-w-sand-strata-magic-beige-gum-3",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/kKj7q2Yd8yZgU5oqMFYp-JR9446-Adidas-Samba-OG-W-Sand-Strata-Magic-Beige-Gum-3-os-1.jpg?v=1753868877",
-    "laden": "asphaltgold.com",
-    "begriff": "samba"
-   },
-   {
     "titel": "ASICS Gel-1130 - Black / Cream",
     "preis": 99,
     "verfuegbar": true,
@@ -2004,6 +2004,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ouP9r5e4mLueXBpBtyk8-U509BA-New-Balance-509-Bisque-os-1.jpg?v=1767104038",
     "laden": "asphaltgold.com",
     "begriff": "new balance"
+   },
+   {
+    "titel": "Asics GEL-NYC",
+    "preis": 116,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/asics-gel-nyc-graphite-grey-black",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/cc1c86f0b9268f6b27add5b92548f1df272b48ac_1201A789_020_Asics_GEL_NYC_Graphite_Grey_Black_os_1_9d944940-9064-4615-9542-6bf02307a613.jpg?v=1745415111",
+    "laden": "asphaltgold.com",
+    "begriff": "asics"
    },
    {
     "titel": "Air Force 1 '07",
@@ -2148,6 +2157,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU740N74FNewBalance740SLATEGREYGREYMATTER_396.jpg?v=1785772266",
     "laden": "kith.com",
     "begriff": "new balance"
+   },
+   {
+    "titel": "Asics GEL-Kayano 14",
+    "preis": 122,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/asics-gel-kayano-14-black-pure-silver",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/3576f650b0c319be918f1cc9562ff3979035b339_1201A019_006_Asics_GEL_Kayano_14_Black_Pure_Silver_os_1.jpg?v=1761818792",
+    "laden": "asphaltgold.com",
+    "begriff": "asics"
    },
    {
     "titel": "Carhartt WIP Kade Cargo Pant",
@@ -2384,15 +2402,6 @@
     "begriff": "asics"
    },
    {
-    "titel": "Asics GEL-NYC",
-    "preis": 149,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/asics-gel-nyc-graphite-grey-black",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/cc1c86f0b9268f6b27add5b92548f1df272b48ac_1201A789_020_Asics_GEL_NYC_Graphite_Grey_Black_os_1_9d944940-9064-4615-9542-6bf02307a613.jpg?v=1745415111",
-    "laden": "asphaltgold.com",
-    "begriff": "asics"
-   },
-   {
     "titel": "Dunk Low Retro Premium",
     "preis": 150,
     "verfuegbar": true,
@@ -2447,15 +2456,6 @@
     "begriff": "asics"
    },
    {
-    "titel": "Asics GEL-Kayano 14",
-    "preis": 159,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/asics-gel-kayano-14-black-pure-silver",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/3576f650b0c319be918f1cc9562ff3979035b339_1201A019_006_Asics_GEL_Kayano_14_Black_Pure_Silver_os_1.jpg?v=1761818792",
-    "laden": "asphaltgold.com",
-    "begriff": "asics"
-   },
-   {
     "titel": "ZX 8094 \"The Missing Link\"",
     "preis": 160,
     "verfuegbar": true,
@@ -2484,7 +2484,7 @@
    },
    {
     "titel": "Nike Air Jordan 1 Retro High OG *Royal*",
-    "preis": 165,
+    "preis": 161,
     "verfuegbar": true,
     "url": "https://www.asphaltgold.com/products/nike-air-jordan-1-retro-high-og-royal-black-varsity-royal-black",
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/mkzqpk84cx-IQ5495-005_Nike_Air-Jordan-1-Retro-High-OG-Royal-Black-Varsity-Royal-Black_os-1.jpg?v=1790858909",
