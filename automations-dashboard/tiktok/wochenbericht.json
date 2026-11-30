@@ -1,29 +1,11 @@
 {
- "stand": "2026-11-29T18:13:49.420Z",
+ "stand": "2026-11-30T00:43:22.181Z",
  "gesamt": {
   "posts": 89,
-  "aufrufe": 24750,
-  "vorherAufrufe": 41804
+  "aufrufe": 24596,
+  "vorherAufrufe": 42374
  },
  "konten": {
-  "@desk.rebel": {
-   "n": 14,
-   "schnitt": 119,
-   "sehdauer": 7.3,
-   "vorher": 89
-  },
-  "@giyuuu sama": {
-   "n": 14,
-   "schnitt": 204,
-   "sehdauer": 0,
-   "vorher": 397
-  },
-  "@purivelle.785": {
-   "n": 14,
-   "schnitt": 96,
-   "sehdauer": 8.5,
-   "vorher": 114
-  },
   "@zyx_7851": {
    "n": 16,
    "schnitt": 200,
@@ -41,32 +23,50 @@
    "schnitt": 468,
    "sehdauer": 3.3,
    "vorher": 677
+  },
+  "@giyuuu sama": {
+   "n": 14,
+   "schnitt": 192,
+   "sehdauer": 0,
+   "vorher": 433
+  },
+  "@desk.rebel": {
+   "n": 14,
+   "schnitt": 120,
+   "sehdauer": 7.4,
+   "vorher": 91
+  },
+  "@purivelle.785": {
+   "n": 14,
+   "schnitt": 95,
+   "sehdauer": 7.2,
+   "vorher": 117
   }
  },
  "formate": {
   "horror": {
    "n": 64,
    "schnitt": 284,
-   "sehdauer": 5.9
+   "sehdauer": 5.7
   },
   "quiz": {
    "n": 25,
-   "schnitt": 264,
+   "schnitt": 257,
    "sehdauer": 0.9
   }
  },
  "muster": {
   "akte": {
    "n": 58,
-   "schnitt": 293,
-   "sehdauer": 6.1
+   "schnitt": 294,
+   "sehdauer": 5.8
   }
  },
  "zeiten": {
   "nachts": {
    "n": 64,
-   "schnitt": 294,
-   "sehdauer": 5.4
+   "schnitt": 292,
+   "sehdauer": 5.1
   },
   "abends": {
    "n": 25,
@@ -100,11 +100,11 @@
  "ab": {},
  "schritte": [
   "@futureflowxx läuft am besten (Ø 568) - neue Ideen dort zuerst testen.",
-  "Stärkstes Geschichten-Muster: „akte“ (Ø 293) - der Skript-Bot nimmt es automatisch öfter.",
-  "Beste Tageszeit: nachts (Ø 294).",
-  "Ø Sehdauer nur 4.5 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
-  "A/B-Test YouTube gestalt: mit Ø 961, ohne Ø 36 Aufrufe - wirkt, dort meist an.",
-  "Deckel: @purivelle.785 (~122), @futureflowxx (~678), @zyx_7851 (~217) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Stärkstes Geschichten-Muster: „akte“ (Ø 294) - der Skript-Bot nimmt es automatisch öfter.",
+  "Beste Tageszeit: nachts (Ø 292).",
+  "Ø Sehdauer nur 4.3 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
+  "A/B-Test YouTube gestalt: mit Ø 961, ohne Ø 33 Aufrufe - wirkt, dort meist an.",
+  "Deckel: @futureflowxx (~678), @zyx_7851 (~217), @purivelle.785 (~122) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
   "Ohne Aufrufe: @desk.rebel (6 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
@@ -114,14 +114,14 @@
   },
   "en": {
    "n": 11,
-   "schnitt": 255
+   "schnitt": 240
   }
  },
  "sprachTests": {
   "desk.rebel": {
    "de": {
     "n": 12,
-    "schnitt": 138
+    "schnitt": 140
    },
    "en": {
     "n": 0,
@@ -132,8 +132,8 @@
  "abYT": {
   "kalt": {
    "an": {
-    "n": 6,
-    "schnitt": 194
+    "n": 5,
+    "schnitt": 224
    },
    "aus": {
     "n": 2,
@@ -146,24 +146,14 @@
     "schnitt": 25
    },
    "aus": {
-    "n": 7,
-    "schnitt": 434
-   }
-  },
-  "suchbild": {
-   "an": {
-    "n": 0,
-    "schnitt": 0
-   },
-   "aus": {
-    "n": 1,
-    "schnitt": 45
+    "n": 6,
+    "schnitt": 498
    }
   },
   "duhook": {
    "an": {
-    "n": 1,
-    "schnitt": 45
+    "n": 0,
+    "schnitt": 0
    },
    "aus": {
     "n": 7,
@@ -176,8 +166,8 @@
     "schnitt": 431
    },
    "aus": {
-    "n": 1,
-    "schnitt": 45
+    "n": 0,
+    "schnitt": 0
    }
   },
   "gestalt": {
@@ -186,8 +176,8 @@
     "schnitt": 961
    },
    "aus": {
-    "n": 5,
-    "schnitt": 36
+    "n": 4,
+    "schnitt": 33
    }
   }
  },
@@ -222,14 +212,14 @@
   },
   {
    "trick": "Uhrzeit (3 Uhr, 3:12)",
-   "n": 66,
+   "n": 67,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 44
+   "ueber": 45
   },
   {
    "trick": "Zahl im ersten Satz",
-   "n": 185,
+   "n": 187,
    "faktor": 1,
    "ohne": 1,
    "ueber": 44
@@ -250,10 +240,10 @@
   },
   {
    "trick": "Technik (Handy, Kamera, App …)",
-   "n": 93,
+   "n": 94,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 45
+   "ueber": 46
   },
   {
    "trick": "Zuhause (Wohnung, Bett, Tür)",
@@ -278,27 +268,6 @@
   }
  ],
  "deckel": {
-  "@desk.rebel": {
-   "posts": 18,
-   "tot": 6,
-   "median": 151,
-   "hoechst": 247,
-   "gedeckelt": false
-  },
-  "@giyuuu sama": {
-   "posts": 18,
-   "tot": 1,
-   "median": 292,
-   "hoechst": 1087,
-   "gedeckelt": false
-  },
-  "@purivelle.785": {
-   "posts": 18,
-   "tot": 5,
-   "median": 122,
-   "hoechst": 180,
-   "gedeckelt": true
-  },
   "@futureflowxx": {
    "posts": 16,
    "tot": 1,
@@ -319,11 +288,32 @@
    "median": 638,
    "hoechst": 774,
    "gedeckelt": false
+  },
+  "@giyuuu sama": {
+   "posts": 18,
+   "tot": 1,
+   "median": 292,
+   "hoechst": 1087,
+   "gedeckelt": false
+  },
+  "@desk.rebel": {
+   "posts": 18,
+   "tot": 6,
+   "median": 159,
+   "hoechst": 247,
+   "gedeckelt": false
+  },
+  "@purivelle.785": {
+   "posts": 18,
+   "tot": 5,
+   "median": 122,
+   "hoechst": 180,
+   "gedeckelt": true
   }
  },
  "vorrat": {
   "de": {
-   "rest": 164,
+   "rest": 162,
    "tage": 18
   },
   "en": {
