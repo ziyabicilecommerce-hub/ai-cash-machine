@@ -1,10 +1,20 @@
 {
- "stand": "2026-11-30T12:17:20.023Z",
+ "stand": "2026-11-30T12:20:19.940Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3117665:1608",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787558077/assets/pas/images/260614bb-a00b-4ec8-b592-8e533005cf0e/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.122246,8.6463548",
+   "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
+   "text": "19,95 € · dm Frankfurt am Main (12,8 km) · 1 Stück\nLeipziger Straße 41-43, 60487 Frankfurt am Main\nIm Umkreis in 22 Filiale(n) vorrätig.",
+   "zeit": "2026-11-30T12:20:19.940Z"
+  },
   {
    "schluessel": "filiale:3117665:1608",
    "art": "Filiale",
@@ -191,20 +201,10 @@
    "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
    "text": "19,95 € · dm Kelsterbach (2,6 km) · 4 Stück\nAm Graf-de-Chardonnet-Platz 1-11, 65451 Kelsterbach\nIm Umkreis in 23 Filiale(n) vorrätig.",
    "zeit": "2026-11-28T21:32:32.836Z"
-  },
-  {
-   "schluessel": "filiale:3118686:1561",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: ebelin Adventskalender Beauty & Hair 2026, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0158924,8.4247531",
-   "shop": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
-   "text": "32,95 € · dm Flörsheim am Main (7,4 km) · 1 Stück\nWickerer Straße 50, 65439 Flörsheim am Main\nIm Umkreis in 11 Filiale(n) vorrätig.",
-   "zeit": "2026-11-28T20:18:44.847Z"
   }
  ],
  "filial": {
-  "stand": "2026-11-30T12:03:56.864Z",
+  "stand": "2026-11-30T12:20:26.074Z",
   "filialen": 148,
   "produkte": [
    {
@@ -271,7 +271,7 @@
       "km": 5.6,
       "lat": 50.1014043,
       "lon": 8.5485073,
-      "menge": 6
+      "menge": 7
      },
      {
       "name": "dm Liederbach am Taunus",
@@ -327,7 +327,7 @@
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
-      "menge": 49
+      "menge": 50
      }
     ]
    },
@@ -498,15 +498,6 @@
     "vorrat": []
    },
    {
-    "dan": "3135928",
-    "name": "essie Adventskalender 2026 Nagellack & Pflege, 1 St",
-    "preis": 59.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788560074/assets/pas/images/f90cd809-6da4-420a-97fd-02178bcfcb40/essie-adventskalender-2026-nagellack-und-pflege",
-    "link": "https://www.dm.de/p/d/3135928/essie-adventskalender-2026-nagellack-und-pflege",
-    "begriff": "adventskalender",
-    "vorrat": []
-   },
-   {
     "dan": "3118686",
     "name": "ebelin Adventskalender Beauty & Hair 2026, 1 St",
     "preis": 32.95,
@@ -536,7 +527,7 @@
       "km": 9.3,
       "lat": 50.1237366,
       "lon": 8.5865988,
-      "menge": 1
+      "menge": 2
      },
      {
       "name": "dm Rüsselsheim am Main",
