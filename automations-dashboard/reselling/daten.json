@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T04:27:05.390Z",
+ "stand": "2026-11-30T04:31:32.782Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -204,7 +204,7 @@
   }
  ],
  "filial": {
-  "stand": "2026-11-30T04:15:05.019Z",
+  "stand": "2026-11-30T04:31:36.691Z",
   "filialen": 148,
   "produkte": [
    {
@@ -536,7 +536,7 @@
       "km": 9.3,
       "lat": 50.1237366,
       "lon": 8.5865988,
-      "menge": 2
+      "menge": 1
      },
      {
       "name": "dm Rüsselsheim am Main",
@@ -779,6 +779,7 @@
     "nurBewegung": true,
     "kurs": [
      18.47,
+     18.47,
      18.47
     ]
    },
@@ -812,6 +813,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     55.84,
      55.84,
      55.84
     ]
@@ -847,6 +849,7 @@
     "nurBewegung": true,
     "kurs": [
      18.78,
+     18.78,
      18.78
     ]
    },
@@ -880,6 +883,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     18.66,
      18.66,
      18.66
     ]
@@ -915,6 +919,7 @@
     "nurBewegung": true,
     "kurs": [
      36.72,
+     36.72,
      36.72
     ]
    },
@@ -948,6 +953,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     37.48,
      37.48,
      37.48
     ]
@@ -983,6 +989,7 @@
     "nurBewegung": true,
     "kurs": [
      18.93,
+     18.93,
      18.93
     ]
    },
@@ -1016,6 +1023,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     22.68,
      22.68,
      22.68
     ]
@@ -1051,6 +1059,7 @@
     "nurBewegung": true,
     "kurs": [
      30.88,
+     30.88,
      30.88
     ]
    },
@@ -1084,6 +1093,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     34.62,
      34.62,
      34.62
     ]
@@ -1119,6 +1129,7 @@
     "nurBewegung": true,
     "kurs": [
      12.54,
+     12.54,
      12.54
     ]
    },
@@ -1152,6 +1163,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     24.81,
      24.81,
      24.81
     ]
@@ -1187,6 +1199,7 @@
     "nurBewegung": true,
     "kurs": [
      41.9,
+     41.9,
      41.9
     ]
    },
@@ -1220,6 +1233,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     9.5,
      9.5,
      9.5
     ]
@@ -1281,20 +1295,24 @@
     "rat": "Älteres Set: Nachschub wird knapp - gefragte Karten und versiegelte Ware steigen eher."
    }
   ],
-  "geprueft": 657,
+  "geprueft": 768,
   "statistik": {
-   "karten": 657,
+   "karten": 768,
    "mitPreis": 657,
    "imBudget": 46,
    "steigend": 0,
    "fallend": 26
   },
-  "quelle": "TCGdex",
-  "stand": "2026-11-30T03:32:31.108Z"
+  "quelle": "TCGdex + pokemontcg.io",
+  "stand": "2026-11-30T04:31:20.711Z"
  },
  "trends": {
   "ware": [],
   "top": [
+   {
+    "titel": "maike von bremen",
+    "menge": "100+"
+   },
    {
     "titel": "wetten, dass..?",
     "menge": "500+"
@@ -1330,10 +1348,6 @@
    {
     "titel": "charles leclerc",
     "menge": "200+"
-   },
-   {
-    "titel": "argentinien – deutschland",
-    "menge": "2000+"
    }
   ]
  },
