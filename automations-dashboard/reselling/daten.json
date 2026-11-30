@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T21:42:01.846Z",
+ "stand": "2026-11-30T21:45:14.468Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -206,7 +206,7 @@
   }
  ],
  "filial": {
-  "stand": "2026-11-30T21:30:04.778Z",
+  "stand": "2026-11-30T21:45:20.723Z",
   "filialen": 148,
   "produkte": [
    {
@@ -231,7 +231,7 @@
       "km": 9.3,
       "lat": 50.1237366,
       "lon": 8.5865988,
-      "menge": 4
+      "menge": 3
      },
      {
       "name": "dm Eschborn",
@@ -305,7 +305,7 @@
       "km": 10.3,
       "lat": 49.984061,
       "lon": 8.430174,
-      "menge": 4
+      "menge": 3
      },
      {
       "name": "dm Eschborn",
@@ -405,15 +405,7 @@
       "km": 10.5,
       "lat": 50.0155817,
       "lon": 8.3658454,
-      "menge": 8
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 6, 60327 Frankfurt am Main",
-      "km": 12.7,
-      "lat": 50.1091183,
-      "lon": 8.6538929,
-      "menge": 1
+      "menge": 7
      },
      {
       "name": "dm Frankfurt am Main",
@@ -422,6 +414,14 @@
       "lat": 50.121564,
       "lon": 8.648177,
       "menge": 2
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Kaiserstraße 75, 60329 Frankfurt am Main",
+      "km": 13.5,
+      "lat": 50.107657,
+      "lon": 8.666246,
+      "menge": 1
      }
     ]
    },
@@ -434,14 +434,6 @@
     "begriff": "adventskalender",
     "vorrat": [
      {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Königsteiner Straße 11-13, 65929 Frankfurt am Main",
-      "km": 5.6,
-      "lat": 50.1014043,
-      "lon": 8.5485073,
-      "menge": 1
-     },
-     {
       "name": "dm Liederbach am Taunus",
       "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
       "km": 5.8,
@@ -450,20 +442,12 @@
       "menge": 18
      },
      {
-      "name": "dm Flörsheim am Main",
-      "adresse": "Wickerer Straße 50, 65439 Flörsheim am Main",
-      "km": 7.4,
-      "lat": 50.0158924,
-      "lon": 8.4247531,
-      "menge": 2
-     },
-     {
       "name": "dm Frankfurt am Main",
       "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
       "km": 9.3,
       "lat": 50.1237366,
       "lon": 8.5865988,
-      "menge": 10
+      "menge": 9
      },
      {
       "name": "dm Mörfelden-Walldorf",
@@ -487,7 +471,7 @@
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
-      "menge": 48
+      "menge": 47
      },
      {
       "name": "dm Wiesbaden",
@@ -495,6 +479,22 @@
       "km": 10.9,
       "lat": 50.057082,
       "lon": 8.33478,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 6, 60327 Frankfurt am Main",
+      "km": 12.7,
+      "lat": 50.1091183,
+      "lon": 8.6538929,
+      "menge": 16
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Leipziger Straße 41-43, 60487 Frankfurt am Main",
+      "km": 12.8,
+      "lat": 50.122246,
+      "lon": 8.6463548,
       "menge": 1
      }
     ]
@@ -513,7 +513,7 @@
       "km": 1.3,
       "lat": 50.0769272,
       "lon": 8.4731447,
-      "menge": 4
+      "menge": 2
      },
      {
       "name": "dm Frankfurt am Main",
@@ -521,7 +521,7 @@
       "km": 5.6,
       "lat": 50.1014043,
       "lon": 8.5485073,
-      "menge": 5
+      "menge": 3
      },
      {
       "name": "dm Liederbach am Taunus",
@@ -537,7 +537,7 @@
       "km": 7.4,
       "lat": 50.0158924,
       "lon": 8.4247531,
-      "menge": 13
+      "menge": 11
      },
      {
       "name": "dm Eschborn",
@@ -611,7 +611,7 @@
       "km": 9.3,
       "lat": 50.1237366,
       "lon": 8.5865988,
-      "menge": 8
+      "menge": 7
      },
      {
       "name": "dm Mörfelden-Walldorf",
@@ -627,7 +627,7 @@
       "km": 10.3,
       "lat": 49.984061,
       "lon": 8.430174,
-      "menge": 19
+      "menge": 18
      },
      {
       "name": "dm Eschborn",
@@ -635,15 +635,15 @@
       "km": 10.4,
       "lat": 50.1401538,
       "lon": 8.5824016,
-      "menge": 20
+      "menge": 19
      },
      {
-      "name": "dm Hochheim am Main",
-      "adresse": "Holger-Crafoord-Straße 2, 65239 Hochheim am Main",
-      "km": 10.5,
-      "lat": 50.0155817,
-      "lon": 8.3658454,
-      "menge": 1
+      "name": "dm Frankfurt am Main",
+      "adresse": "Hahnstraße 39a, 60528 Frankfurt am Main",
+      "km": 10.6,
+      "lat": 50.0815275,
+      "lon": 8.6343098,
+      "menge": 2
      }
     ]
    }
@@ -782,6 +782,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     18.47,
      18.47
     ]
    },
@@ -815,6 +816,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     55.84,
      55.84
     ]
    },
@@ -848,6 +850,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     18.78,
      18.78
     ]
    },
@@ -881,6 +884,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     18.66,
      18.66
     ]
    },
@@ -914,6 +918,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     36.72,
      36.72
     ]
    },
@@ -947,6 +952,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     37.48,
      37.48
     ]
    },
@@ -980,6 +986,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     18.93,
      18.93
     ]
    },
@@ -1013,6 +1020,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     22.68,
      22.68
     ]
    },
@@ -1046,6 +1054,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     30.88,
      30.88
     ]
    },
@@ -1079,6 +1088,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     34.62,
      34.62
     ]
    },
@@ -1112,6 +1122,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     12.54,
      12.54
     ]
    },
@@ -1145,6 +1156,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     24.81,
      24.81
     ]
    },
@@ -1178,6 +1190,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     41.9,
      41.9
     ]
    },
@@ -1211,6 +1224,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     9.5,
      9.5
     ]
    }
@@ -1280,7 +1294,7 @@
    "fallend": 26
   },
   "quelle": "TCGdex",
-  "stand": "2026-11-30T20:47:34.278Z"
+  "stand": "2026-11-30T21:45:00.529Z"
  },
  "trends": {
   "ware": [],
@@ -1303,7 +1317,7 @@
    },
    {
     "titel": "tobias bauer sucht frau",
-    "menge": "2000+"
+    "menge": "200+"
    },
    {
     "titel": "die 100",
@@ -2221,6 +2235,15 @@
     "begriff": "jordan"
    },
    {
+    "titel": "Air Jordan 3 Retro \"True Blue\"",
+    "preis": 147,
+    "verfuegbar": true,
+    "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-3-retro-true-blue-if4396-104",
+    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/IF4396-104_01.jpg?v=1783592529",
+    "laden": "sneakersnstuff.com",
+    "begriff": "jordan"
+   },
+   {
     "titel": "Air Force 1 Low '01",
     "preis": 149,
     "verfuegbar": true,
@@ -2587,15 +2610,6 @@
     "url": "https://www.overkillshop.com/products/air-jordan-3-retro-dn3707-010-black-fire-red-cement-grey-summit-white",
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/DN3707-010_1.jpg?v=1735034070",
     "laden": "overkillshop.com",
-    "begriff": "jordan"
-   },
-   {
-    "titel": "Air Jordan 5 Retro \"Halloween\"",
-    "preis": 210,
-    "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-5-retro-halloween-hq7978-001",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/HQ7978-001_01.jpg?v=1794489107",
-    "laden": "sneakersnstuff.com",
     "begriff": "jordan"
    },
    {
