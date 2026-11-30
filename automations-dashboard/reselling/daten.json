@@ -1,10 +1,20 @@
 {
- "stand": "2026-11-30T16:04:32.125Z",
+ "stand": "2026-11-30T16:07:28.091Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118196:1500",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1434547,8.5023642",
+   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "text": "24,95 € · dm Bad Soden am Taunus (8,3 km) · 1 Stück\nKönigsteiner Straße 76, 65812 Bad Soden am Taunus\nIm Umkreis in 18 Filiale(n) vorrätig.",
+   "zeit": "2026-11-30T16:07:28.091Z"
+  },
   {
    "schluessel": "filiale:3118148:1501",
    "art": "Filiale",
@@ -191,20 +201,10 @@
    "shop": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
    "text": "32,95 € · dm Wiesbaden (14,2 km) · 1 Stück\nRostocker Straße 2, 65191 Wiesbaden\nIm Umkreis in 13 Filiale(n) vorrätig.",
    "zeit": "2026-11-28T22:18:03.203Z"
-  },
-  {
-   "schluessel": "filiale:3118148:1831",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0881463,8.2897918",
-   "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
-   "text": "24,95 € · dm Wiesbaden (14,2 km) · 1 Stück\nRostocker Straße 2, 65191 Wiesbaden\nIm Umkreis in 17 Filiale(n) vorrätig.",
-   "zeit": "2026-11-28T22:02:03.193Z"
   }
  ],
  "filial": {
-  "stand": "2026-11-30T15:50:57.420Z",
+  "stand": "2026-11-30T16:07:31.222Z",
   "filialen": 148,
   "produkte": [
    {
@@ -520,7 +520,7 @@
       "km": 1.3,
       "lat": 50.0769272,
       "lon": 8.4731447,
-      "menge": 6
+      "menge": 7
      },
      {
       "name": "dm Frankfurt am Main",
@@ -621,6 +621,14 @@
       "menge": 3
      },
      {
+      "name": "dm Bad Soden am Taunus",
+      "adresse": "Königsteiner Straße 76, 65812 Bad Soden am Taunus",
+      "km": 8.3,
+      "lat": 50.1434547,
+      "lon": 8.5023642,
+      "menge": 1
+     },
+     {
       "name": "dm Eschborn",
       "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
       "km": 8.8,
@@ -643,14 +651,6 @@
       "lat": 50.0122615,
       "lon": 8.5865417,
       "menge": 11
-     },
-     {
-      "name": "dm Rüsselsheim am Main",
-      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
-      "km": 10.3,
-      "lat": 49.984061,
-      "lon": 8.430174,
-      "menge": 21
      }
     ]
    }
@@ -884,8 +884,8 @@
     "menge": "200+"
    },
    {
-    "titel": "moviepilot",
-    "menge": "500+"
+    "titel": "sarkozy",
+    "menge": "100+"
    }
   ]
  },
@@ -1016,15 +1016,6 @@
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHMA050165-224-Detail.jpg?v=1792782872",
     "laden": "kith.com",
     "begriff": "cap"
-   },
-   {
-    "titel": "Samba OG W",
-    "preis": 75,
-    "verfuegbar": true,
-    "url": "https://www.overkillshop.com/products/adidas-samba-og-w-jr0035-silver-metallic-footwear-white-core-white",
-    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/JR0035_1.jpg?v=1745848304",
-    "laden": "overkillshop.com",
-    "begriff": "samba"
    },
    {
     "titel": "Consortium Pant",
@@ -1549,6 +1540,15 @@
     "begriff": "samba"
    },
    {
+    "titel": "Samba",
+    "preis": 120,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/bape-x-adidas-samba-kj8852-off-white-shadow-green-gum-4",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/KJ8852_1_76d620e4-53ec-4e1f-8a91-1d64472382ed.jpg?v=1771493004",
+    "laden": "overkillshop.com",
+    "begriff": "samba"
+   },
+   {
     "titel": "M1906RER",
     "preis": 120,
     "verfuegbar": true,
@@ -1556,6 +1556,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/M1906RER_1.jpg?v=1739539439",
     "laden": "overkillshop.com",
     "begriff": "new era"
+   },
+   {
+    "titel": "740",
+    "preis": 120,
+    "verfuegbar": true,
+    "url": "https://www.sneakersnstuff.com/products/new-balance-740-u740yg2",
+    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/U740YG2-01.jpg?v=1761576893",
+    "laden": "sneakersnstuff.com",
+    "begriff": "new balance"
    },
    {
     "titel": "Gel-NYC",
@@ -1930,15 +1939,6 @@
     "titel": "Made in USA 990v4",
     "preis": 168,
     "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/new-balance-made-in-usa-990v4-u990ic4",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/U990IC4_01.jpg?v=1784296926",
-    "laden": "sneakersnstuff.com",
-    "begriff": "new balance"
-   },
-   {
-    "titel": "Made in USA 990v4",
-    "preis": 168,
-    "verfuegbar": true,
     "url": "https://www.sneakersnstuff.com/products/new-balance-made-in-usa-990v4-u990lv4",
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/U990LV4_01.jpg?v=1787814615",
     "laden": "sneakersnstuff.com",
@@ -2076,15 +2076,6 @@
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/nwbu18909vf",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/New-Balance-1890A-U18909VF-Truffle-Salt-Silver-Metallic-U18909VF-01.jpg?v=1792514461",
-    "laden": "kith.com",
-    "begriff": "new balance"
-   },
-   {
-    "titel": "New Balance 9060 - Truffle Salt / Timber Wolf",
-    "preis": 190,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/nbu906029m",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/U906029M_2.jpg?v=1771421619",
     "laden": "kith.com",
     "begriff": "new balance"
    },
@@ -2256,6 +2247,15 @@
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/nbu992ne",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/u992ne_nb_02_i.jpg?v=1790595700",
+    "laden": "kith.com",
+    "begriff": "new balance"
+   },
+   {
+    "titel": "New Balance Made in UK 991v2 - Licorice / Lavender Gray / Douglas Fir",
+    "preis": 250,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/nbu991rg2",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/u991rg2_2.jpg?v=1772198089",
     "laden": "kith.com",
     "begriff": "new balance"
    },
