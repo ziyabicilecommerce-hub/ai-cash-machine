@@ -1,41 +1,29 @@
 {
- "stand": "2026-11-23",
- "anzahl": 193,
+ "stand": "2026-11-30",
+ "anzahl": 182,
  "spaces": [
   {
    "space": "black-forest-labs/FLUX.1-dev",
    "endpoint": "/infer",
-   "likes": 9588,
+   "likes": 9589,
    "gpu": "zero-a10g"
   },
   {
    "space": "black-forest-labs/FLUX.1-schnell",
    "endpoint": "/infer",
-   "likes": 5165,
+   "likes": 5170,
    "gpu": "zero-a10g"
   },
   {
    "space": "mrfakename/Z-Image-Turbo",
    "endpoint": "/generate_image",
-   "likes": 3964,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "stabilityai/stable-diffusion-3.5-large",
-   "endpoint": "/infer",
-   "likes": 2053,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "Tongyi-MAI/Z-Image-Turbo",
-   "endpoint": "/generate",
-   "likes": 1944,
+   "likes": 3971,
    "gpu": "zero-a10g"
   },
   {
    "space": "stabilityai/stable-diffusion-3-medium",
    "endpoint": "/infer",
-   "likes": 1648,
+   "likes": 1649,
    "gpu": "zero-a10g"
   },
   {
@@ -47,13 +35,13 @@
   {
    "space": "black-forest-labs/FLUX.2-dev",
    "endpoint": "/infer",
-   "likes": 1205,
+   "likes": 1213,
    "gpu": "zero-a10g"
   },
   {
    "space": "black-forest-labs/FLUX.2-klein-9B",
    "endpoint": "/generate",
-   "likes": 947,
+   "likes": 949,
    "gpu": "zero-a10g"
   },
   {
@@ -89,7 +77,7 @@
   {
    "space": "Viggle/Qwen-Image-2.1-viggle-turbo",
    "endpoint": "/generate",
-   "likes": 460,
+   "likes": 465,
    "gpu": "zero-a10g"
   },
   {
@@ -113,7 +101,7 @@
   {
    "space": "Qwen/Qwen-Image-2512",
    "endpoint": "/infer",
-   "likes": 405,
+   "likes": 406,
    "gpu": "zero-a10g"
   },
   {
@@ -135,9 +123,21 @@
    "gpu": "zero-a10g"
   },
   {
+   "space": "linoyts/qwen-image-2-1-realtime",
+   "endpoint": "/generate",
+   "likes": 326,
+   "gpu": "zero-a10g"
+  },
+  {
    "space": "KingNish/SDXL-Flash",
    "endpoint": "/run",
-   "likes": 321,
+   "likes": 322,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "black-forest-labs/flux-3-image-klein",
+   "endpoint": "/generate",
+   "likes": 315,
    "gpu": "zero-a10g"
   },
   {
@@ -147,21 +147,15 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "black-forest-labs/flux-3-image-klein",
-   "endpoint": "/generate",
-   "likes": 304,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "linoyts/qwen-image-2-1-realtime",
-   "endpoint": "/generate",
-   "likes": 302,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "latentexplorers/latentnavigation-flux",
    "endpoint": "/generate",
    "likes": 282,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "linoyts/Qwen-Image-Edit-2511-Fast",
+   "endpoint": "/infer",
+   "likes": 271,
    "gpu": "zero-a10g"
   },
   {
@@ -197,7 +191,7 @@
   {
    "space": "prithivMLmods/FLUX-REALISM",
    "endpoint": "/run",
-   "likes": 241,
+   "likes": 242,
    "gpu": "zero-a10g"
   },
   {
@@ -215,7 +209,7 @@
   {
    "space": "hugging-apps/qwen-image-2-1",
    "endpoint": "/generate",
-   "likes": 192,
+   "likes": 193,
    "gpu": "zero-a10g"
   },
   {
@@ -239,7 +233,7 @@
   {
    "space": "M3st3rJ4k3l/FLUX.2-Klein-Multi-LoRA-v2",
    "endpoint": "/bulk_infer",
-   "likes": 169,
+   "likes": 171,
    "gpu": "zero-a10g"
   },
   {
@@ -275,13 +269,13 @@
   {
    "space": "Hittler-AI/FLUX.2-Klein-Multi-LoRA",
    "endpoint": "/bulk_infer",
-   "likes": 126,
+   "likes": 130,
    "gpu": "zero-a10g"
   },
   {
    "space": "LPX55/Qwen-Image-Edit-2511-Turbo-Lightning",
    "endpoint": "/infer",
-   "likes": 120,
+   "likes": 121,
    "gpu": "zero-a10g"
   },
   {
@@ -297,15 +291,9 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "r-neuschulz/h94-IP-Adapter-FaceID-SDXL",
-   "endpoint": "/generate_image",
-   "likes": 99,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "laruss5/Z-Image-Turbo",
    "endpoint": "/generate_image",
-   "likes": 99,
+   "likes": 98,
    "gpu": "zero-a10g"
   },
   {
@@ -323,7 +311,7 @@
   {
    "space": "mcp-tools/Z-Image-Turbo",
    "endpoint": "/generate",
-   "likes": 75,
+   "likes": 76,
    "gpu": "zero-a10g"
   },
   {
@@ -347,7 +335,7 @@
   {
    "space": "jimmycarter/krea2-turbo-bbox-canvas",
    "endpoint": "/generate",
-   "likes": 59,
+   "likes": 60,
    "gpu": "zero-a10g"
   },
   {
@@ -365,7 +353,7 @@
   {
    "space": "Memfice/Qwen-Image-Edit-next-scene",
    "endpoint": "/infer",
-   "likes": 54,
+   "likes": 56,
    "gpu": "zero-a10g"
   },
   {
@@ -375,21 +363,15 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "linoyts/Z-Image-Turbo-Realism",
-   "endpoint": "/generate_image",
-   "likes": 45,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "mcp-tools/FLUX.1-Krea-dev",
    "endpoint": "/infer",
-   "likes": 44,
+   "likes": 48,
    "gpu": "zero-a10g"
   },
   {
-   "space": "Qdpie/Qdpie-Qwen-Image-Editor",
-   "endpoint": "/infer",
-   "likes": 43,
+   "space": "linoyts/Z-Image-Turbo-Realism",
+   "endpoint": "/generate_image",
+   "likes": 47,
    "gpu": "zero-a10g"
   },
   {
@@ -411,12 +393,6 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "prithivMLmods/Qwen-Image-2512-LoRA-DLC",
-   "endpoint": "/process_adapter_generation",
-   "likes": 38,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "madebyollin/sd3-with-taesd3-previews",
    "endpoint": "/infer",
    "likes": 37,
@@ -426,6 +402,12 @@
    "space": "mcp-tools/Qwen-Image-Fast",
    "endpoint": "/generate_image",
    "likes": 35,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "r3gm/Ani2Real-qwen-image-edit",
+   "endpoint": "/infer",
+   "likes": 34,
    "gpu": "zero-a10g"
   },
   {
@@ -441,12 +423,6 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "r3gm/Ani2Real-qwen-image-edit",
-   "endpoint": "/infer",
-   "likes": 31,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "alfredplpl/sd3-with-LLM",
    "endpoint": "/infer",
    "likes": 29,
@@ -459,14 +435,14 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "CirujanoRetro/FLUX.2-Klein-Multi-LoRA",
-   "endpoint": "/bulk_infer",
-   "likes": 24,
+   "space": "Diskfo/flux-3-image-klein",
+   "endpoint": "/generate",
+   "likes": 25,
    "gpu": "zero-a10g"
   },
   {
-   "space": "Diskfo/flux-3-image-klein",
-   "endpoint": "/generate",
+   "space": "CirujanoRetro/FLUX.2-Klein-Multi-LoRA",
+   "endpoint": "/bulk_infer",
    "likes": 24,
    "gpu": "zero-a10g"
   },
@@ -495,21 +471,15 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "akhaliq/moss-image-4-step-turbo",
-   "endpoint": "/generate",
-   "likes": 21,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "sanaka87/BAGEL-RecA",
-   "endpoint": "/text_to_image",
-   "likes": 19,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "hugging-apps/llada-image-turbo-demo",
    "endpoint": "/generate",
    "likes": 19,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "linoyts/FLUX.2-klein-Move",
+   "endpoint": "/infer",
+   "likes": 17,
    "gpu": "zero-a10g"
   },
   {
@@ -519,8 +489,8 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "linoyts/FLUX.2-klein-Move",
-   "endpoint": "/infer",
+   "space": "rahul7star/Z-Image-Turbo",
+   "endpoint": "/generate_image",
    "likes": 16,
    "gpu": "zero-a10g"
   },
@@ -533,12 +503,6 @@
   {
    "space": "AlekseyCalvin/Stabled_LoRAs_on_SD3.5_MERGED",
    "endpoint": "/run_lora",
-   "likes": 15,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "rahul7star/Z-Image-Turbo",
-   "endpoint": "/generate_image",
    "likes": 15,
    "gpu": "zero-a10g"
   },
@@ -597,9 +561,9 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "bghira/FluxBooru-CFG3.5",
-   "endpoint": "/predict",
-   "likes": 11,
+   "space": "hugging-apps/juggernaut-moss-turbo",
+   "endpoint": "/generate",
+   "likes": 12,
    "gpu": "zero-a10g"
   },
   {
@@ -621,8 +585,20 @@
    "gpu": "zero-a10g"
   },
   {
+   "space": "daniel-dona/Qwen-Image",
+   "endpoint": "/infer",
+   "likes": 10,
+   "gpu": "zero-a10g"
+  },
+  {
    "space": "surokpro2/Unboxing_SDXL_with_SAEs",
    "endpoint": "/image_gen",
+   "likes": 9,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "masterp3000/Z-Image-Turbo-Realism",
+   "endpoint": "/generate_image",
    "likes": 9,
    "gpu": "zero-a10g"
   },
@@ -645,27 +621,9 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "masterp3000/Z-Image-Turbo-Realism",
-   "endpoint": "/generate_image",
-   "likes": 8,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "wikeeyang/krea2-turbo-hd-v1",
    "endpoint": "/generate",
    "likes": 8,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "Shourabhji500/Qwen-Image-Edit-2511-LoRAs-Fast",
-   "endpoint": "/infer",
-   "likes": 7,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "AlekseyCalvin/Z-Image-ReTurbo-ExpLoRAtorium",
-   "endpoint": "/run_lora",
-   "likes": 7,
    "gpu": "zero-a10g"
   },
   {
@@ -687,16 +645,16 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "Mccscs2/Z-Image-Turbo_with_image",
-   "endpoint": "/generate_t2i",
-   "likes": 6,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "Upsampler/z-image-turbo",
    "endpoint": "/generate_image",
    "likes": 6,
    "gpu": "zero-a10g"
+  },
+  {
+   "space": "We-Want-GPU/diffusers-cross-attention-map-SDXL-t2i",
+   "endpoint": "/generate",
+   "likes": 5,
+   "gpu": "t4-medium"
   },
   {
    "space": "randomtable/Simple-SDXL-Image-Generator",
@@ -708,6 +666,12 @@
    "space": "votepurchase/votepurchase-juggernautXL_hyper_8step_sfw",
    "endpoint": "/infer",
    "likes": 5,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "mediasynthesismuseum/stable-diffusion-v1-5",
+   "endpoint": "/infer",
+   "likes": 4,
    "gpu": "zero-a10g"
   },
   {
@@ -747,12 +711,6 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "mediasynthesismuseum/stable-diffusion-v1-5",
-   "endpoint": "/infer",
-   "likes": 3,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "mediasynthesismuseum/stable-diffusion-xl-base-1.0",
    "endpoint": "/infer",
    "likes": 3,
@@ -771,19 +729,13 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "Shakethatassshowmetwatyougot/Qwen-Image-Edit-2511-LoRAs-Fast",
-   "endpoint": "/infer",
-   "likes": 3,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "AbstractPhil/lyra-xl-playground",
-   "endpoint": "/generate_image",
-   "likes": 3,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "NikAgs/Chroma1-HD",
+   "endpoint": "/generate",
+   "likes": 3,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "andrasnest/Qwen-Turbo-21",
    "endpoint": "/generate",
    "likes": 3,
    "gpu": "zero-a10g"
@@ -801,13 +753,19 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "1inkusFace/sd3.5-large-lora",
-   "endpoint": "/run_inference_and_upload_30",
+   "space": "Onise/qwen-image-2-1-realtime",
+   "endpoint": "/generate",
    "likes": 2,
    "gpu": "zero-a10g"
   },
   {
-   "space": "Onise/qwen-image-2-1-realtime",
+   "space": "hugging-apps/qwen-image-2-1-lightning-v2-rl",
+   "endpoint": "/generate",
+   "likes": 2,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "Shurjoka/qwen-image-2-1-realtime",
    "endpoint": "/generate",
    "likes": 2,
    "gpu": "zero-a10g"
@@ -825,13 +783,7 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "1mviews3/Qwen-Image-2.1-LORA",
-   "endpoint": "/infer",
-   "likes": 2,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "Jamesmiltonp/qwen-image-2-1-lightning",
+   "space": "clark-labs/clark-air-sana-1.6b-1.58bit",
    "endpoint": "/generate",
    "likes": 2,
    "gpu": "zero-a10g"
@@ -843,7 +795,13 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "tabrezahmed51/Qwen-Image-2.1-viggle-turbo",
+   "space": "inoculatemedia/Z-Image-Turbo",
+   "endpoint": "/generate_image",
+   "likes": 2,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "Jamesmiltonp/qwen-image-2-1-lightning",
    "endpoint": "/generate",
    "likes": 2,
    "gpu": "zero-a10g"
@@ -873,6 +831,12 @@
    "gpu": "zero-a10g"
   },
   {
+   "space": "tranchau/text-to-image",
+   "endpoint": "/generate_image",
+   "likes": 1,
+   "gpu": "zero-a10g"
+  },
+  {
    "space": "mediasynthesismuseum/stable-diffusion-2-1",
    "endpoint": "/infer",
    "likes": 1,
@@ -885,25 +849,13 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "multimodalart/flash-sd3-zerogpu",
-   "endpoint": "/infer",
-   "likes": 1,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "UX4567/Image-Generation",
    "endpoint": "/generate_image",
    "likes": 1,
    "gpu": "zero-a10g"
   },
   {
-   "space": "hugging-apps/qwen-image-2-1-lightning-v2-rl",
-   "endpoint": "/generate",
-   "likes": 1,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "Shurjoka/qwen-image-2-1-realtime",
+   "space": "linoyts/qwen-image-ad-generator",
    "endpoint": "/generate",
    "likes": 1,
    "gpu": "zero-a10g"
@@ -957,32 +909,38 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "1inkusFace/RealVis_v5.0_BF16_G",
-   "endpoint": "/generate_30",
-   "likes": 1,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "thejagstudio/Qwen-Image-Edit-2511-Turbo-Lightning",
-   "endpoint": "/infer",
-   "likes": 1,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "1mviews3/Krea-2-Turbo-LoRA",
    "endpoint": "/infer",
    "likes": 1,
    "gpu": "zero-a10g"
   },
   {
-   "space": "josejar/FLUX.2-Klein-4B-Apache-2.0-RUNNING-ON-CPU",
+   "space": "EmeryNJ/flux-3-klein-comfy",
+   "endpoint": "/generate",
+   "likes": 0,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "ajwasaleem2027/art-generation-flux",
+   "endpoint": "/generate_image",
+   "likes": 0,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "danieljan1983/FLUX.2-dev-demo",
    "endpoint": "/infer",
    "likes": 0,
    "gpu": "zero-a10g"
   },
   {
-   "space": "Codexjoseph001/flux2-klein-4b",
-   "endpoint": "/generate",
+   "space": "graciasdios9999/FLUX.1-schnell",
+   "endpoint": "/infer",
+   "likes": 0,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "josejar/FLUX.2-Klein-4B-Apache-2.0-RUNNING-ON-CPU",
+   "endpoint": "/infer",
    "likes": 0,
    "gpu": "zero-a10g"
   },
@@ -993,20 +951,8 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "douccana/flux-3-image-klein",
-   "endpoint": "/generate",
-   "likes": 0,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "Priyamdave9078/FLUX2_klein_4B_worker",
    "endpoint": "/infer",
-   "likes": 0,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "Matejstein/FLUX.2-Klein-Multi-LoRA-v2",
-   "endpoint": "/bulk_infer",
    "likes": 0,
    "gpu": "zero-a10g"
   },
@@ -1023,32 +969,8 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "watanuo1982/flux1-schnell-demo",
-   "endpoint": "/generate",
-   "likes": 0,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "AhmedAbdelrazik/FLUX.1-schnell",
-   "endpoint": "/infer",
-   "likes": 0,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "artmonttinski/flux-abliterated-v2",
    "endpoint": "/generate",
-   "likes": 0,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "bep40/flux-3-image-klein",
-   "endpoint": "/generate",
-   "likes": 0,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "bakerdas1/flux3-klein",
-   "endpoint": "/run_generation",
    "likes": 0,
    "gpu": "zero-a10g"
   },
@@ -1059,26 +981,8 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "raubatz/flux2klein-lora-playground",
-   "endpoint": "/bulk_infer",
-   "likes": 0,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "BonsaiMF67/flux-image-generator",
    "endpoint": "/generate_image",
-   "likes": 0,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "GTO83/FLUX.2-Klein-Multi-LoRA-v2",
-   "endpoint": "/bulk_infer",
-   "likes": 0,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "GeoGeo1/FLUX.2-Klein-Multi-LoRA-v2",
-   "endpoint": "/bulk_infer",
    "likes": 0,
    "gpu": "zero-a10g"
   },
@@ -1095,19 +999,43 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "hugging-apps/lilie-text-to-image-23653",
+   "space": "Saniiiiyaaaa/experiment-4-text-to-image",
+   "endpoint": "/generate_image",
+   "likes": 0,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "adebnath/Text-to-Image_Generation_using_Stable_Diffusion",
+   "endpoint": "/predict",
+   "likes": 0,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "ehui-lab/simple-text-to-image",
+   "endpoint": "/predict",
+   "likes": 0,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "stvnXysh/stable-diffusion-15-studio",
    "endpoint": "/generate",
    "likes": 0,
    "gpu": "zero-a10g"
   },
   {
-   "space": "1inkusFace/StableDiffusion-3.5-Large-IP-B",
+   "space": "AnriLaran/stable-diffusion-1.4",
+   "endpoint": "/generate_image",
+   "likes": 0,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "whichever/stable-diffusion-2-1",
    "endpoint": "/infer",
    "likes": 0,
    "gpu": "zero-a10g"
   },
   {
-   "space": "Senoox/stable-diffusion-3-5-large",
+   "space": "Natrima/hf-cloud-llm-sdxl-api",
    "endpoint": "/generate_image",
    "likes": 0,
    "gpu": "zero-a10g"
@@ -1119,13 +1047,13 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "Twinber/oldbook-illustrations-sdxl",
+   "space": "hagi0404/sdxl-snapshot-gen",
    "endpoint": "/generate",
    "likes": 0,
    "gpu": "zero-a10g"
   },
   {
-   "space": "LangstKip/cooksy-sdxl",
+   "space": "Twinber/oldbook-illustrations-sdxl",
    "endpoint": "/generate",
    "likes": 0,
    "gpu": "zero-a10g"
@@ -1137,26 +1065,32 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "jeremywanderson/sdxl-360-diffusion-demo",
-   "endpoint": "/generate_panorama",
-   "likes": 0,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "osxo1/SDXL",
    "endpoint": "/predict",
    "likes": 0,
    "gpu": "zero-a10g"
   },
   {
-   "space": "multimodalart/perturbed-attention-guidance-sdxl-2",
-   "endpoint": "/run",
+   "space": "xovstkde/SDXL",
+   "endpoint": "/predict",
    "likes": 0,
    "gpu": "zero-a10g"
   },
   {
-   "space": "elrplays/Peter-image-generation",
-   "endpoint": "/infer",
+   "space": "fe84v3/SDXL",
+   "endpoint": "/predict",
+   "likes": 0,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "Senoox/controlnet-union-sdxl",
+   "endpoint": "/generate_image",
+   "likes": 0,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "eshitanarang07/image-generation-studio",
+   "endpoint": "/generate_image",
    "likes": 0,
    "gpu": "zero-a10g"
   }
