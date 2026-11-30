@@ -1,10 +1,20 @@
 {
- "stand": "2026-11-30T18:54:05.673Z",
+ "stand": "2026-11-30T18:57:13.487Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118151:1561",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: trend !t up Adventskalender 2026 Days of Glow, 24 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0158924,8.4247531",
+   "shop": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
+   "text": "28,95 € · dm Flörsheim am Main (7,4 km) · 2 Stück\nWickerer Straße 50, 65439 Flörsheim am Main\nIm Umkreis in 14 Filiale(n) vorrätig.",
+   "zeit": "2026-11-30T18:57:13.487Z"
+  },
   {
    "schluessel": "filiale:3117665:1500",
    "art": "Filiale",
@@ -192,19 +202,10 @@
    "shop": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
    "text": "28,95 € · dm Kriftel (2,5 km) · 1 Stück\nKapellenstraße 48, 65830 Kriftel\nIm Umkreis in 17 Filiale(n) vorrätig.",
    "zeit": "2026-11-29T16:59:43.534Z"
-  },
-  {
-   "schluessel": "deal:https://www.asphaltgold.com/products/nike-air-jordan-4-retro-light-army-light-army-light-silver-cargo-khaki-phantom",
-   "art": "Deal",
-   "titel": "💰 Deal: Air Jordan 4 Retro für 199,00 €",
-   "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/5a29ctgkaas-JA5911-320_Nike_Air-Jordan-4-Retro-Light-Army-Light-Army-Light-Silver-Cargo-Khaki-Phantom_os-1.jpg?v=1792502530",
-   "link": "https://www.asphaltgold.com/products/nike-air-jordan-4-retro-light-army-light-army-light-silver-cargo-khaki-phantom",
-   "text": "asphaltgold.com · Nike Air Jordan 4 Retro *Light Army*\nVerkauf ca. 220–320 € → Gewinn ca. +39,00 € (ROI 20 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-11-29T00:20:03.310Z"
   }
  ],
  "filial": {
-  "stand": "2026-11-30T18:42:00.330Z",
+  "stand": "2026-11-30T18:57:16.659Z",
   "filialen": 148,
   "produkte": [
    {
@@ -457,6 +458,14 @@
       "menge": 18
      },
      {
+      "name": "dm Flörsheim am Main",
+      "adresse": "Wickerer Straße 50, 65439 Flörsheim am Main",
+      "km": 7.4,
+      "lat": 50.0158924,
+      "lon": 8.4247531,
+      "menge": 2
+     },
+     {
       "name": "dm Frankfurt am Main",
       "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
       "km": 9.3,
@@ -495,14 +504,6 @@
       "lat": 50.057082,
       "lon": 8.33478,
       "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 6, 60327 Frankfurt am Main",
-      "km": 12.7,
-      "lat": 50.1091183,
-      "lon": 8.6538929,
-      "menge": 21
      }
     ]
    },
@@ -528,7 +529,7 @@
       "km": 5.6,
       "lat": 50.1014043,
       "lon": 8.5485073,
-      "menge": 4
+      "menge": 5
      },
      {
       "name": "dm Liederbach am Taunus",
@@ -1380,15 +1381,6 @@
     "begriff": "new era"
    },
    {
-    "titel": "T90",
-    "preis": 45,
-    "verfuegbar": true,
-    "url": "https://www.overkillshop.com/products/nike-t90-hq2851-100-white-black-gym-red",
-    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ2851-100_1.jpg?v=1752668253",
-    "laden": "overkillshop.com",
-    "begriff": "dunk"
-   },
-   {
     "titel": "Speedcat LTH",
     "preis": 55,
     "verfuegbar": true,
@@ -1938,6 +1930,15 @@
     "begriff": "dunk"
    },
    {
+    "titel": "Air Force 1 '07",
+    "preis": 119,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/nike-air-force-1-07-cw2288-001-black-black",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/CW2288-001_1.jpg?v=1728638361",
+    "laden": "overkillshop.com",
+    "begriff": "dunk"
+   },
+   {
     "titel": "Nike Dunk Low Retro",
     "preis": 119,
     "verfuegbar": true,
@@ -2249,15 +2250,6 @@
     "verfuegbar": true,
     "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-1-high-og-royal-iq5495-005",
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/IQ5495-005_01.jpg?v=1790618946",
-    "laden": "sneakersnstuff.com",
-    "begriff": "jordan"
-   },
-   {
-    "titel": "Air Jordan 3 Retro \"True Blue\"",
-    "preis": 147,
-    "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-3-retro-true-blue-if4396-104",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/IF4396-104_01.jpg?v=1783592529",
     "laden": "sneakersnstuff.com",
     "begriff": "jordan"
    },
@@ -2628,6 +2620,15 @@
     "url": "https://www.overkillshop.com/products/air-jordan-3-retro-dn3707-010-black-fire-red-cement-grey-summit-white",
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/DN3707-010_1.jpg?v=1735034070",
     "laden": "overkillshop.com",
+    "begriff": "jordan"
+   },
+   {
+    "titel": "Air Jordan 5 Retro \"Halloween\"",
+    "preis": 210,
+    "verfuegbar": true,
+    "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-5-retro-halloween-hq7978-001",
+    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/HQ7978-001_01.jpg?v=1794489107",
+    "laden": "sneakersnstuff.com",
     "begriff": "jordan"
    },
    {
