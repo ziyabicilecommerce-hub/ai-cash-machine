@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T14:16:02.652Z",
+ "stand": "2026-12-01T21:52:02.623Z",
  "ziel": 5,
  "agenten": [
   {
@@ -7,7 +7,7 @@
    "name": "Werbe-Labor",
    "job": "testet Hooks an der Test-Jury",
    "einheit": "Jury-Gewinner",
-   "leistung": 0.8,
+   "leistung": 0.7,
    "status": "laeuft"
   },
   {
@@ -15,7 +15,7 @@
    "name": "Video-Fabrik",
    "job": "baut Produkt-Videos",
    "einheit": "Videos",
-   "leistung": 3.7,
+   "leistung": 3,
    "status": "laeuft"
   },
   {
@@ -23,7 +23,7 @@
    "name": "Video-Prüfer",
    "job": "gibt fehlerfreie Videos frei",
    "einheit": "freigegeben",
-   "leistung": 3.1,
+   "leistung": 2.1,
    "status": "laeuft"
   },
   {
@@ -73,7 +73,7 @@
   {
    "id": "pruefer",
    "name": "Video-Prüfer",
-   "kapazitaet": 3
+   "kapazitaet": 2
   },
   {
    "id": "poster",
@@ -87,16 +87,6 @@
   }
  ],
  "verlauf": [
-  {
-   "datum": "2026-10-02",
-   "durchsatz": 0,
-   "engpass": "poster",
-   "labor": 4.5,
-   "fabrik": 27,
-   "pruefer": 39,
-   "poster": 0,
-   "sammler": 0
-  },
   {
    "datum": "2026-10-03",
    "durchsatz": 0,
@@ -684,6 +674,16 @@
    "labor": 0.8,
    "fabrik": 3.7,
    "pruefer": 3.1,
+   "poster": 0,
+   "sammler": 0
+  },
+  {
+   "datum": "2026-12-01",
+   "durchsatz": 0,
+   "engpass": "poster",
+   "labor": 0.7,
+   "fabrik": 3,
+   "pruefer": 2.1,
    "poster": 0,
    "sammler": 0
   }
