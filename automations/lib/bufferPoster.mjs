@@ -2,6 +2,24 @@
 // in Buffer - je Kanal ein ANDERES Video. Reine Funktionen, damit sie ohne Netz testbar sind.
 export const API = 'https://api.buffer.com';
 
+// Buffer-Limit (01.12., täglicher Check: Videobot bekam nachts 429): alle Schlüssel und MCP-Verbindungen eines Kontos teilen
+// ein Kontingent (15 Min. / 24 Std. / 30 Tage). Bei 429 nennt Buffer die Wartezeit (retryAfter in Sekunden, Kopf oder Antwort).
+export function wartezeit(res, daten = {}) {
+  const kopf = Number(res?.headers?.get?.('retry-after'));
+  if (Number.isFinite(kopf) && kopf > 0) return kopf;
+  const suche = (o) => {
+    if (!o || typeof o !== 'object') return NaN;
+    for (const [k, v] of Object.entries(o)) {
+      if (/^retry_?after$/i.test(k) && Number(v) > 0) return Number(v);
+      const t = suche(v);
+      if (t > 0) return t;
+    }
+    return NaN;
+  };
+  return suche(daten);
+}
+export const limitKoepfe = (res) => [...(res?.headers?.entries?.() || [])].filter(([k]) => /rate|retry/i.test(k)).map(([k, v]) => `${k}=${v}`).join(' ');
+
 // Videos (Manifest-Eintraege) auf Kanaele verteilen: Video i -> Kanal (i + versatz) % n, nie zwei Videos pro Kanal.
 export function verteilen(videos, kanaele, versatz = 0) {
   const n = Math.min(videos.length, kanaele.length);

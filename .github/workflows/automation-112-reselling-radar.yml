@@ -62,7 +62,9 @@ jobs:
           # Pünktlich-Bot: GitHub startet Zeitpläne oft Stunden zu spät - die Radar-Kette läuft alle ~3 Min.
           # und stößt die Horror-Slots (19 Uhr und 2 Uhr Berlin) pünktlich an. Doppelte Posts verhindert die Sperre im Videobot.
           JETZT=$(TZ=Europe/Berlin date +%H%M)
-          if [ "$JETZT" -ge 1900 -a "$JETZT" -lt 1908 ] || [ "$JETZT" -ge 0200 -a "$JETZT" -lt 0208 ]; then
+          # 01.12.: Ersatz-Termine 3 und 4 Uhr - scheitert der 2-Uhr-Post (z. B. Buffer-Limit), versucht es der Videobot erneut;
+          # war er erfolgreich, überspringt ihn die 3-Std.-Sperre.
+          if [ "$JETZT" -ge 1900 -a "$JETZT" -lt 1908 ] || [ "$JETZT" -ge 0200 -a "$JETZT" -lt 0208 ] || [ "$JETZT" -ge 0300 -a "$JETZT" -lt 0308 ] || [ "$JETZT" -ge 0400 -a "$JETZT" -lt 0408 ]; then
             gh workflow run videobot-autopilot.yml --ref main -R "$GITHUB_REPOSITORY" || true
           fi
           # Buffer-Verteiler (Instagram + YouTube) 8x am Tag pünktlich anstoßen - seit 07.11. auch um 0 und 3 Uhr (nachts läuft es am besten)
