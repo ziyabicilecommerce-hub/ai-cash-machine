@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-01T14:52:28.458Z",
+ "stand": "2026-12-01T14:55:26.505Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118148:1205",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.121564,8.648177",
+   "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
+   "text": "24,95 € · dm Frankfurt am Main (12,9 km) · 1 Stück\nLeipziger Straße 28, 60487 Frankfurt am Main\nIm Umkreis in 12 Filiale(n) vorrätig.",
+   "zeit": "2026-12-01T14:55:26.505Z"
+  },
   {
    "schluessel": "filiale:3117665:1420",
    "art": "Filiale",
@@ -190,20 +200,10 @@
    "shop": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
    "text": "32,95 € · dm Frankfurt am Main (12,7 km) · 1 Stück\nEuropa-Allee 6, 60327 Frankfurt am Main\nIm Umkreis in 10 Filiale(n) vorrätig.",
    "zeit": "2026-11-30T21:29:58.765Z"
-  },
-  {
-   "schluessel": "filiale:3117665:1500",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787558077/assets/pas/images/260614bb-a00b-4ec8-b592-8e533005cf0e/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1434547,8.5023642",
-   "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
-   "text": "19,95 € · dm Bad Soden am Taunus (8,3 km) · 1 Stück\nKönigsteiner Straße 76, 65812 Bad Soden am Taunus\nIm Umkreis in 20 Filiale(n) vorrätig.",
-   "zeit": "2026-11-30T20:59:47.686Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-01T14:40:17.214Z",
+  "stand": "2026-12-01T14:55:30.224Z",
   "filialen": 148,
   "produkte": [
    {
@@ -270,7 +270,7 @@
       "km": 2.5,
       "lat": 50.0815926,
       "lon": 8.4565918,
-      "menge": 3
+      "menge": 2
      },
      {
       "name": "dm Flörsheim am Main",
@@ -297,14 +297,6 @@
       "menge": 6
      },
      {
-      "name": "dm Rüsselsheim am Main",
-      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
-      "km": 10.3,
-      "lat": 49.984061,
-      "lon": 8.430174,
-      "menge": 1
-     },
-     {
       "name": "dm Eschborn",
       "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
       "km": 10.4,
@@ -327,6 +319,14 @@
       "lat": 50.1086268,
       "lon": 8.6273783,
       "menge": 4
+     },
+     {
+      "name": "dm Wiesbaden",
+      "adresse": "Borsigstraße 9, 65205 Wiesbaden",
+      "km": 10.9,
+      "lat": 50.057082,
+      "lon": 8.33478,
+      "menge": 7
      }
     ]
    },
@@ -445,7 +445,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 18
+      "menge": 17
      },
      {
       "name": "dm Frankfurt am Main",
@@ -453,7 +453,7 @@
       "km": 9.3,
       "lat": 50.1237366,
       "lon": 8.5865988,
-      "menge": 8
+      "menge": 5
      },
      {
       "name": "dm Eschborn",
@@ -469,7 +469,7 @@
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
-      "menge": 47
+      "menge": 45
      },
      {
       "name": "dm Wiesbaden",
@@ -485,7 +485,7 @@
       "km": 12.7,
       "lat": 50.1091183,
       "lon": 8.6538929,
-      "menge": 15
+      "menge": 9
      },
      {
       "name": "dm Frankfurt am Main",
@@ -554,20 +554,12 @@
       "menge": 1
      },
      {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
-      "km": 9.3,
-      "lat": 50.1237366,
-      "lon": 8.5865988,
-      "menge": 2
-     },
-     {
       "name": "dm Mörfelden-Walldorf",
       "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
       "km": 9.6,
       "lat": 50.0122615,
       "lon": 8.5865417,
-      "menge": 6
+      "menge": 5
      },
      {
       "name": "dm Rüsselsheim am Main",
@@ -576,6 +568,14 @@
       "lat": 49.984061,
       "lon": 8.430174,
       "menge": 2
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 8
      }
     ]
    },
@@ -593,7 +593,7 @@
       "km": 5.6,
       "lat": 50.1014043,
       "lon": 8.5485073,
-      "menge": 7
+      "menge": 3
      },
      {
       "name": "dm Liederbach am Taunus",
@@ -601,7 +601,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 41
+      "menge": 40
      },
      {
       "name": "dm Eschborn",
@@ -633,7 +633,7 @@
       "km": 10.3,
       "lat": 49.984061,
       "lon": 8.430174,
-      "menge": 15
+      "menge": 14
      },
      {
       "name": "dm Eschborn",
