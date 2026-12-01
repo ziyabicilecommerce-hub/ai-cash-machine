@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T13:19:07.748Z",
+ "stand": "2026-12-01T13:22:10.967Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -204,7 +204,7 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-01T13:06:59.731Z",
+  "stand": "2026-12-01T13:22:15.693Z",
   "filialen": 148,
   "produkte": [
    {
@@ -303,7 +303,7 @@
       "km": 10.3,
       "lat": 49.984061,
       "lon": 8.430174,
-      "menge": 3
+      "menge": 1
      },
      {
       "name": "dm Eschborn",
@@ -387,7 +387,7 @@
       "km": 10.3,
       "lat": 49.984061,
       "lon": 8.430174,
-      "menge": 2
+      "menge": 1
      },
      {
       "name": "dm Eschborn",
@@ -445,15 +445,7 @@
       "km": 9.3,
       "lat": 50.1237366,
       "lon": 8.5865988,
-      "menge": 9
-     },
-     {
-      "name": "dm Mörfelden-Walldorf",
-      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
-      "km": 9.6,
-      "lat": 50.0122615,
-      "lon": 8.5865417,
-      "menge": 1
+      "menge": 8
      },
      {
       "name": "dm Eschborn",
@@ -485,7 +477,7 @@
       "km": 12.7,
       "lat": 50.1091183,
       "lon": 8.6538929,
-      "menge": 16
+      "menge": 15
      },
      {
       "name": "dm Frankfurt am Main",
@@ -494,6 +486,14 @@
       "lat": 50.122246,
       "lon": 8.6463548,
       "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Leipziger Straße 28, 60487 Frankfurt am Main",
+      "km": 12.9,
+      "lat": 50.121564,
+      "lon": 8.648177,
+      "menge": 6
      }
     ]
    },
@@ -519,7 +519,7 @@
       "km": 5.6,
       "lat": 50.1014043,
       "lon": 8.5485073,
-      "menge": 3
+      "menge": 2
      },
      {
       "name": "dm Liederbach am Taunus",
@@ -593,7 +593,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 43
+      "menge": 41
      },
      {
       "name": "dm Eschborn",
@@ -617,7 +617,7 @@
       "km": 9.6,
       "lat": 50.0122615,
       "lon": 8.5865417,
-      "menge": 10
+      "menge": 9
      },
      {
       "name": "dm Rüsselsheim am Main",
@@ -625,7 +625,7 @@
       "km": 10.3,
       "lat": 49.984061,
       "lon": 8.430174,
-      "menge": 18
+      "menge": 16
      },
      {
       "name": "dm Eschborn",
@@ -1526,8 +1526,16 @@
   "ware": [],
   "top": [
    {
-    "titel": "bill kaulitz leipzig",
+    "titel": "tino chrupalla",
     "menge": "200+"
+   },
+   {
+    "titel": "elder scrolls sentinel",
+    "menge": "100+"
+   },
+   {
+    "titel": "bill kaulitz leipzig",
+    "menge": "500+"
    },
    {
     "titel": "death in paradise",
@@ -1538,32 +1546,24 @@
     "menge": "200+"
    },
    {
-    "titel": "manchester city",
-    "menge": "500+"
-   },
-   {
     "titel": "fc bayern tickets",
     "menge": "200+"
    },
    {
-    "titel": "festnahme",
-    "menge": "20000+"
+    "titel": "manchester city",
+    "menge": "500+"
    },
    {
     "titel": "fan",
     "menge": "1000+"
    },
    {
+    "titel": "festnahme",
+    "menge": "20000+"
+   },
+   {
     "titel": "gadi eizenkot",
     "menge": "200+"
-   },
-   {
-    "titel": "a13",
-    "menge": "200+"
-   },
-   {
-    "titel": "golem",
-    "menge": "500+"
    }
   ]
  },
@@ -1712,6 +1712,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/KF0684_1.jpg?v=1760951346",
     "laden": "overkillshop.com",
     "begriff": "new era"
+   },
+   {
+    "titel": "adidas Originals SAMBA OG",
+    "preis": 79.99,
+    "verfuegbar": true,
+    "url": "https://afew-store.com/products/adidas-originals-samba-og-ftwwht-cblack-cgrani",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-ftwwht-cblack-cgrani-b75806-footwear_20_3E_20sneaker_d1eeee06-9854-42ed-93ac-a66a2d01fd20.jpg?v=1796130853",
+    "laden": "afew-store.com",
+    "begriff": "samba"
    },
    {
     "titel": "Carhartt WIP OG Cargo Pant",
@@ -2198,15 +2207,6 @@
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/1203A537-118_01.jpg?v=1780653236",
     "laden": "sneakersnstuff.com",
     "begriff": "asics"
-   },
-   {
-    "titel": "adidas Originals SAMBA OG",
-    "preis": 119.99,
-    "verfuegbar": true,
-    "url": "https://afew-store.com/products/adidas-originals-samba-og-carbon-warvan-gum5",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-carbon-warvan-gum5-kk2268-footwear_20_3E_20sneaker.jpg?v=1783936471",
-    "laden": "afew-store.com",
-    "begriff": "samba"
    },
    {
     "titel": "Gel-NYC",
@@ -2798,7 +2798,7 @@
     "preis": 209.99,
     "verfuegbar": true,
     "url": "https://afew-store.com/products/air-jordan-6-retro-white-white-lt-crimson-black",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-6-retro-white-white-lt-crimson-black-ct8529-105-footwear_20_3E_20sneaker.jpg?v=1796130133",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-6-retro-white-white-lt-crimson-black-ct8529-105-footwear_20_3E_20sneaker.jpg?v=1796130608",
     "laden": "afew-store.com",
     "begriff": "jordan"
    },
