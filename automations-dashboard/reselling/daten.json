@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-01T10:16:57.570Z",
+ "stand": "2026-12-01T10:19:55.616Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118148:1205",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.121564,8.648177",
+   "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
+   "text": "24,95 € · dm Frankfurt am Main (12,9 km) · 1 Stück\nLeipziger Straße 28, 60487 Frankfurt am Main\nIm Umkreis in 13 Filiale(n) vorrätig.",
+   "zeit": "2026-12-01T10:19:55.616Z"
+  },
   {
    "schluessel": "deal:https://www.overkillshop.com/products/air-jordan-4-retro-og-bred-ix8180-001-black-fire-red-cement-grey-summit-white",
    "art": "Deal",
@@ -191,20 +201,10 @@
    "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
    "text": "19,95 € · dm Bad Soden am Taunus (8,3 km) · 1 Stück\nKönigsteiner Straße 76, 65812 Bad Soden am Taunus\nIm Umkreis in 20 Filiale(n) vorrätig.",
    "zeit": "2026-11-30T18:11:45.978Z"
-  },
-  {
-   "schluessel": "filiale:3118196:1364",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0815926,8.4565918",
-   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "text": "24,95 € · dm Kriftel (2,5 km) · 2 Stück\nKapellenstraße 48, 65830 Kriftel\nIm Umkreis in 18 Filiale(n) vorrätig.",
-   "zeit": "2026-11-30T18:11:45.978Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-01T10:04:53.669Z",
+  "stand": "2026-12-01T10:20:02.644Z",
   "filialen": 148,
   "produkte": [
    {
@@ -303,7 +303,7 @@
       "km": 10.3,
       "lat": 49.984061,
       "lon": 8.430174,
-      "menge": 2
+      "menge": 3
      },
      {
       "name": "dm Eschborn",
@@ -348,80 +348,6 @@
     "link": "https://www.dm.de/p/d/3135925/kneipp-adventskalender-2026",
     "begriff": "adventskalender",
     "vorrat": []
-   },
-   {
-    "dan": "3118201",
-    "name": "Dein Bestes Adventskalender 2026 - merry christmas für Hunde, 1 St",
-    "preis": 16.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787555270/assets/pas/images/5a32cdab-0120-4c77-bcc9-160de67cf462/dein-bestes-adventskalender-2026-merry-christmas-fuer-hunde",
-    "link": "https://www.dm.de/p/d/3118201/dein-bestes-adventskalender-2026-merry-christmas-fuer-hunde",
-    "begriff": "adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Kriftel",
-      "adresse": "Kapellenstraße 48, 65830 Kriftel",
-      "km": 2.5,
-      "lat": 50.0815926,
-      "lon": 8.4565918,
-      "menge": 1
-     },
-     {
-      "name": "dm Kelsterbach",
-      "adresse": "Am Graf-de-Chardonnet-Platz 1-11, 65451 Kelsterbach",
-      "km": 2.6,
-      "lat": 50.0589893,
-      "lon": 8.5198272,
-      "menge": 1
-     },
-     {
-      "name": "dm Liederbach am Taunus",
-      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
-      "km": 5.8,
-      "lat": 50.1216443,
-      "lon": 8.479672,
-      "menge": 1
-     },
-     {
-      "name": "dm Mörfelden-Walldorf",
-      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
-      "km": 9.6,
-      "lat": 50.0122615,
-      "lon": 8.5865417,
-      "menge": 1
-     },
-     {
-      "name": "dm Rüsselsheim am Main",
-      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
-      "km": 10.3,
-      "lat": 49.984061,
-      "lon": 8.430174,
-      "menge": 1
-     },
-     {
-      "name": "dm Hochheim am Main",
-      "adresse": "Holger-Crafoord-Straße 2, 65239 Hochheim am Main",
-      "km": 10.5,
-      "lat": 50.0155817,
-      "lon": 8.3658454,
-      "menge": 6
-     },
-     {
-      "name": "dm Wiesbaden",
-      "adresse": "Berliner Straße 279, 65205 Wiesbaden",
-      "km": 13.4,
-      "lat": 50.0537018,
-      "lon": 8.3006459,
-      "menge": 3
-     },
-     {
-      "name": "dm Neu-Isenburg",
-      "adresse": "Schleussnerstraße 100b, 63263 Neu-Isenburg",
-      "km": 13.8,
-      "lat": 50.0477414,
-      "lon": 8.6770512,
-      "menge": 5
-     }
-    ]
    },
    {
     "dan": "3135928",
@@ -528,7 +454,7 @@
       "km": 9.3,
       "lat": 50.1237366,
       "lon": 8.5865988,
-      "menge": 8
+      "menge": 9
      },
      {
       "name": "dm Mörfelden-Walldorf",
@@ -1765,7 +1691,7 @@
     "preis": 79.99,
     "verfuegbar": true,
     "url": "https://afew-store.com/products/adidas-originals-samba-og-ftwwht-cblack-cgrani",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-ftwwht-cblack-cgrani-b75806-footwear_20_3E_20sneaker_d1eeee06-9854-42ed-93ac-a66a2d01fd20.jpg?v=1796119700",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-ftwwht-cblack-cgrani-b75806-footwear_20_3E_20sneaker_d1eeee06-9854-42ed-93ac-a66a2d01fd20.jpg?v=1796119521",
     "laden": "afew-store.com",
     "begriff": "samba"
    },
