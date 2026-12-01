@@ -2,7 +2,7 @@
 // Aufruf: node posten.mjs <folge.json> <video-url> <buffer-kanal-id>   (Secret BUFFER_ACCESS_TOKEN)
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
-import { API, POST_MUTATION, postInput } from '../lib/bufferPoster.mjs';
+import { API, POST_MUTATION, postInput, wartezeit, limitKoepfe } from '../lib/bufferPoster.mjs';
 
 // Wenige, gesuchte Nischen-Tags statt #fyp - dazu ein eigener Serien-Tag, über den man alle Teile findet.
 const TAGS = '#horrortok #gruselgeschichte #creepypasta #gänsehaut #horrorstory';
@@ -33,10 +33,19 @@ async function main() {
   const input = k ? { channelId: kanal, schedulingType: 'automatic', mode: 'shareNow', assets: [{ video: { url } }],
     ...beitrag({ caption: folge.caption, titel: folge.titel }, k.dienst, folge.sprache === 'en' ? 'horror-en' : 'horror') }
     : postInput(kanal, serienText(folge), url, { titel: serienTitel(folge) });
-  const res = await fetch(API, { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${token}` },
-    body: JSON.stringify({ query: POST_MUTATION, variables: { input } }) });
-  const daten = await res.json().catch(() => ({}));
-  const ergebnis = daten?.data?.createPost;
+  // 01.12.: Buffer-Limit (429) -> einmal warten, wenn Buffer höchstens ~16 Min. nennt, dann erneut versuchen
+  let res, daten, ergebnis;
+  for (let versuch = 1; versuch <= 2; versuch++) {
+    res = await fetch(API, { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${token}` },
+      body: JSON.stringify({ query: POST_MUTATION, variables: { input } }) });
+    daten = await res.json().catch(() => ({}));
+    ergebnis = daten?.data?.createPost;
+    if (res.status !== 429 || versuch === 2) break;
+    const sek = wartezeit(res, daten);
+    console.log(`[schatten] Buffer-Limit erreicht (${limitKoepfe(res) || 'ohne Angaben'}, warten: ${Number.isFinite(sek) ? `${sek} s` : 'unbekannt'})`);
+    if (!(sek > 0 && sek <= 960)) break;
+    await new Promise((r) => setTimeout(r, (sek + 5) * 1000));
+  }
   if (!res.ok || !ergebnis?.post?.id || daten.errors) {  // Erfolg nur mit Post-ID - Fehler kommen mit eigenem Typnamen, nicht 'MutationError'
     console.log('[schatten] Posten fehlgeschlagen:', res.status, ergebnis?.message || JSON.stringify(daten.errors || daten).slice(0, 300));
     process.exit(1);

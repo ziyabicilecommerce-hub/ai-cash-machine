@@ -147,3 +147,15 @@ test('Doppel-Sperre: gleiches Video (auch mit anderer Caption-Endung) geht nicht
   assert.equal(schonGepostet(v, []), false);
   assert.equal(postKennung(''), '');
 });
+
+test('Buffer-Limit: Wartezeit aus Retry-After-Kopf oder retryAfter in der Antwort, Limit-Köpfe fürs Protokoll', async () => {
+  const { wartezeit, limitKoepfe } = await import('../../automations/lib/bufferPoster.mjs');
+  const mitKopf = new Response('{}', { status: 429, headers: { 'retry-after': '120', 'x-ratelimit-remaining': '0' } });
+  assert.equal(wartezeit(mitKopf, {}), 120);
+  assert.match(limitKoepfe(mitKopf), /x-ratelimit-remaining=0/);
+  const ohneKopf = new Response('{}', { status: 429 });
+  assert.equal(wartezeit(ohneKopf, { errors: [{ message: 'Too many requests', extensions: { retryAfter: 900 } }] }), 900);
+  assert.equal(wartezeit(ohneKopf, { retryAfter: 300 }), 300);
+  assert.ok(Number.isNaN(wartezeit(ohneKopf, { errors: [{ message: 'x' }] })));
+  assert.equal(limitKoepfe(ohneKopf), '');
+});
