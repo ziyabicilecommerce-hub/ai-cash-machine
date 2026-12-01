@@ -1,10 +1,29 @@
 {
- "stand": "2026-12-01T16:10:29.198Z",
+ "stand": "2026-12-01T16:13:36.998Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118148:1205",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.121564,8.648177",
+   "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
+   "text": "24,95 € · dm Frankfurt am Main (12,9 km) · 1 Stück\nLeipziger Straße 28, 60487 Frankfurt am Main\nIm Umkreis in 12 Filiale(n) vorrätig.",
+   "zeit": "2026-12-01T16:13:36.998Z"
+  },
+  {
+   "schluessel": "deal:https://afew-store.com/products/air-jordan-4-retro-white-tour-yellow-dark-blue-grey-black",
+   "art": "Deal",
+   "titel": "💰 Deal: Air Jordan 4 Retro für 189,99 €",
+   "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-4-retro-white-tour-yellow-dark-blue-grey-black-io2463-102-footwear_20_3E_20sneaker.jpg?v=1787954818",
+   "link": "https://afew-store.com/products/air-jordan-4-retro-white-tour-yellow-dark-blue-grey-black",
+   "text": "afew-store.com · Air Jordan 4 Retro\nVerkauf ca. 220–320 € → Gewinn ca. +48,01 € (ROI 25 %)\nGröße prüfen, vorher verkaufte Preise checken.",
+   "zeit": "2026-12-01T16:13:36.998Z"
+  },
   {
    "schluessel": "filiale:3117665:1865",
    "art": "Filiale",
@@ -181,29 +200,10 @@
    "link": "https://www.asphaltgold.com/products/nike-air-jordan-4-retro-og-bred-black-fire-red-ceent-grey-summit-white",
    "text": "asphaltgold.com · Nike Air Jordan 4 Retro OG *Bred*\nVerkauf ca. 220–320 € → Gewinn ca. +29,00 € (ROI 14 %)\nGröße prüfen, vorher verkaufte Preise checken.",
    "zeit": "2026-12-01T10:58:38.301Z"
-  },
-  {
-   "schluessel": "filiale:3118148:1205",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.121564,8.648177",
-   "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
-   "text": "24,95 € · dm Frankfurt am Main (12,9 km) · 1 Stück\nLeipziger Straße 28, 60487 Frankfurt am Main\nIm Umkreis in 13 Filiale(n) vorrätig.",
-   "zeit": "2026-12-01T10:19:55.616Z"
-  },
-  {
-   "schluessel": "deal:https://www.overkillshop.com/products/air-jordan-4-retro-og-bred-ix8180-001-black-fire-red-cement-grey-summit-white",
-   "art": "Deal",
-   "titel": "💰 Deal: Air Jordan 4 Retro für 209,00 €",
-   "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IX8180-001_1.jpg?v=1795090082",
-   "link": "https://www.overkillshop.com/products/air-jordan-4-retro-og-bred-ix8180-001-black-fire-red-cement-grey-summit-white",
-   "text": "overkillshop.com · Air Jordan 4 Retro OG \"Bred\"\nVerkauf ca. 220–320 € → Gewinn ca. +29,00 € (ROI 14 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-01T06:57:56.191Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-01T15:58:15.356Z",
+  "stand": "2026-12-01T16:13:40.448Z",
   "filialen": 148,
   "produkte": [
    {
@@ -270,7 +270,7 @@
       "km": 2.5,
       "lat": 50.0815926,
       "lon": 8.4565918,
-      "menge": 3
+      "menge": 2
      },
      {
       "name": "dm Flörsheim am Main",
@@ -297,14 +297,6 @@
       "menge": 6
      },
      {
-      "name": "dm Rüsselsheim am Main",
-      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
-      "km": 10.3,
-      "lat": 49.984061,
-      "lon": 8.430174,
-      "menge": 1
-     },
-     {
       "name": "dm Eschborn",
       "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
       "km": 10.4,
@@ -327,8 +319,25 @@
       "lat": 50.1086268,
       "lon": 8.6273783,
       "menge": 4
+     },
+     {
+      "name": "dm Wiesbaden",
+      "adresse": "Borsigstraße 9, 65205 Wiesbaden",
+      "km": 10.9,
+      "lat": 50.057082,
+      "lon": 8.33478,
+      "menge": 7
      }
     ]
+   },
+   {
+    "dan": "3135923",
+    "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
+    "preis": 29.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
+    "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
+    "begriff": "adventskalender",
+    "vorrat": []
    },
    {
     "dan": "3135925",
@@ -340,11 +349,11 @@
     "vorrat": []
    },
    {
-    "dan": "3135923",
-    "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
-    "preis": 29.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
-    "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
+    "dan": "3135928",
+    "name": "essie Adventskalender 2026 Nagellack & Pflege, 1 St",
+    "preis": 59.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788560074/assets/pas/images/f90cd809-6da4-420a-97fd-02178bcfcb40/essie-adventskalender-2026-nagellack-und-pflege",
+    "link": "https://www.dm.de/p/d/3135928/essie-adventskalender-2026-nagellack-und-pflege",
     "begriff": "adventskalender",
     "vorrat": []
    },
@@ -423,6 +432,80 @@
     ]
    },
    {
+    "dan": "3118151",
+    "name": "trend !t up Adventskalender 2026 Days of Glow, 24 St",
+    "preis": 28.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
+    "link": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 17
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
+      "km": 9.3,
+      "lat": 50.1237366,
+      "lon": 8.5865988,
+      "menge": 5
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 5
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
+      "km": 10.9,
+      "lat": 50.1086268,
+      "lon": 8.6273783,
+      "menge": 45
+     },
+     {
+      "name": "dm Wiesbaden",
+      "adresse": "Borsigstraße 9, 65205 Wiesbaden",
+      "km": 10.9,
+      "lat": 50.057082,
+      "lon": 8.33478,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 6, 60327 Frankfurt am Main",
+      "km": 12.7,
+      "lat": 50.1091183,
+      "lon": 8.6538929,
+      "menge": 9
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Leipziger Straße 41-43, 60487 Frankfurt am Main",
+      "km": 12.8,
+      "lat": 50.122246,
+      "lon": 8.6463548,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Leipziger Straße 28, 60487 Frankfurt am Main",
+      "km": 12.9,
+      "lat": 50.121564,
+      "lon": 8.648177,
+      "menge": 6
+     }
+    ]
+   },
+   {
     "dan": "3117665",
     "name": "alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
     "preis": 19.95,
@@ -471,20 +554,12 @@
       "menge": 1
      },
      {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
-      "km": 9.3,
-      "lat": 50.1237366,
-      "lon": 8.5865988,
-      "menge": 2
-     },
-     {
       "name": "dm Mörfelden-Walldorf",
       "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
       "km": 9.6,
       "lat": 50.0122615,
       "lon": 8.5865417,
-      "menge": 6
+      "menge": 5
      },
      {
       "name": "dm Rüsselsheim am Main",
@@ -492,7 +567,15 @@
       "km": 10.3,
       "lat": 49.984061,
       "lon": 8.430174,
-      "menge": 2
+      "menge": 1
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 8
      }
     ]
    },
@@ -510,7 +593,7 @@
       "km": 5.6,
       "lat": 50.1014043,
       "lon": 8.5485073,
-      "menge": 7
+      "menge": 3
      },
      {
       "name": "dm Liederbach am Taunus",
@@ -518,7 +601,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 41
+      "menge": 40
      },
      {
       "name": "dm Eschborn",
@@ -550,7 +633,7 @@
       "km": 10.3,
       "lat": 49.984061,
       "lon": 8.430174,
-      "menge": 15
+      "menge": 13
      },
      {
       "name": "dm Eschborn",
@@ -1490,15 +1573,37 @@
   "stand": "2026-12-01T15:54:47.571Z"
  },
  "trends": {
-  "ware": [],
+  "ware": [
+   {
+    "titel": "westjordanland",
+    "menge": "100+",
+    "kategorie": "Sneaker"
+   }
+  ],
   "top": [
+   {
+    "titel": "christina block",
+    "menge": "500+"
+   },
+   {
+    "titel": "chuck schumer",
+    "menge": "200+"
+   },
+   {
+    "titel": "enshrouded",
+    "menge": "100+"
+   },
+   {
+    "titel": "westjordanland",
+    "menge": "100+"
+   },
    {
     "titel": "karlstadt",
     "menge": "200+"
    },
    {
     "titel": "trinkgeld",
-    "menge": "500+"
+    "menge": "1000+"
    },
    {
     "titel": "loriot",
@@ -1506,7 +1611,7 @@
    },
    {
     "titel": "rettungshubschrauber",
-    "menge": "500+"
+    "menge": "1000+"
    },
    {
     "titel": "cleveland browns",
@@ -1515,22 +1620,6 @@
    {
     "titel": "meg ryan",
     "menge": "500+"
-   },
-   {
-    "titel": "rtl programm heute",
-    "menge": "5000+"
-   },
-   {
-    "titel": "makko tour 2027",
-    "menge": "200+"
-   },
-   {
-    "titel": "spurensuche ns",
-    "menge": "200+"
-   },
-   {
-    "titel": "diablo 4 season 16",
-    "menge": "100+"
    }
   ]
  },
@@ -1544,15 +1633,6 @@
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/Sneaker-Freaker-ISSUE-49_1.jpg?v=1713974035",
     "laden": "overkillshop.com",
     "begriff": "new era"
-   },
-   {
-    "titel": "All-Pro Nitro 2 E.T.",
-    "preis": 42,
-    "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/puma-all-pro-nitro-2-e-t-312313-01",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/312313-01-1.jpg?v=1765894984",
-    "laden": "sneakersnstuff.com",
-    "begriff": "dunk"
    },
    {
     "titel": "T90",
@@ -2671,6 +2751,15 @@
     "begriff": "jordan"
    },
    {
+    "titel": "Air Jordan 4 Retro",
+    "preis": 189.99,
+    "verfuegbar": true,
+    "url": "https://afew-store.com/products/air-jordan-4-retro-white-tour-yellow-dark-blue-grey-black",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-4-retro-white-tour-yellow-dark-blue-grey-black-io2463-102-footwear_20_3E_20sneaker.jpg?v=1787954818",
+    "laden": "afew-store.com",
+    "begriff": "jordan"
+   },
+   {
     "titel": "New Balance 1890A - Truffle Salt / Silver Metallic",
     "preis": 190,
     "verfuegbar": true,
@@ -2770,15 +2859,6 @@
     "begriff": "jordan"
    },
    {
-    "titel": "Air Jordan 6 Retro",
-    "preis": 209.99,
-    "verfuegbar": true,
-    "url": "https://afew-store.com/products/air-jordan-6-retro-white-white-lt-crimson-black",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-6-retro-white-white-lt-crimson-black-ct8529-105-footwear_20_3E_20sneaker.jpg?v=1796130608",
-    "laden": "afew-store.com",
-    "begriff": "jordan"
-   },
-   {
     "titel": "Air Jordan 3 Retro",
     "preis": 210,
     "verfuegbar": true,
@@ -2786,6 +2866,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/DN3707-010_1.jpg?v=1735034070",
     "laden": "overkillshop.com",
     "begriff": "jordan"
+   },
+   {
+    "titel": "Air Max Plus SP x One Piece \"Ope Ope\"",
+    "preis": 210,
+    "verfuegbar": true,
+    "url": "https://www.sneakersnstuff.com/products/nike-air-max-plus-sp-x-one-piece-ope-ope-iw1282-600",
+    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/IW1282-600_01_5de60272-5d1c-4e0a-8414-7f3e2e0be140.jpg?v=1789998227",
+    "laden": "sneakersnstuff.com",
+    "begriff": "dunk"
    },
    {
     "titel": "Ronnie Fieg & New Balance 2011 - Chocolate Truffle / Sepia Rose",
