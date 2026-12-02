@@ -1,10 +1,19 @@
 {
- "stand": "2026-12-02T07:13:03.690Z",
+ "stand": "2026-12-02T07:16:51.013Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "deal:https://www.asphaltgold.com/products/nike-wmns-air-jordan-3-retro-fireside-velvet-brown-pearl-white-gum-dark-brown",
+   "art": "Deal",
+   "titel": "💰 Deal: Air Jordan 3 Retro für 160,00 €",
+   "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/CK9246_20200-Nike-Wmns-Air-Jordan-3-Retro-Fireside-Velvet-Brown-Pearl-White-Gum-Dark-Brown-os-1.jpg?v=1790172672",
+   "link": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-3-retro-fireside-velvet-brown-pearl-white-gum-dark-brown",
+   "text": "asphaltgold.com · Nike Wmns Air Jordan 3 Retro *Fireside*\nVerkauf ca. 200–290 € → Gewinn ca. +55,50 € (ROI 35 %)\nGröße prüfen, vorher verkaufte Preise checken.",
+   "zeit": "2026-12-02T07:16:51.013Z"
+  },
   {
    "schluessel": "drop:Nike SB Dunk Low Pro Premium Skateboardschuh:2026-12-02T08:00:00.000Z",
    "art": "Drop",
@@ -191,37 +200,51 @@
    "shop": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
    "text": "28,95 € · dm Wiesbaden (10,9 km) · 1 Stück\nBorsigstraße 9, 65205 Wiesbaden\nIm Umkreis in 10 Filiale(n) vorrätig.",
    "zeit": "2026-12-01T17:31:27.607Z"
-  },
-  {
-   "schluessel": "filiale:3118686:927",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: ebelin Adventskalender Beauty & Hair 2026, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.111022,8.676176",
-   "shop": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
-   "text": "32,95 € · dm Frankfurt am Main (14,3 km) · 1 Stück\nKaiserstraße 11, 60311 Frankfurt am Main\nIm Umkreis in 8 Filiale(n) vorrätig.",
-   "zeit": "2026-12-01T17:31:27.607Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-02T07:01:09.355Z",
+  "stand": "2026-12-02T07:16:54.991Z",
   "filialen": 148,
   "produkte": [
    {
-    "dan": "3118676",
-    "name": "MAYBELLINE NEW YORK Adventskalender 2026 Happy Holidays, 1 St",
-    "preis": 52.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1795822881/assets/pas/images/bb70b2aa-3803-444c-9389-50b981a838b4/maybelline-new-york-adventskalender-2026-happy-holidays",
-    "link": "https://www.dm.de/p/d/3118676/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "dan": "3118199",
+    "name": "Freche Freunde Adventskalender 2026 Wichtelhaus, 1 St",
+    "preis": 34.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790893225/assets/pas/images/cc74b33e-9549-4968-992a-a79f50a7aa67/freche-freunde-adventskalender-2026-wichtelhaus",
+    "link": "https://www.dm.de/p/d/3118199/freche-freunde-adventskalender-2026-wichtelhaus",
     "begriff": "adventskalender",
     "vorrat": [
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Königsteiner Straße 11-13, 65929 Frankfurt am Main",
+      "km": 5.6,
+      "lat": 50.1014043,
+      "lon": 8.5485073,
+      "menge": 2
+     },
      {
       "name": "dm Frankfurt am Main",
       "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
       "km": 9.3,
       "lat": 50.1237366,
       "lon": 8.5865988,
+      "menge": 3
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
       "menge": 2
+     },
+     {
+      "name": "dm Hochheim am Main",
+      "adresse": "Holger-Crafoord-Straße 2, 65239 Hochheim am Main",
+      "km": 10.5,
+      "lat": 50.0155817,
+      "lon": 8.3658454,
+      "menge": 5
      },
      {
       "name": "dm Frankfurt am Main",
@@ -229,31 +252,7 @@
       "km": 10.6,
       "lat": 50.0815275,
       "lon": 8.6343098,
-      "menge": 2
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
-      "km": 10.9,
-      "lat": 50.1086268,
-      "lon": 8.6273783,
-      "menge": 22
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Leipziger Straße 28, 60487 Frankfurt am Main",
-      "km": 12.9,
-      "lat": 50.121564,
-      "lon": 8.648177,
       "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Kaiserstraße 11, 60311 Frankfurt am Main",
-      "km": 14.3,
-      "lat": 50.111022,
-      "lon": 8.676176,
-      "menge": 6
      }
     ]
    },
@@ -348,123 +347,6 @@
     "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
     "begriff": "adventskalender",
     "vorrat": []
-   },
-   {
-    "dan": "3118200",
-    "name": "Carlsen Adventskalender 2026 Pixi Leporello, 1 St",
-    "preis": 20,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1786752764/assets/pas/images/78d10d44-f2ad-4c77-bdda-33fb46aedcba/carlsen-adventskalender-2026-pixi-leporello",
-    "link": "https://www.dm.de/p/d/3118200/carlsen-adventskalender-2026-pixi-leporello",
-    "begriff": "adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Kriftel",
-      "adresse": "Beyerbachstraße 2-6, 65830 Kriftel",
-      "km": 1.3,
-      "lat": 50.0769272,
-      "lon": 8.4731447,
-      "menge": 1
-     },
-     {
-      "name": "dm Sulzbach (Taunus)",
-      "adresse": "Main-Taunus-Zentrum 59, 65843 Sulzbach (Taunus)",
-      "km": 6.3,
-      "lat": 50.1202634,
-      "lon": 8.5251147,
-      "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Kaiserstraße 75, 60329 Frankfurt am Main",
-      "km": 13.5,
-      "lat": 50.107657,
-      "lon": 8.666246,
-      "menge": 2
-     }
-    ]
-   },
-   {
-    "dan": "3135928",
-    "name": "essie Adventskalender 2026 Nagellack & Pflege, 1 St",
-    "preis": 59.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788560074/assets/pas/images/f90cd809-6da4-420a-97fd-02178bcfcb40/essie-adventskalender-2026-nagellack-und-pflege",
-    "link": "https://www.dm.de/p/d/3135928/essie-adventskalender-2026-nagellack-und-pflege",
-    "begriff": "adventskalender",
-    "vorrat": []
-   },
-   {
-    "dan": "3118196",
-    "name": "Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
-    "preis": 24.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
-    "link": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
-    "begriff": "adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Liederbach am Taunus",
-      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
-      "km": 5.8,
-      "lat": 50.1216443,
-      "lon": 8.479672,
-      "menge": 40
-     },
-     {
-      "name": "dm Eschborn",
-      "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
-      "km": 8.8,
-      "lat": 50.13488,
-      "lon": 8.5572012,
-      "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
-      "km": 9.3,
-      "lat": 50.1237366,
-      "lon": 8.5865988,
-      "menge": 7
-     },
-     {
-      "name": "dm Mörfelden-Walldorf",
-      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
-      "km": 9.6,
-      "lat": 50.0122615,
-      "lon": 8.5865417,
-      "menge": 7
-     },
-     {
-      "name": "dm Rüsselsheim am Main",
-      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
-      "km": 10.3,
-      "lat": 49.984061,
-      "lon": 8.430174,
-      "menge": 10
-     },
-     {
-      "name": "dm Eschborn",
-      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
-      "km": 10.4,
-      "lat": 50.1401538,
-      "lon": 8.5824016,
-      "menge": 16
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Hahnstraße 39a, 60528 Frankfurt am Main",
-      "km": 10.6,
-      "lat": 50.0815275,
-      "lon": 8.6343098,
-      "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
-      "km": 10.9,
-      "lat": 50.1086268,
-      "lon": 8.6273783,
-      "menge": 9
-     }
-    ]
    },
    {
     "dan": "3118686",
@@ -587,6 +469,80 @@
       "lat": 50.0155817,
       "lon": 8.3658454,
       "menge": 7
+     }
+    ]
+   },
+   {
+    "dan": "3118196",
+    "name": "Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
+    "preis": 24.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
+    "link": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
+    "begriff": "beauty adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 40
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
+      "km": 8.8,
+      "lat": 50.13488,
+      "lon": 8.5572012,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
+      "km": 9.3,
+      "lat": 50.1237366,
+      "lon": 8.5865988,
+      "menge": 7
+     },
+     {
+      "name": "dm Mörfelden-Walldorf",
+      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
+      "km": 9.6,
+      "lat": 50.0122615,
+      "lon": 8.5865417,
+      "menge": 7
+     },
+     {
+      "name": "dm Rüsselsheim am Main",
+      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
+      "km": 10.3,
+      "lat": 49.984061,
+      "lon": 8.430174,
+      "menge": 10
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 16
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Hahnstraße 39a, 60528 Frankfurt am Main",
+      "km": 10.6,
+      "lat": 50.0815275,
+      "lon": 8.6343098,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
+      "km": 10.9,
+      "lat": 50.1086268,
+      "lon": 8.6273783,
+      "menge": 9
      }
     ]
    }
@@ -859,6 +815,7 @@
      31.89,
      31.89,
      31.89,
+     31.89,
      31.89
     ]
    },
@@ -907,6 +864,7 @@
      18.47,
      18.47,
      18.47,
+     18.42,
      18.42,
      18.42,
      18.42,
@@ -983,6 +941,7 @@
      18.58,
      18.58,
      18.58,
+     18.58,
      18.58
     ]
    },
@@ -1031,6 +990,7 @@
      18.66,
      18.66,
      18.66,
+     19.03,
      19.03,
      19.03,
      19.03,
@@ -1107,6 +1067,7 @@
      53.54,
      53.54,
      53.54,
+     53.54,
      53.54
     ]
    },
@@ -1155,6 +1116,7 @@
      24.81,
      24.81,
      24.81,
+     24.53,
      24.53,
      24.53,
      24.53,
@@ -1231,6 +1193,7 @@
      31.1,
      31.1,
      31.1,
+     31.1,
      31.1
     ]
    },
@@ -1264,6 +1227,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     8.19,
      8.19,
      8.19,
      8.19,
@@ -1339,6 +1303,7 @@
      37.73,
      37.73,
      37.73,
+     37.73,
      37.73
     ]
    },
@@ -1372,6 +1337,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     18.99,
      18.99,
      18.99,
      18.99,
@@ -1447,6 +1413,7 @@
      10.53,
      10.53,
      10.53,
+     10.53,
      10.53
     ]
    },
@@ -1496,6 +1463,7 @@
      34.62,
      34.62,
      34.62,
+     34.29,
      34.29,
      34.29,
      34.29,
@@ -1571,6 +1539,7 @@
      35.98,
      35.98,
      35.98,
+     35.98,
      35.98
     ]
    },
@@ -1633,6 +1602,7 @@
      12.31,
      12.31,
      12.31,
+     12.31,
      12.31
     ]
    },
@@ -1666,6 +1636,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     39.4,
      39.4,
      39.4,
      39.4,
@@ -1739,16 +1710,16 @@
     "rat": "Älteres Set: Nachschub wird knapp - gefragte Karten und versiegelte Ware steigen eher."
    }
   ],
-  "geprueft": 657,
+  "geprueft": 959,
   "statistik": {
-   "karten": 657,
+   "karten": 959,
    "mitPreis": 657,
    "imBudget": 45,
    "steigend": 1,
    "fallend": 24
   },
   "quelle": "TCGdex + pokemontcg.io",
-  "stand": "2026-12-02T06:18:55.348Z"
+  "stand": "2026-12-02T07:16:37.656Z"
  },
  "trends": {
   "ware": [],
