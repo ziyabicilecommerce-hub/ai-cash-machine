@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T17:53:17.130Z",
+ "stand": "2026-12-02T17:56:14.334Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -201,7 +201,7 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-02T17:41:15.491Z",
+  "stand": "2026-12-02T17:56:16.792Z",
   "filialen": 148,
   "produkte": [
    {
@@ -218,15 +218,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 8
-     },
-     {
-      "name": "dm Rüsselsheim am Main",
-      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
-      "km": 10.3,
-      "lat": 49.984061,
-      "lon": 8.430174,
-      "menge": 1
+      "menge": 6
      },
      {
       "name": "dm Eschborn",
@@ -234,7 +226,7 @@
       "km": 10.4,
       "lat": 50.1401538,
       "lon": 8.5824016,
-      "menge": 4
+      "menge": 2
      },
      {
       "name": "dm Frankfurt am Main",
@@ -242,7 +234,7 @@
       "km": 12.7,
       "lat": 50.1091183,
       "lon": 8.6538929,
-      "menge": 9
+      "menge": 8
      },
      {
       "name": "dm Frankfurt am Main",
@@ -437,7 +429,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 38
+      "menge": 37
      },
      {
       "name": "dm Eschborn",
@@ -469,7 +461,7 @@
       "km": 10.4,
       "lat": 50.1401538,
       "lon": 8.5824016,
-      "menge": 16
+      "menge": 15
      },
      {
       "name": "dm Frankfurt am Main",
@@ -553,7 +545,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 11
+      "menge": 10
      },
      {
       "name": "dm Flörsheim am Main",
@@ -944,7 +936,7 @@
    "fallend": 0
   },
   "quelle": "pokemontcg.io",
-  "stand": "2026-12-02T16:58:28.077Z"
+  "stand": "2026-12-02T17:56:04.764Z"
  },
  "trends": {
   "ware": [],
@@ -2386,5 +2378,7 @@
   "tage": [],
   "stunden": []
  },
- "fehler": []
+ "fehler": [
+  "Pokémon-Preise: keine Preisquelle erreichbar"
+ ]
 }
