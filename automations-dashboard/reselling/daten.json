@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03T21:15:28.046Z",
+ "stand": "2026-12-03T21:18:32.230Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -202,7 +202,7 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-03T21:03:13.865Z",
+  "stand": "2026-12-03T21:18:36.480Z",
   "filialen": 148,
   "produkte": [
    {
@@ -298,20 +298,20 @@
     ]
    },
    {
-    "dan": "3135925",
-    "name": "Kneipp Adventskalender 2026, 1 St",
-    "preis": 49.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787669510/assets/pas/images/321352a2-0628-4dc8-93c1-66808ea5ec53/kneipp-adventskalender-2026",
-    "link": "https://www.dm.de/p/d/3135925/kneipp-adventskalender-2026",
-    "begriff": "adventskalender",
-    "vorrat": []
-   },
-   {
     "dan": "3135923",
     "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
     "preis": 29.95,
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
     "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3135925",
+    "name": "Kneipp Adventskalender 2026, 1 St",
+    "preis": 49.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787669510/assets/pas/images/321352a2-0628-4dc8-93c1-66808ea5ec53/kneipp-adventskalender-2026",
+    "link": "https://www.dm.de/p/d/3135925/kneipp-adventskalender-2026",
     "begriff": "adventskalender",
     "vorrat": []
    },
@@ -366,6 +366,48 @@
     ]
    },
    {
+    "dan": "3118151",
+    "name": "trend !t up Adventskalender 2026 Days of Glow, 24 St",
+    "preis": 28.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
+    "link": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 8
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
+      "km": 10.9,
+      "lat": 50.1086268,
+      "lon": 8.6273783,
+      "menge": 36
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Leipziger Straße 28, 60487 Frankfurt am Main",
+      "km": 12.9,
+      "lat": 50.121564,
+      "lon": 8.648177,
+      "menge": 2
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Kaiserstraße 11, 60311 Frankfurt am Main",
+      "km": 14.3,
+      "lat": 50.111022,
+      "lon": 8.676176,
+      "menge": 17
+     }
+    ]
+   },
+   {
     "dan": "3117665",
     "name": "alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
     "preis": 19.95,
@@ -379,7 +421,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 9
+      "menge": 8
      },
      {
       "name": "dm Eschborn",
@@ -2868,15 +2910,6 @@
     "begriff": "jordan"
    },
    {
-    "titel": "Air Jordan 8 Retro \"Chrome\"",
-    "preis": 168,
-    "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-8-retro-chrome-305381-007",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/305381-007_01.jpg?v=1785766511",
-    "laden": "sneakersnstuff.com",
-    "begriff": "jordan"
-   },
-   {
     "titel": "Air Jordan 3 Retro \"Fireside\"",
     "preis": 168,
     "verfuegbar": true,
@@ -3179,6 +3212,15 @@
     "verfuegbar": true,
     "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-5-retro-halloween-hq7978-001",
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/HQ7978-001_01.jpg?v=1794489107",
+    "laden": "sneakersnstuff.com",
+    "begriff": "jordan"
+   },
+   {
+    "titel": "Air Jordan 4 Retro “Bred”",
+    "preis": 210,
+    "verfuegbar": true,
+    "url": "https://www.sneakersnstuff.com/products/jordan-air-jordan-4-retro-bred-ix8180-001",
+    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/IX8180-001_01.jpg?v=1795008443",
     "laden": "sneakersnstuff.com",
     "begriff": "jordan"
    },
