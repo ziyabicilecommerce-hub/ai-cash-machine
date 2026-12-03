@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03T04:52:48.437Z",
+ "stand": "2026-12-03T04:55:48.220Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -205,15 +205,15 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-03T04:40:53.756Z",
+  "stand": "2026-12-03T04:55:50.361Z",
   "filialen": 148,
   "produkte": [
    {
-    "dan": "3118897",
-    "name": "maxi NUTRITION Adventskalender 2026 Protein Advent, 1 St",
-    "preis": 44.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1796135757/assets/pas/images/c418c710-ae22-48c9-beb1-910e4120a1e8/maxi-nutrition-adventskalender-2026-protein-advent",
-    "link": "https://www.dm.de/p/d/3118897/maxi-nutrition-adventskalender-2026-protein-advent",
+    "dan": "3118166",
+    "name": "Balea Adventskalender 2026 Warm Wishes, 1 St",
+    "preis": 16.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787554826/assets/pas/images/d9bddf55-84f4-4791-a760-c7a6dfce2449/balea-adventskalender-2026-warm-wishes",
+    "link": "https://www.dm.de/p/d/3118166/balea-adventskalender-2026-warm-wishes",
     "begriff": "adventskalender",
     "vorrat": [
      {
@@ -222,30 +222,40 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 1
-     },
-     {
-      "name": "dm Flörsheim am Main",
-      "adresse": "Wickerer Straße 50, 65439 Flörsheim am Main",
-      "km": 7.4,
-      "lat": 50.0158924,
-      "lon": 8.4247531,
-      "menge": 1
+      "menge": 17
      },
      {
       "name": "dm Frankfurt am Main",
-      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
-      "km": 9.3,
-      "lat": 50.1237366,
-      "lon": 8.5865988,
-      "menge": 1
+      "adresse": "Europa-Allee 6, 60327 Frankfurt am Main",
+      "km": 12.7,
+      "lat": 50.1091183,
+      "lon": 8.6538929,
+      "menge": 5
      },
      {
-      "name": "dm Mörfelden-Walldorf",
-      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
-      "km": 9.6,
-      "lat": 50.0122615,
-      "lon": 8.5865417,
+      "name": "dm Frankfurt am Main",
+      "adresse": "Kaiserstraße 11, 60311 Frankfurt am Main",
+      "km": 14.3,
+      "lat": 50.111022,
+      "lon": 8.676176,
+      "menge": 50
+     }
+    ]
+   },
+   {
+    "dan": "3118676",
+    "name": "MAYBELLINE NEW YORK Adventskalender 2026 Happy Holidays, 1 St",
+    "preis": 52.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1795822881/assets/pas/images/bb70b2aa-3803-444c-9389-50b981a838b4/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "link": "https://www.dm.de/p/d/3118676/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Hahnstraße 39a, 60528 Frankfurt am Main",
+      "km": 10.6,
+      "lat": 50.0815275,
+      "lon": 8.6343098,
       "menge": 1
      },
      {
@@ -254,15 +264,23 @@
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
+      "menge": 17
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Leipziger Straße 28, 60487 Frankfurt am Main",
+      "km": 12.9,
+      "lat": 50.121564,
+      "lon": 8.648177,
       "menge": 1
      },
      {
       "name": "dm Frankfurt am Main",
-      "adresse": "Kaiserstraße 75, 60329 Frankfurt am Main",
-      "km": 13.5,
-      "lat": 50.107657,
-      "lon": 8.666246,
-      "menge": 2
+      "adresse": "Kaiserstraße 11, 60311 Frankfurt am Main",
+      "km": 14.3,
+      "lat": 50.111022,
+      "lon": 8.676176,
+      "menge": 5
      }
     ]
    },
@@ -341,6 +359,15 @@
     ]
    },
    {
+    "dan": "3135925",
+    "name": "Kneipp Adventskalender 2026, 1 St",
+    "preis": 49.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787669510/assets/pas/images/321352a2-0628-4dc8-93c1-66808ea5ec53/kneipp-adventskalender-2026",
+    "link": "https://www.dm.de/p/d/3135925/kneipp-adventskalender-2026",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
     "dan": "3135923",
     "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
     "preis": 29.95,
@@ -348,6 +375,107 @@
     "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
     "begriff": "adventskalender",
     "vorrat": []
+   },
+   {
+    "dan": "3118200",
+    "name": "Carlsen Adventskalender 2026 Pixi Leporello, 1 St",
+    "preis": 20,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1786752764/assets/pas/images/78d10d44-f2ad-4c77-bdda-33fb46aedcba/carlsen-adventskalender-2026-pixi-leporello",
+    "link": "https://www.dm.de/p/d/3118200/carlsen-adventskalender-2026-pixi-leporello",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Sulzbach (Taunus)",
+      "adresse": "Main-Taunus-Zentrum 59, 65843 Sulzbach (Taunus)",
+      "km": 6.3,
+      "lat": 50.1202634,
+      "lon": 8.5251147,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Kaiserstraße 75, 60329 Frankfurt am Main",
+      "km": 13.5,
+      "lat": 50.107657,
+      "lon": 8.666246,
+      "menge": 2
+     }
+    ]
+   },
+   {
+    "dan": "3135928",
+    "name": "essie Adventskalender 2026 Nagellack & Pflege, 1 St",
+    "preis": 59.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788560074/assets/pas/images/f90cd809-6da4-420a-97fd-02178bcfcb40/essie-adventskalender-2026-nagellack-und-pflege",
+    "link": "https://www.dm.de/p/d/3135928/essie-adventskalender-2026-nagellack-und-pflege",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3118196",
+    "name": "Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
+    "preis": 24.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
+    "link": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 40
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
+      "km": 8.8,
+      "lat": 50.13488,
+      "lon": 8.5572012,
+      "menge": 1
+     },
+     {
+      "name": "dm Mörfelden-Walldorf",
+      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
+      "km": 9.6,
+      "lat": 50.0122615,
+      "lon": 8.5865417,
+      "menge": 1
+     },
+     {
+      "name": "dm Rüsselsheim am Main",
+      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
+      "km": 10.3,
+      "lat": 49.984061,
+      "lon": 8.430174,
+      "menge": 1
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 15
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
+      "km": 10.9,
+      "lat": 50.1086268,
+      "lon": 8.6273783,
+      "menge": 8
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Kaiserstraße 11, 60311 Frankfurt am Main",
+      "km": 14.3,
+      "lat": 50.111022,
+      "lon": 8.676176,
+      "menge": 10
+     }
+    ]
    },
    {
     "dan": "3118686",
@@ -398,15 +526,6 @@
       "menge": 6
      }
     ]
-   },
-   {
-    "dan": "3143417",
-    "name": "Vito & Joe Adventskalender Stoff zum Hängen, weiß-rot-grün-gold (100x60 cm), 1 St",
-    "preis": 14.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790633218/assets/pas/images/09f57098-3fc1-4cde-ae28-1073a01907b1/vito-und-joe-adventskalender-stoff-zum-haengen-weiss-rot-gruen-gold-100x60-cm",
-    "link": "https://www.dm.de/p/d/3143417/vito-und-joe-adventskalender-stoff-zum-haengen-weiss-rot-gruen-gold-100x60-cm",
-    "begriff": "adventskalender",
-    "vorrat": []
    },
    {
     "dan": "3117665",
@@ -479,72 +598,6 @@
       "lat": 50.1091183,
       "lon": 8.6538929,
       "menge": 1
-     }
-    ]
-   },
-   {
-    "dan": "3118196",
-    "name": "Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
-    "preis": 24.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
-    "link": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
-    "begriff": "beauty adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Liederbach am Taunus",
-      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
-      "km": 5.8,
-      "lat": 50.1216443,
-      "lon": 8.479672,
-      "menge": 40
-     },
-     {
-      "name": "dm Eschborn",
-      "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
-      "km": 8.8,
-      "lat": 50.13488,
-      "lon": 8.5572012,
-      "menge": 1
-     },
-     {
-      "name": "dm Mörfelden-Walldorf",
-      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
-      "km": 9.6,
-      "lat": 50.0122615,
-      "lon": 8.5865417,
-      "menge": 1
-     },
-     {
-      "name": "dm Rüsselsheim am Main",
-      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
-      "km": 10.3,
-      "lat": 49.984061,
-      "lon": 8.430174,
-      "menge": 1
-     },
-     {
-      "name": "dm Eschborn",
-      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
-      "km": 10.4,
-      "lat": 50.1401538,
-      "lon": 8.5824016,
-      "menge": 15
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
-      "km": 10.9,
-      "lat": 50.1086268,
-      "lon": 8.6273783,
-      "menge": 8
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Kaiserstraße 11, 60311 Frankfurt am Main",
-      "km": 14.3,
-      "lat": 50.111022,
-      "lon": 8.676176,
-      "menge": 10
      }
     ]
    }
