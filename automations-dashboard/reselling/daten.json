@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-03T20:28:11.285Z",
+ "stand": "2026-12-03T20:31:25.188Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118196:1390",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1216443,8.479672",
+   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "text": "24,95 € · dm Liederbach am Taunus (5,8 km) · 1 Stück\nHöchster Straße 1, 65835 Liederbach am Taunus\nIm Umkreis in 6 Filiale(n) vorrätig.",
+   "zeit": "2026-12-03T20:31:25.188Z"
+  },
   {
    "schluessel": "filiale:3117665:1228",
    "art": "Filiale",
@@ -189,20 +199,10 @@
    "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
    "text": "24,95 € · dm Frankfurt am Main (10,9 km) · 1 Stück\nEuropa-Allee 130, 60486 Frankfurt am Main\nIm Umkreis in 8 Filiale(n) vorrätig.",
    "zeit": "2026-12-03T14:06:03.408Z"
-  },
-  {
-   "schluessel": "filiale:3118196:1390",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1216443,8.479672",
-   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "text": "24,95 € · dm Liederbach am Taunus (5,8 km) · 1 Stück\nHöchster Straße 1, 65835 Liederbach am Taunus\nIm Umkreis in 7 Filiale(n) vorrätig.",
-   "zeit": "2026-12-03T14:06:03.408Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-03T20:16:07.916Z",
+  "stand": "2026-12-03T20:31:30.077Z",
   "filialen": 148,
   "produkte": [
    {
@@ -387,7 +387,7 @@
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
-      "menge": 37
+      "menge": 36
      },
      {
       "name": "dm Frankfurt am Main",
@@ -432,14 +432,6 @@
       "menge": 1
      },
      {
-      "name": "dm Mörfelden-Walldorf",
-      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
-      "km": 9.6,
-      "lat": 50.0122615,
-      "lon": 8.5865417,
-      "menge": 1
-     },
-     {
       "name": "dm Rüsselsheim am Main",
       "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
       "km": 10.3,
@@ -478,6 +470,14 @@
       "lat": 50.121564,
       "lon": 8.648177,
       "menge": 2
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Kaiserstraße 11, 60311 Frankfurt am Main",
+      "km": 14.3,
+      "lat": 50.111022,
+      "lon": 8.676176,
+      "menge": 12
      }
     ]
    },
@@ -489,6 +489,14 @@
     "link": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
     "begriff": "beauty adventskalender",
     "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 1
+     },
      {
       "name": "dm Eschborn",
       "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
@@ -519,7 +527,7 @@
       "km": 10.4,
       "lat": 50.1401538,
       "lon": 8.5824016,
-      "menge": 14
+      "menge": 13
      },
      {
       "name": "dm Frankfurt am Main",
@@ -527,7 +535,7 @@
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
-      "menge": 6
+      "menge": 5
      }
     ]
    }
