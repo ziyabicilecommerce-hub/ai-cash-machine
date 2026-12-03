@@ -38,11 +38,11 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-02T09:02:10.333Z",
+   "letzteAuswertung": "2026-12-03T13:26:35.905Z",
    "ergebnis": {
-    "n": 0,
-    "aufrufe": 0,
-    "sehdauer": 0
+    "n": 1,
+    "aufrufe": 593,
+    "sehdauer": 3.8
    }
   },
   "zyx_7851": {
@@ -138,11 +138,11 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-02T09:02:10.333Z",
+   "letzteAuswertung": "2026-12-03T13:26:35.905Z",
    "ergebnis": {
-    "n": 0,
-    "aufrufe": 0,
-    "sehdauer": 0
+    "n": 1,
+    "aufrufe": 556,
+    "sehdauer": 3.6
    }
   },
   "desk.rebel": {
@@ -172,12 +172,15 @@
      "urteil": "abgestürzt"
     }
    ],
-   "fehler": [],
-   "letzteAuswertung": "2026-12-02T09:02:10.333Z",
+   "fehler": [
+    "Sehdauer nur 1.9 s - die Leute wischen in den ersten Sekunden weg: Anfang zu langsam oder zu leise.",
+    "4 Videos der letzten 3 Tage mit 0 Aufrufen - womöglich nicht veröffentlicht oder gesperrt."
+   ],
+   "letzteAuswertung": "2026-12-03T13:26:35.905Z",
    "ergebnis": {
-    "n": 0,
+    "n": 1,
     "aufrufe": 0,
-    "sehdauer": 0
+    "sehdauer": 1.9
    }
   },
   "purivelle.785": {
@@ -187,11 +190,11 @@
    "status": "jackpot",
    "verlauf": [],
    "fehler": [],
-   "letzteAuswertung": "2026-12-02T09:02:10.333Z",
+   "letzteAuswertung": "2026-12-03T13:26:35.905Z",
    "ergebnis": {
-    "n": 23,
-    "aufrufe": 114,
-    "sehdauer": 10
+    "n": 26,
+    "aufrufe": 115,
+    "sehdauer": 9.9
    }
   },
   "giyuuu sama": {
@@ -212,13 +215,13 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-02T09:02:10.333Z",
+   "letzteAuswertung": "2026-12-03T13:26:35.905Z",
    "ergebnis": {
-    "n": 20,
+    "n": 24,
     "aufrufe": 384,
     "sehdauer": 0
    }
   }
  },
- "stand": "2026-12-02T09:02:10.333Z"
+ "stand": "2026-12-03T13:26:35.905Z"
 }
