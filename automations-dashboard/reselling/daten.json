@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-03T19:11:01.628Z",
+ "stand": "2026-12-03T19:13:58.174Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118196:1390",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1216443,8.479672",
+   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "text": "24,95 € · dm Liederbach am Taunus (5,8 km) · 1 Stück\nHöchster Straße 1, 65835 Liederbach am Taunus\nIm Umkreis in 6 Filiale(n) vorrätig.",
+   "zeit": "2026-12-03T19:13:58.174Z"
+  },
   {
    "schluessel": "filiale:3117665:1228",
    "art": "Filiale",
@@ -188,20 +198,10 @@
    "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
    "text": "19,95 € · dm Frankfurt am Main (12,7 km) · 1 Stück\nEuropa-Allee 6, 60327 Frankfurt am Main\nIm Umkreis in 11 Filiale(n) vorrätig.",
    "zeit": "2026-12-03T13:35:19.697Z"
-  },
-  {
-   "schluessel": "filiale:3118148:1625",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0155817,8.3658454",
-   "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
-   "text": "24,95 € · dm Hochheim am Main (10,5 km) · 1 Stück\nHolger-Crafoord-Straße 2, 65239 Hochheim am Main\nIm Umkreis in 9 Filiale(n) vorrätig.",
-   "zeit": "2026-12-03T13:35:19.697Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-03T18:58:56.010Z",
+  "stand": "2026-12-03T19:14:03.015Z",
   "filialen": 148,
   "produkte": [
    {
@@ -226,7 +226,7 @@
       "km": 10.4,
       "lat": 50.1401538,
       "lon": 8.5824016,
-      "menge": 2
+      "menge": 1
      },
      {
       "name": "dm Hochheim am Main",
@@ -389,14 +389,6 @@
       "menge": 1
      },
      {
-      "name": "dm Mörfelden-Walldorf",
-      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
-      "km": 9.6,
-      "lat": 50.0122615,
-      "lon": 8.5865417,
-      "menge": 1
-     },
-     {
       "name": "dm Rüsselsheim am Main",
       "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
       "km": 10.3,
@@ -435,6 +427,14 @@
       "lat": 50.121564,
       "lon": 8.648177,
       "menge": 2
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Kaiserstraße 11, 60311 Frankfurt am Main",
+      "km": 14.3,
+      "lat": 50.111022,
+      "lon": 8.676176,
+      "menge": 12
      }
     ]
    },
@@ -446,6 +446,14 @@
     "link": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
     "begriff": "beauty adventskalender",
     "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 1
+     },
      {
       "name": "dm Eschborn",
       "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
@@ -476,7 +484,7 @@
       "km": 10.4,
       "lat": 50.1401538,
       "lon": 8.5824016,
-      "menge": 14
+      "menge": 13
      },
      {
       "name": "dm Frankfurt am Main",
@@ -1812,20 +1820,28 @@
   "ware": [],
   "top": [
    {
+    "titel": "ulm hauptbahnhof",
+    "menge": "500+"
+   },
+   {
+    "titel": "dan houser",
+    "menge": "100+"
+   },
+   {
     "titel": "staffel",
-    "menge": "200+"
+    "menge": "500+"
    },
    {
     "titel": "migration",
     "menge": "200+"
    },
    {
-    "titel": "fc bayern – paris",
-    "menge": "500+"
-   },
-   {
     "titel": "bauer sucht frau stefan",
     "menge": "10000+"
+   },
+   {
+    "titel": "fc bayern – paris",
+    "menge": "500+"
    },
    {
     "titel": "linus güther",
@@ -1842,14 +1858,6 @@
    {
     "titel": "egon krenz",
     "menge": "200+"
-   },
-   {
-    "titel": "demi moore",
-    "menge": "200+"
-   },
-   {
-    "titel": "markus gilli",
-    "menge": "100+"
    }
   ]
  },
