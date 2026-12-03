@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-03T12:17:03.333Z",
+ "stand": "2026-12-03T12:20:05.246Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3117665:3208",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787558077/assets/pas/images/260614bb-a00b-4ec8-b592-8e533005cf0e/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1091183,8.6538929",
+   "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
+   "text": "19,95 € · dm Frankfurt am Main (12,7 km) · 1 Stück\nEuropa-Allee 6, 60327 Frankfurt am Main\nIm Umkreis in 11 Filiale(n) vorrätig.",
+   "zeit": "2026-12-03T12:20:05.246Z"
+  },
   {
    "schluessel": "filiale:3118148:1625",
    "art": "Filiale",
@@ -189,72 +199,12 @@
    "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
    "text": "24,95 € · dm Frankfurt am Main (10,6 km) · 1 Stück\nHahnstraße 39a, 60528 Frankfurt am Main\nIm Umkreis in 10 Filiale(n) vorrätig.",
    "zeit": "2026-12-02T21:02:40.473Z"
-  },
-  {
-   "schluessel": "filiale:3117665:1561",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787558077/assets/pas/images/260614bb-a00b-4ec8-b592-8e533005cf0e/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0158924,8.4247531",
-   "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
-   "text": "19,95 € · dm Flörsheim am Main (7,4 km) · 6 Stück\nWickerer Straße 50, 65439 Flörsheim am Main\nIm Umkreis in 13 Filiale(n) vorrätig.",
-   "zeit": "2026-12-02T20:47:02.244Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-03T12:03:21.440Z",
+  "stand": "2026-12-03T12:20:10.064Z",
   "filialen": 148,
   "produkte": [
-   {
-    "dan": "3118897",
-    "name": "maxi NUTRITION Adventskalender 2026 Protein Advent, 1 St",
-    "preis": 44.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1796135757/assets/pas/images/c418c710-ae22-48c9-beb1-910e4120a1e8/maxi-nutrition-adventskalender-2026-protein-advent",
-    "link": "https://www.dm.de/p/d/3118897/maxi-nutrition-adventskalender-2026-protein-advent",
-    "begriff": "adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Liederbach am Taunus",
-      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
-      "km": 5.8,
-      "lat": 50.1216443,
-      "lon": 8.479672,
-      "menge": 1
-     },
-     {
-      "name": "dm Flörsheim am Main",
-      "adresse": "Wickerer Straße 50, 65439 Flörsheim am Main",
-      "km": 7.4,
-      "lat": 50.0158924,
-      "lon": 8.4247531,
-      "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
-      "km": 9.3,
-      "lat": 50.1237366,
-      "lon": 8.5865988,
-      "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
-      "km": 10.9,
-      "lat": 50.1086268,
-      "lon": 8.6273783,
-      "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Kaiserstraße 75, 60329 Frankfurt am Main",
-      "km": 13.5,
-      "lat": 50.107657,
-      "lon": 8.666246,
-      "menge": 2
-     }
-    ]
-   },
    {
     "dan": "3118148",
     "name": "Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
@@ -309,7 +259,7 @@
       "km": 10.9,
       "lat": 50.057082,
       "lon": 8.33478,
-      "menge": 6
+      "menge": 7
      },
      {
       "name": "dm Frankfurt am Main",
@@ -328,6 +278,15 @@
       "menge": 1
      }
     ]
+   },
+   {
+    "dan": "3135925",
+    "name": "Kneipp Adventskalender 2026, 1 St",
+    "preis": 49.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787669510/assets/pas/images/321352a2-0628-4dc8-93c1-66808ea5ec53/kneipp-adventskalender-2026",
+    "link": "https://www.dm.de/p/d/3135925/kneipp-adventskalender-2026",
+    "begriff": "adventskalender",
+    "vorrat": []
    },
    {
     "dan": "3135923",
@@ -384,18 +343,9 @@
       "km": 10.5,
       "lat": 50.0155817,
       "lon": 8.3658454,
-      "menge": 5
+      "menge": 6
      }
     ]
-   },
-   {
-    "dan": "3143417",
-    "name": "Vito & Joe Adventskalender Stoff zum Hängen, weiß-rot-grün-gold (100x60 cm), 1 St",
-    "preis": 14.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790633218/assets/pas/images/09f57098-3fc1-4cde-ae28-1073a01907b1/vito-und-joe-adventskalender-stoff-zum-haengen-weiss-rot-gruen-gold-100x60-cm",
-    "link": "https://www.dm.de/p/d/3143417/vito-und-joe-adventskalender-stoff-zum-haengen-weiss-rot-gruen-gold-100x60-cm",
-    "begriff": "adventskalender",
-    "vorrat": []
    },
    {
     "dan": "3117665",
@@ -451,7 +401,7 @@
       "km": 10.5,
       "lat": 50.0155817,
       "lon": 8.3658454,
-      "menge": 3
+      "menge": 4
      },
      {
       "name": "dm Frankfurt am Main",
@@ -463,11 +413,11 @@
      },
      {
       "name": "dm Frankfurt am Main",
-      "adresse": "Leipziger Straße 28, 60487 Frankfurt am Main",
-      "km": 12.9,
-      "lat": 50.121564,
-      "lon": 8.648177,
-      "menge": 2
+      "adresse": "Europa-Allee 6, 60327 Frankfurt am Main",
+      "km": 12.7,
+      "lat": 50.1091183,
+      "lon": 8.6538929,
+      "menge": 1
      }
     ]
    },
@@ -485,7 +435,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 33
+      "menge": 34
      },
      {
       "name": "dm Eschborn",
@@ -2923,6 +2873,15 @@
     "begriff": "new balance"
    },
    {
+    "titel": "Nike x J Balvin Air Jordan 4 Retro *Lemonade*",
+    "preis": 199,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/nike-x-j-balvin-air-jordan-4-retro-lemonade-lemonade-multicolor",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/IW2872_20700-Nike-x-J-Balvin-Air-Jordan-4-Retro-Lemonade-Lemonade-Multicolor-os-1.jpg?v=1790172674",
+    "laden": "asphaltgold.com",
+    "begriff": "jordan"
+   },
+   {
     "titel": "Nike Air Jordan 4 Retro *Light Army*",
     "preis": 199,
     "verfuegbar": true,
@@ -3090,15 +3049,6 @@
     "verfuegbar": true,
     "url": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-11-retro-light-british-tan-off-noir-metallic-silver",
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/6nn1ucfbc0x-IZ1800-200_Nike_Wmns-Air-Jordan-11-Retro-Light-British-Tan-Off-Noir-Metallic-Silver_os-1.jpg?v=1793967221",
-    "laden": "asphaltgold.com",
-    "begriff": "jordan"
-   },
-   {
-    "titel": "Nike Air Jordan 14 Retro *Forest Green*",
-    "preis": 219,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/nike-air-jordan-14-retro-forest-green-gorge-green-light-graphite-white",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/9mbgp2ibfb7-487471-300_Nike_Air-Jordan-14-Retro-Forest-Green-Gorge-Green-Light-Graphite-White_os-1.jpg?v=1792676608",
     "laden": "asphaltgold.com",
     "begriff": "jordan"
    },
