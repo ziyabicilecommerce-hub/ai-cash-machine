@@ -1,20 +1,21 @@
 {
- "stand": "2026-12-03T02:02:00.262Z",
+ "stand": "2026-12-04T04:10:03.491Z",
  "themen": [
   {
    "thema": "Nebel auf der Landstraße",
-   "quelle": "welt (Indien, Paris)",
+   "quelle": "wikipedia",
+   "anstieg": 1.42,
    "inspiration": ""
   },
   {
-   "thema": "Das Brett bewegt sich ohne Finger",
-   "quelle": "welt (Tokio, Paris)",
+   "thema": "Schlafparalyse: jemand sitzt nachts auf meiner Brust",
+   "quelle": "welt (China, Tokio)",
    "inspiration": ""
   },
   {
-   "thema": "Adventskalender mit einem Türchen zu viel",
+   "thema": "wetter kältewelle",
    "inspiration": "",
-   "quelle": "saison"
+   "quelle": "google-trends"
   }
  ],
  "radar": {
@@ -22,67 +23,67 @@
    {
     "name": "Nebel",
     "thema": "Nebel auf der Landstraße",
-    "anstieg": 1.1,
-    "proTag": 482
+    "anstieg": 1.42,
+    "proTag": 633
    },
    {
-    "name": "Wendigo",
-    "thema": "Hunger im verschneiten Wald",
-    "anstieg": 1.08,
-    "proTag": 2197
+    "name": "Mimic",
+    "thema": "Etwas lernt meine Stimme",
+    "anstieg": 1.17,
+    "proTag": 292
    },
    {
     "name": "Moderne Sagen",
     "thema": "Die Sage aus meiner Kindheit stimmt",
-    "anstieg": 1.07,
+    "anstieg": 1.06,
     "proTag": 664
    },
    {
-    "name": "Analog Horror",
-    "thema": "Eine alte Notfallsendung im Fernsehen",
+    "name": "SCP",
+    "thema": "Ein Gegenstand, den man nicht ansehen darf",
     "anstieg": 1.05,
-    "proTag": 799
+    "proTag": 1784
    },
    {
-    "name": "Black-eyed Children",
-    "thema": "Zwei Kinder wollen nachts rein",
-    "anstieg": 1.03,
-    "proTag": 223
+    "name": "Geister",
+    "thema": "Jemand steht am Fußende des Bettes",
+    "anstieg": 1.02,
+    "proTag": 981
    },
    {
     "name": "Polarlicht",
     "thema": "Polarlicht über Deutschland - und etwas darin",
-    "anstieg": 1.03,
-    "proTag": 2013
+    "anstieg": 1.02,
+    "proTag": 1974
    },
    {
-    "name": "Friedhof",
-    "thema": "Ein frisches Grab mit meinem Namen",
-    "anstieg": 1.03,
-    "proTag": 259
-   },
-   {
-    "name": "Uncanny Valley",
-    "thema": "Ein Gesicht, das fast menschlich ist",
+    "name": "Wendigo",
+    "thema": "Hunger im verschneiten Wald",
     "anstieg": 1.01,
-    "proTag": 1655
+    "proTag": 2059
    },
    {
-    "name": "Poltergeist",
-    "thema": "Möbel stehen morgens anders",
-    "anstieg": 0.99,
-    "proTag": 407
+    "name": "Schlafparalyse",
+    "thema": "Schlafparalyse: jemand sitzt nachts auf meiner Brust",
+    "anstieg": 1,
+    "proTag": 986
    },
    {
-    "name": "Exorzismus",
-    "thema": "Eine Stimme, die nicht zu meinem Mund passt",
+    "name": "Analog Horror",
+    "thema": "Eine alte Notfallsendung im Fernsehen",
     "anstieg": 0.99,
-    "proTag": 481
+    "proTag": 753
+   },
+   {
+    "name": "Black-eyed Children",
+    "thema": "Zwei Kinder wollen nachts rein",
+    "anstieg": 0.99,
+    "proTag": 213
    }
   ],
   "himmel": {
    "vollmond": false,
-   "kp": 1.67,
+   "kp": 2.33,
    "polarlicht": false,
    "nasa": ""
   },
@@ -92,28 +93,28 @@
    "en": []
   },
   "trendsDE": [
-   "airbnb",
-   "test",
-   "happy meal pokémon",
-   "76ers – nuggets",
-   "turbo twister shaker",
-   "lottozahlen mittwoch",
-   "zentralbank",
-   "die welt",
-   "peter thiel",
-   "eva von angern"
+   "nhl",
+   "wetter kältewelle",
+   "moskau",
+   "oilers – capitals",
+   "nebelwarnung",
+   "ukraine krieg nato",
+   "rams – chiefs",
+   "rosamund pike",
+   "fc bayern münchen lewandowski",
+   "bargeld"
   ],
   "trendsUS": [
-   "nebraska basketball",
-   "julius randle",
-   "jets vs mammoth",
-   "kawhi leonard",
-   "behemoth",
-   "dan marino",
-   "denis villeneuve dune 3 delayed",
-   "justin bieber",
-   "naz reid",
-   "aew"
+   "stan kroenke",
+   "justin timberlake",
+   "megyn kelly",
+   "trail blazers",
+   "doomsday tickets",
+   "timberlake documentary",
+   "myles garrett injury",
+   "utah jazz vs portland trail blazers match player stats",
+   "jaxson hayes",
+   "jazz nba"
   ],
   "welt": [
    {
@@ -121,43 +122,43 @@
     "flagge": "🇨🇳",
     "horror": [
      {
-      "name": "Moderne Sagen",
-      "anstieg": 2.16,
-      "proTag": 98
+      "name": "Mothman",
+      "anstieg": 2.18,
+      "proTag": 53
      },
      {
-      "name": "Schlafparalyse",
-      "anstieg": 1.9,
-      "proTag": 110
+      "name": "Moderne Sagen",
+      "anstieg": 1.8,
+      "proTag": 97
      },
      {
       "name": "Wendigo",
-      "anstieg": 1.33,
-      "proTag": 33
+      "anstieg": 1.58,
+      "proTag": 40
      },
      {
-      "name": "Nebel",
-      "anstieg": 1.15,
-      "proTag": 20
+      "name": "Schlafparalyse",
+      "anstieg": 1.54,
+      "proTag": 101
      },
      {
-      "name": "Geister",
-      "anstieg": 1.11,
-      "proTag": 54
+      "name": "Nahtoderfahrung",
+      "anstieg": 1.46,
+      "proTag": 31
      }
     ],
     "trends": [
-     "读懂中国关键要读懂中国共产党",
-     "金正恩访问天津 夜游海河",
-     "人形机器兵首次亮相",
-     "这四座城承载读懂中国的时间坐标",
-     "“请不要为我分配静音车厢”"
+     "总书记这些用典意蕴深远",
+     "义务教育免试就近入学全面落地",
+     "黄仁勋被问“你觉得猫王还活着吗”",
+     "中央八项规定重塑全党 改变中国",
+     "特朗普：中国4年建11座 美国40年1座"
     ],
     "quelle": [
      "wikipedia-zh",
      "baidu"
     ],
-    "gemessen": 15
+    "gemessen": 16
    },
    {
     "name": "Indien",
@@ -165,21 +166,21 @@
     "horror": [
      {
       "name": "Nebel",
-      "anstieg": 1.56,
-      "proTag": 6
+      "anstieg": 2.11,
+      "proTag": 9
      },
      {
       "name": "Geister",
-      "anstieg": 1.03,
-      "proTag": 26
+      "anstieg": 1.23,
+      "proTag": 30
      }
     ],
     "trends": [
-     "motilal oswal december stock recommendations",
-     "பயணிகள் ரயில்",
-     "नोएडा",
-     "వర్షిణి",
-     "परीक्षा"
+     "paras defence share price",
+     "ಅಭಿಷೇಕ್ ಶರ್ಮಾ",
+     "ekadashi december 2026 date and time",
+     "rbi recruitment",
+     "weather in srinagar"
     ],
     "quelle": [
      "wikipedia-hi",
@@ -192,86 +193,86 @@
     "flagge": "🇯🇵",
     "horror": [
      {
-      "name": "Ouija",
-      "anstieg": 1.29,
-      "proTag": 48
+      "name": "Nebel",
+      "anstieg": 2.11,
+      "proTag": 132
      },
      {
-      "name": "Nahtoderfahrung",
-      "anstieg": 1.19,
-      "proTag": 73
-     },
-     {
-      "name": "SCP",
-      "anstieg": 1.1,
-      "proTag": 268
+      "name": "Schlafparalyse",
+      "anstieg": 1.3,
+      "proTag": 76
      },
      {
       "name": "Poltergeist",
-      "anstieg": 1.05,
-      "proTag": 58
+      "anstieg": 1.3,
+      "proTag": 70
      },
      {
-      "name": "Nebel",
-      "anstieg": 1.01,
-      "proTag": 70
+      "name": "Slender Man",
+      "anstieg": 1.09,
+      "proTag": 55
+     },
+     {
+      "name": "Liminal Spaces",
+      "anstieg": 1.08,
+      "proTag": 172
      }
     ],
     "trends": [
-     "徳山競艇",
-     "スクーター",
-     "吉澤 柚 月",
-     "ジャスティン・エドワーズ",
-     "登記簿図書館"
+     "高速鉄道",
+     "ダンプカー",
+     "109",
+     "茨城県議会議員選挙",
+     "jtカップ"
     ],
     "quelle": [
      "wikipedia-ja",
      "google-trends"
     ],
-    "gemessen": 23
+    "gemessen": 22
    },
    {
     "name": "Paris",
     "flagge": "🇫🇷",
     "horror": [
      {
-      "name": "Nebel",
-      "anstieg": 3.6,
-      "proTag": 128
-     },
-     {
       "name": "Black-eyed Children",
-      "anstieg": 2.28,
-      "proTag": 20
-     },
-     {
-      "name": "Ouija",
-      "anstieg": 1.75,
-      "proTag": 110
-     },
-     {
-      "name": "Skinwalker",
-      "anstieg": 1.22,
-      "proTag": 73
+      "anstieg": 7.58,
+      "proTag": 61
      },
      {
       "name": "Uncanny Valley",
+      "anstieg": 1.47,
+      "proTag": 150
+     },
+     {
+      "name": "Analog Horror",
+      "anstieg": 1.45,
+      "proTag": 20
+     },
+     {
+      "name": "Friedhof",
       "anstieg": 1.12,
-      "proTag": 114
+      "proTag": 33
+     },
+     {
+      "name": "Liminal Spaces",
+      "anstieg": 1.06,
+      "proTag": 77
      }
     ],
     "trends": [
-     "pelicans – lakers",
-     "temps partiel thérapeutique senat",
-     "santos – botafogo",
-     "syrie",
-     "spurs – raptors"
+     "trail blazers – jazz",
+     "serie arte westend girl",
+     "nickel",
+     "bulls – cavaliers",
+     "heat – wizards"
     ],
     "quelle": [
      "wikipedia-fr",
      "google-trends"
     ],
-    "gemessen": 25
+    "gemessen": 26
    },
    {
     "name": "New York",
@@ -279,36 +280,36 @@
     "horror": [
      {
       "name": "Nebel",
-      "anstieg": 1.1,
-      "proTag": 407
+      "anstieg": 1.39,
+      "proTag": 524
      },
      {
-      "name": "Wendigo",
-      "anstieg": 1.09,
-      "proTag": 2090
-     },
-     {
-      "name": "Moderne Sagen",
-      "anstieg": 1.06,
-      "proTag": 604
-     },
-     {
-      "name": "Friedhof",
-      "anstieg": 1.05,
+      "name": "Mimic",
+      "anstieg": 1.25,
       "proTag": 229
      },
      {
-      "name": "Analog Horror",
+      "name": "Moderne Sagen",
+      "anstieg": 1.05,
+      "proTag": 601
+     },
+     {
+      "name": "SCP",
       "anstieg": 1.04,
-      "proTag": 783
+      "proTag": 1662
+     },
+     {
+      "name": "Geister",
+      "anstieg": 1.03,
+      "proTag": 956
      }
     ],
     "trends": [
-     "penguins vs blues",
-     "justin bieber",
-     "toluca vs cruz azul",
-     "roku channel rebrand name change",
-     "ashley judd"
+     "kyshawn george",
+     "chris jones",
+     "openai",
+     "empire merchants",
+     "max strus"
     ],
     "quelle": [
      "wikipedia-en",
@@ -322,24 +323,25 @@
     "name": "Nebel",
     "wo": [
      "Indien",
-     "Paris"
-    ]
-   },
-   {
-    "name": "Ouija",
-    "wo": [
      "Tokio",
-     "Paris"
+     "New York"
     ]
    },
    {
-    "name": "Moderne Sagen",
+    "name": "Schlafparalyse",
+    "wo": [
+     "China",
+     "Tokio"
+    ]
+   },
+   {
+    "name": "Mothman",
     "wo": [
      "China"
     ]
    },
    {
-    "name": "Schlafparalyse",
+    "name": "Moderne Sagen",
     "wo": [
      "China"
     ]
@@ -351,15 +353,45 @@
     ]
    },
    {
+    "name": "Nahtoderfahrung",
+    "wo": [
+     "China"
+    ]
+   },
+   {
+    "name": "Geister",
+    "wo": [
+     "Indien"
+    ]
+   },
+   {
+    "name": "Poltergeist",
+    "wo": [
+     "Tokio"
+    ]
+   },
+   {
     "name": "Black-eyed Children",
     "wo": [
      "Paris"
     ]
    },
    {
-    "name": "Skinwalker",
+    "name": "Uncanny Valley",
     "wo": [
      "Paris"
+    ]
+   },
+   {
+    "name": "Analog Horror",
+    "wo": [
+     "Paris"
+    ]
+   },
+   {
+    "name": "Mimic",
+    "wo": [
+     "New York"
     ]
    }
   ]
