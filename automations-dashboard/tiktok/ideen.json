@@ -38,11 +38,11 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-03T13:26:35.905Z",
+   "letzteAuswertung": "2026-12-04T19:43:55.464Z",
    "ergebnis": {
-    "n": 1,
-    "aufrufe": 593,
-    "sehdauer": 3.8
+    "n": 2,
+    "aufrufe": 392,
+    "sehdauer": 4.7
    }
   },
   "zyx_7851": {
@@ -138,17 +138,17 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-03T13:26:35.905Z",
+   "letzteAuswertung": "2026-12-04T19:43:55.464Z",
    "ergebnis": {
-    "n": 1,
-    "aufrufe": 556,
-    "sehdauer": 3.6
+    "n": 2,
+    "aufrufe": 631,
+    "sehdauer": 4.7
    }
   },
   "desk.rebel": {
-   "idee": "akte-du",
-   "seit": "2026-12-01T00:05:11.232Z",
-   "basis": 120,
+   "idee": "akte-ruhig",
+   "seit": "2026-12-04T19:43:55.464Z",
+   "basis": 130,
    "status": "läuft",
    "verlauf": [
     {
@@ -170,17 +170,27 @@
      "sehdauer": 8.5,
      "basis": 181,
      "urteil": "abgestürzt"
+    },
+    {
+     "idee": "akte-du",
+     "seit": "2026-12-01T00:05:11.232Z",
+     "bis": "2026-12-04T19:43:55.464Z",
+     "n": 3,
+     "aufrufe": 70,
+     "sehdauer": 7.6,
+     "basis": 120,
+     "urteil": "kein Erfolg"
     }
    ],
    "fehler": [
-    "Sehdauer nur 1.9 s - die Leute wischen in den ersten Sekunden weg: Anfang zu langsam oder zu leise.",
-    "4 Videos der letzten 3 Tage mit 0 Aufrufen - womöglich nicht veröffentlicht oder gesperrt."
+    "Seit 24 Std. kein Video - Posten prüfen (Workflow, Buffer-Verbindung).",
+    "2 Videos der letzten 3 Tage mit 0 Aufrufen - womöglich nicht veröffentlicht oder gesperrt."
    ],
-   "letzteAuswertung": "2026-12-03T13:26:35.905Z",
+   "letzteAuswertung": "2026-12-04T19:43:55.464Z",
    "ergebnis": {
-    "n": 1,
-    "aufrufe": 0,
-    "sehdauer": 1.9
+    "n": 3,
+    "aufrufe": 70,
+    "sehdauer": 7.6
    }
   },
   "purivelle.785": {
@@ -189,18 +199,20 @@
    "basis": 136,
    "status": "jackpot",
    "verlauf": [],
-   "fehler": [],
-   "letzteAuswertung": "2026-12-03T13:26:35.905Z",
+   "fehler": [
+    "Seit 24 Std. kein Video - Posten prüfen (Workflow, Buffer-Verbindung)."
+   ],
+   "letzteAuswertung": "2026-12-04T19:43:55.464Z",
    "ergebnis": {
-    "n": 26,
-    "aufrufe": 115,
-    "sehdauer": 9.9
+    "n": 28,
+    "aufrufe": 113,
+    "sehdauer": 9.7
    }
   },
   "giyuuu sama": {
    "idee": "akte-direkt",
    "seit": "2026-11-20T01:08:25.606Z",
-   "basis": 384,
+   "basis": 391,
    "status": "jackpot",
    "verlauf": [
     {
@@ -215,13 +227,13 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-03T13:26:35.905Z",
+   "letzteAuswertung": "2026-12-04T19:43:55.464Z",
    "ergebnis": {
-    "n": 24,
-    "aufrufe": 384,
+    "n": 26,
+    "aufrufe": 391,
     "sehdauer": 0
    }
   }
  },
- "stand": "2026-12-03T13:26:35.905Z"
+ "stand": "2026-12-04T19:43:55.464Z"
 }
