@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-04T14:33:23.760Z",
+ "stand": "2026-12-04T14:36:23.394Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118196:1390",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1216443,8.479672",
+   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "text": "24,95 € · dm Liederbach am Taunus (5,8 km) · 1 Stück\nHöchster Straße 1, 65835 Liederbach am Taunus\nIm Umkreis in 6 Filiale(n) vorrätig.",
+   "zeit": "2026-12-04T14:36:23.394Z"
+  },
   {
    "schluessel": "filiale:3117665:1625",
    "art": "Filiale",
@@ -190,39 +200,12 @@
    "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
    "text": "24,95 € · dm Frankfurt am Main (14,3 km) · 10 Stück\nKaiserstraße 11, 60311 Frankfurt am Main\nIm Umkreis in 7 Filiale(n) vorrätig.",
    "zeit": "2026-12-04T01:11:00.950Z"
-  },
-  {
-   "schluessel": "deal:https://www.asphaltgold.com/products/nike-wmns-air-jordan-11-retro-light-british-tan-off-noir-metallic-silver",
-   "art": "Deal",
-   "titel": "💰 Deal: Magic: The Gathering Collector Booster für 219,00 €",
-   "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/6nn1ucfbc0x-IZ1800-200_Nike_Wmns-Air-Jordan-11-Retro-Light-British-Tan-Off-Noir-Metallic-Silver_os-1.jpg?v=1793967221",
-   "link": "https://www.asphaltgold.com/products/nike-wmns-air-jordan-11-retro-light-british-tan-off-noir-metallic-silver",
-   "text": "asphaltgold.com · Nike Wmns Air Jordan 11 Retro *Magic Ball*\nVerkauf ca. 260–400 € → Gewinn ca. +73,00 € (ROI 33 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-03T21:33:37.717Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-04T14:21:25.540Z",
+  "stand": "2026-12-04T14:36:28.866Z",
   "filialen": 148,
   "produkte": [
-   {
-    "dan": "3118166",
-    "name": "Balea Adventskalender 2026 Warm Wishes, 1 St",
-    "preis": 16.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787554826/assets/pas/images/d9bddf55-84f4-4791-a760-c7a6dfce2449/balea-adventskalender-2026-warm-wishes",
-    "link": "https://www.dm.de/p/d/3118166/balea-adventskalender-2026-warm-wishes",
-    "begriff": "adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Kaiserstraße 11, 60311 Frankfurt am Main",
-      "km": 14.3,
-      "lat": 50.111022,
-      "lon": 8.676176,
-      "menge": 31
-     }
-    ]
-   },
    {
     "dan": "3118676",
     "name": "MAYBELLINE NEW YORK Adventskalender 2026 Happy Holidays, 1 St",
@@ -271,7 +254,7 @@
       "km": 7.4,
       "lat": 50.0158924,
       "lon": 8.4247531,
-      "menge": 2
+      "menge": 3
      },
      {
       "name": "dm Bad Soden am Taunus",
@@ -295,7 +278,7 @@
       "km": 10.9,
       "lat": 50.057082,
       "lon": 8.33478,
-      "menge": 1
+      "menge": 4
      },
      {
       "name": "dm Frankfurt am Main",
@@ -377,6 +360,14 @@
     "begriff": "adventskalender",
     "vorrat": [
      {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 1
+     },
+     {
       "name": "dm Eschborn",
       "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
       "km": 8.8,
@@ -432,7 +423,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 12
+      "menge": 13
      },
      {
       "name": "dm Eschborn",
@@ -482,7 +473,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 5
+      "menge": 8
      },
      {
       "name": "dm Eschborn",
@@ -514,7 +505,7 @@
       "km": 10.5,
       "lat": 50.0155817,
       "lon": 8.3658454,
-      "menge": 1
+      "menge": 2
      },
      {
       "name": "dm Frankfurt am Main",
