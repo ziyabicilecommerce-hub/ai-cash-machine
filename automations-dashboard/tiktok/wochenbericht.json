@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-04T04:45:36.361Z",
+ "stand": "2026-12-04T15:18:28.367Z",
  "gesamt": {
   "posts": 80,
-  "aufrufe": 23542,
+  "aufrufe": 23550,
   "vorherAufrufe": 36859
  },
  "konten": {
@@ -21,13 +21,13 @@
   "@desk.rebel": {
    "n": 14,
    "schnitt": 78,
-   "sehdauer": 5,
+   "sehdauer": 5.4,
    "vorher": 95
   },
   "@purivelle.785": {
    "n": 14,
    "schnitt": 103,
-   "sehdauer": 9.2,
+   "sehdauer": 9.3,
    "vorher": 96
   },
   "@futureflowxx": {
@@ -51,15 +51,15 @@
   },
   "horror": {
    "n": 50,
-   "schnitt": 281,
-   "sehdauer": 5.9
+   "schnitt": 282,
+   "sehdauer": 6
   }
  },
  "muster": {
   "akte": {
    "n": 50,
-   "schnitt": 281,
-   "sehdauer": 5.9
+   "schnitt": 282,
+   "sehdauer": 6
   }
  },
  "zeiten": {
@@ -71,7 +71,7 @@
   "nachts": {
    "n": 61,
    "schnitt": 322,
-   "sehdauer": 4.6
+   "sehdauer": 4.7
   }
  },
  "top": [
@@ -173,9 +173,9 @@
  },
  "schritte": [
   "@futureflowx3 läuft am besten (Ø 539) - neue Ideen dort zuerst testen.",
-  "Stärkstes Geschichten-Muster: „akte“ (Ø 281) - der Skript-Bot nimmt es automatisch öfter.",
+  "Stärkstes Geschichten-Muster: „akte“ (Ø 282) - der Skript-Bot nimmt es automatisch öfter.",
   "Beste Tageszeit: nachts (Ø 322).",
-  "Ø Sehdauer nur 4.0 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
+  "Ø Sehdauer nur 4.1 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
   "Deckel: @futureflowx3 (~626), @zyx_7851 (~213), @purivelle.785 (~123), @futureflowxx (~590) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
   "Ohne Aufrufe: @desk.rebel (6 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
@@ -297,13 +297,6 @@
    "ueber": 46
   },
   {
-   "trick": "kurzer erster Satz (höchstens 7 Wörter)",
-   "n": 91,
-   "faktor": 1,
-   "ohne": 1,
-   "ueber": 42
-  },
-  {
    "trick": "Technik (Handy, Kamera, App …)",
    "n": 96,
    "faktor": 1,
@@ -323,6 +316,13 @@
    "faktor": 1,
    "ohne": 1,
    "ueber": 47
+  },
+  {
+   "trick": "kurzer erster Satz (höchstens 7 Wörter)",
+   "n": 90,
+   "faktor": 0.99,
+   "ohne": 1,
+   "ueber": 41
   },
   {
    "trick": "Familie (Mama, Oma, Kind)",
