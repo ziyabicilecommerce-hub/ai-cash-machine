@@ -1,28 +1,22 @@
 {
- "stand": "2026-12-04T15:18:28.367Z",
+ "stand": "2026-12-04T22:42:56.062Z",
  "gesamt": {
-  "posts": 80,
-  "aufrufe": 23550,
-  "vorherAufrufe": 36859
+  "posts": 77,
+  "aufrufe": 22429,
+  "vorherAufrufe": 34766
  },
  "konten": {
-  "@giyuuu sama": {
-   "n": 16,
-   "schnitt": 380,
-   "sehdauer": 0,
-   "vorher": 415
-  },
-  "@futureflowx3": {
-   "n": 13,
-   "schnitt": 539,
-   "sehdauer": 4.3,
-   "vorher": 536
-  },
   "@desk.rebel": {
    "n": 14,
    "schnitt": 78,
    "sehdauer": 5.4,
    "vorher": 95
+  },
+  "@giyuuu sama": {
+   "n": 14,
+   "schnitt": 430,
+   "sehdauer": 0,
+   "vorher": 363
   },
   "@purivelle.785": {
    "n": 14,
@@ -34,25 +28,31 @@
    "n": 11,
    "schnitt": 529,
    "sehdauer": 3.9,
-   "vorher": 638
+   "vorher": 615
+  },
+  "@futureflowx3": {
+   "n": 11,
+   "schnitt": 521,
+   "sehdauer": 4.7,
+   "vorher": 530
   },
   "@zyx_7851": {
-   "n": 12,
-   "schnitt": 176,
+   "n": 13,
+   "schnitt": 179,
    "sehdauer": 2,
-   "vorher": 211
+   "vorher": 210
   }
  },
  "formate": {
-  "quiz": {
-   "n": 30,
-   "schnitt": 316,
-   "sehdauer": 0.9
-  },
   "horror": {
    "n": 50,
    "schnitt": 282,
    "sehdauer": 6
+  },
+  "quiz": {
+   "n": 27,
+   "schnitt": 309,
+   "sehdauer": 0.9
   }
  },
  "muster": {
@@ -63,22 +63,22 @@
   }
  },
  "zeiten": {
-  "abends": {
-   "n": 19,
-   "schnitt": 206,
-   "sehdauer": 2
-  },
   "nachts": {
    "n": 61,
    "schnitt": 322,
    "sehdauer": 4.7
+  },
+  "abends": {
+   "n": 16,
+   "schnitt": 173,
+   "sehdauer": 2.3
   }
  },
  "top": [
   {
    "konto": "@giyuuu sama",
    "text": "📁 FILE 020 · If your own number calls you, never pick up. 👀 His eyes are hidden 3 times ",
-   "aufrufe": 1023,
+   "aufrufe": 1024,
    "sehdauer": 0,
    "link": "https://www.youtube.com/watch?v=DHGwwKJNEAU"
   },
@@ -92,7 +92,7 @@
   {
    "konto": "@giyuuu sama",
    "text": "📁 FILE 015 · If your webcam light turns on at night, never open the laptop. 🎧 Watch with",
-   "aufrufe": 744,
+   "aufrufe": 745,
    "sehdauer": 0,
    "link": "https://www.youtube.com/shorts/Z10ebhb47NA"
   }
@@ -172,11 +172,11 @@
   }
  },
  "schritte": [
-  "@futureflowx3 läuft am besten (Ø 539) - neue Ideen dort zuerst testen.",
+  "@futureflowxx läuft am besten (Ø 529) - neue Ideen dort zuerst testen.",
   "Stärkstes Geschichten-Muster: „akte“ (Ø 282) - der Skript-Bot nimmt es automatisch öfter.",
   "Beste Tageszeit: nachts (Ø 322).",
-  "Ø Sehdauer nur 4.1 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
-  "Deckel: @futureflowx3 (~626), @zyx_7851 (~213), @purivelle.785 (~123), @futureflowxx (~590) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Ø Sehdauer nur 4.2 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
+  "Deckel: @purivelle.785 (~123), @zyx_7851 (~216), @futureflowxx (~590), @futureflowx3 (~637) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
   "Ohne Aufrufe: @desk.rebel (6 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
@@ -185,8 +185,8 @@
    "schnitt": 0
   },
   "en": {
-   "n": 15,
-   "schnitt": 406
+   "n": 13,
+   "schnitt": 463
   }
  },
  "sprachTests": {
@@ -277,90 +277,69 @@
   },
   {
    "trick": "Uhrzeit (3 Uhr, 3:12)",
-   "n": 71,
+   "n": 70,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 44
+   "ueber": 43
   },
   {
    "trick": "Zahl im ersten Satz",
-   "n": 214,
+   "n": 213,
    "faktor": 1,
    "ohne": 1,
    "ueber": 45
   },
   {
    "trick": "Ich-Erzählung (Ich/Mein …)",
-   "n": 70,
+   "n": 69,
+   "faktor": 1,
+   "ohne": 1,
+   "ueber": 45
+  },
+  {
+   "trick": "kurzer erster Satz (höchstens 7 Wörter)",
+   "n": 86,
+   "faktor": 1,
+   "ohne": 1,
+   "ueber": 41
+  },
+  {
+   "trick": "Technik (Handy, Kamera, App …)",
+   "n": 95,
+   "faktor": 1,
+   "ohne": 1,
+   "ueber": 42
+  },
+  {
+   "trick": "Zuhause (Wohnung, Bett, Tür)",
+   "n": 61,
    "faktor": 1,
    "ohne": 1,
    "ueber": 46
   },
   {
-   "trick": "Technik (Handy, Kamera, App …)",
-   "n": 96,
-   "faktor": 1,
-   "ohne": 1,
-   "ueber": 43
-  },
-  {
-   "trick": "Zuhause (Wohnung, Bett, Tür)",
-   "n": 62,
-   "faktor": 1,
-   "ohne": 1,
-   "ueber": 47
-  },
-  {
    "trick": "Aufzug",
-   "n": 19,
+   "n": 18,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 47
-  },
-  {
-   "trick": "kurzer erster Satz (höchstens 7 Wörter)",
-   "n": 90,
-   "faktor": 0.99,
-   "ohne": 1,
-   "ueber": 41
+   "ueber": 44
   },
   {
    "trick": "Familie (Mama, Oma, Kind)",
-   "n": 34,
-   "faktor": 0.96,
+   "n": 33,
+   "faktor": 0.99,
    "ohne": 1,
-   "ueber": 38
+   "ueber": 39
   },
   {
    "trick": "Wald",
-   "n": 21,
-   "faktor": 0.95,
+   "n": 20,
+   "faktor": 0.97,
    "ohne": 1,
-   "ueber": 43
+   "ueber": 45
   }
  ],
  "deckel": {
-  "@giyuuu sama": {
-   "posts": 18,
-   "tot": 2,
-   "median": 302,
-   "hoechst": 1023,
-   "gedeckelt": false
-  },
-  "@futureflowx3": {
-   "posts": 19,
-   "tot": 3,
-   "median": 626,
-   "hoechst": 714,
-   "gedeckelt": true
-  },
-  "@zyx_7851": {
-   "posts": 16,
-   "tot": 2,
-   "median": 213,
-   "hoechst": 231,
-   "gedeckelt": true
-  },
   "@purivelle.785": {
    "posts": 18,
    "tot": 4,
@@ -375,17 +354,38 @@
    "hoechst": 247,
    "gedeckelt": false
   },
+  "@zyx_7851": {
+   "posts": 15,
+   "tot": 2,
+   "median": 216,
+   "hoechst": 231,
+   "gedeckelt": true
+  },
   "@futureflowxx": {
    "posts": 15,
    "tot": 2,
    "median": 590,
    "hoechst": 706,
    "gedeckelt": true
+  },
+  "@giyuuu sama": {
+   "posts": 17,
+   "tot": 2,
+   "median": 313,
+   "hoechst": 1024,
+   "gedeckelt": false
+  },
+  "@futureflowx3": {
+   "posts": 17,
+   "tot": 3,
+   "median": 637,
+   "hoechst": 714,
+   "gedeckelt": true
   }
  },
  "vorrat": {
   "de": {
-   "rest": 148,
+   "rest": 144,
    "tage": 16
   },
   "en": {
