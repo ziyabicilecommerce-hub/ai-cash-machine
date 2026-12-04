@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-04T03:39:12.466Z",
+ "stand": "2026-12-04T03:42:09.551Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3117665:2342",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787558077/assets/pas/images/260614bb-a00b-4ec8-b592-8e533005cf0e/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0477414,8.6770512",
+   "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
+   "text": "19,95 € · dm Neu-Isenburg (13,8 km) · 1 Stück\nSchleussnerstraße 100b, 63263 Neu-Isenburg\nIm Umkreis in 9 Filiale(n) vorrätig.",
+   "zeit": "2026-12-04T03:42:09.551Z"
+  },
   {
    "schluessel": "filiale:3117665:1228",
    "art": "Filiale",
@@ -190,51 +200,42 @@
    "link": "https://www.sneakersnstuff.com/products/jordan-air-jordan-3-retro-fireside-ck9246-200",
    "text": "sneakersnstuff.com · Air Jordan 3 Retro \"Fireside\"\nVerkauf ca. 200–290 € → Gewinn ca. +47,50 € (ROI 28 %)\nGröße prüfen, vorher verkaufte Preise checken.",
    "zeit": "2026-12-03T15:13:52.144Z"
-  },
-  {
-   "schluessel": "deal:https://www.sneakersnstuff.com/products/jordan-air-jordan-4-retro-x-j-balvin-amazonas-iw2872-700",
-   "art": "Deal",
-   "titel": "💰 Deal: Air Jordan 4 Retro für 180,00 €",
-   "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/IW2872-700_01.jpg?v=1790248871",
-   "link": "https://www.sneakersnstuff.com/products/jordan-air-jordan-4-retro-x-j-balvin-amazonas-iw2872-700",
-   "text": "sneakersnstuff.com · Air Jordan 4 Retro x J Balvin \"Amazonas\"\nVerkauf ca. 220–320 € → Gewinn ca. +58,00 € (ROI 32 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-03T15:10:52.545Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-04T03:27:27.253Z",
+  "stand": "2026-12-04T03:42:14.260Z",
   "filialen": 148,
   "produkte": [
    {
-    "dan": "3118199",
-    "name": "Freche Freunde Adventskalender 2026 Wichtelhaus, 1 St",
-    "preis": 34.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790893225/assets/pas/images/cc74b33e-9549-4968-992a-a79f50a7aa67/freche-freunde-adventskalender-2026-wichtelhaus",
-    "link": "https://www.dm.de/p/d/3118199/freche-freunde-adventskalender-2026-wichtelhaus",
+    "dan": "3118676",
+    "name": "MAYBELLINE NEW YORK Adventskalender 2026 Happy Holidays, 1 St",
+    "preis": 52.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1795822881/assets/pas/images/bb70b2aa-3803-444c-9389-50b981a838b4/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "link": "https://www.dm.de/p/d/3118676/maybelline-new-york-adventskalender-2026-happy-holidays",
     "begriff": "adventskalender",
     "vorrat": [
      {
       "name": "dm Frankfurt am Main",
-      "adresse": "Königsteiner Straße 11-13, 65929 Frankfurt am Main",
-      "km": 5.6,
-      "lat": 50.1014043,
-      "lon": 8.5485073,
+      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
+      "km": 10.9,
+      "lat": 50.1086268,
+      "lon": 8.6273783,
+      "menge": 17
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Leipziger Straße 28, 60487 Frankfurt am Main",
+      "km": 12.9,
+      "lat": 50.121564,
+      "lon": 8.648177,
       "menge": 1
      },
      {
-      "name": "dm Eschborn",
-      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
-      "km": 10.4,
-      "lat": 50.1401538,
-      "lon": 8.5824016,
-      "menge": 1
-     },
-     {
-      "name": "dm Hochheim am Main",
-      "adresse": "Holger-Crafoord-Straße 2, 65239 Hochheim am Main",
-      "km": 10.5,
-      "lat": 50.0155817,
-      "lon": 8.3658454,
+      "name": "dm Frankfurt am Main",
+      "adresse": "Kaiserstraße 11, 60311 Frankfurt am Main",
+      "km": 14.3,
+      "lat": 50.111022,
+      "lon": 8.676176,
       "menge": 3
      }
     ]
@@ -316,6 +317,99 @@
     "vorrat": []
    },
    {
+    "dan": "3118200",
+    "name": "Carlsen Adventskalender 2026 Pixi Leporello, 1 St",
+    "preis": 20,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1786752764/assets/pas/images/78d10d44-f2ad-4c77-bdda-33fb46aedcba/carlsen-adventskalender-2026-pixi-leporello",
+    "link": "https://www.dm.de/p/d/3118200/carlsen-adventskalender-2026-pixi-leporello",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Sulzbach (Taunus)",
+      "adresse": "Main-Taunus-Zentrum 59, 65843 Sulzbach (Taunus)",
+      "km": 6.3,
+      "lat": 50.1202634,
+      "lon": 8.5251147,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Kaiserstraße 75, 60329 Frankfurt am Main",
+      "km": 13.5,
+      "lat": 50.107657,
+      "lon": 8.666246,
+      "menge": 2
+     }
+    ]
+   },
+   {
+    "dan": "3135928",
+    "name": "essie Adventskalender 2026 Nagellack & Pflege, 1 St",
+    "preis": 59.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1788560074/assets/pas/images/f90cd809-6da4-420a-97fd-02178bcfcb40/essie-adventskalender-2026-nagellack-und-pflege",
+    "link": "https://www.dm.de/p/d/3135928/essie-adventskalender-2026-nagellack-und-pflege",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3118196",
+    "name": "Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
+    "preis": 24.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
+    "link": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 1
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
+      "km": 8.8,
+      "lat": 50.13488,
+      "lon": 8.5572012,
+      "menge": 1
+     },
+     {
+      "name": "dm Mörfelden-Walldorf",
+      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
+      "km": 9.6,
+      "lat": 50.0122615,
+      "lon": 8.5865417,
+      "menge": 1
+     },
+     {
+      "name": "dm Rüsselsheim am Main",
+      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
+      "km": 10.3,
+      "lat": 49.984061,
+      "lon": 8.430174,
+      "menge": 1
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 13
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
+      "km": 10.9,
+      "lat": 50.1086268,
+      "lon": 8.6273783,
+      "menge": 6
+     }
+    ]
+   },
+   {
     "dan": "3118686",
     "name": "ebelin Adventskalender Beauty & Hair 2026, 1 St",
     "preis": 32.95,
@@ -379,7 +473,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 8
+      "menge": 9
      },
      {
       "name": "dm Eschborn",
@@ -430,70 +524,12 @@
       "menge": 2
      },
      {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Kaiserstraße 11, 60311 Frankfurt am Main",
-      "km": 14.3,
-      "lat": 50.111022,
-      "lon": 8.676176,
-      "menge": 12
-     }
-    ]
-   },
-   {
-    "dan": "3118196",
-    "name": "Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
-    "preis": 24.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
-    "link": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
-    "begriff": "beauty adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Liederbach am Taunus",
-      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
-      "km": 5.8,
-      "lat": 50.1216443,
-      "lon": 8.479672,
+      "name": "dm Neu-Isenburg",
+      "adresse": "Schleussnerstraße 100b, 63263 Neu-Isenburg",
+      "km": 13.8,
+      "lat": 50.0477414,
+      "lon": 8.6770512,
       "menge": 1
-     },
-     {
-      "name": "dm Eschborn",
-      "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
-      "km": 8.8,
-      "lat": 50.13488,
-      "lon": 8.5572012,
-      "menge": 1
-     },
-     {
-      "name": "dm Mörfelden-Walldorf",
-      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
-      "km": 9.6,
-      "lat": 50.0122615,
-      "lon": 8.5865417,
-      "menge": 1
-     },
-     {
-      "name": "dm Rüsselsheim am Main",
-      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
-      "km": 10.3,
-      "lat": 49.984061,
-      "lon": 8.430174,
-      "menge": 1
-     },
-     {
-      "name": "dm Eschborn",
-      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
-      "km": 10.4,
-      "lat": 50.1401538,
-      "lon": 8.5824016,
-      "menge": 13
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
-      "km": 10.9,
-      "lat": 50.1086268,
-      "lon": 8.6273783,
-      "menge": 5
      }
     ]
    }
@@ -2450,6 +2486,15 @@
     "begriff": "samba"
    },
    {
+    "titel": "Nike Dunk Low GORE-TEX",
+    "preis": 111.99,
+    "verfuegbar": true,
+    "url": "https://afew-store.com/products/nike-dunk-low-gore-tex-black-off-noir-anthracite",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-dunk-low-gore-tex-black-off-noir-anthracite-hq2053-001-footwear_20_3E_20sneaker.jpg?v=1793351670",
+    "laden": "afew-store.com",
+    "begriff": "dunk"
+   },
+   {
     "titel": "Gel-NYC 2.0",
     "preis": 112,
     "verfuegbar": true,
@@ -2518,6 +2563,15 @@
     "verfuegbar": true,
     "url": "https://www.overkillshop.com/products/nike-air-force-1-07-cw2288-001-black-black",
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/CW2288-001_1.jpg?v=1728638361",
+    "laden": "overkillshop.com",
+    "begriff": "dunk"
+   },
+   {
+    "titel": "Air Force 1 Mid '07",
+    "preis": 119,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/nike-air-force-1-mid-07cw2289-111-white-white",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/CW2289-111_1.jpg?v=1794298625",
     "laden": "overkillshop.com",
     "begriff": "dunk"
    },
@@ -3089,11 +3143,11 @@
     "begriff": "asics"
    },
    {
-    "titel": "ASICS GEL-KAYANO 14 - Cream / Cocoa Powder",
+    "titel": "ASICS Gel Kayano 14 - Carrier Grey / Black",
     "preis": 170,
     "verfuegbar": true,
-    "url": "https://eu.kith.com/products/asi1203a537-118",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/ASI1203A537-118AsicsGel-Kayano14CreamCocoaPowder_21.jpg?v=1789458095",
+    "url": "https://eu.kith.com/products/asi1203a537-026",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/1203A537_026_SR_RT_GLB.jpg?v=1790256109",
     "laden": "kith.com",
     "begriff": "asics"
    },
