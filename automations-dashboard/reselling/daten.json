@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T18:52:07.281Z",
+ "stand": "2026-12-04T18:55:05.840Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -201,7 +201,7 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-04T18:39:23.411Z",
+  "stand": "2026-12-04T18:55:12.069Z",
   "filialen": 148,
   "produkte": [
    {
@@ -263,9 +263,18 @@
     ]
    },
    {
+    "dan": "3135925",
+    "name": "Kneipp Adventskalender 2026, 1 St",
+    "preis": 49.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787669510/assets/pas/images/321352a2-0628-4dc8-93c1-66808ea5ec53/kneipp-adventskalender-2026",
+    "link": "https://www.dm.de/p/d/3135925/kneipp-adventskalender-2026",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
     "dan": "3135923",
     "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
-    "preis": 19.95,
+    "preis": 29.95,
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
     "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
     "begriff": "adventskalender",
@@ -335,7 +344,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 3
+      "menge": 4
      },
      {
       "name": "dm Eschborn",
@@ -425,7 +434,7 @@
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
-      "menge": 4
+      "menge": 5
      }
     ]
    }
@@ -1763,6 +1772,30 @@
   "ware": [],
   "top": [
    {
+    "titel": "john bolton",
+    "menge": "200+"
+   },
+   {
+    "titel": "arnold schwarzenegger",
+    "menge": "500+"
+   },
+   {
+    "titel": "david podar-stiube",
+    "menge": "200+"
+   },
+   {
+    "titel": "christine lagarde",
+    "menge": "100+"
+   },
+   {
+    "titel": "das perfekte dinner",
+    "menge": "200+"
+   },
+   {
+    "titel": "antena 1 live",
+    "menge": "500+"
+   },
+   {
     "titel": "petershagen",
     "menge": "200+"
    },
@@ -1772,35 +1805,11 @@
    },
    {
     "titel": "gromda",
-    "menge": "100+"
+    "menge": "200+"
    },
    {
     "titel": "der größte wunsch film",
     "menge": "100+"
-   },
-   {
-    "titel": "cher",
-    "menge": "100+"
-   },
-   {
-    "titel": "pride and prejudice",
-    "menge": "1000+"
-   },
-   {
-    "titel": "повестка",
-    "menge": "100+"
-   },
-   {
-    "titel": "bauer sucht frau",
-    "menge": "5000+"
-   },
-   {
-    "titel": "marc márquez",
-    "menge": "500+"
-   },
-   {
-    "titel": "beaver creek",
-    "menge": "500+"
    }
   ]
  },
@@ -2113,20 +2122,20 @@
     "begriff": "new balance"
    },
    {
-    "titel": "ASICS GEL-1130 - Glacier Grey / Pure Silver",
-    "preis": 99,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/asi1203a609-023",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/ASI1203A609-023AsicsGel-1130GlacierGreyPureSilver_178.jpg?v=1787154184",
-    "laden": "kith.com",
-    "begriff": "asics"
-   },
-   {
     "titel": "ASICS Gel-1130 - Black / Pure Silver",
     "preis": 99,
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/ai1201a906-001",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/AI1201A906-001AsicsGel1130BlackPureSilver_5029_f67d8690-a94e-490b-9b90-f18b2e59cae1.jpg?v=1785226746",
+    "laden": "kith.com",
+    "begriff": "asics"
+   },
+   {
+    "titel": "ASICS GEL-1130 - Glacier Grey / Pure Silver",
+    "preis": 99,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/asi1203a609-023",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/ASI1203A609-023AsicsGel-1130GlacierGreyPureSilver_178.jpg?v=1787154184",
     "laden": "kith.com",
     "begriff": "asics"
    },
@@ -2338,15 +2347,6 @@
     "begriff": "samba"
    },
    {
-    "titel": "New Balance 740",
-    "preis": 119,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/new-balance-u740wn2-nb-navy-white-shadow-grey-silver-metallic",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/wmDp6cxLI8iptptrTMvA_U740WN2-New-Balance-U740WN2-_28NB-Navy-White-Shadow-Grey-Silver-Metallic-OS-1.jpg?v=1734627712",
-    "laden": "asphaltgold.com",
-    "begriff": "new balance"
-   },
-   {
     "titel": "Gel-Kayano 14",
     "preis": 119,
     "verfuegbar": true,
@@ -2389,15 +2389,6 @@
     "url": "https://www.sneakersnstuff.com/products/asics-sportstyle-gel-cumulus-16-1203a733-201",
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/1203A733-201_01.jpg?v=1780653283",
     "laden": "sneakersnstuff.com",
-    "begriff": "asics"
-   },
-   {
-    "titel": "Asics GEL-Kayano 14",
-    "preis": 122,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/asics-gel-kayano-14-black-pure-silver",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/3576f650b0c319be918f1cc9562ff3979035b339_1201A019_006_Asics_GEL_Kayano_14_Black_Pure_Silver_os_1.jpg?v=1761818792",
-    "laden": "asphaltgold.com",
     "begriff": "asics"
    },
    {
@@ -2545,6 +2536,15 @@
     "begriff": "cap"
    },
    {
+    "titel": "New Balance 90/60",
+    "preis": 138,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/new-balance-9060-driftwood",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/dx9vnpx0xno-U90608AP_New-Balance_U90-608AP-Driftwood_os-1.jpg?v=1784631922",
+    "laden": "asphaltgold.com",
+    "begriff": "new balance"
+   },
+   {
     "titel": "Dunk Low",
     "preis": 139,
     "verfuegbar": true,
@@ -2640,6 +2640,15 @@
     "verfuegbar": true,
     "url": "https://www.asphaltgold.com/products/asics-gel-nyc-graphite-grey-black",
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/cc1c86f0b9268f6b27add5b92548f1df272b48ac_1201A789_020_Asics_GEL_NYC_Graphite_Grey_Black_os_1_9d944940-9064-4615-9542-6bf02307a613.jpg?v=1745415111",
+    "laden": "asphaltgold.com",
+    "begriff": "asics"
+   },
+   {
+    "titel": "Asics GEL-NYC",
+    "preis": 149,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/asics-gelnyc-black-coffee-sepia-brown",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/5v6di61vwiv-1203A383-204_Asics_GEL-NYC-Black-Coffee-Sepia-Brown_os-1.jpg?v=1791296819",
     "laden": "asphaltgold.com",
     "begriff": "asics"
    },
@@ -3117,15 +3126,6 @@
     "verfuegbar": true,
     "url": "https://afew-store.com/products/air-jordan-14-retro-gorge-green-lt-graphite-white",
     "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-14-retro-gorge-green-lt-graphite-white-487471-300-footwear_20_3E_20sneaker.jpg?v=1793261379",
-    "laden": "afew-store.com",
-    "begriff": "jordan"
-   },
-   {
-    "titel": "Air Jordan x Space Jam WMNS 11 Retro 'Magic Ball'",
-    "preis": 219.99,
-    "verfuegbar": true,
-    "url": "https://afew-store.com/products/air-jordan-wmns-11-retro-lt-british-tan-off-noir-metallic-silver",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-wmns-11-retro-lt-british-tan-off-noir-metallic-silver-iz1800-200-footwear_20_3E_20sneaker.jpg?v=1796388426",
     "laden": "afew-store.com",
     "begriff": "jordan"
    },
