@@ -38,18 +38,18 @@ $('lokalStart').onclick = () => {
 $('weiter').onclick = () => { modus = 'lokal'; ich = null; st = speicher.lesen('kiezkoenig-spiel'); zeigeSpiel(); };
 
 // ---------- Brett ----------
-function ort(i) {  // 0 = unten rechts, gegen den Uhrzeigersinn
-  if (i <= 8) return [9, 9 - i];
-  if (i <= 16) return [9 - (i - 8), 1];
-  if (i <= 24) return [1, 1 + (i - 16)];
-  return [1 + (i - 24), 9];
+function ort(i) {  // 11x11-Brett, 0 = unten rechts, gegen den Uhrzeigersinn
+  if (i <= 10) return [11, 11 - i];
+  if (i <= 20) return [11 - (i - 10), 1];
+  if (i <= 30) return [1, 1 + (i - 20)];
+  return [1 + (i - 30), 11];
 }
 function brettBauen() {
   const brett = $('brett');
   brett.querySelectorAll('.feld').forEach((e) => e.remove());
   FELDER.forEach((f, i) => {
     const d = document.createElement('div'), [r, c] = ort(i);
-    d.className = `feld${i % 8 === 0 ? ' ecke' : ''}`; d.id = `f${i}`;
+    d.className = `feld s${Math.floor(i / 10) % 4}${i % 10 === 0 ? ' ecke' : ''}`; d.id = `f${i}`;
     d.style.gridRow = r; d.style.gridColumn = c;
     const band = f.gruppe ? `<div class="band" style="background:${GRUPPEN[f.gruppe].farbe};color:${GRUPPEN[f.gruppe].farbe}"></div>` : '';
     d.innerHTML = `${band}<div class="haeuser"></div><div class="inhalt">${ICON[f.typ] ? `<span class="ico">${ICON[f.typ]}</span>` : ''}<span class="nm">${f.name}</span>${f.preis ? `<span class="pr">${f.preis}</span>` : ''}</div><span class="marke versteckt"></span>`;
@@ -153,7 +153,7 @@ function knoepfe() {
   } else if (st.phase === 'kaufen') {
     const f = FELDER[st.angebot], farbe = f.gruppe ? GRUPPEN[f.gruppe].farbe : '#3a4470';
     const karte = document.createElement('div'); karte.className = 'strassenkarte';
-    karte.innerHTML = `<div class="kopf" style="background:${farbe}"><small>${f.gruppe ? GRUPPEN[f.gruppe].name : f.typ === 'linie' ? 'Tram' : 'Werk'}</small>${f.name}</div><div class="koerper"><div class="preis">${f.preis} €</div><div>${f.typ === 'strasse' ? `Miete ${f.miete} € · Kiez komplett ${f.miete * 2} €` : f.typ === 'linie' ? 'Miete 25 – 100 €' : 'Miete Augen × 4 / × 10'}</div><div class="knoepfe"></div></div>`;
+    karte.innerHTML = `<div class="kopf" style="background:${farbe}"><small>${f.gruppe ? GRUPPEN[f.gruppe].name : f.typ === 'linie' ? 'Tram' : 'Werk'}</small>${f.name}</div><div class="koerper"><div class="preis">${f.preis} €</div><div>${f.typ === 'strasse' ? `Miete ${f.miete} € · Kiez komplett ${f.miete * 2} €` : f.typ === 'linie' ? 'Miete 25 – 200 €' : 'Miete Augen × 4 / × 10'}</div><div class="knoepfe"></div></div>`;
     k.append(karte);
     const ziel = karte.querySelector('.knoepfe');
     knopf('Kaufen', () => aktion('kaufen'), false, ziel).disabled = p.geld < f.preis;
@@ -171,7 +171,7 @@ function detail(i) {
   if (f.typ === 'strasse') {
     const haus = GRUPPEN[f.gruppe].haus;
     html = `<table>${MIET_FAKTOR.map((m, s) => `<tr><td>${s === 0 ? 'Miete' : s === 5 ? 'mit Turm 🏢' : `mit ${s} 🏠`}</td><td>${f.miete * m} €</td></tr>`).join('')}</table><p>Preis ${f.preis} € · Haus ${haus} €<br><small>Ganzer Kiez ohne Häuser: doppelte Miete.</small></p>`;
-  } else if (f.typ === 'linie') html = '<p>Miete 25 / 50 / 100 € – je nachdem, wie viele Trams der Besitzer hat.</p>';
+  } else if (f.typ === 'linie') html = '<p>Miete 25 / 50 / 100 / 200 € – je nachdem, wie viele Trams der Besitzer hat.</p>';
   else if (f.typ === 'werk') html = '<p>Miete: Augen × 4, mit beiden Werken Augen × 10.</p>';
   else if (f.typ === 'steuer') html = `<p>Kostet ${f.betrag} €.</p>`;
   else html = { start: '<p>Über Start: +200 €.</p>', funkloch: '<p>Kein Netz! Mit Pasch, Freikarte oder 50 € raus.</p>', park: '<p>Einfach entspannen.</p>', kontrolle: '<p>Direkt ins Funkloch.</p>', karte: '<p>Zieh eine Glücksrad-Karte.</p>' }[f.typ];
