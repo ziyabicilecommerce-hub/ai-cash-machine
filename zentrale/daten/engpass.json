@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T04:43:35.838Z",
+ "stand": "2026-12-05T08:22:53.796Z",
  "ziel": 5,
  "agenten": [
   {
@@ -15,7 +15,7 @@
    "name": "Video-Fabrik",
    "job": "baut Produkt-Videos",
    "einheit": "Videos",
-   "leistung": 2.9,
+   "leistung": 2.7,
    "status": "laeuft"
   },
   {
@@ -23,7 +23,7 @@
    "name": "Video-Prüfer",
    "job": "gibt fehlerfreie Videos frei",
    "einheit": "freigegeben",
-   "leistung": 2,
+   "leistung": 1.9,
    "status": "laeuft"
   },
   {
@@ -73,7 +73,7 @@
   {
    "id": "pruefer",
    "name": "Video-Prüfer",
-   "kapazitaet": 2
+   "kapazitaet": 1
   },
   {
    "id": "poster",
@@ -87,16 +87,6 @@
   }
  ],
  "verlauf": [
-  {
-   "datum": "2026-10-05",
-   "durchsatz": 0,
-   "engpass": "poster",
-   "labor": 2,
-   "fabrik": 18,
-   "pruefer": 14.5,
-   "poster": 0,
-   "sammler": 0
-  },
   {
    "datum": "2026-10-06",
    "durchsatz": 0,
@@ -684,6 +674,16 @@
    "labor": 0,
    "fabrik": 2.9,
    "pruefer": 2,
+   "poster": 0,
+   "sammler": 0
+  },
+  {
+   "datum": "2026-12-05",
+   "durchsatz": 0,
+   "engpass": "poster",
+   "labor": 0,
+   "fabrik": 2.7,
+   "pruefer": 1.9,
    "poster": 0,
    "sammler": 0
   }
