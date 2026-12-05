@@ -7,10 +7,13 @@ import { neuesSpiel, wuerfeln, kaufen, bauen, kannBauen, miete, zahlen, zugBeend
 const seed = (n) => () => ((n = (n * 1103515245 + 12345) % 2147483648) / 2147483648);
 const wurf = (a, b) => { const z = [(a - 1) / 6 + 0.01, (b - 1) / 6 + 0.01]; return () => z.shift(); };
 
-test('Kiezkönig: 32 Felder, Ecken an 0/8/16/24, jeder Kiez hat 3 Straßen', () => {
-  assert.equal(FELDER.length, 32);
-  assert.deepEqual([0, 8, 16, 24].map((i) => FELDER[i].typ), ['start', 'funkloch', 'park', 'kontrolle']);
-  for (const g of Object.keys(GRUPPEN)) assert.equal(FELDER.filter((f) => f.gruppe === g).length, 3, g);
+test('Kiezkönig: 40 Felder, Ecken an 0/10/20/30, 8 Kieze mit 2-3 Straßen', () => {
+  assert.equal(FELDER.length, 40);
+  assert.deepEqual([0, 10, 20, 30].map((i) => FELDER[i].typ), ['start', 'funkloch', 'park', 'kontrolle']);
+  assert.equal(Object.keys(GRUPPEN).length, 8);
+  for (const g of Object.keys(GRUPPEN)) assert.ok([2, 3].includes(FELDER.filter((f) => f.gruppe === g).length), g);
+  assert.equal(FELDER.filter((f) => f.typ === 'strasse').length, 22);
+  assert.equal(FELDER.filter((f) => f.typ === 'linie').length, 4);
   assert.ok(!FELDER.some((f) => /schlossallee|parkstra|badstra|los$/i.test(f.name)), 'eigene Straßennamen');
 });
 
@@ -21,7 +24,7 @@ test('Kiezkönig: würfeln, landen, kaufen, Miete verdoppelt bei ganzem Kiez, gl
   assert.equal(st.phase, 'kaufen');
   assert.ok(kaufen(st));
   assert.equal(st.spieler[0].geld, 1500 - 60);
-  st.besitz[1] = { von: 0, stufe: 0 }; st.besitz[4] = { von: 0, stufe: 0 };
+  st.besitz[1] = { von: 0, stufe: 0 };
   assert.equal(miete(st, 3), FELDER[3].miete * 2);
   assert.ok(kannBauen(st, 0, 3));
   assert.ok(bauen(st, 3));
@@ -33,12 +36,12 @@ test('Kiezkönig: würfeln, landen, kaufen, Miete verdoppelt bei ganzem Kiez, gl
 
 test('Kiezkönig: Pleite gibt Straßen an die Bank zurück, letzter Spieler gewinnt', () => {
   const st = neuesSpiel(['A', 'B']);
-  st.besitz[31] = { von: 1, stufe: 0 };
+  st.besitz[39] = { von: 1, stufe: 0 };
   st.spieler[1].geld = 10;
   zahlen(st, 1, 0, 500, 'Test');
   assert.ok(st.spieler[1].pleite);
-  assert.equal(st.besitz[31], undefined);
-  assert.equal(st.spieler[0].geld, 1500 + 10 + 160);  // Restgeld + halber Straßenpreis
+  assert.equal(st.besitz[39], undefined);
+  assert.equal(st.spieler[0].geld, 1500 + 10 + 200);  // Restgeld + halber Straßenpreis
   assert.equal(st.sieger, 0);
 });
 

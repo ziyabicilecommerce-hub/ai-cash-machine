@@ -222,7 +222,7 @@ export function botHandel(st, sp) {
   const p = st.spieler[sp];
   for (const g of Object.keys(GRUPPEN)) {
     const felder = gruppeFelder(g), meine = felder.filter((f) => besitzer(st, f) === sp);
-    if (meine.length !== 2) continue;
+    if (meine.length !== felder.length - 1) continue;  // genau 1 Straße fehlt (Kieze mit 2 oder 3 Straßen)
     const f = felder.find((x) => besitzer(st, x) !== sp);
     const von = besitzer(st, f);
     if (von < 0 || !st.spieler[von].bot || st.besitz[f].stufe > 0) continue;
