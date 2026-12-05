@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T15:31:16.749Z",
+ "stand": "2026-12-05T15:34:14.927Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -199,7 +199,7 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-05T15:19:21.967Z",
+  "stand": "2026-12-05T15:34:21.314Z",
   "filialen": 148,
   "produkte": [
    {
@@ -210,14 +210,6 @@
     "link": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
     "begriff": "adventskalender",
     "vorrat": [
-     {
-      "name": "dm Flörsheim am Main",
-      "adresse": "Wickerer Straße 50, 65439 Flörsheim am Main",
-      "km": 7.4,
-      "lat": 50.0158924,
-      "lon": 8.4247531,
-      "menge": 1
-     },
      {
       "name": "dm Bad Soden am Taunus",
       "adresse": "Königsteiner Straße 76, 65812 Bad Soden am Taunus",
@@ -235,20 +227,12 @@
       "menge": 4
      },
      {
-      "name": "dm Wiesbaden",
-      "adresse": "Borsigstraße 9, 65205 Wiesbaden",
-      "km": 10.9,
-      "lat": 50.057082,
-      "lon": 8.33478,
-      "menge": 1
-     },
-     {
       "name": "dm Frankfurt am Main",
       "adresse": "Leipziger Straße 41-43, 60487 Frankfurt am Main",
       "km": 12.8,
       "lat": 50.122246,
       "lon": 8.6463548,
-      "menge": 8
+      "menge": 4
      },
      {
       "name": "dm Wiesbaden",
@@ -261,9 +245,18 @@
     ]
    },
    {
+    "dan": "3135925",
+    "name": "Kneipp Adventskalender 2026, 1 St",
+    "preis": 49.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787669510/assets/pas/images/321352a2-0628-4dc8-93c1-66808ea5ec53/kneipp-adventskalender-2026",
+    "link": "https://www.dm.de/p/d/3135925/kneipp-adventskalender-2026",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
     "dan": "3135923",
     "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
-    "preis": 19.95,
+    "preis": 29.95,
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
     "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
     "begriff": "adventskalender",
@@ -283,7 +276,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 11
+      "menge": 9
      },
      {
       "name": "dm Eschborn",
@@ -333,7 +326,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 2
+      "menge": 1
      },
      {
       "name": "dm Eschborn",
@@ -402,14 +395,6 @@
       "menge": 1
      },
      {
-      "name": "dm Rüsselsheim am Main",
-      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
-      "km": 10.3,
-      "lat": 49.984061,
-      "lon": 8.430174,
-      "menge": 1
-     },
-     {
       "name": "dm Eschborn",
       "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
       "km": 10.4,
@@ -423,7 +408,7 @@
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
-      "menge": 4
+      "menge": 3
      }
     ]
    }
@@ -2170,7 +2155,31 @@
   "ware": [],
   "top": [
    {
+    "titel": "ssv ulm",
+    "menge": "500+"
+   },
+   {
+    "titel": "christine neubauer",
+    "menge": "200+"
+   },
+   {
+    "titel": "lechia – chrobry głogów",
+    "menge": "200+"
+   },
+   {
+    "titel": "фрідріх мерц",
+    "menge": "100+"
+   },
+   {
+    "titel": "orlen",
+    "menge": "100+"
+   },
+   {
     "titel": "fábio vieira",
+    "menge": "200+"
+   },
+   {
+    "titel": "wir bringen euch zum strahlen 2026",
     "menge": "200+"
    },
    {
@@ -2178,36 +2187,12 @@
     "menge": "500+"
    },
    {
+    "titel": "epl",
+    "menge": "500+"
+   },
+   {
     "titel": "nacional – benfica",
     "menge": "200+"
-   },
-   {
-    "titel": "epl",
-    "menge": "200+"
-   },
-   {
-    "titel": "manu",
-    "menge": "100+"
-   },
-   {
-    "titel": "levan chokheli",
-    "menge": "100+"
-   },
-   {
-    "titel": "mark van bommel",
-    "menge": "500+"
-   },
-   {
-    "titel": "man united",
-    "menge": "200+"
-   },
-   {
-    "titel": "fca heute",
-    "menge": "200+"
-   },
-   {
-    "titel": "ufc heute",
-    "menge": "500+"
    }
   ]
  },
