@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-05T05:13:39.945Z",
+ "stand": "2026-12-05T05:16:36.032Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118196:1080",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=49.984061,8.430174",
+   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "text": "24,95 € · dm Rüsselsheim am Main (10,3 km) · 1 Stück\nAdam-Opel-Straße 59-61, 65428 Rüsselsheim am Main\nIm Umkreis in 5 Filiale(n) vorrätig.",
+   "zeit": "2026-12-05T05:16:36.032Z"
+  },
   {
    "schluessel": "filiale:3118196:1080",
    "art": "Filiale",
@@ -192,20 +202,10 @@
    "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
    "text": "24,95 € · dm Liederbach am Taunus (5,8 km) · 1 Stück\nHöchster Straße 1, 65835 Liederbach am Taunus\nIm Umkreis in 6 Filiale(n) vorrätig.",
    "zeit": "2026-12-04T10:46:52.228Z"
-  },
-  {
-   "schluessel": "filiale:3118196:1390",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1216443,8.479672",
-   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "text": "24,95 € · dm Liederbach am Taunus (5,8 km) · 1 Stück\nHöchster Straße 1, 65835 Liederbach am Taunus\nIm Umkreis in 6 Filiale(n) vorrätig.",
-   "zeit": "2026-12-04T10:16:48.238Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-05T05:01:56.309Z",
+  "stand": "2026-12-05T05:16:41.258Z",
   "filialen": 148,
   "produkte": [
    {
@@ -413,6 +413,14 @@
       "km": 9.6,
       "lat": 50.0122615,
       "lon": 8.5865417,
+      "menge": 1
+     },
+     {
+      "name": "dm Rüsselsheim am Main",
+      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
+      "km": 10.3,
+      "lat": 49.984061,
+      "lon": 8.430174,
       "menge": 1
      },
      {
