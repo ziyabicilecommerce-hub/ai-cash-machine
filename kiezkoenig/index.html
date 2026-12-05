@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kiezkönig</title>
+<meta name="description" content="Kiezkönig – das Straßen-Handelsspiel für dich und deine Freunde. Am selben Handy oder online.">
+<style>
+:root { --bg:#f3efe6; --brett:#faf7f0; --rand:#d8d0bf; --text:#1f1c17; --leise:#6d665a; --mitte:#e9e2d2; --akzent:#1f6f5c; --akzent-text:#fff; --karte:#fff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#14171f; --brett:#1d2230; --rand:#323a4d; --text:#ece8df; --leise:#9aa3b5; --mitte:#232a3a; --akzent:#38b48f; --akzent-text:#0d1512; --karte:#262d3d; } }
+:root[data-theme="dark"] { --bg:#14171f; --brett:#1d2230; --rand:#323a4d; --text:#ece8df; --leise:#9aa3b5; --mitte:#232a3a; --akzent:#38b48f; --akzent-text:#0d1512; --karte:#262d3d; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width:1100px; margin:0 auto; padding:12px 16px 40px; }
+h1 { font-size:28px; margin:8px 0 4px; letter-spacing:.5px; }
+.untertitel { color:var(--leise); margin:0 0 16px; }
+button { font:inherit; border:0; border-radius:10px; padding:10px 14px; background:var(--akzent); color:var(--akzent-text); font-weight:600; cursor:pointer; }
+button.zweit { background:transparent; color:var(--text); border:1px solid var(--rand); }
+button:disabled { opacity:.45; cursor:default; }
+input, select { font:inherit; padding:9px 10px; border-radius:9px; border:1px solid var(--rand); background:var(--karte); color:var(--text); }
+.versteckt { display:none !important; }
+.karten { display:grid; gap:14px; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); }
+.karte { background:var(--karte); border:1px solid var(--rand); border-radius:14px; padding:16px; }
+.karte h2 { margin:0 0 6px; font-size:19px; }
+.zeile { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:8px 0; }
+.zeile input[type=text] { flex:1; min-width:120px; }
+.code { font:700 26px/1 ui-monospace, monospace; letter-spacing:4px; }
+.hinweis { color:var(--leise); font-size:13px; }
+#lobbyListe li { margin:4px 0; }
+/* Spielbrett: 9x9, Felder rundherum, Mitte = Steuerung */
+.spiel { display:grid; gap:14px; grid-template-columns:minmax(0, 640px) minmax(0, 1fr); align-items:start; }
+@media (max-width: 860px) { .spiel { grid-template-columns:1fr; } }
+#brett { display:grid; grid-template-columns:repeat(9, 1fr); grid-template-rows:repeat(9, 1fr); aspect-ratio:1; width:100%; max-width:640px; background:var(--brett); border:2px solid var(--rand); border-radius:12px; overflow:hidden; }
+.feld { position:relative; border:1px solid var(--rand); padding:2px; font-size:clamp(6px, 1.45vw, 10px); line-height:1.1; overflow:hidden; cursor:pointer; display:flex; flex-direction:column; justify-content:space-between; }
+.feld .band { height:22%; min-height:5px; margin:-2px -2px 2px; }
+.feld .nm { font-weight:600; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:anywhere; }
+.feld .pr { color:var(--leise); }
+.feld.ecke { font-weight:700; text-align:center; justify-content:center; font-size:clamp(7px, 1.6vw, 11px); }
+.feld .ico { font-size:1.6em; }
+.feld .haeuser { position:absolute; right:2px; top:24%; font-size:.9em; letter-spacing:-1px; }
+.feld .figuren { display:flex; gap:1px; flex-wrap:wrap; }
+.figur { width:clamp(7px, 1.8vw, 13px); height:clamp(7px, 1.8vw, 13px); border-radius:50%; border:1.5px solid #fff; box-shadow:0 0 0 1px rgba(0,0,0,.35); }
+.feld.dran { box-shadow:inset 0 0 0 2px var(--akzent); }
+#mitte { grid-row:2 / 9; grid-column:2 / 9; background:var(--mitte); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; padding:8px; text-align:center; }
+#wuerfel { font-size:clamp(34px, 9vw, 64px); line-height:1; }
+#wer { font-weight:700; font-size:clamp(13px, 2.6vw, 18px); }
+#kartenText { font-size:clamp(11px, 2.2vw, 14px); background:var(--karte); border-radius:10px; padding:6px 10px; max-width:90%; }
+#knoepfe { display:flex; gap:6px; flex-wrap:wrap; justify-content:center; }
+#knoepfe button { padding:8px 12px; font-size:clamp(12px, 2.4vw, 15px); }
+.seite { display:grid; gap:12px; }
+.spielerZeile { display:flex; align-items:center; gap:8px; padding:6px 0; border-bottom:1px solid var(--rand); }
+.spielerZeile:last-child { border-bottom:0; }
+.spielerZeile .geld { margin-left:auto; font-variant-numeric:tabular-nums; font-weight:700; }
+.spielerZeile.pleite { opacity:.4; text-decoration:line-through; }
+.spielerZeile.jetzt { font-weight:700; }
+#log { list-style:none; margin:0; padding:0; max-height:260px; overflow:auto; font-size:13px; }
+#log li { padding:3px 0; border-bottom:1px dashed var(--rand); }
+.einstellungen { display:flex; gap:8px; flex-wrap:wrap; align-items:center; font-size:14px; }
+dialog { border:1px solid var(--rand); border-radius:14px; background:var(--karte); color:var(--text); max-width:340px; width:calc(100% - 32px); }
+dialog::backdrop { background:rgba(0,0,0,.45); }
+#detailBand { height:14px; border-radius:6px; margin-bottom:8px; }
+table { border-collapse:collapse; width:100%; font-size:14px; }
+td { padding:3px 0; } td:last-child { text-align:right; font-variant-numeric:tabular-nums; }
+.banner { background:var(--akzent); color:var(--akzent-text); border-radius:12px; padding:10px 14px; font-weight:700; text-align:center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>👑 Kiezkönig</h1>
+  <p class="untertitel">Würfeln, Straßen kaufen, Miete kassieren – wer zuletzt noch Geld hat, ist Kiezkönig.</p>
+
+  <section id="startSeite">
+    <div class="karten">
+      <div class="karte">
+        <h2>📱 Am selben Handy</h2>
+        <p class="hinweis">Handy reihum weitergeben. Leere Plätze spielt der Computer.</p>
+        <div id="lokalePlaetze"></div>
+        <div class="zeile"><button id="lokalStart">Spiel starten</button><button class="zweit versteckt" id="weiter">Letztes Spiel fortsetzen</button></div>
+      </div>
+      <div class="karte">
+        <h2>🌍 Online mit Freunden</h2>
+        <p class="hinweis">Jeder spielt am eigenen Handy. Link schicken, fertig – ohne Anmeldung.</p>
+        <div class="zeile"><input type="text" id="meinName" placeholder="Dein Name" maxlength="14"></div>
+        <div class="zeile"><button id="raumNeu">Raum erstellen</button></div>
+        <div class="zeile"><input type="text" id="raumCode" placeholder="Raum-Code" maxlength="6" style="text-transform:uppercase"><button class="zweit" id="beitreten">Beitreten</button></div>
+        <p class="hinweis" id="onlineStatus"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="lobby" class="versteckt">
+    <div class="karte">
+      <h2>Raum <span class="code" id="lobbyCode"></span></h2>
+      <p class="hinweis" id="lobbyText">Schick deinen Freunden den Link. Sobald alle drin sind, startest du.</p>
+      <div class="zeile" id="hostKnoepfe"><button id="teilen">Link teilen</button><button class="zweit" id="botDazu">+ Computer</button><button id="onlineStart">Spiel starten</button></div>
+      <ol id="lobbyListe"></ol>
+    </div>
+  </section>
+
+  <section id="spielSeite" class="versteckt">
+    <div class="spiel">
+      <div id="brett"><div id="mitte"><div id="wuerfel">🎲</div><div id="wer"></div><div id="kartenText" class="versteckt"></div><div id="knoepfe"></div></div></div>
+      <div class="seite">
+        <div class="banner versteckt" id="banner"></div>
+        <div class="karte"><div id="spielerListe"></div></div>
+        <div class="karte einstellungen">
+          <label><input type="checkbox" id="auto"> Mein Zug automatisch</label>
+          <label>Tempo <select id="tempo"><option value="1400">langsam</option><option value="800" selected>normal</option><option value="250">schnell</option></select></label>
+          <button class="zweit" id="neu">Neues Spiel</button>
+        </div>
+        <div class="karte"><ul id="log"></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <dialog id="detail">
+    <div id="detailBand"></div>
+    <h3 id="detailName" style="margin:0 0 6px"></h3>
+    <div id="detailInhalt"></div>
+    <div class="zeile"><button id="detailBauen" class="versteckt"></button><button class="zweit" id="detailZu">Schließen</button></div>
+  </dialog>
+</main>
+<script type="module" src="ui.js"></script>
+</body>
+</html>

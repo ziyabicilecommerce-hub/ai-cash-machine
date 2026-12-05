@@ -9,6 +9,7 @@ on:
       - 'index.html'
       - 'jarvis/**'
       - 'uebersicht/**'
+      - 'kiezkoenig/**'
       - 'brand-assassin/**'
       - 'automations-dashboard/**'
       - 'finance-cockpit/**'
@@ -125,6 +126,7 @@ jobs:
           cp -r neuland _site/neuland
           cp -r nachtwerk _site/nachtwerk
           cp -r uebersicht _site/uebersicht
+          cp -r kiezkoenig _site/kiezkoenig
           mkdir -p _site/trading-bot-worker
           cp -r trading-bot-worker/lib _site/trading-bot-worker/lib
 
