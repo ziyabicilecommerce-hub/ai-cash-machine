@@ -8,14 +8,14 @@ export const MAX_RUNDEN = 90;          // danach gewinnt, wer am meisten wert is
 export const MIET_FAKTOR = [1, 5, 14, 32, 45, 58];  // Stufe 0-4 Häuser, 5 = Turm
 
 export const GRUPPEN = {
-  hafen:  { name: 'Hafen',      farbe: '#3aa6a0', haus: 50 },
-  markt:  { name: 'Markt',      farbe: '#8f7fd1', haus: 50 },
-  uni:    { name: 'Uni-Kiez',   farbe: '#e8735f', haus: 100 },
-  altbau: { name: 'Altbau',     farbe: '#c9a227', haus: 100 },
-  szene:  { name: 'Szene',      farbe: '#7d8f3a', haus: 150 },
-  ufer:   { name: 'Ufer',       farbe: '#2a7489', haus: 150 },
-  villen: { name: 'Villenhang', farbe: '#7b2f5e', haus: 200 },
-  gipfel: { name: 'Gipfel',     farbe: '#3b3f4a', haus: 200 },
+  hafen:  { name: 'Hafen',      farbe: '#7f9db5', haus: 50 },
+  markt:  { name: 'Markt',      farbe: '#1fb3a6', haus: 50 },
+  uni:    { name: 'Uni-Kiez',   farbe: '#8cc63f', haus: 100 },
+  altbau: { name: 'Altbau',     farbe: '#e2b224', haus: 100 },
+  szene:  { name: 'Szene',      farbe: '#f26b3a', haus: 150 },
+  ufer:   { name: 'Ufer',       farbe: '#d6336c', haus: 150 },
+  villen: { name: 'Villenhang', farbe: '#7b4fd6', haus: 200 },
+  gipfel: { name: 'Gipfel',     farbe: '#1f1f24', haus: 200 },
 };
 
 const s = (name, gruppe, preis) => ({ typ: 'strasse', name, gruppe, preis, miete: Math.round(preis / 10) });

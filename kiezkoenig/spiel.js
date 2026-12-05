@@ -1,6 +1,6 @@
 // Kiezkönig – Spiel-Engine ohne Oberfläche (läuft im Browser und in Node-Tests).
 // Zustand ist ein schlichtes Objekt; jede Aktion verändert ihn und schreibt ins Protokoll.
-import { FELDER, GRUPPEN, KARTEN, START_GELD, START_BONUS, FUNKLOCH, FUNKLOCH_GEBUEHR, MAX_RUNDEN, MIET_FAKTOR } from './daten.js';
+import { FELDER, GRUPPEN, KARTEN, START_GELD, START_BONUS, FUNKLOCH, FUNKLOCH_GEBUEHR, MAX_RUNDEN, MIET_FAKTOR } from './daten.js?v=7';
 
 export const FARBEN = ['#e4572e', '#3a86ff', '#2bb673', '#f4b400'];
 const mischen = (n, zufall) => {

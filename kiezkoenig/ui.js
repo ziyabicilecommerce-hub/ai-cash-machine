@@ -1,7 +1,8 @@
 // Kiezkönig – Oberfläche: Neon-Brett, hüpfende Figuren, rollende Würfel, Kauf-Karte, Computer-Takt und Online-Spiel
 // (PeerJS, direkt von Handy zu Handy, ohne Server/Anmeldung). Der Gastgeber rechnet, Gäste schicken nur Aktionen.
-import { FELDER, GRUPPEN, MIET_FAKTOR } from './daten.js';
-import * as S from './spiel.js';
+// ?v= bei jeder Änderung an kiezkoenig/ erhöhen (index.html, ui.js, spiel.js) - sonst mischt der Browser alte und neue Dateien
+import { FELDER, GRUPPEN, MIET_FAKTOR } from './daten.js?v=7';
+import * as S from './spiel.js?v=7';
 
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
