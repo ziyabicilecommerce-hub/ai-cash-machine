@@ -114,6 +114,28 @@ async function rufeLlm7Auf(promptBody) {
   return { antwort, usage: data.usage };
 }
 
+// GitHub Models: Gratis-KI von GitHub selbst, im Actions-Lauf mit dem eingebauten GITHUB_TOKEN
+// (Workflow-Recht "models: read"). Springt ein, wenn Pollinations und LLM7 dicht sind.
+async function rufeGithubModelsAuf(promptBody) {
+  const token = process.env.GITHUB_TOKEN;
+  if (!token || !process.env.GITHUB_ACTIONS) throw new Error('kein GITHUB_TOKEN im Lauf');
+  const body = JSON.stringify({ ...JSON.parse(promptBody), model: process.env.GITHUB_MODELS_MODELL || 'openai/gpt-4.1-mini' });
+  let res;
+  for (let versuch = 0; versuch < 3; versuch++) {
+    res = await fetch('https://models.github.ai/inference/chat/completions', {
+      method: 'POST', signal: AbortSignal.timeout(90000),
+      headers: { 'content-type': 'application/json', accept: 'application/vnd.github+json', authorization: `Bearer ${token}` },
+      body,
+    });
+    if (res.status !== 429) break;
+    await new Promise((resolve) => setTimeout(resolve, 5000 * (versuch + 1)));
+  }
+  const data = await res.json().catch(() => ({}));
+  const antwort = data.choices?.[0]?.message?.content || '';
+  if (!res.ok || !antwort) throw new Error(`GitHub-Models-Fehler ${res.status}: ${String(data?.error?.message || data?.message || 'leere Antwort').slice(0, 160)}`);
+  return { antwort, usage: data.usage };
+}
+
 export async function askKI(prompt, { maxTokens = 1500, system } = {}) {
   const budgetState = await pruefeTagesBudget();
 
@@ -126,21 +148,18 @@ export async function askKI(prompt, { maxTokens = 1500, system } = {}) {
     max_tokens: maxTokens,
   });
 
+  // Kette: Pollinations -> LLM7 -> GitHub Models -> eigene KI im Lauf (falls OLLAMA_URL).
   let ergebnis;
-  try {
-    ergebnis = await rufePollinationsAuf(body);
-  } catch (pollinationsFehler) {
-    try {
-      ergebnis = await rufeLlm7Auf(body);
-    } catch (llm7Fehler) {
-      // Letztes Sicherheitsnetz: eigene KI im GitHub-Lauf (kostenlos, ohne Limit).
-      if (lokalBereit()) {
-        try { const r = await kiLokal(prompt, { maxTokens, system }); aktualisiereTagesBudget(budgetState, r.usage.prompt_tokens, r.usage.completion_tokens); return r.antwort; } catch (lokalFehler) { console.log(`[ki] ${lokalFehler.message}`); }
-      }
-      ueberspringenWerfen(
-        `Beide kostenlosen KI-Dienste nicht verfügbar - Pollinations: ${pollinationsFehler.message}; LLM7: ${llm7Fehler.message}`
-      );
+  const fehler = [];
+  for (const [name, aufruf] of [['Pollinations', rufePollinationsAuf], ['LLM7', rufeLlm7Auf], ['GitHub Models', rufeGithubModelsAuf]]) {
+    try { ergebnis = await aufruf(body); break; } catch (e) { fehler.push(`${name}: ${e.message}`); }
+  }
+  if (!ergebnis) {
+    // Letztes Sicherheitsnetz: eigene KI im GitHub-Lauf (kostenlos, ohne Limit).
+    if (lokalBereit()) {
+      try { const r = await kiLokal(prompt, { maxTokens, system }); aktualisiereTagesBudget(budgetState, r.usage.prompt_tokens, r.usage.completion_tokens); return r.antwort; } catch (lokalFehler) { console.log(`[ki] ${lokalFehler.message}`); }
     }
+    ueberspringenWerfen(`Beide kostenlosen KI-Dienste nicht verfügbar - ${fehler.join('; ')}`);
   }
 
   aktualisiereTagesBudget(budgetState, ergebnis.usage?.prompt_tokens, ergebnis.usage?.completion_tokens);
