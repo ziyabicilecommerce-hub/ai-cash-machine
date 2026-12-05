@@ -57,3 +57,13 @@ test('Kiezkönig: komplette Bot-Spiele laufen ohne Fehler durch und haben immer 
     assert.ok(nettoWert(st, st.sieger) > 0);
   }
 });
+
+test('Kiezkönig: alle Dateien laden dieselbe Version (sonst mischt der Browser alt und neu)', async () => {
+  const { readFileSync } = await import('node:fs');
+  const v = (datei, re) => readFileSync(`kiezkoenig/${datei}`, 'utf8').match(re)?.[1];
+  const html = v('index.html', /ui\.js\?v=(\d+)/), ui1 = v('ui.js', /daten\.js\?v=(\d+)/), ui2 = v('ui.js', /spiel\.js\?v=(\d+)/), sp = v('spiel.js', /daten\.js\?v=(\d+)/);
+  assert.ok(html, 'index.html lädt ui.js mit ?v=');
+  assert.deepEqual([ui1, ui2, sp], [html, html, html]);
+  const farben = Object.values(GRUPPEN).map((g) => g.farbe);
+  assert.equal(new Set(farben).size, farben.length, 'jede Kiez-Farbe nur einmal');
+});
