@@ -3,83 +3,127 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1120">
 <title>Kiezkönig</title>
 <meta name="description" content="Kiezkönig – das Straßen-Handelsspiel für dich und deine Freunde. Am selben Handy oder online.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root { --bg:#f3efe6; --brett:#faf7f0; --rand:#d8d0bf; --text:#1f1c17; --leise:#6d665a; --mitte:#e9e2d2; --akzent:#1f6f5c; --akzent-text:#fff; --karte:#fff; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#14171f; --brett:#1d2230; --rand:#323a4d; --text:#ece8df; --leise:#9aa3b5; --mitte:#232a3a; --akzent:#38b48f; --akzent-text:#0d1512; --karte:#262d3d; } }
-:root[data-theme="dark"] { --bg:#14171f; --brett:#1d2230; --rand:#323a4d; --text:#ece8df; --leise:#9aa3b5; --mitte:#232a3a; --akzent:#38b48f; --akzent-text:#0d1512; --karte:#262d3d; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--text); font:15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
-main { max-width:1100px; margin:0 auto; padding:12px 16px 40px; }
-h1 { font-size:28px; margin:8px 0 4px; letter-spacing:.5px; }
-.untertitel { color:var(--leise); margin:0 0 16px; }
-button { font:inherit; border:0; border-radius:10px; padding:10px 14px; background:var(--akzent); color:var(--akzent-text); font-weight:600; cursor:pointer; }
-button.zweit { background:transparent; color:var(--text); border:1px solid var(--rand); }
-button:disabled { opacity:.45; cursor:default; }
-input, select { font:inherit; padding:9px 10px; border-radius:9px; border:1px solid var(--rand); background:var(--karte); color:var(--text); }
+:root { --nacht:#0d1120; --brett:#141a2e; --feld:#1c2440; --feld2:#222b4b; --linie:#2c3660; --text:#eef1fa; --leise:#8f99b8; --gold:#ffc83d; --gold2:#ff9f1c; --glas:rgba(28,36,64,.72); }
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html { background:var(--nacht); }
+body { margin:0; color:var(--text); font:15px/1.45 Inter, system-ui, sans-serif; min-height:100vh;
+  background: radial-gradient(1200px 600px at 10% -10%, #2a1d5c 0%, transparent 60%), radial-gradient(900px 500px at 110% 10%, #0f4c5c 0%, transparent 55%), var(--nacht); }
+main { max-width:1120px; margin:0 auto; padding:14px 16px 48px; }
+.logo { font-family:Bungee, Inter, sans-serif; letter-spacing:1px; background:linear-gradient(180deg, #fff3c4, var(--gold) 45%, var(--gold2)); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 2px 0 #7a4b00) drop-shadow(0 0 18px rgba(255,200,61,.35)); }
+header .logo { font-size:clamp(30px, 7vw, 46px); margin:6px 0 2px; }
+.untertitel { color:var(--leise); margin:0 0 18px; }
+button { font:600 15px/1 Inter, sans-serif; border:0; border-radius:999px; padding:12px 18px; cursor:pointer; color:#2a1a00; background:linear-gradient(180deg, #ffe08a, var(--gold) 50%, var(--gold2)); box-shadow:0 4px 0 #a86400, 0 8px 18px rgba(255,159,28,.25); transition:transform .08s, box-shadow .08s; }
+button:active { transform:translateY(3px); box-shadow:0 1px 0 #a86400; }
+button.zweit { background:var(--feld2); color:var(--text); box-shadow:0 4px 0 #0a0e1c; border:1px solid var(--linie); }
+button:disabled { filter:grayscale(1); opacity:.5; cursor:default; }
+input, select { font:inherit; padding:11px 12px; border-radius:12px; border:1px solid var(--linie); background:#10162a; color:var(--text); }
 .versteckt { display:none !important; }
-.karten { display:grid; gap:14px; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); }
-.karte { background:var(--karte); border:1px solid var(--rand); border-radius:14px; padding:16px; }
-.karte h2 { margin:0 0 6px; font-size:19px; }
-.zeile { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:8px 0; }
-.zeile input[type=text] { flex:1; min-width:120px; }
-.code { font:700 26px/1 ui-monospace, monospace; letter-spacing:4px; }
+.karten { display:grid; gap:16px; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); }
+.glas { background:var(--glas); border:1px solid rgba(255,255,255,.08); border-radius:20px; padding:18px; backdrop-filter:blur(10px); box-shadow:0 20px 40px rgba(0,0,0,.35); }
+.glas h2 { margin:0 0 6px; font-size:20px; }
+.zeile { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:10px 0; }
+.zeile input[type=text] { flex:1; min-width:110px; }
 .hinweis { color:var(--leise); font-size:13px; }
-#lobbyListe li { margin:4px 0; }
-/* Spielbrett: 9x9, Felder rundherum, Mitte = Steuerung */
-.spiel { display:grid; gap:14px; grid-template-columns:minmax(0, 640px) minmax(0, 1fr); align-items:start; }
-@media (max-width: 860px) { .spiel { grid-template-columns:1fr; } }
-#brett { display:grid; grid-template-columns:repeat(9, 1fr); grid-template-rows:repeat(9, 1fr); aspect-ratio:1; width:100%; max-width:640px; background:var(--brett); border:2px solid var(--rand); border-radius:12px; overflow:hidden; }
-.feld { position:relative; border:1px solid var(--rand); padding:2px; font-size:clamp(6px, 1.45vw, 10px); line-height:1.1; overflow:hidden; cursor:pointer; display:flex; flex-direction:column; justify-content:space-between; }
-.feld .band { height:22%; min-height:5px; margin:-2px -2px 2px; }
-.feld .nm { font-weight:600; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:anywhere; }
-.feld .pr { color:var(--leise); }
-.feld.ecke { font-weight:700; text-align:center; justify-content:center; font-size:clamp(7px, 1.6vw, 11px); }
-.feld .ico { font-size:1.6em; }
-.feld .haeuser { position:absolute; right:2px; top:24%; font-size:.9em; letter-spacing:-1px; }
-.feld .figuren { display:flex; gap:1px; flex-wrap:wrap; }
-.figur { width:clamp(7px, 1.8vw, 13px); height:clamp(7px, 1.8vw, 13px); border-radius:50%; border:1.5px solid #fff; box-shadow:0 0 0 1px rgba(0,0,0,.35); }
-.feld.dran { box-shadow:inset 0 0 0 2px var(--akzent); }
-#mitte { grid-row:2 / 9; grid-column:2 / 9; background:var(--mitte); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; padding:8px; text-align:center; }
-#wuerfel { font-size:clamp(34px, 9vw, 64px); line-height:1; }
-#wer { font-weight:700; font-size:clamp(13px, 2.6vw, 18px); }
-#kartenText { font-size:clamp(11px, 2.2vw, 14px); background:var(--karte); border-radius:10px; padding:6px 10px; max-width:90%; }
-#knoepfe { display:flex; gap:6px; flex-wrap:wrap; justify-content:center; }
-#knoepfe button { padding:8px 12px; font-size:clamp(12px, 2.4vw, 15px); }
-.seite { display:grid; gap:12px; }
-.spielerZeile { display:flex; align-items:center; gap:8px; padding:6px 0; border-bottom:1px solid var(--rand); }
-.spielerZeile:last-child { border-bottom:0; }
-.spielerZeile .geld { margin-left:auto; font-variant-numeric:tabular-nums; font-weight:700; }
-.spielerZeile.pleite { opacity:.4; text-decoration:line-through; }
-.spielerZeile.jetzt { font-weight:700; }
-#log { list-style:none; margin:0; padding:0; max-height:260px; overflow:auto; font-size:13px; }
-#log li { padding:3px 0; border-bottom:1px dashed var(--rand); }
-.einstellungen { display:flex; gap:8px; flex-wrap:wrap; align-items:center; font-size:14px; }
-dialog { border:1px solid var(--rand); border-radius:14px; background:var(--karte); color:var(--text); max-width:340px; width:calc(100% - 32px); }
-dialog::backdrop { background:rgba(0,0,0,.45); }
-#detailBand { height:14px; border-radius:6px; margin-bottom:8px; }
-table { border-collapse:collapse; width:100%; font-size:14px; }
-td { padding:3px 0; } td:last-child { text-align:right; font-variant-numeric:tabular-nums; }
-.banner { background:var(--akzent); color:var(--akzent-text); border-radius:12px; padding:10px 14px; font-weight:700; text-align:center; }
+.avatar { display:inline-grid; place-items:center; width:32px; height:32px; border-radius:50%; font-size:18px; box-shadow:0 0 0 2px #fff3, 0 4px 10px rgba(0,0,0,.4); flex:none; }
+.code { font-family:Bungee, monospace; font-size:30px; letter-spacing:6px; color:var(--gold); }
+#lobbyListe { list-style:none; padding:0; } #lobbyListe li { display:flex; gap:10px; align-items:center; margin:8px 0; font-weight:600; }
+
+/* ---------- Spielfeld ---------- */
+.spiel { display:grid; gap:16px; grid-template-columns:minmax(0, 680px) minmax(0, 1fr); align-items:start; }
+@media (max-width: 900px) { .spiel { grid-template-columns:1fr; } }
+#brett { position:relative; display:grid; grid-template-columns:1.35fr repeat(7, 1fr) 1.35fr; grid-template-rows:1.35fr repeat(7, 1fr) 1.35fr; gap:3px; aspect-ratio:1; width:100%; max-width:680px; padding:6px; border-radius:22px;
+  background:linear-gradient(145deg, #1a2140, #0f1428); box-shadow:0 0 0 2px #2c3660, 0 0 40px rgba(122,92,255,.25), 0 30px 60px rgba(0,0,0,.5); }
+.feld { position:relative; background:var(--feld); border-radius:6px; overflow:hidden; cursor:pointer; display:flex; flex-direction:column; transition:box-shadow .2s, transform .2s; }
+.feld:hover { transform:scale(1.04); z-index:2; }
+.feld .band { height:26%; min-height:6px; box-shadow:0 0 10px currentColor; }
+.feld .inhalt { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:1px 2px; gap:1px; }
+.feld .nm { font-weight:600; font-size:clamp(6.5px, 1.45vw, 10.5px); line-height:1.05; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:anywhere; }
+.feld .pr { font-size:clamp(6px, 1.3vw, 9.5px); color:var(--gold); font-weight:800; }
+.feld .ico { font-size:clamp(11px, 3vw, 20px); line-height:1; }
+.feld.ecke { background:linear-gradient(145deg, var(--feld2), var(--feld)); }
+.feld.ecke .ico { font-size:clamp(16px, 4.6vw, 32px); }
+.feld.ecke .nm { font-family:Bungee, sans-serif; font-weight:400; font-size:clamp(6px, 1.4vw, 10px); letter-spacing:.3px; }
+.feld .haeuser { position:absolute; top:1px; left:0; right:0; text-align:center; font-size:clamp(6px, 1.4vw, 10px); line-height:1; color:#fff; text-shadow:0 1px 2px #000; letter-spacing:-1px; }
+.feld.besetzt { box-shadow:inset 0 0 0 2px var(--besitzer), 0 0 12px -2px var(--besitzer); }
+.feld .marke { position:absolute; bottom:2px; right:2px; width:clamp(6px, 1.6vw, 11px); height:clamp(6px, 1.6vw, 11px); border-radius:50%; background:var(--besitzer); box-shadow:0 0 6px var(--besitzer); }
+@media (max-width: 520px) { .feld .pr { display:none; } .feld:not(.ecke) .ico { display:none; } }
+
+#figuren { position:absolute; inset:0; pointer-events:none; }
+.spielfigur { position:absolute; left:0; top:0; width:clamp(16px, 4.4vw, 30px); height:clamp(16px, 4.4vw, 30px); margin:calc(clamp(16px, 4.4vw, 30px) / -2) 0 0 calc(clamp(16px, 4.4vw, 30px) / -2); border-radius:50%; display:grid; place-items:center; font-size:clamp(10px, 2.8vw, 18px);
+  border:2px solid #fff; box-shadow:0 4px 10px rgba(0,0,0,.6); transition:transform .14s ease-out; z-index:5; }
+.spielfigur.huepft { animation:hops .14s ease-out; }
+@keyframes hops { 50% { margin-top:calc(clamp(16px, 4.4vw, 30px) / -2 - 8px); } }
+.spielfigur.aktiv { box-shadow:0 0 0 3px var(--gold), 0 0 16px var(--gold); }
+
+#mitte { grid-row:2 / 9; grid-column:2 / 9; border-radius:14px; position:relative; overflow:hidden; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:clamp(4px, 1.4vw, 12px); padding:8px; text-align:center;
+  background:radial-gradient(circle at 50% 35%, #26305a, #141a31 70%); }
+#mitte .skyline { position:absolute; left:0; right:0; bottom:0; height:28%; opacity:.55; pointer-events:none; }
+#mitte > *:not(.skyline) { position:relative; }
+#mitte .logo { font-size:clamp(16px, 5vw, 34px); }
+#wuerfelReihe { display:flex; gap:clamp(8px, 2.4vw, 16px); }
+.wuerfel { width:clamp(36px, 10vw, 62px); height:clamp(36px, 10vw, 62px); border-radius:22%; background:linear-gradient(145deg, #fff, #dfe4f2); box-shadow:inset 0 -4px 0 #b9c1d9, 0 8px 16px rgba(0,0,0,.45); display:grid; grid-template:repeat(3, 1fr) / repeat(3, 1fr); padding:14%; }
+.wuerfel i { width:70%; height:70%; margin:auto; border-radius:50%; background:#1b2140; visibility:hidden; }
+.wuerfel.rollt { animation:rollen .45s ease-out; }
+@keyframes rollen { 0% { transform:rotate(0) scale(.8); } 50% { transform:rotate(200deg) scale(1.1); } 100% { transform:rotate(360deg) scale(1); } }
+#wer { display:flex; align-items:center; gap:8px; font-weight:800; font-size:clamp(12px, 2.8vw, 18px); background:rgba(0,0,0,.25); padding:5px 12px 5px 5px; border-radius:999px; }
+#wer .avatar { width:clamp(22px, 5.5vw, 30px); height:clamp(22px, 5.5vw, 30px); font-size:clamp(12px, 3vw, 17px); }
+#ereignis { font-size:clamp(11px, 2.4vw, 14px); color:#ffe7a3; min-height:1.3em; max-width:92%; animation:einblenden .4s ease-out; }
+@keyframes einblenden { from { opacity:0; transform:translateY(6px); } }
+#knoepfe { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; }
+#knoepfe button { padding:clamp(8px, 2vw, 12px) clamp(12px, 3vw, 20px); font-size:clamp(12px, 2.8vw, 16px); }
+.warte { color:var(--leise); font-size:clamp(11px, 2.4vw, 14px); }
+/* Straßenkarte zum Kaufen */
+.strassenkarte { background:#fbf8f1; color:#1b1d26; border-radius:12px; width:min(78%, 230px); overflow:hidden; box-shadow:0 14px 30px rgba(0,0,0,.5); animation:einblenden .3s ease-out; }
+.strassenkarte .kopf { padding:clamp(6px, 1.8vw, 12px); color:#fff; font-weight:800; font-size:clamp(12px, 3vw, 17px); text-shadow:0 1px 2px rgba(0,0,0,.35); }
+.strassenkarte .kopf small { display:block; font-weight:600; opacity:.85; font-size:.7em; letter-spacing:1px; text-transform:uppercase; }
+.strassenkarte .koerper { padding:clamp(6px, 1.8vw, 12px); font-size:clamp(11px, 2.5vw, 14px); }
+.strassenkarte .preis { font-size:clamp(16px, 4vw, 24px); font-weight:800; }
+.strassenkarte .knoepfe { display:flex; gap:6px; justify-content:center; margin-top:8px; }
+.strassenkarte button { padding:8px 12px; font-size:clamp(11px, 2.6vw, 14px); }
+.strassenkarte button.zweit { background:#e9e4d8; color:#1b1d26; border:0; box-shadow:0 3px 0 #c9c1ae; }
+/* Während der Kaufentscheidung Platz schaffen (kleine Handys) */
+#mitte.kauft .logo, #mitte.kauft #ereignis { display:none; }
+#mitte.kauft .wuerfel { width:clamp(26px, 7vw, 46px); height:clamp(26px, 7vw, 46px); }
+#mitte.kauft .strassenkarte { width:min(88%, 240px); }
+@media (max-width: 520px) { .strassenkarte .koerper { padding:6px 8px; } .strassenkarte .knoepfe { margin-top:5px; } }
+
+.seite { display:grid; gap:14px; }
+.spielerZeile { display:flex; align-items:center; gap:10px; padding:9px 10px; border-radius:14px; margin:4px 0; background:rgba(255,255,255,.03); }
+.spielerZeile.jetzt { background:linear-gradient(90deg, rgba(255,200,61,.18), transparent); box-shadow:inset 3px 0 0 var(--gold); }
+.spielerZeile .geld { margin-left:auto; font-variant-numeric:tabular-nums; font-weight:800; font-size:17px; color:var(--gold); }
+.spielerZeile.pleite { opacity:.35; } .spielerZeile.pleite .geld { text-decoration:line-through; }
+.spielerZeile .nm { font-weight:700; } .spielerZeile .klein { display:block; color:var(--leise); font-size:12px; font-weight:400; }
+#log { list-style:none; margin:0; padding:0; max-height:240px; overflow:auto; font-size:13px; }
+#log li { padding:5px 2px; border-bottom:1px solid rgba(255,255,255,.05); color:#c9d0e6; }
+.einstellungen { display:flex; gap:10px; flex-wrap:wrap; align-items:center; font-size:14px; }
+.banner { border-radius:16px; padding:12px 16px; font-weight:800; text-align:center; color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.4); }
+dialog { border:0; padding:0; background:transparent; color:inherit; width:min(320px, calc(100% - 32px)); }
+dialog::backdrop { background:rgba(5,8,18,.7); backdrop-filter:blur(3px); }
+dialog .strassenkarte { width:100%; }
+table { border-collapse:collapse; width:100%; } td { padding:3px 0; border-bottom:1px dashed #e2dccd; } td:last-child { text-align:right; font-weight:700; font-variant-numeric:tabular-nums; }
 </style>
 </head>
 <body>
 <main>
-  <h1>👑 Kiezkönig</h1>
-  <p class="untertitel">Würfeln, Straßen kaufen, Miete kassieren – wer zuletzt noch Geld hat, ist Kiezkönig.</p>
+  <header><div class="logo">👑 KIEZKÖNIG</div><p class="untertitel">Würfeln, Straßen kaufen, Miete kassieren – wer zuletzt noch Geld hat, regiert den Kiez.</p></header>
 
   <section id="startSeite">
     <div class="karten">
-      <div class="karte">
+      <div class="glas">
         <h2>📱 Am selben Handy</h2>
         <p class="hinweis">Handy reihum weitergeben. Leere Plätze spielt der Computer.</p>
         <div id="lokalePlaetze"></div>
-        <div class="zeile"><button id="lokalStart">Spiel starten</button><button class="zweit versteckt" id="weiter">Letztes Spiel fortsetzen</button></div>
+        <div class="zeile"><button id="lokalStart">Spiel starten</button><button class="zweit versteckt" id="weiter">Weiterspielen</button></div>
       </div>
-      <div class="karte">
+      <div class="glas">
         <h2>🌍 Online mit Freunden</h2>
-        <p class="hinweis">Jeder spielt am eigenen Handy. Link schicken, fertig – ohne Anmeldung.</p>
+        <p class="hinweis">Jeder am eigenen Handy. Link schicken, fertig – ohne Anmeldung.</p>
         <div class="zeile"><input type="text" id="meinName" placeholder="Dein Name" maxlength="14"></div>
         <div class="zeile"><button id="raumNeu">Raum erstellen</button></div>
         <div class="zeile"><input type="text" id="raumCode" placeholder="Raum-Code" maxlength="6" style="text-transform:uppercase"><button class="zweit" id="beitreten">Beitreten</button></div>
@@ -89,7 +133,7 @@ td { padding:3px 0; } td:last-child { text-align:right; font-variant-numeric:tab
   </section>
 
   <section id="lobby" class="versteckt">
-    <div class="karte">
+    <div class="glas">
       <h2>Raum <span class="code" id="lobbyCode"></span></h2>
       <p class="hinweis" id="lobbyText">Schick deinen Freunden den Link. Sobald alle drin sind, startest du.</p>
       <div class="zeile" id="hostKnoepfe"><button id="teilen">Link teilen</button><button class="zweit" id="botDazu">+ Computer</button><button id="onlineStart">Spiel starten</button></div>
@@ -99,26 +143,31 @@ td { padding:3px 0; } td:last-child { text-align:right; font-variant-numeric:tab
 
   <section id="spielSeite" class="versteckt">
     <div class="spiel">
-      <div id="brett"><div id="mitte"><div id="wuerfel">🎲</div><div id="wer"></div><div id="kartenText" class="versteckt"></div><div id="knoepfe"></div></div></div>
+      <div id="brett">
+        <div id="mitte">
+          <svg class="skyline" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true"><g fill="#0b0f1f"><rect x="0" y="55" width="30" height="45"/><rect x="34" y="35" width="22" height="65"/><rect x="60" y="62" width="40" height="38"/><rect x="104" y="20" width="26" height="80"/><rect x="134" y="48" width="34" height="52"/><rect x="172" y="10" width="20" height="90"/><rect x="196" y="40" width="44" height="60"/><rect x="244" y="28" width="24" height="72"/><rect x="272" y="58" width="36" height="42"/><rect x="312" y="15" width="28" height="85"/><rect x="344" y="45" width="56" height="55"/></g><g fill="#ffc83d" opacity=".8"><rect x="110" y="30" width="3" height="3"/><rect x="118" y="44" width="3" height="3"/><rect x="178" y="22" width="3" height="3"/><rect x="250" y="40" width="3" height="3"/><rect x="320" y="30" width="3" height="3"/><rect x="40" y="48" width="3" height="3"/><rect x="204" y="52" width="3" height="3"/></g></svg>
+          <div class="logo">KIEZKÖNIG</div>
+          <div id="wuerfelReihe"><div class="wuerfel" id="w1"></div><div class="wuerfel" id="w2"></div></div>
+          <div id="wer"></div>
+          <div id="ereignis"></div>
+          <div id="knoepfe"></div>
+        </div>
+        <div id="figuren"></div>
+      </div>
       <div class="seite">
         <div class="banner versteckt" id="banner"></div>
-        <div class="karte"><div id="spielerListe"></div></div>
-        <div class="karte einstellungen">
+        <div class="glas"><div id="spielerListe"></div></div>
+        <div class="glas einstellungen">
           <label><input type="checkbox" id="auto"> Mein Zug automatisch</label>
-          <label>Tempo <select id="tempo"><option value="1400">langsam</option><option value="800" selected>normal</option><option value="250">schnell</option></select></label>
+          <label>Tempo <select id="tempo"><option value="1400">langsam</option><option value="800" selected>normal</option><option value="300">schnell</option></select></label>
           <button class="zweit" id="neu">Neues Spiel</button>
         </div>
-        <div class="karte"><ul id="log"></ul></div>
+        <div class="glas"><ul id="log"></ul></div>
       </div>
     </div>
   </section>
 
-  <dialog id="detail">
-    <div id="detailBand"></div>
-    <h3 id="detailName" style="margin:0 0 6px"></h3>
-    <div id="detailInhalt"></div>
-    <div class="zeile"><button id="detailBauen" class="versteckt"></button><button class="zweit" id="detailZu">Schließen</button></div>
-  </dialog>
+  <dialog id="detail"><div class="strassenkarte"><div class="kopf" id="detailKopf"></div><div class="koerper"><div id="detailInhalt"></div><div class="knoepfe"><button id="detailBauen" class="versteckt"></button><button class="zweit" id="detailZu">Schließen</button></div></div></div></dialog>
 </main>
 <script type="module" src="ui.js"></script>
 </body>
