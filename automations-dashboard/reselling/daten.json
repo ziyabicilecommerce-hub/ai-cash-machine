@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T02:14:34.161Z",
+ "stand": "2026-12-06T02:17:35.004Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -197,9 +197,35 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-06T02:02:31.839Z",
+  "stand": "2026-12-06T02:17:37.983Z",
   "filialen": 148,
   "produkte": [
+   {
+    "dan": "3118199",
+    "name": "Freche Freunde Adventskalender 2026 Wichtelhaus, 1 St",
+    "preis": 34.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790893225/assets/pas/images/cc74b33e-9549-4968-992a-a79f50a7aa67/freche-freunde-adventskalender-2026-wichtelhaus",
+    "link": "https://www.dm.de/p/d/3118199/freche-freunde-adventskalender-2026-wichtelhaus",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 2
+     },
+     {
+      "name": "dm Hochheim am Main",
+      "adresse": "Holger-Crafoord-Straße 2, 65239 Hochheim am Main",
+      "km": 10.5,
+      "lat": 50.0155817,
+      "lon": 8.3658454,
+      "menge": 1
+     }
+    ]
+   },
    {
     "dan": "3135923",
     "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
@@ -306,33 +332,6 @@
       "lat": 50.121564,
       "lon": 8.648177,
       "menge": 2
-     }
-    ]
-   },
-   {
-    "dan": "3118166",
-    "name": "Balea Adventskalender 2026 Warm Wishes, 1 St",
-    "preis": 16.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787554826/assets/pas/images/d9bddf55-84f4-4791-a760-c7a6dfce2449/balea-adventskalender-2026-warm-wishes",
-    "link": "https://www.dm.de/p/d/3118166/balea-adventskalender-2026-warm-wishes",
-    "begriff": "adventskalender",
-    "vorrat": []
-   },
-   {
-    "dan": "3118776",
-    "name": "Seeberger Adventskalender 2026, O du fröhliche Snackzeit, 1 St",
-    "preis": 26.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1779259541/assets/pas/images/1f5bda4b-5767-4fd8-bf51-68e8062dc41c/seeberger-adventskalender-2026-o-du-froehliche-snackzeit",
-    "link": "https://www.dm.de/p/d/3118776/seeberger-adventskalender-2026-o-du-froehliche-snackzeit",
-    "begriff": "adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Liederbach am Taunus",
-      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
-      "km": 5.8,
-      "lat": 50.1216443,
-      "lon": 8.479672,
-      "menge": 11
      }
     ]
    },
@@ -616,6 +615,39 @@
  "pokemon": {
   "picks": [
    {
+    "id": "me03-118",
+    "name": "Mega-Starmie-ex",
+    "nummer": "118",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "Optimale Ordnung",
+    "setId": "me03",
+    "release": "2026-03-27",
+    "bild": "https://assets.tcgdex.net/de/me/me03/118/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Starmie-ex",
+    "preis": {
+     "tief": 18.9,
+     "trend": 32.5,
+     "schnitt7": 38.81,
+     "schnitt30": 33.64
+    },
+    "prozent": 15,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 18.9,
+     "ziel": 32.5,
+     "gewinn": 10.48,
+     "roi": 55,
+     "momentum": 15,
+     "spread": 13.6,
+     "score": 90,
+     "signal": "STRONG BUY"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     32.5
+    ]
+   },
+   {
     "id": "me06-114",
     "name": "Evoli",
     "nummer": "114",
@@ -717,6 +749,7 @@
      19.92,
      19.92,
      19.92,
+     19.92,
      19.92
     ]
    },
@@ -776,6 +809,7 @@
      19.83,
      19.83,
      19.83,
+     20.58,
      20.58,
      20.58,
      20.58,
@@ -843,6 +877,7 @@
      33.96,
      33.96,
      33.96,
+     33.96,
      33.96
     ]
    },
@@ -902,6 +937,7 @@
      18.87,
      18.87,
      18.87,
+     18.26,
      18.26,
      18.26,
      18.26,
@@ -1011,6 +1047,7 @@
      8.1,
      8.1,
      8.1,
+     8.1,
      8.1
     ]
    },
@@ -1074,7 +1111,107 @@
      25.7,
      25.7,
      25.7,
+     25.7,
      25.7
+    ]
+   },
+   {
+    "id": "me03-094",
+    "name": "Piepi",
+    "nummer": "094",
+    "seltenheit": "Selten, Illustration",
+    "set": "Optimale Ordnung",
+    "setId": "me03",
+    "release": "2026-03-27",
+    "bild": "https://assets.tcgdex.net/de/me/me03/094/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Piepi",
+    "preis": {
+     "tief": 7.71,
+     "trend": 17.21,
+     "schnitt7": 15.2,
+     "schnitt30": 15.65
+    },
+    "prozent": -3,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 7.71,
+     "ziel": 15.2,
+     "gewinn": 5.23,
+     "roi": 68,
+     "momentum": -3,
+     "spread": 9.5,
+     "score": 67,
+     "signal": "BUY"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     17.21
+    ]
+   },
+   {
+    "id": "me03-122",
+    "name": "Violette",
+    "nummer": "122",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "Optimale Ordnung",
+    "setId": "me03",
+    "release": "2026-03-27",
+    "bild": "https://assets.tcgdex.net/de/me/me03/122/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Violette",
+    "preis": {
+     "tief": 11.9,
+     "trend": 19.24,
+     "schnitt7": 21.06,
+     "schnitt30": 19.81
+    },
+    "prozent": 6,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 11.9,
+     "ziel": 19.24,
+     "gewinn": 4.88,
+     "roi": 41,
+     "momentum": 6,
+     "spread": 7.34,
+     "score": 63,
+     "signal": "BUY"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     19.24
+    ]
+   },
+   {
+    "id": "me03-119",
+    "name": "Mega-Pixi-ex",
+    "nummer": "119",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "Optimale Ordnung",
+    "setId": "me03",
+    "release": "2026-03-27",
+    "bild": "https://assets.tcgdex.net/de/me/me03/119/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Pixi-ex",
+    "preis": {
+     "tief": 19.96,
+     "trend": 34.18,
+     "schnitt7": 34.16,
+     "schnitt30": 35.24
+    },
+    "prozent": -3,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 19.96,
+     "ziel": 34.16,
+     "gewinn": 10.99,
+     "roi": 55,
+     "momentum": -3,
+     "spread": 14.22,
+     "score": 63,
+     "signal": "BUY"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     34.18
     ]
    },
    {
@@ -1107,6 +1244,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     21.97,
      21.97,
      21.97,
      21.97,
@@ -1216,6 +1354,7 @@
      13.22,
      13.22,
      13.22,
+     13.22,
      13.22
     ]
    },
@@ -1321,6 +1460,7 @@
      17.25,
      17.25,
      17.25,
+     17.25,
      17.25
     ]
    },
@@ -1358,7 +1498,41 @@
      26.45,
      26.45,
      26.45,
+     26.45,
      26.45
+    ]
+   },
+   {
+    "id": "me03-120",
+    "name": "Mega-Zygarde-ex",
+    "nummer": "120",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "Optimale Ordnung",
+    "setId": "me03",
+    "release": "2026-03-27",
+    "bild": "https://assets.tcgdex.net/de/me/me03/120/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Zygarde-ex",
+    "preis": {
+     "tief": 24.9,
+     "trend": 35.49,
+     "schnitt7": 36.02,
+     "schnitt30": 36.16
+    },
+    "prozent": 0,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 24.9,
+     "ziel": 35.49,
+     "gewinn": 7.32,
+     "roi": 29,
+     "momentum": 0,
+     "spread": 10.59,
+     "score": 58,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     35.49
     ]
    },
    {
@@ -1463,6 +1637,7 @@
      12.01,
      12.01,
      12.01,
+     12.01,
      12.01
     ]
    },
@@ -1500,7 +1675,41 @@
      21.28,
      21.28,
      21.28,
+     21.28,
      21.28
+    ]
+   },
+   {
+    "id": "me03-113",
+    "name": "Poképad",
+    "nummer": "113",
+    "seltenheit": "Ultra Selten",
+    "set": "Optimale Ordnung",
+    "setId": "me03",
+    "release": "2026-03-27",
+    "bild": "https://assets.tcgdex.net/de/me/me03/113/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pok%C3%A9pad",
+    "preis": {
+     "tief": 6.97,
+     "trend": 10.79,
+     "schnitt7": 10.66,
+     "schnitt30": 10.04
+    },
+    "prozent": 6,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 6.97,
+     "ziel": 10.66,
+     "gewinn": 1.66,
+     "roi": 24,
+     "momentum": 6,
+     "spread": 3.82,
+     "score": 57,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     10.79
     ]
    },
    {
@@ -1605,6 +1814,7 @@
      9.24,
      9.24,
      9.24,
+     9.24,
      9.24
     ]
    },
@@ -1638,6 +1848,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     17.15,
      17.15,
      17.15,
      17.15,
@@ -1747,7 +1958,41 @@
      39.43,
      39.43,
      39.43,
+     39.43,
      39.43
+    ]
+   },
+   {
+    "id": "me03-123",
+    "name": "Rosys Ermutigung",
+    "nummer": "123",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "Optimale Ordnung",
+    "setId": "me03",
+    "release": "2026-03-27",
+    "bild": "https://assets.tcgdex.net/de/me/me03/123/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Rosys%20Ermutigung",
+    "preis": {
+     "tief": 22.9,
+     "trend": 32.89,
+     "schnitt7": 32.83,
+     "schnitt30": 34.66
+    },
+    "prozent": -5,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 22.9,
+     "ziel": 32.83,
+     "gewinn": 6.79,
+     "roi": 30,
+     "momentum": -5,
+     "spread": 9.99,
+     "score": 51,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     32.89
     ]
    },
    {
@@ -1780,6 +2025,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     32.44,
      32.44,
      32.44,
      32.44,
@@ -1847,6 +2093,7 @@
      13.11,
      13.11,
      13.11,
+     13.11,
      13.11
     ]
    },
@@ -1880,6 +2127,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     8.73,
      8.73,
      8.73,
      8.73,
@@ -1921,6 +2169,7 @@
      43.97,
      43.97,
      43.97,
+     43.97,
      43.97
     ]
    },
@@ -1954,6 +2203,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     11.58,
      11.58,
      11.58,
      11.58,
@@ -2018,16 +2268,16 @@
     "rat": "Älteres Set: Nachschub wird knapp - gefragte Karten und versiegelte Ware steigen eher."
    }
   ],
-  "geprueft": 705,
+  "geprueft": 668,
   "statistik": {
-   "karten": 705,
-   "mitPreis": 574,
-   "imBudget": 45,
+   "karten": 668,
+   "mitPreis": 668,
+   "imBudget": 53,
    "steigend": 1,
    "fallend": 6
   },
-  "quelle": "TCGdex + pokemontcg.io",
-  "stand": "2026-12-06T01:21:11.972Z"
+  "quelle": "TCGdex",
+  "stand": "2026-12-06T02:17:24.659Z"
  },
  "trends": {
   "ware": [],
