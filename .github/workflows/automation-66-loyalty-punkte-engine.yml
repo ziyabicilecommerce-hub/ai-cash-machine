@@ -6,6 +6,7 @@ on:
   workflow_dispatch: {}
 
 permissions:
+  models: read
   contents: write
   # issues: write ist nötig, weil der geteilte _automation-runner.yml das auf
   # Job-Ebene anfordert (für #02/#62) - fehlt es hier, schlägt der GESAMTE
