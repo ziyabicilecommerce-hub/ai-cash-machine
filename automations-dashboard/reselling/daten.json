@@ -1,10 +1,30 @@
 {
- "stand": "2026-12-06T08:59:53.862Z",
+ "stand": "2026-12-06T09:02:47.150Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3117665:1390",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787558077/assets/pas/images/260614bb-a00b-4ec8-b592-8e533005cf0e/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1216443,8.479672",
+   "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
+   "text": "19,95 € · dm Liederbach am Taunus (5,8 km) · 2 Stück\nHöchster Straße 1, 65835 Liederbach am Taunus\nIm Umkreis in 6 Filiale(n) vorrätig.",
+   "zeit": "2026-12-06T09:02:47.150Z"
+  },
+  {
+   "schluessel": "filiale:3118196:3021",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1401538,8.5824016",
+   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "text": "24,95 € · dm Eschborn (10,4 km) · 1 Stück\nGinnheimer Straße 10-14, 65760 Eschborn\nIm Umkreis in 4 Filiale(n) vorrätig.",
+   "zeit": "2026-12-06T09:02:47.150Z"
+  },
   {
    "schluessel": "filiale:3118196:2342",
    "art": "Filiale",
@@ -181,28 +201,10 @@
    "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
    "text": "24,95 € · dm Flörsheim am Main (7,4 km) · 1 Stück\nWickerer Straße 50, 65439 Flörsheim am Main\nIm Umkreis in 6 Filiale(n) vorrätig.",
    "zeit": "2026-12-05T22:00:59.524Z"
-  },
-  {
-   "schluessel": "deal:https://eu.kith.com/products/asi1203a609-023",
-   "art": "Deal",
-   "titel": "💰 Deal: Asics Gel-1130 / Gel-Kayano 14 für 99,00 €",
-   "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/ASI1203A609-023AsicsGel-1130GlacierGreyPureSilver_178.jpg?v=1787154184",
-   "link": "https://eu.kith.com/products/asi1203a609-023",
-   "text": "kith.com · ASICS GEL-1130 - Glacier Grey / Pure Silver\nVerkauf ca. 110–180 € → Gewinn ca. +26,50 € (ROI 27 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-05T21:37:02.559Z"
-  },
-  {
-   "schluessel": "deal:https://www.overkillshop.com/products/air-jordan-5-retro-iv5678-102-white-sunset-fire-red",
-   "art": "Deal",
-   "titel": "💰 Deal: Air Jordan 5 / 6 Retro für 170,00 €",
-   "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IV5678-102_1.jpg?v=1785508909",
-   "link": "https://www.overkillshop.com/products/air-jordan-5-retro-iv5678-102-white-sunset-fire-red",
-   "text": "overkillshop.com · Air Jordan 5 Retro\nVerkauf ca. 190–280 € → Gewinn ca. +36,50 € (ROI 21 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-05T21:34:04.010Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-06T08:46:53.808Z",
+  "stand": "2026-12-06T09:02:53.049Z",
   "filialen": 148,
   "produkte": [
    {
@@ -213,6 +215,14 @@
     "link": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
     "begriff": "adventskalender",
     "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 2
+     },
      {
       "name": "dm Eschborn",
       "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
@@ -243,7 +253,7 @@
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
-      "menge": 4
+      "menge": 5
      },
      {
       "name": "dm Frankfurt am Main",
@@ -278,7 +288,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 9
+      "menge": 10
      },
      {
       "name": "dm Eschborn",
@@ -348,20 +358,20 @@
       "menge": 1
      },
      {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 1
+     },
+     {
       "name": "dm Frankfurt am Main",
       "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
-      "menge": 1
-     },
-     {
-      "name": "dm Neu-Isenburg",
-      "adresse": "Schleussnerstraße 100b, 63263 Neu-Isenburg",
-      "km": 13.8,
-      "lat": 50.0477414,
-      "lon": 8.6770512,
-      "menge": 1
+      "menge": 4
      }
     ]
    }
@@ -2117,20 +2127,36 @@
   "ware": [],
   "top": [
    {
-    "titel": "strike",
+    "titel": "biathlon heute live zdf",
+    "menge": "2000+"
+   },
+   {
+    "titel": "lou jeanmonnot",
     "menge": "200+"
+   },
+   {
+    "titel": "klaus allofs",
+    "menge": "500+"
+   },
+   {
+    "titel": "emeklilik",
+    "menge": "100+"
+   },
+   {
+    "titel": "strike",
+    "menge": "500+"
    },
    {
     "titel": "marvin schwäbe",
     "menge": "200+"
    },
    {
-    "titel": "hille",
-    "menge": "100+"
-   },
-   {
     "titel": "queen camilla",
     "menge": "200+"
+   },
+   {
+    "titel": "hille",
+    "menge": "100+"
    },
    {
     "titel": "utopia.de",
@@ -2139,22 +2165,6 @@
    {
     "titel": "thomas preining",
     "menge": "100+"
-   },
-   {
-    "titel": "omaze",
-    "menge": "200+"
-   },
-   {
-    "titel": "haiangriff",
-    "menge": "200+"
-   },
-   {
-    "titel": "the dropout",
-    "menge": "100+"
-   },
-   {
-    "titel": "johannes golla handball",
-    "menge": "2000+"
    }
   ]
  },
@@ -2917,6 +2927,15 @@
     "begriff": "cap"
    },
    {
+    "titel": "New Balance 90/60",
+    "preis": 138,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/new-balance-9060-driftwood",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/dx9vnpx0xno-U90608AP_New-Balance_U90-608AP-Driftwood_os-1.jpg?v=1784631922",
+    "laden": "asphaltgold.com",
+    "begriff": "new balance"
+   },
+   {
     "titel": "Dunk Low",
     "preis": 139,
     "verfuegbar": true,
@@ -3349,20 +3368,20 @@
     "begriff": "jordan"
    },
    {
-    "titel": "Air Jordan 6 Retro",
-    "preis": 209.99,
-    "verfuegbar": true,
-    "url": "https://afew-store.com/products/air-jordan-6-retro-white-white-lt-crimson-black",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-6-retro-white-white-lt-crimson-black-ct8529-105-footwear_20_3E_20sneaker.jpg?v=1796396297",
-    "laden": "afew-store.com",
-    "begriff": "jordan"
-   },
-   {
     "titel": "Air Jordan 5 Retro OG",
     "preis": 209.99,
     "verfuegbar": true,
     "url": "https://afew-store.com/products/air-jordan-5-retro-og-black-black-picante-red-glow-n-the-dark",
     "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-5-retro-og-black-black-picante-red-glow-n-the-dark-hq7978-001-footwear_20_3E_20sneaker.jpg?v=1793114791",
+    "laden": "afew-store.com",
+    "begriff": "jordan"
+   },
+   {
+    "titel": "Air Jordan 6 Retro",
+    "preis": 209.99,
+    "verfuegbar": true,
+    "url": "https://afew-store.com/products/air-jordan-6-retro-white-white-lt-crimson-black",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-6-retro-white-white-lt-crimson-black-ct8529-105-footwear_20_3E_20sneaker.jpg?v=1796396297",
     "laden": "afew-store.com",
     "begriff": "jordan"
    },
@@ -3392,15 +3411,6 @@
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/HQ7978-001_01.jpg?v=1794489107",
     "laden": "sneakersnstuff.com",
     "begriff": "jordan"
-   },
-   {
-    "titel": "Air Max Plus SP x One Piece \"Ope Ope\"",
-    "preis": 210,
-    "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/nike-air-max-plus-sp-x-one-piece-ope-ope-iw1282-600",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/IW1282-600_01_5de60272-5d1c-4e0a-8414-7f3e2e0be140.jpg?v=1789998227",
-    "laden": "sneakersnstuff.com",
-    "begriff": "dunk"
    },
    {
     "titel": "New Balance x JJJJound 1890 - Black / White",
