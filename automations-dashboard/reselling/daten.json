@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-06T01:30:15.580Z",
+ "stand": "2026-12-06T01:33:09.092Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118196:2342",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0477414,8.6770512",
+   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "text": "24,95 € · dm Neu-Isenburg (13,8 km) · 1 Stück\nSchleussnerstraße 100b, 63263 Neu-Isenburg\nIm Umkreis in 4 Filiale(n) vorrätig.",
+   "zeit": "2026-12-06T01:33:09.092Z"
+  },
   {
    "schluessel": "filiale:3117665:1390",
    "art": "Filiale",
@@ -184,20 +194,10 @@
    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Chillabell-ex",
    "text": "Kaufen ab 19,90 € · Ziel 33,96 € · +10,86 € nach Gebühren (ROI 55 %)",
    "zeit": "2026-12-05T21:31:00.621Z"
-  },
-  {
-   "schluessel": "filiale:3117665:1390",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787558077/assets/pas/images/260614bb-a00b-4ec8-b592-8e533005cf0e/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1216443,8.479672",
-   "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
-   "text": "19,95 € · dm Liederbach am Taunus (5,8 km) · 1 Stück\nHöchster Straße 1, 65835 Liederbach am Taunus\nIm Umkreis in 6 Filiale(n) vorrätig.",
-   "zeit": "2026-12-05T16:34:32.633Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-06T01:17:37.498Z",
+  "stand": "2026-12-06T01:33:12.752Z",
   "filialen": 148,
   "produkte": [
    {
@@ -214,7 +214,7 @@
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
-      "menge": 16
+      "menge": 13
      },
      {
       "name": "dm Frankfurt am Main",
@@ -235,14 +235,6 @@
     "begriff": "adventskalender",
     "vorrat": [
      {
-      "name": "dm Flörsheim am Main",
-      "adresse": "Wickerer Straße 50, 65439 Flörsheim am Main",
-      "km": 7.4,
-      "lat": 50.0158924,
-      "lon": 8.4247531,
-      "menge": 1
-     },
-     {
       "name": "dm Bad Soden am Taunus",
       "adresse": "Königsteiner Straße 76, 65812 Bad Soden am Taunus",
       "km": 8.3,
@@ -259,20 +251,12 @@
       "menge": 4
      },
      {
-      "name": "dm Wiesbaden",
-      "adresse": "Borsigstraße 9, 65205 Wiesbaden",
-      "km": 10.9,
-      "lat": 50.057082,
-      "lon": 8.33478,
-      "menge": 1
-     },
-     {
       "name": "dm Frankfurt am Main",
       "adresse": "Leipziger Straße 41-43, 60487 Frankfurt am Main",
       "km": 12.8,
       "lat": 50.122246,
       "lon": 8.6463548,
-      "menge": 8
+      "menge": 4
      },
      {
       "name": "dm Wiesbaden",
@@ -367,7 +351,15 @@
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
-      "menge": 4
+      "menge": 1
+     },
+     {
+      "name": "dm Neu-Isenburg",
+      "adresse": "Schleussnerstraße 100b, 63263 Neu-Isenburg",
+      "km": 13.8,
+      "lat": 50.0477414,
+      "lon": 8.6770512,
+      "menge": 1
      }
     ]
    },
@@ -385,7 +377,7 @@
       "km": 5.8,
       "lat": 50.1216443,
       "lon": 8.479672,
-      "menge": 11
+      "menge": 9
      },
      {
       "name": "dm Eschborn",
@@ -430,14 +422,6 @@
     "begriff": "adventskalender",
     "vorrat": [
      {
-      "name": "dm Liederbach am Taunus",
-      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
-      "km": 5.8,
-      "lat": 50.1216443,
-      "lon": 8.479672,
-      "menge": 2
-     },
-     {
       "name": "dm Eschborn",
       "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
       "km": 8.8,
@@ -467,7 +451,7 @@
       "km": 10.9,
       "lat": 50.1086268,
       "lon": 8.6273783,
-      "menge": 5
+      "menge": 4
      },
      {
       "name": "dm Frankfurt am Main",
@@ -3375,20 +3359,20 @@
     "begriff": "jordan"
    },
    {
-    "titel": "Air Jordan 5 Retro OG",
-    "preis": 209.99,
-    "verfuegbar": true,
-    "url": "https://afew-store.com/products/air-jordan-5-retro-og-black-black-picante-red-glow-n-the-dark",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-5-retro-og-black-black-picante-red-glow-n-the-dark-hq7978-001-footwear_20_3E_20sneaker.jpg?v=1793114791",
-    "laden": "afew-store.com",
-    "begriff": "jordan"
-   },
-   {
     "titel": "Air Jordan 6 Retro",
     "preis": 209.99,
     "verfuegbar": true,
     "url": "https://afew-store.com/products/air-jordan-6-retro-white-white-lt-crimson-black",
     "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-6-retro-white-white-lt-crimson-black-ct8529-105-footwear_20_3E_20sneaker.jpg?v=1796396297",
+    "laden": "afew-store.com",
+    "begriff": "jordan"
+   },
+   {
+    "titel": "Air Jordan 5 Retro OG",
+    "preis": 209.99,
+    "verfuegbar": true,
+    "url": "https://afew-store.com/products/air-jordan-5-retro-og-black-black-picante-red-glow-n-the-dark",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-5-retro-og-black-black-picante-red-glow-n-the-dark-hq7978-001-footwear_20_3E_20sneaker.jpg?v=1793114791",
     "laden": "afew-store.com",
     "begriff": "jordan"
    },
