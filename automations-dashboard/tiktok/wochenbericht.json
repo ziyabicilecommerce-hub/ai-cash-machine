@@ -1,17 +1,11 @@
 {
- "stand": "2026-12-06T08:05:46.443Z",
+ "stand": "2026-12-06T18:11:18.706Z",
  "gesamt": {
-  "posts": 72,
-  "aufrufe": 19149,
-  "vorherAufrufe": 29749
+  "posts": 71,
+  "aufrufe": 18915,
+  "vorherAufrufe": 28287
  },
  "konten": {
-  "@zyx_7851": {
-   "n": 12,
-   "schnitt": 194,
-   "sehdauer": 1.9,
-   "vorher": 201
-  },
   "@giyuuu sama": {
    "n": 14,
    "schnitt": 402,
@@ -20,38 +14,44 @@
   },
   "@desk.rebel": {
    "n": 14,
-   "schnitt": 64,
-   "sehdauer": 4.6,
+   "schnitt": 66,
+   "sehdauer": 4.5,
    "vorher": 119
   },
   "@purivelle.785": {
    "n": 14,
-   "schnitt": 99,
-   "sehdauer": 9,
+   "schnitt": 100,
+   "sehdauer": 9.3,
    "vorher": 96
   },
   "@futureflowx3": {
    "n": 9,
    "schnitt": 552,
    "sehdauer": 4.7,
-   "vorher": 510
+   "vorher": 491
   },
   "@futureflowxx": {
    "n": 9,
    "schnitt": 437,
    "sehdauer": 3.9,
    "vorher": 574
+  },
+  "@zyx_7851": {
+   "n": 11,
+   "schnitt": 187,
+   "sehdauer": 1.8,
+   "vorher": 200
   }
  },
  "formate": {
   "quiz": {
-   "n": 26,
-   "schnitt": 306,
-   "sehdauer": 0.9
+   "n": 25,
+   "schnitt": 308,
+   "sehdauer": 0.8
   },
   "horror": {
    "n": 46,
-   "schnitt": 243,
+   "schnitt": 244,
    "sehdauer": 5.9
   }
  },
@@ -68,20 +68,20 @@
   },
   "internet": {
    "n": 1,
-   "schnitt": 0,
-   "sehdauer": 0
+   "schnitt": 1,
+   "sehdauer": 3.2
   }
  },
  "zeiten": {
-  "abends": {
-   "n": 19,
-   "schnitt": 164,
-   "sehdauer": 3
-  },
   "nachts": {
    "n": 53,
-   "schnitt": 302,
-   "sehdauer": 4.4
+   "schnitt": 303,
+   "sehdauer": 4.5
+  },
+  "abends": {
+   "n": 18,
+   "schnitt": 160,
+   "sehdauer": 2.9
   }
  },
  "top": [
@@ -115,16 +115,16 @@
     "sehdauer": 6.7
    },
    "aus": {
-    "n": 1,
-    "schnitt": 707,
-    "sehdauer": 5.7
+    "n": 2,
+    "schnitt": 354,
+    "sehdauer": 4.5
    }
   },
   "raum": {
    "an": {
-    "n": 1,
-    "schnitt": 707,
-    "sehdauer": 5.7
+    "n": 2,
+    "schnitt": 354,
+    "sehdauer": 4.5
    },
    "aus": {
     "n": 2,
@@ -134,9 +134,9 @@
   },
   "suchbild": {
    "an": {
-    "n": 3,
-    "schnitt": 360,
-    "sehdauer": 6.3
+    "n": 4,
+    "schnitt": 270,
+    "sehdauer": 5.6
    },
    "aus": {
     "n": 0,
@@ -146,9 +146,9 @@
   },
   "duhook": {
    "an": {
-    "n": 3,
-    "schnitt": 360,
-    "sehdauer": 6.3
+    "n": 4,
+    "schnitt": 270,
+    "sehdauer": 5.6
    },
    "aus": {
     "n": 0,
@@ -163,9 +163,9 @@
     "sehdauer": 4.6
    },
    "aus": {
-    "n": 1,
-    "schnitt": 158,
-    "sehdauer": 9.8
+    "n": 2,
+    "schnitt": 80,
+    "sehdauer": 6.5
    }
   },
   "gestalt": {
@@ -175,18 +175,18 @@
     "sehdauer": 3.5
    },
    "aus": {
-    "n": 2,
-    "schnitt": 433,
-    "sehdauer": 7.8
+    "n": 3,
+    "schnitt": 289,
+    "sehdauer": 6.2
    }
   }
  },
  "schritte": [
   "@futureflowx3 läuft am besten (Ø 552) - neue Ideen dort zuerst testen.",
   "Stärkstes Geschichten-Muster: „akte“ (Ø 251) - der Skript-Bot nimmt es automatisch öfter.",
-  "Beste Tageszeit: nachts (Ø 302).",
+  "Beste Tageszeit: nachts (Ø 303).",
   "Ø Sehdauer nur 4.1 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
-  "Deckel: @futureflowx3 (~645), @purivelle.785 (~123), @futureflowxx (~559), @zyx_7851 (~213) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Deckel: @purivelle.785 (~123), @futureflowxx (~559), @zyx_7851 (~209) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
   "Ohne Aufrufe: @desk.rebel (8 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
@@ -203,7 +203,7 @@
   "desk.rebel": {
    "de": {
     "n": 8,
-    "schnitt": 112
+    "schnitt": 116
    },
    "en": {
     "n": 0,
@@ -229,38 +229,31 @@
   },
   {
    "trick": "Uhrzeit (3 Uhr, 3:12)",
-   "n": 66,
-   "faktor": 1,
-   "ohne": 1,
-   "ueber": 42
-  },
-  {
-   "trick": "Zahl im ersten Satz",
-   "n": 214,
-   "faktor": 1,
-   "ohne": 1,
-   "ueber": 45
-  },
-  {
-   "trick": "Ich-Erzählung (Ich/Mein …)",
-   "n": 61,
-   "faktor": 1,
-   "ohne": 1,
-   "ueber": 44
-  },
-  {
-   "trick": "kurzer erster Satz (höchstens 7 Wörter)",
-   "n": 79,
+   "n": 65,
    "faktor": 1,
    "ohne": 1,
    "ueber": 43
   },
   {
-   "trick": "Zuhause (Wohnung, Bett, Tür)",
-   "n": 57,
+   "trick": "Zahl im ersten Satz",
+   "n": 213,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 46
+   "ueber": 45
+  },
+  {
+   "trick": "kurzer erster Satz (höchstens 7 Wörter)",
+   "n": 76,
+   "faktor": 1,
+   "ohne": 1,
+   "ueber": 42
+  },
+  {
+   "trick": "Zuhause (Wohnung, Bett, Tür)",
+   "n": 56,
+   "faktor": 1,
+   "ohne": 1,
+   "ueber": 45
   },
   {
    "trick": "Aufzug",
@@ -270,41 +263,41 @@
    "ueber": 47
   },
   {
-   "trick": "Technik (Handy, Kamera, App …)",
-   "n": 90,
+   "trick": "Ich-Erzählung (Ich/Mein …)",
+   "n": 58,
    "faktor": 0.99,
    "ohne": 1,
-   "ueber": 39
+   "ueber": 43
+  },
+  {
+   "trick": "Technik (Handy, Kamera, App …)",
+   "n": 88,
+   "faktor": 0.99,
+   "ohne": 1,
+   "ueber": 38
   },
   {
    "trick": "Familie (Mama, Oma, Kind)",
-   "n": 32,
-   "faktor": 0.99,
+   "n": 30,
+   "faktor": 0.96,
    "ohne": 1,
-   "ueber": 41
+   "ueber": 37
   },
   {
    "trick": "Wald",
-   "n": 19,
+   "n": 18,
    "faktor": 0.95,
    "ohne": 1,
-   "ueber": 42
+   "ueber": 39
   }
  ],
  "deckel": {
   "@giyuuu sama": {
-   "posts": 20,
+   "posts": 19,
    "tot": 4,
-   "median": 417,
+   "median": 520,
    "hoechst": 1023,
    "gedeckelt": false
-  },
-  "@futureflowx3": {
-   "posts": 15,
-   "tot": 1,
-   "median": 645,
-   "hoechst": 1029,
-   "gedeckelt": true
   },
   "@desk.rebel": {
    "posts": 18,
@@ -327,10 +320,17 @@
    "hoechst": 707,
    "gedeckelt": true
   },
+  "@futureflowx3": {
+   "posts": 13,
+   "tot": 1,
+   "median": 649,
+   "hoechst": 1029,
+   "gedeckelt": false
+  },
   "@zyx_7851": {
-   "posts": 14,
+   "posts": 15,
    "tot": 2,
-   "median": 213,
+   "median": 209,
    "hoechst": 439,
    "gedeckelt": true
   }
