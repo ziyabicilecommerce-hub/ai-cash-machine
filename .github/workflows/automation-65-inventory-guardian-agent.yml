@@ -6,6 +6,7 @@ on:
   workflow_dispatch: {}
 
 permissions:
+  models: read
   contents: write
   issues: write
 
