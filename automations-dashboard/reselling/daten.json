@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-07T06:25:34.787Z",
+ "stand": "2026-12-07T06:28:30.689Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118196:1228",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0122615,8.5865417",
+   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "text": "24,95 € · dm Mörfelden-Walldorf (9,6 km) · 1 Stück\nFarmstraße 101, 64546 Mörfelden-Walldorf\nIm Umkreis in 4 Filiale(n) vorrätig.",
+   "zeit": "2026-12-07T06:28:30.689Z"
+  },
   {
    "schluessel": "deal:https://afew-store.com/products/air-jordan-11-retro-multi-color-gym-green-lucky-green",
    "art": "Deal",
@@ -193,20 +203,10 @@
    "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
    "text": "19,95 € · dm Liederbach am Taunus (5,8 km) · 2 Stück\nHöchster Straße 1, 65835 Liederbach am Taunus\nIm Umkreis in 6 Filiale(n) vorrätig.",
    "zeit": "2026-12-06T01:17:32.075Z"
-  },
-  {
-   "schluessel": "filiale:3118148:1561",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0158924,8.4247531",
-   "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
-   "text": "24,95 € · dm Flörsheim am Main (7,4 km) · 1 Stück\nWickerer Straße 50, 65439 Flörsheim am Main\nIm Umkreis in 6 Filiale(n) vorrätig.",
-   "zeit": "2026-12-06T01:17:32.075Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-07T06:13:34.037Z",
+  "stand": "2026-12-07T06:28:34.799Z",
   "filialen": 148,
   "produkte": [
    {
@@ -319,15 +319,6 @@
     ]
    },
    {
-    "dan": "3069881",
-    "name": "pukka Adventskalender 2026 Bio-Tee Wohlfühlkalender (24 Beutel), 1 St",
-    "preis": 12.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790721481/assets/pas/images/91d0a0bc-3d17-4bf7-a32d-c43346c483e9/pukka-adventskalender-2026-bio-tee-wohlfuehlkalender-24-beutel",
-    "link": "https://www.dm.de/p/d/3069881/pukka-adventskalender-2026-bio-tee-wohlfuehlkalender-24-beutel",
-    "begriff": "adventskalender",
-    "vorrat": []
-   },
-   {
     "dan": "3118166",
     "name": "Balea Adventskalender 2026 Warm Wishes, 1 St",
     "preis": 16.95,
@@ -350,6 +341,14 @@
       "km": 8.8,
       "lat": 50.13488,
       "lon": 8.5572012,
+      "menge": 1
+     },
+     {
+      "name": "dm Mörfelden-Walldorf",
+      "adresse": "Farmstraße 101, 64546 Mörfelden-Walldorf",
+      "km": 9.6,
+      "lat": 50.0122615,
+      "lon": 8.5865417,
       "menge": 1
      },
      {
