@@ -1,10 +1,19 @@
 {
- "stand": "2026-12-07T14:09:50.300Z",
+ "stand": "2026-12-07T14:12:48.180Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "deal:https://www.asphaltgold.com/products/nike-air-force-1-07-white-white",
+   "art": "Deal",
+   "titel": "💰 Deal: Nike Air Force 1 (Collabs/Sonder) für 89,00 €",
+   "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/Nusj91x62r8WxoARKYwC_CW2288-111-Nike-Air-Force-1-_2707-White-White-os-1.jpg?v=1749649611",
+   "link": "https://www.asphaltgold.com/products/nike-air-force-1-07-white-white",
+   "text": "asphaltgold.com · Nike Air Force 1 '07\nVerkauf ca. 110–200 € → Gewinn ca. +45,50 € (ROI 51 %)\nGröße prüfen, vorher verkaufte Preise checken.",
+   "zeit": "2026-12-07T14:12:48.180Z"
+  },
   {
    "schluessel": "filiale:3118196:1228",
    "art": "Filiale",
@@ -190,16 +199,6 @@
    "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
    "text": "24,95 € · dm Eschborn (10,4 km) · 1 Stück\nGinnheimer Straße 10-14, 65760 Eschborn\nIm Umkreis in 4 Filiale(n) vorrätig.",
    "zeit": "2026-12-06T09:02:47.150Z"
-  },
-  {
-   "schluessel": "filiale:3118196:2342",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0477414,8.6770512",
-   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "text": "24,95 € · dm Neu-Isenburg (13,8 km) · 1 Stück\nSchleussnerstraße 100b, 63263 Neu-Isenburg\nIm Umkreis in 4 Filiale(n) vorrätig.",
-   "zeit": "2026-12-06T08:46:41.339Z"
   }
  ],
  "filial": {
@@ -1661,8 +1660,12 @@
   "ware": [],
   "top": [
    {
+    "titel": "seat",
+    "menge": "100+"
+   },
+   {
     "titel": "karlsruhe",
-    "menge": "1000+"
+    "menge": "2000+"
    },
    {
     "titel": "sören steinhaus",
@@ -1673,20 +1676,20 @@
     "menge": "200+"
    },
    {
-    "titel": "ryan naderi",
-    "menge": "200+"
-   },
-   {
     "titel": "frank-walter steinmeier",
     "menge": "100+"
    },
    {
-    "titel": "bahnhof",
-    "menge": "2000+"
+    "titel": "ryan naderi",
+    "menge": "200+"
    },
    {
     "titel": "hanna öberg",
-    "menge": "500+"
+    "menge": "1000+"
+   },
+   {
+    "titel": "bahnhof",
+    "menge": "2000+"
    },
    {
     "titel": "miron muslić",
@@ -1694,10 +1697,6 @@
    },
    {
     "titel": "tote person",
-    "menge": "2000+"
-   },
-   {
-    "titel": "nvidia news",
     "menge": "2000+"
    }
   ]
@@ -1853,7 +1852,7 @@
     "preis": 79.99,
     "verfuegbar": true,
     "url": "https://afew-store.com/products/adidas-originals-samba-og-ftwwht-cblack-cgrani",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-ftwwht-cblack-cgrani-b75806-footwear_20_3E_20sneaker_d1eeee06-9854-42ed-93ac-a66a2d01fd20.jpg?v=1796651535",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-ftwwht-cblack-cgrani-b75806-footwear_20_3E_20sneaker_d1eeee06-9854-42ed-93ac-a66a2d01fd20.jpg?v=1796652676",
     "laden": "afew-store.com",
     "begriff": "samba"
    },
@@ -1883,6 +1882,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/D36Bb3Wic7MOBZSDkR16_ID1481-Adidas-Samba-OG-Brown-Putty-Grey-Gold-Metallic-os-1.jpg?v=1729867929",
     "laden": "asphaltgold.com",
     "begriff": "samba"
+   },
+   {
+    "titel": "Nike Air Force 1 '07",
+    "preis": 89,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/nike-air-force-1-07-white-white",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/Nusj91x62r8WxoARKYwC_CW2288-111-Nike-Air-Force-1-_2707-White-White-os-1.jpg?v=1749649611",
+    "laden": "asphaltgold.com",
+    "begriff": "dunk"
    },
    {
     "titel": "Carhartt WIP OG Cargo Pant",
@@ -2027,6 +2035,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/AI1203A609-001Gel1130BlackCream_1835.jpg?v=1774633971",
     "laden": "kith.com",
     "begriff": "asics"
+   },
+   {
+    "titel": "Nike Dunk Low Retro Premium",
+    "preis": 104,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/nike-dunk-low-retro-premium-cargo-khaki-medium-olive-sequoia-cargo-khaki",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/chdxm0waki-IB7746-300_Nike_Dunk-Low-Retro-Premium-Cargo-Khaki-Medium-Olive-Sequoia-Cargo-Khaki_os-1.jpg?v=1788954624",
+    "laden": "asphaltgold.com",
+    "begriff": "dunk"
    },
    {
     "titel": "Nike Wmns Dunk Low",
@@ -2189,15 +2206,6 @@
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/mr530sg_1.jpg?v=1719153684",
     "laden": "overkillshop.com",
     "begriff": "new balance"
-   },
-   {
-    "titel": "Nike Dunk Low Retro",
-    "preis": 119,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/nike-dunk-low-retro-shadow-brown-shadow-brown-coconut-milk",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/ocaku784f6-IM4415-201_Nike_Dunk-Low-Retro-Shadow-Brown-Shadow-Brown-Coconut-Milk_os-1.jpg?v=1791807849",
-    "laden": "asphaltgold.com",
-    "begriff": "dunk"
    },
    {
     "titel": "Nike Wmns Dunk Low",
@@ -2398,29 +2406,11 @@
     "begriff": "samba"
    },
    {
-    "titel": "Nike Air Jordan 3 Retro OG *World's Best Dad*",
-    "preis": 129,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/nikeair-jordan-3-retro-worlds-best-dad-sail-black-university-red-pale-ivory-palomino",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/empdlmujvp-IF4396-103_Nike_Air-Jordan-3-Retro-OG-Worlds-Best-Dad-Sail-Black-University-Red-Pale-Ivory-Palomino_os-1.jpg?v=1779369524",
-    "laden": "asphaltgold.com",
-    "begriff": "jordan"
-   },
-   {
     "titel": "Nike Dunk Low Retro Premium *Light British Tan*",
     "preis": 129,
     "verfuegbar": true,
     "url": "https://www.asphaltgold.com/products/nike-dunk-low-retro-premium-corduroy-light-british-tan-cinnamon-cargo-khaki",
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/x1dzbzriej-IB7746-201_Nike_Dunk-Low-Retro-Premium-Light-British-Tan-Cinnamon-Cargo-Khaki_os-1.jpg?v=1787145630",
-    "laden": "asphaltgold.com",
-    "begriff": "dunk"
-   },
-   {
-    "titel": "Nike Dunk Low *Next Nature*",
-    "preis": 129,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/nike-dunk-low-next-nature-baroque-brown-black-white-sail",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/HF4292_20200-Nike-Dunk-Low-Baroque-Brown-Black-White-Sail-os-1.jpg?v=1790172665",
     "laden": "asphaltgold.com",
     "begriff": "dunk"
    },
@@ -2830,6 +2820,33 @@
     "begriff": "new balance"
    },
    {
+    "titel": "New Balance 1890A - Truffle Salt / Silver Metallic",
+    "preis": 190,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/nwbu18909vf",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/New-Balance-1890A-U18909VF-Truffle-Salt-Silver-Metallic-U18909VF-01.jpg?v=1792514461",
+    "laden": "kith.com",
+    "begriff": "new balance"
+   },
+   {
+    "titel": "Giorgio Armani & Ronnie Fieg for '47 Wool Deconstructed Franchise LS Fitted Cap - Black",
+    "preis": 195,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/khma050222-001",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHMA050222-001-Detail.jpg?v=1791551534",
+    "laden": "kith.com",
+    "begriff": "cap"
+   },
+   {
+    "titel": "Nike x J Balvin Air Jordan 4 Retro *Lemonade*",
+    "preis": 199,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/nike-x-j-balvin-air-jordan-4-retro-lemonade-lemonade-multicolor",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/IW2872_20700-Nike-x-J-Balvin-Air-Jordan-4-Retro-Lemonade-Lemonade-Multicolor-os-1.jpg?v=1790172674",
+    "laden": "asphaltgold.com",
+    "begriff": "jordan"
+   },
+   {
     "titel": "Air Jordan 4 Retro OG \"Bred\"",
     "preis": 209,
     "verfuegbar": true,
@@ -2961,15 +2978,6 @@
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/nbu18907dn",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/u18907dn_2.jpg?v=1782729390",
-    "laden": "kith.com",
-    "begriff": "new balance"
-   },
-   {
-    "titel": "Ronnie Fieg & New Balance 2011 - Chocolate Truffle / Sepia Rose",
-    "preis": 210,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/nbu20119uf",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU20119UF-Front.jpg?v=1782226127",
     "laden": "kith.com",
     "begriff": "new balance"
    },
