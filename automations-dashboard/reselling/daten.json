@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T09:24:40.055Z",
+ "stand": "2026-12-07T09:27:40.120Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -553,6 +553,39 @@
  "pokemon": {
   "picks": [
    {
+    "id": "me06-114",
+    "name": "Evoli",
+    "nummer": "114",
+    "seltenheit": "Selten, Illustration",
+    "set": "Delta-Herrschaft",
+    "setId": "me06",
+    "release": "2026-11-06",
+    "bild": "https://assets.tcgdex.net/de/me/me06/114/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Evoli",
+    "preis": {
+     "tief": 7.9,
+     "trend": 19.93,
+     "schnitt7": 20.24,
+     "schnitt30": 20.28
+    },
+    "prozent": 0,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 7.9,
+     "ziel": 19.93,
+     "gewinn": 9.53,
+     "roi": 121,
+     "momentum": 0,
+     "spread": 12.03,
+     "score": 83,
+     "signal": "STRONG BUY"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     19.93
+    ]
+   },
+   {
     "id": "me03-118",
     "name": "Mega-Starmie-ex",
     "nummer": "118",
@@ -583,6 +616,7 @@
     "nurBewegung": true,
     "kurs": [
      31.98,
+     31.98,
      31.98
     ]
    },
@@ -594,7 +628,7 @@
     "set": "Wachsendes Chaos",
     "setId": "me04",
     "release": "2026-05-22",
-    "bild": "https://assets.tcgdex.net/en/me/me04/120/low.webp",
+    "bild": "https://assets.tcgdex.net/de/me/me04/120/low.webp",
     "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Azetts%20Gelassenheit",
     "preis": {
      "tief": 10,
@@ -616,6 +650,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     20.36,
      20.36,
      20.36
     ]
@@ -651,6 +686,7 @@
     "nurBewegung": true,
     "kurs": [
      34.83,
+     34.83,
      34.83
     ]
    },
@@ -685,7 +721,41 @@
     "nurBewegung": true,
     "kurs": [
      18.22,
+     18.22,
      18.22
+    ]
+   },
+   {
+    "id": "me06-111",
+    "name": "Groudon",
+    "nummer": "111",
+    "seltenheit": "Selten, Illustration",
+    "set": "Delta-Herrschaft",
+    "setId": "me06",
+    "release": "2026-11-06",
+    "bild": "https://assets.tcgdex.net/de/me/me06/111/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Groudon",
+    "preis": {
+     "tief": 10,
+     "trend": 17.53,
+     "schnitt7": 18.21,
+     "schnitt30": 17.76
+    },
+    "prozent": 3,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 10,
+     "ziel": 17.53,
+     "gewinn": 5.15,
+     "roi": 52,
+     "momentum": 3,
+     "spread": 7.53,
+     "score": 71,
+     "signal": "BUY"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     17.53
     ]
    },
    {
@@ -718,6 +788,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     17.08,
      17.08,
      17.08
     ]
@@ -753,6 +824,7 @@
     "nurBewegung": true,
     "kurs": [
      25.52,
+     25.52,
      25.52
     ]
    },
@@ -787,7 +859,74 @@
     "nurBewegung": true,
     "kurs": [
      34.51,
+     34.51,
      34.51
+    ]
+   },
+   {
+    "id": "me06-117",
+    "name": "Kecleon",
+    "nummer": "117",
+    "seltenheit": "Selten, Illustration",
+    "set": "Delta-Herrschaft",
+    "setId": "me06",
+    "release": "2026-11-06",
+    "bild": "https://assets.tcgdex.net/de/me/me06/117/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Kecleon",
+    "preis": {
+     "tief": 5.99,
+     "trend": 12.09,
+     "schnitt7": 12.28,
+     "schnitt30": 12.28
+    },
+    "prozent": 0,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 5.99,
+     "ziel": 12.09,
+     "gewinn": 4,
+     "roi": 67,
+     "momentum": 0,
+     "spread": 6.1,
+     "score": 63,
+     "signal": "BUY"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     12.09
+    ]
+   },
+   {
+    "id": "me06-139",
+    "name": "Johnson",
+    "nummer": "139",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "Delta-Herrschaft",
+    "setId": "me06",
+    "release": "2026-11-06",
+    "bild": "https://assets.tcgdex.net/de/me/me06/139/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Johnson",
+    "preis": {
+     "tief": 8.5,
+     "trend": 13.51,
+     "schnitt7": 13.64,
+     "schnitt30": 12.76
+    },
+    "prozent": 7,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 8.5,
+     "ziel": 13.51,
+     "gewinn": 2.83,
+     "roi": 33,
+     "momentum": 7,
+     "spread": 5.01,
+     "score": 62,
+     "signal": "BUY"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     13.51
     ]
    },
    {
@@ -820,6 +959,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     35.84,
      35.84,
      35.84
     ]
@@ -855,7 +995,41 @@
     "nurBewegung": true,
     "kurs": [
      21.59,
+     21.59,
      21.59
+    ]
+   },
+   {
+    "id": "30th-153",
+    "name": "Feelinara-ex",
+    "nummer": "153",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "30 Jahre",
+    "setId": "30th",
+    "release": "2026-09-16",
+    "bild": "https://assets.tcgdex.net/de/me/30th/153/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Feelinara-ex",
+    "preis": {
+     "tief": 16,
+     "trend": 26.58,
+     "schnitt7": 27.93,
+     "schnitt30": 28.69
+    },
+    "prozent": -3,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 16,
+     "ziel": 26.58,
+     "gewinn": 7.75,
+     "roi": 48,
+     "momentum": -3,
+     "spread": 10.58,
+     "score": 60,
+     "signal": "BUY"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     26.58
     ]
    },
    {
@@ -889,7 +1063,140 @@
     "nurBewegung": true,
     "kurs": [
      19.11,
+     19.11,
      19.11
+    ]
+   },
+   {
+    "id": "me06-106",
+    "name": "Fukano",
+    "nummer": "106",
+    "seltenheit": "Selten, Illustration",
+    "set": "Delta-Herrschaft",
+    "setId": "me06",
+    "release": "2026-11-06",
+    "bild": "https://assets.tcgdex.net/de/me/me06/106/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Fukano",
+    "preis": {
+     "tief": 4.8,
+     "trend": 9.3,
+     "schnitt7": 9.43,
+     "schnitt30": 9.49
+    },
+    "prozent": -1,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 4.8,
+     "ziel": 9.3,
+     "gewinn": 2.54,
+     "roi": 53,
+     "momentum": -1,
+     "spread": 4.5,
+     "score": 57,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     9.3
+    ]
+   },
+   {
+    "id": "me06-137",
+    "name": "Mega-Golgantes-ex",
+    "nummer": "137",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "Delta-Herrschaft",
+    "setId": "me06",
+    "release": "2026-11-06",
+    "bild": "https://assets.tcgdex.net/de/me/me06/137/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Golgantes-ex",
+    "preis": {
+     "tief": 17,
+     "trend": 21.43,
+     "schnitt7": 22.21,
+     "schnitt30": 20.89
+    },
+    "prozent": 6,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 17,
+     "ziel": 21.43,
+     "gewinn": 1.86,
+     "roi": 11,
+     "momentum": 6,
+     "spread": 4.43,
+     "score": 53,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     21.43
+    ]
+   },
+   {
+    "id": "me06-135",
+    "name": "Mega-Tectass-ex",
+    "nummer": "135",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "Delta-Herrschaft",
+    "setId": "me06",
+    "release": "2026-11-06",
+    "bild": "https://assets.tcgdex.net/de/me/me06/135/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Tectass-ex",
+    "preis": {
+     "tief": 11.37,
+     "trend": 17.37,
+     "schnitt7": 18.36,
+     "schnitt30": 18.26
+    },
+    "prozent": 1,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 11.37,
+     "ziel": 17.37,
+     "gewinn": 3.63,
+     "roi": 32,
+     "momentum": 1,
+     "spread": 6,
+     "score": 53,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     17.37
+    ]
+   },
+   {
+    "id": "30th-155",
+    "name": "Jirachi-ex",
+    "nummer": "155",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "30 Jahre",
+    "setId": "30th",
+    "release": "2026-09-16",
+    "bild": "https://assets.tcgdex.net/de/me/30th/155/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Jirachi-ex",
+    "preis": {
+     "tief": 18,
+     "trend": 25.81,
+     "schnitt7": 27,
+     "schnitt30": 27.85
+    },
+    "prozent": -3,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 18,
+     "ziel": 25.81,
+     "gewinn": 5.02,
+     "roi": 28,
+     "momentum": -3,
+     "spread": 7.81,
+     "score": 53,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     25.81
     ]
    },
    {
@@ -922,6 +1229,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     32,
      32,
      32
     ]
@@ -957,6 +1265,7 @@
     "nurBewegung": true,
     "kurs": [
      13.52,
+     13.52,
      13.52
     ]
    },
@@ -990,6 +1299,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     10.65,
      10.65,
      10.65
     ]
@@ -1025,7 +1335,41 @@
     "nurBewegung": true,
     "kurs": [
      8.71,
+     8.71,
      8.71
+    ]
+   },
+   {
+    "id": "30th-150",
+    "name": "Pikachu-ex",
+    "nummer": "150",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "30 Jahre",
+    "setId": "30th",
+    "release": "2026-09-16",
+    "bild": "https://assets.tcgdex.net/de/me/30th/150/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pikachu-ex",
+    "preis": {
+     "tief": 30,
+     "trend": 38.87,
+     "schnitt7": 42.64,
+     "schnitt30": 44.58
+    },
+    "prozent": -4,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 30,
+     "ziel": 38.87,
+     "gewinn": 5.43,
+     "roi": 18,
+     "momentum": -4,
+     "spread": 8.87,
+     "score": 48,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     38.87
     ]
    },
    {
@@ -1059,7 +1403,74 @@
     "nurBewegung": true,
     "kurs": [
      32.28,
+     32.28,
      32.28
+    ]
+   },
+   {
+    "id": "30th-c-027",
+    "name": "Arceus-VSTAR",
+    "nummer": "027",
+    "seltenheit": "Keine",
+    "set": "30 Jahre: Klassische Sammlung",
+    "setId": "30th-c",
+    "release": "2026-09-16",
+    "bild": "",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Arceus-VSTAR",
+    "preis": {
+     "tief": 6.9,
+     "trend": 10.14,
+     "schnitt7": 10.76,
+     "schnitt30": 10.79
+    },
+    "prozent": 0,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 6.9,
+     "ziel": 10.14,
+     "gewinn": 1.23,
+     "roi": 18,
+     "momentum": 0,
+     "spread": 3.24,
+     "score": 46,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     10.14
+    ]
+   },
+   {
+    "id": "30th-c-018",
+    "name": "Gengar",
+    "nummer": "018",
+    "seltenheit": "Keine",
+    "set": "30 Jahre: Klassische Sammlung",
+    "setId": "30th-c",
+    "release": "2026-09-16",
+    "bild": "",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Gengar",
+    "preis": {
+     "tief": 37,
+     "trend": 44.15,
+     "schnitt7": 45.93,
+     "schnitt30": 45.33
+    },
+    "prozent": 1,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 37,
+     "ziel": 44.15,
+     "gewinn": 3.44,
+     "roi": 9,
+     "momentum": 1,
+     "spread": 7.15,
+     "score": 45,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     44.15
     ]
    }
   ],
@@ -1119,16 +1530,16 @@
     "rat": "Älteres Set: Nachschub wird knapp - gefragte Karten und versiegelte Ware steigen eher."
    }
   ],
-  "geprueft": 403,
+  "geprueft": 668,
   "statistik": {
-   "karten": 403,
-   "mitPreis": 403,
-   "imBudget": 19,
+   "karten": 668,
+   "mitPreis": 668,
+   "imBudget": 52,
    "steigend": 0,
-   "fallend": 1
+   "fallend": 4
   },
   "quelle": "TCGdex",
-  "stand": "2026-12-07T08:30:30.598Z"
+  "stand": "2026-12-07T09:27:30.361Z"
  },
  "trends": {
   "ware": [],
@@ -1194,6 +1605,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/HQ2851-100_1.jpg?v=1752668253",
     "laden": "overkillshop.com",
     "begriff": "dunk"
+   },
+   {
+    "titel": "Speedcat LTH",
+    "preis": 55,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/puma-speedcat-lth-401603-01-white-toasted-almond",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/401603-01_1.jpg?v=1744613876",
+    "laden": "overkillshop.com",
+    "begriff": "new era"
    },
    {
     "titel": "Asics GEL-1130",
@@ -1529,6 +1949,15 @@
     "begriff": "dunk"
    },
    {
+    "titel": "Samba OG Mule",
+    "preis": 109,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/adidas-samba-og-mule-kh7719-cream-white-cream-white-gold-metallic",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/KH7719_1.jpg?v=1790759721",
+    "laden": "overkillshop.com",
+    "begriff": "samba"
+   },
+   {
     "titel": "New Balance 740",
     "preis": 109,
     "verfuegbar": true,
@@ -1610,13 +2039,13 @@
     "begriff": "dunk"
    },
    {
-    "titel": "U740WM2",
+    "titel": "Air Force 1 Mid '07",
     "preis": 119,
     "verfuegbar": true,
-    "url": "https://www.overkillshop.com/products/new-balance-u740wm2-white-silver-metallic-reflection",
-    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/U740WM2_1.jpg?v=1735819605",
+    "url": "https://www.overkillshop.com/products/nike-air-force-1-mid-07cw2289-111-white-white",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/CW2289-111_1.jpg?v=1794298625",
     "laden": "overkillshop.com",
-    "begriff": "new balance"
+    "begriff": "dunk"
    },
    {
     "titel": "MR530EWB",
@@ -1624,6 +2053,15 @@
     "verfuegbar": true,
     "url": "https://www.overkillshop.com/products/new-balance-mr530ewb-mr530ewb-white-black",
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/mr530ewb_1.jpg?v=1715986430",
+    "laden": "overkillshop.com",
+    "begriff": "new balance"
+   },
+   {
+    "titel": "U740WM2",
+    "preis": 119,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/new-balance-u740wm2-white-silver-metallic-reflection",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/U740WM2_1.jpg?v=1735819605",
     "laden": "overkillshop.com",
     "begriff": "new balance"
    },
@@ -2031,15 +2469,6 @@
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/FJ9259-101_1_0d3aee99-d61e-4fff-a3ba-24b9cbde9a73.jpg?v=1725528858",
     "laden": "overkillshop.com",
     "begriff": "dunk"
-   },
-   {
-    "titel": "Samba Bowling",
-    "preis": 159,
-    "verfuegbar": true,
-    "url": "https://www.overkillshop.com/products/adidas-samba-bowling-ki9995-core-black-footwear-white-ecru-tint",
-    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/KI9995_1REL.01.12.2026.jpg?v=1790078526",
-    "laden": "overkillshop.com",
-    "begriff": "samba"
    },
    {
     "titel": "M1906RER",
