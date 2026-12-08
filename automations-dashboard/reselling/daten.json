@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T08:51:52.663Z",
+ "stand": "2026-12-08T08:55:05.123Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -193,9 +193,51 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-08T08:40:08.273Z",
+  "stand": "2026-12-08T08:55:10.631Z",
   "filialen": 148,
   "produkte": [
+   {
+    "dan": "3118148",
+    "name": "Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
+    "preis": 24.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
+    "link": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Bad Soden am Taunus",
+      "adresse": "Königsteiner Straße 76, 65812 Bad Soden am Taunus",
+      "km": 8.3,
+      "lat": 50.1434547,
+      "lon": 8.5023642,
+      "menge": 1
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 4
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Leipziger Straße 41-43, 60487 Frankfurt am Main",
+      "km": 12.8,
+      "lat": 50.122246,
+      "lon": 8.6463548,
+      "menge": 4
+     },
+     {
+      "name": "dm Wiesbaden",
+      "adresse": "Berliner Straße 279, 65205 Wiesbaden",
+      "km": 13.4,
+      "lat": 50.0537018,
+      "lon": 8.3006459,
+      "menge": 2
+     }
+    ]
+   },
    {
     "dan": "3117665",
     "name": "alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
@@ -243,6 +285,64 @@
       "lat": 50.121564,
       "lon": 8.648177,
       "menge": 2
+     }
+    ]
+   },
+   {
+    "dan": "3118178",
+    "name": "share Adventskalender 2026 Teilen macht glücklich, 1 St",
+    "preis": 49.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1779260728/assets/pas/images/11789cd3-4ff2-4ea6-b978-f8afef2eac0b/share-adventskalender-2026-teilen-macht-gluecklich",
+    "link": "https://www.dm.de/p/d/3118178/share-adventskalender-2026-teilen-macht-gluecklich",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Kriftel",
+      "adresse": "Kapellenstraße 48, 65830 Kriftel",
+      "km": 2.5,
+      "lat": 50.0815926,
+      "lon": 8.4565918,
+      "menge": 1
+     },
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 5
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
+      "km": 9.3,
+      "lat": 50.1237366,
+      "lon": 8.5865988,
+      "menge": 2
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 14
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Kaiserstraße 75, 60329 Frankfurt am Main",
+      "km": 13.5,
+      "lat": 50.107657,
+      "lon": 8.666246,
+      "menge": 2
+     },
+     {
+      "name": "dm Wiesbaden",
+      "adresse": "Rostocker Straße 2, 65191 Wiesbaden",
+      "km": 14.2,
+      "lat": 50.0881463,
+      "lon": 8.2897918,
+      "menge": 1
      }
     ]
    },
@@ -306,15 +406,6 @@
     ]
    },
    {
-    "dan": "3069881",
-    "name": "pukka Adventskalender 2026 Bio-Tee Wohlfühlkalender (24 Beutel), 1 St",
-    "preis": 12.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790721481/assets/pas/images/91d0a0bc-3d17-4bf7-a32d-c43346c483e9/pukka-adventskalender-2026-bio-tee-wohlfuehlkalender-24-beutel",
-    "link": "https://www.dm.de/p/d/3069881/pukka-adventskalender-2026-bio-tee-wohlfuehlkalender-24-beutel",
-    "begriff": "adventskalender",
-    "vorrat": []
-   },
-   {
     "dan": "3118166",
     "name": "Balea Adventskalender 2026 Warm Wishes, 1 St",
     "preis": 16.95,
@@ -329,7 +420,7 @@
     "preis": 24.95,
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
     "link": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
-    "begriff": "adventskalender",
+    "begriff": "beauty adventskalender",
     "vorrat": [
      {
       "name": "dm Eschborn",
@@ -588,6 +679,7 @@
      20.03,
      20.03,
      20.03,
+     20.03,
      20.03
     ]
    },
@@ -621,6 +713,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     20.83,
      20.83,
      20.83,
      20.83,
@@ -660,6 +753,7 @@
      32.33,
      32.33,
      32.33,
+     32.33,
      32.33
     ]
    },
@@ -693,6 +787,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     17.98,
      17.98,
      17.98,
      17.98,
@@ -732,6 +827,7 @@
      37.9,
      37.9,
      37.9,
+     37.9,
      37.9
     ]
    },
@@ -765,6 +861,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     16.93,
      16.93,
      16.93,
      16.93,
@@ -806,6 +903,7 @@
      17.55,
      17.55,
      17.55,
+     17.55,
      17.55
     ]
    },
@@ -839,6 +937,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     33.94,
      33.94,
      33.94,
      33.94,
@@ -878,6 +977,7 @@
      34.89,
      34.89,
      34.89,
+     34.89,
      34.89
     ]
    },
@@ -914,6 +1014,7 @@
      27.73,
      27.73,
      27.73,
+     27.73,
      27.73
     ]
    },
@@ -947,6 +1048,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     8.92,
      8.92,
      8.92,
      8.92,
@@ -990,6 +1092,7 @@
      13.96,
      13.96,
      13.96,
+     13.96,
      13.96
     ]
    },
@@ -1023,6 +1126,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     21.02,
      21.02,
      21.02,
      21.02,
@@ -1064,6 +1168,7 @@
      11.79,
      11.79,
      11.79,
+     11.79,
      11.79
     ]
    },
@@ -1097,6 +1202,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     46.42,
      46.42,
      46.42,
      46.42,
@@ -1138,6 +1244,7 @@
      9.25,
      9.25,
      9.25,
+     9.25,
      9.25
     ]
    },
@@ -1174,6 +1281,7 @@
      13.66,
      13.66,
      13.66,
+     13.66,
      13.66
     ]
    },
@@ -1207,6 +1315,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     21.89,
      21.89,
      21.89,
      21.89,
@@ -1250,6 +1359,7 @@
      17.82,
      17.82,
      17.82,
+     17.82,
      17.82
     ]
    },
@@ -1283,6 +1393,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     32.98,
      32.98,
      32.98,
      32.98,
@@ -1322,6 +1433,7 @@
      25.94,
      25.94,
      25.94,
+     25.94,
      25.94
     ]
    },
@@ -1355,6 +1467,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     25.64,
      25.64,
      25.64,
      25.64,
@@ -1394,6 +1507,7 @@
      18.71,
      18.71,
      18.71,
+     18.71,
      18.71
     ]
    },
@@ -1430,6 +1544,7 @@
      8.94,
      8.94,
      8.94,
+     8.94,
      8.94
     ]
    },
@@ -1463,6 +1578,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     44.63,
      44.63,
      44.63,
      44.63,
@@ -1521,6 +1637,7 @@
      39.15,
      39.15,
      39.15,
+     39.15,
      39.15
     ]
    },
@@ -1554,6 +1671,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     10.17,
      10.17,
      10.17,
      10.17,
@@ -1595,6 +1713,7 @@
      10.51,
      10.51,
      10.51,
+     10.51,
      10.51
     ]
    },
@@ -1628,6 +1747,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     31.12,
      31.12,
      31.12,
      31.12,
@@ -1691,16 +1811,16 @@
     "rat": "Älteres Set: Nachschub wird knapp - gefragte Karten und versiegelte Ware steigen eher."
    }
   ],
-  "geprueft": 963,
+  "geprueft": 668,
   "statistik": {
-   "karten": 963,
+   "karten": 668,
    "mitPreis": 668,
    "imBudget": 53,
    "steigend": 1,
    "fallend": 2
   },
-  "quelle": "TCGdex + pokemontcg.io",
-  "stand": "2026-12-08T07:58:05.471Z"
+  "quelle": "TCGdex",
+  "stand": "2026-12-08T08:54:46.544Z"
  },
  "trends": {
   "ware": [],
@@ -1734,12 +1854,12 @@
     "menge": "100+"
    },
    {
-    "titel": "dan thy influencerin",
-    "menge": "500+"
-   },
-   {
     "titel": "hsv tickets",
     "menge": "1000+"
+   },
+   {
+    "titel": "dan thy influencerin",
+    "menge": "500+"
    },
    {
     "titel": "dorsten",
@@ -1749,15 +1869,6 @@
  },
  "live": {
   "treffer": [
-   {
-    "titel": "Asics GEL-1130",
-    "preis": 59,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/asics-gel-1130-black-pure-silver",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/c2ypbmhf7s7-1201A906-001_Asics_GEL-1130-Black-Pure-Silver_os-1.jpg?v=1768574492",
-    "laden": "asphaltgold.com",
-    "begriff": "asics"
-   },
    {
     "titel": "Nike Dunk Low Retro Premium *Corduroy*",
     "preis": 60,
@@ -1820,6 +1931,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KH5936-102-Front.jpg?v=1755618403",
     "laden": "kith.com",
     "begriff": "cap"
+   },
+   {
+    "titel": "Asics GEL-1130",
+    "preis": 65,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/asics-gel-1130-black-pure-silver",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/c2ypbmhf7s7-1201A906-001_Asics_GEL-1130-Black-Pure-Silver_os-1.jpg?v=1768574492",
+    "laden": "asphaltgold.com",
+    "begriff": "asics"
    },
    {
     "titel": "Ronnie Fieg & '47 for the New York Knicks Classic Cap - Nocturnal",
@@ -1903,24 +2023,6 @@
     "begriff": "dunk"
    },
    {
-    "titel": "Adidas Samba OG",
-    "preis": 85,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/adidas-samba-og-brown-putty-grey-gold-metallic",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/D36Bb3Wic7MOBZSDkR16_ID1481-Adidas-Samba-OG-Brown-Putty-Grey-Gold-Metallic-os-1.jpg?v=1729867929",
-    "laden": "asphaltgold.com",
-    "begriff": "samba"
-   },
-   {
-    "titel": "New Balance 204L",
-    "preis": 86,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/new-balance-u204lv1-mushroom-arid-stone",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/afiftP1wBv0VJ50PgcWD_U204LMMA-New-Balance-U204LV1-Mushroom-Arid-Stone-OS-1.jpg?v=1752147410",
-    "laden": "asphaltgold.com",
-    "begriff": "new balance"
-   },
-   {
     "titel": "Carhartt WIP OG Cargo Pant",
     "preis": 89.99,
     "verfuegbar": true,
@@ -1984,6 +2086,15 @@
     "begriff": "samba"
    },
    {
+    "titel": "Adidas Samba OG",
+    "preis": 98,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/adidas-samba-og-brown-putty-grey-gold-metallic",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/D36Bb3Wic7MOBZSDkR16_ID1481-Adidas-Samba-OG-Brown-Putty-Grey-Gold-Metallic-os-1.jpg?v=1729867929",
+    "laden": "asphaltgold.com",
+    "begriff": "samba"
+   },
+   {
     "titel": "Wmns Air Jordan 3 Retro Starfish",
     "preis": 99,
     "verfuegbar": true,
@@ -2020,24 +2131,6 @@
     "begriff": "new era"
    },
    {
-    "titel": "Adidas Samba OG",
-    "preis": 99,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/adidas-samba-og-fox-brown-off-white-gum-4",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/DuPB6FvkO9IZC9uLnZoz-JR0892-Adidas-Samba-OG-Fox-Brown-Off-White-Gum-4-os-1.jpg?v=1760624312",
-    "laden": "asphaltgold.com",
-    "begriff": "samba"
-   },
-   {
-    "titel": "Adidas Samba OG",
-    "preis": 99,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/adidas-samba-og-medium-dark-khaki-off-white-gum-4",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/dgJbTeRcxNzVbxR9sIjv-JR0890-Adidas-Samba-OG-Medium-Dark-Khaki-Off-White-Gum-4-os-1.jpg?v=1760692097",
-    "laden": "asphaltgold.com",
-    "begriff": "samba"
-   },
-   {
     "titel": "Nike Dunk Low Retro Premium",
     "preis": 104,
     "verfuegbar": true,
@@ -2063,15 +2156,6 @@
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/shjupdpq6t-IH3979_Adidas_Samba-OG-W-Snake-Maroon-Crew-White-Gold-Metallic_os-1.jpg?v=1765977525",
     "laden": "asphaltgold.com",
     "begriff": "samba"
-   },
-   {
-    "titel": "New Balance 740",
-    "preis": 109,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/new-balance-u740in2-incense",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/vzdlq79npI6glxqmc4Z5_U740IN2-New-Balance-U740IN2-Incense-OS-1.jpg?v=1734096916",
-    "laden": "asphaltgold.com",
-    "begriff": "new balance"
    },
    {
     "titel": "Samba Bowling",
@@ -2194,6 +2278,15 @@
     "titel": "Adidas Samba OG",
     "preis": 119,
     "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/adidas-samba-og-fox-brown-off-white-gum-4",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/DuPB6FvkO9IZC9uLnZoz-JR0892-Adidas-Samba-OG-Fox-Brown-Off-White-Gum-4-os-1.jpg?v=1760624312",
+    "laden": "asphaltgold.com",
+    "begriff": "samba"
+   },
+   {
+    "titel": "Adidas Samba OG",
+    "preis": 119,
+    "verfuegbar": true,
     "url": "https://www.asphaltgold.com/products/adidas-samba-og-dark-brown-off-white-gum-4",
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/v1Rq5EN5CHNzUB00dWE0-JR0891-Adidas-Samba-OG-Dark-Brown-Off-White-Gum-4-os-1.jpg?v=1760363757",
     "laden": "asphaltgold.com",
@@ -2205,6 +2298,15 @@
     "verfuegbar": true,
     "url": "https://www.asphaltgold.com/products/adidas-samba-og-w-snake-crew-white-earth-strata-maroon",
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/cp3zilo9k2t-IH3980_Adidas_Samba-OG-W_Snake_Crew-White-Earth-Strata-Maroon_os-1.jpg?v=1765978912",
+    "laden": "asphaltgold.com",
+    "begriff": "samba"
+   },
+   {
+    "titel": "Adidas Samba OG",
+    "preis": 119,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/adidas-samba-og-medium-dark-khaki-off-white-gum-4",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/dgJbTeRcxNzVbxR9sIjv-JR0890-Adidas-Samba-OG-Medium-Dark-Khaki-Off-White-Gum-4-os-1.jpg?v=1760692097",
     "laden": "asphaltgold.com",
     "begriff": "samba"
    },
@@ -2351,6 +2453,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/x1dzbzriej-IB7746-201_Nike_Dunk-Low-Retro-Premium-Light-British-Tan-Cinnamon-Cargo-Khaki_os-1.jpg?v=1787145630",
     "laden": "asphaltgold.com",
     "begriff": "dunk"
+   },
+   {
+    "titel": "New Balance 740",
+    "preis": 129,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/new-balance-u740in2-incense",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/vzdlq79npI6glxqmc4Z5_U740IN2-New-Balance-U740IN2-Incense-OS-1.jpg?v=1734096916",
+    "laden": "asphaltgold.com",
+    "begriff": "new balance"
    },
    {
     "titel": "Nike Kobe Dunk Low Protro",
@@ -2585,6 +2696,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/U99076B_1.jpg?v=1782109033",
     "laden": "overkillshop.com",
     "begriff": "new era"
+   },
+   {
+    "titel": "New Balance M1906AD",
+    "preis": 159,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/new-balance-m1906ad-calm-taupe-angora",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/fcda1258c967fb407a8693d44bdf46d3c5273986_M1906AD_New_Balance_M1906AD_Calm_Taupe_Angora_os_1.jpg?v=1735910213",
+    "laden": "asphaltgold.com",
+    "begriff": "new balance"
    },
    {
     "titel": "Asics GEL-NYC",
