@@ -1,10 +1,30 @@
 {
- "stand": "2026-12-08T21:21:27.810Z",
+ "stand": "2026-12-08T21:24:27.166Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3117665:2040",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787558077/assets/pas/images/260614bb-a00b-4ec8-b592-8e533005cf0e/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1086268,8.6273783",
+   "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
+   "text": "19,95 € · dm Frankfurt am Main (10,9 km) · 1 Stück\nEuropa-Allee 130, 60486 Frankfurt am Main\nIm Umkreis in 5 Filiale(n) vorrätig.",
+   "zeit": "2026-12-08T21:24:27.166Z"
+  },
+  {
+   "schluessel": "filiale:3118686:1390",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: ebelin Adventskalender Beauty & Hair 2026, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1216443,8.479672",
+   "shop": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
+   "text": "32,95 € · dm Liederbach am Taunus (5,8 km) · 7 Stück\nHöchster Straße 1, 65835 Liederbach am Taunus\nIm Umkreis in 5 Filiale(n) vorrätig.",
+   "zeit": "2026-12-08T21:24:27.166Z"
+  },
   {
    "schluessel": "filiale:3118686:1390",
    "art": "Filiale",
@@ -174,28 +194,10 @@
    "link": "https://afew-store.com/products/nike-kobe-dunk-low-protro-anthracite-anthracite-sundial",
    "text": "afew-store.com · Nike Kobe Dunk Low Protro\nVerkauf ca. 200–320 € → Gewinn ca. +99,01 € (ROI 76 %)\nGröße prüfen, vorher verkaufte Preise checken.",
    "zeit": "2026-12-07T17:49:29.273Z"
-  },
-  {
-   "schluessel": "deal:https://www.asphaltgold.com/products/nikeair-jordan-3-retro-og-spring-is-in-the-air-sail-jade-aura-aura-iced-carmine",
-   "art": "Deal",
-   "titel": "💰 Deal: Air Jordan 3 Retro für 131,00 €",
-   "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/9ev98hkv97g-IF4396-100_Nike_Air-Jordan-3-Retro-OG--Spring-is-in-the-Air_Sail-Jade-Aura-Aura-Iced-Carmine_os-1.jpg?v=1773241881",
-   "link": "https://www.asphaltgold.com/products/nikeair-jordan-3-retro-og-spring-is-in-the-air-sail-jade-aura-aura-iced-carmine",
-   "text": "asphaltgold.com · Nike Air Jordan 3 Retro OG *Spring is in the Air*\nVerkauf ca. 200–290 € → Gewinn ca. +84,50 € (ROI 65 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-07T17:49:29.273Z"
-  },
-  {
-   "schluessel": "deal:https://www.sneakersnstuff.com/products/jordan-air-jordan-4-retro-comic-ja1135-100",
-   "art": "Deal",
-   "titel": "💰 Deal: Air Jordan 4 Retro für 147,00 €",
-   "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/JA1135-100_1.jpg?v=1783931481",
-   "link": "https://www.sneakersnstuff.com/products/jordan-air-jordan-4-retro-comic-ja1135-100",
-   "text": "sneakersnstuff.com · Air Jordan 4 Retro \"Comic\"\nVerkauf ca. 220–320 € → Gewinn ca. +91,00 € (ROI 62 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-07T17:43:22.298Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-08T21:08:19.871Z",
+  "stand": "2026-12-08T21:24:32.575Z",
   "filialen": 148,
   "produkte": [
    {
@@ -232,6 +234,14 @@
      },
      {
       "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
+      "km": 10.9,
+      "lat": 50.1086268,
+      "lon": 8.6273783,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
       "adresse": "Leipziger Straße 28, 60487 Frankfurt am Main",
       "km": 12.9,
       "lat": 50.121564,
@@ -257,6 +267,14 @@
     "link": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
     "begriff": "adventskalender",
     "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 7
+     },
      {
       "name": "dm Eschborn",
       "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
@@ -1742,16 +1760,28 @@
   "ware": [],
   "top": [
    {
+    "titel": "berghausener blumentopf",
+    "menge": "200+"
+   },
+   {
+    "titel": "koblenz",
+    "menge": "200+"
+   },
+   {
     "titel": "thomas de maizière",
-    "menge": "1000+"
+    "menge": "2000+"
    },
    {
     "titel": "de maiziere",
-    "menge": "500+"
+    "menge": "1000+"
    },
    {
     "titel": "julianne moore",
     "menge": "200+"
+   },
+   {
+    "titel": "tatort spätschicht",
+    "menge": "100+"
    },
    {
     "titel": "enzo fernández",
@@ -1762,24 +1792,12 @@
     "menge": "100+"
    },
    {
-    "titel": "tatort spätschicht",
-    "menge": "100+"
-   },
-   {
-    "titel": "tino chrupalla",
-    "menge": "200+"
-   },
-   {
     "titel": "ozonloch",
     "menge": "200+"
    },
    {
-    "titel": "bayer",
+    "titel": "tino chrupalla",
     "menge": "200+"
-   },
-   {
-    "titel": "أستون فيلا ضد بي اس جي",
-    "menge": "100+"
    }
   ]
  },
@@ -2659,15 +2677,6 @@
     "begriff": "asics"
    },
    {
-    "titel": "Gel-Transcend FJ",
-    "preis": 160,
-    "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/asics-sportstyle-gel-transcend-fj-1203b050-200",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/1203B050-200_01.jpg?v=1793975548",
-    "laden": "sneakersnstuff.com",
-    "begriff": "asics"
-   },
-   {
     "titel": "ASICS GEL-NYC - Khaki / Pure Silver",
     "preis": 160,
     "verfuegbar": true,
@@ -2754,6 +2763,15 @@
     "verfuegbar": true,
     "url": "https://www.sneakersnstuff.com/products/asics-sportstyle-gel-kayano-14-1201a019-006",
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/1201A019-006-01.jpg?v=1776285727",
+    "laden": "sneakersnstuff.com",
+    "begriff": "asics"
+   },
+   {
+    "titel": "Gel-Kayano 14",
+    "preis": 170,
+    "verfuegbar": true,
+    "url": "https://www.sneakersnstuff.com/products/asics-sportstyle-gel-kayano-14-1203a537-110",
+    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/1203a537-110_1.jpg?v=1776269107",
     "laden": "sneakersnstuff.com",
     "begriff": "asics"
    },
@@ -2857,6 +2875,15 @@
     "begriff": "new balance"
    },
    {
+    "titel": "Air Jordan WMNS 4 Retro",
+    "preis": 189.99,
+    "verfuegbar": true,
+    "url": "https://afew-store.com/products/air-jordan-wmns-4-retro-pearl-pink-iced-carmine-coconut-milk",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-wmns-4-retro-pearl-pink-iced-carmine-coconut-milk-ib6716-600-footwear_20_3E_20sneaker.jpg?v=1777297595",
+    "laden": "afew-store.com",
+    "begriff": "jordan"
+   },
+   {
     "titel": "11 Retro \"Green Screen\"",
     "preis": 190,
     "verfuegbar": true,
@@ -2893,20 +2920,20 @@
     "begriff": "jordan"
    },
    {
-    "titel": "ASICS x Cecilie Bahnsen GEL-KINETIC FR - Black Coffee",
-    "preis": 200,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/asi1203b171-001",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/Screenshot2026-08-31at4.49.47PM.jpg?v=1790063066",
-    "laden": "kith.com",
-    "begriff": "asics"
-   },
-   {
     "titel": "ASICS x Cecilie Bahnsen GEL-KINETIC FR - Grey",
     "preis": 200,
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/asi1203b171-020",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/Screenshot2026-09-07at10.32.41AM.jpg?v=1790063065",
+    "laden": "kith.com",
+    "begriff": "asics"
+   },
+   {
+    "titel": "ASICS x Cecilie Bahnsen GEL-KINETIC FR - Black Coffee",
+    "preis": 200,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/asi1203b171-001",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/Screenshot2026-08-31at4.49.47PM.jpg?v=1790063066",
     "laden": "kith.com",
     "begriff": "asics"
    },
@@ -2952,15 +2979,6 @@
     "verfuegbar": true,
     "url": "https://afew-store.com/products/air-jordan-6-retro-white-white-lt-crimson-black",
     "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-6-retro-white-white-lt-crimson-black-ct8529-105-footwear_20_3E_20sneaker.jpg?v=1796396297",
-    "laden": "afew-store.com",
-    "begriff": "jordan"
-   },
-   {
-    "titel": "AIR JORDAN 4 RETRO OG",
-    "preis": 209.99,
-    "verfuegbar": true,
-    "url": "https://afew-store.com/products/air-jordan-4-retro-black-fire-red-cement-grey-summit-white-ix8180-001",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-4-retro-black-fire-red-cement-grey-summit-white-ix8180-001-ix8180-001-footwear_20_3E_20sneaker.jpg?v=1796750166",
     "laden": "afew-store.com",
     "begriff": "jordan"
    },
