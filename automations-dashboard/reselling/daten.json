@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T04:09:59.118Z",
+ "stand": "2026-12-08T04:13:03.295Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -1013,6 +1013,18 @@
   ],
   "top": [
    {
+    "titel": "a7",
+    "menge": "100+"
+   },
+   {
+    "titel": "torwart",
+    "menge": "100+"
+   },
+   {
+    "titel": "καιρόσ",
+    "menge": "1000+"
+   },
+   {
     "titel": "handball",
     "menge": "100+"
    },
@@ -1026,7 +1038,7 @@
    },
    {
     "titel": "pelicans – warriors",
-    "menge": "100+"
+    "menge": "200+"
    },
    {
     "titel": "sicherheitslücke",
@@ -1039,18 +1051,6 @@
    {
     "titel": "champions league achtelfinale",
     "menge": "100+"
-   },
-   {
-    "titel": "necati akpınar",
-    "menge": "200+"
-   },
-   {
-    "titel": "seahawks – cowboys",
-    "menge": "1000+"
-   },
-   {
-    "titel": "vollmond dezember 2026",
-    "menge": "200+"
    }
   ]
  },
@@ -2290,20 +2290,20 @@
     "begriff": "new balance"
    },
    {
-    "titel": "Kith & New Balance Made in USA 990v4 - Dusty Mauve",
-    "preis": 220,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/nbu990tk4",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU990TK4-Front.jpg?v=1777988030",
-    "laden": "kith.com",
-    "begriff": "new balance"
-   },
-   {
     "titel": "Kith & New Balance Made in USA 990v3 - Hallow",
     "preis": 220,
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/nbu990kt3",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU990KT3-Front.jpg?v=1777988031",
+    "laden": "kith.com",
+    "begriff": "new balance"
+   },
+   {
+    "titel": "Kith & New Balance Made in USA 990v4 - Dusty Mauve",
+    "preis": 220,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/nbu990tk4",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU990TK4-Front.jpg?v=1777988030",
     "laden": "kith.com",
     "begriff": "new balance"
    },
@@ -2404,7 +2404,5 @@
   "tage": [],
   "stunden": []
  },
- "fehler": [
-  "Pokémon-Preise: keine Preisquelle erreichbar"
- ]
+ "fehler": []
 }
