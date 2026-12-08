@@ -48,11 +48,11 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-06T19:16:14.056Z",
+   "letzteAuswertung": "2026-12-08T00:31:52.927Z",
    "ergebnis": {
-    "n": 0,
-    "aufrufe": 0,
-    "sehdauer": 0
+    "n": 2,
+    "aufrufe": 676,
+    "sehdauer": 4.9
    }
   },
   "zyx_7851": {
@@ -158,17 +158,17 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-06T19:16:14.056Z",
+   "letzteAuswertung": "2026-12-08T00:31:52.927Z",
    "ergebnis": {
-    "n": 0,
-    "aufrufe": 0,
-    "sehdauer": 0
+    "n": 2,
+    "aufrufe": 168,
+    "sehdauer": 3.6
    }
   },
   "desk.rebel": {
-   "idee": "akte-ruhig",
-   "seit": "2026-12-04T19:43:55.464Z",
-   "basis": 130,
+   "idee": "klassik",
+   "seit": "2026-12-08T00:31:52.927Z",
+   "basis": 126,
    "status": "läuft",
    "verlauf": [
     {
@@ -200,16 +200,24 @@
      "sehdauer": 7.6,
      "basis": 120,
      "urteil": "kein Erfolg"
+    },
+    {
+     "idee": "akte-ruhig",
+     "seit": "2026-12-04T19:43:55.464Z",
+     "bis": "2026-12-08T00:31:52.927Z",
+     "n": 6,
+     "aufrufe": 89,
+     "sehdauer": 6.3,
+     "basis": 130,
+     "urteil": "kein Erfolg"
     }
    ],
-   "fehler": [
-    "2 Videos der letzten 3 Tage mit 0 Aufrufen - womöglich nicht veröffentlicht oder gesperrt."
-   ],
-   "letzteAuswertung": "2026-12-06T19:16:14.056Z",
+   "fehler": [],
+   "letzteAuswertung": "2026-12-08T00:31:52.927Z",
    "ergebnis": {
-    "n": 3,
+    "n": 6,
     "aufrufe": 89,
-    "sehdauer": 12.8
+    "sehdauer": 6.3
    }
   },
   "purivelle.785": {
@@ -229,12 +237,14 @@
      "urteil": "abgestürzt"
     }
    ],
-   "fehler": [],
-   "letzteAuswertung": "2026-12-06T19:16:14.056Z",
+   "fehler": [
+    "Wer schaut, bleibt - aber kaum jemand bekommt es zu sehen: eher Uhrzeit, Abstand oder Caption als das Video."
+   ],
+   "letzteAuswertung": "2026-12-08T00:31:52.927Z",
    "ergebnis": {
-    "n": 33,
-    "aufrufe": 107,
-    "sehdauer": 9.2
+    "n": 1,
+    "aufrufe": 20,
+    "sehdauer": 10.4
    }
   },
   "giyuuu sama": {
@@ -254,16 +264,14 @@
      "urteil": "kein Erfolg"
     }
    ],
-   "fehler": [
-    "3 Videos der letzten 3 Tage mit 0 Aufrufen - womöglich nicht veröffentlicht oder gesperrt."
-   ],
-   "letzteAuswertung": "2026-12-06T19:16:14.056Z",
+   "fehler": [],
+   "letzteAuswertung": "2026-12-08T00:31:52.927Z",
    "ergebnis": {
-    "n": 28,
-    "aufrufe": 411,
+    "n": 33,
+    "aufrufe": 395,
     "sehdauer": 0
    }
   }
  },
- "stand": "2026-12-06T19:16:14.056Z"
+ "stand": "2026-12-08T00:31:52.927Z"
 }
