@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-08T17:46:05.344Z",
+ "stand": "2026-12-08T17:49:03.729Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118686:1390",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: ebelin Adventskalender Beauty & Hair 2026, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1216443,8.479672",
+   "shop": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
+   "text": "32,95 € · dm Liederbach am Taunus (5,8 km) · 7 Stück\nHöchster Straße 1, 65835 Liederbach am Taunus\nIm Umkreis in 5 Filiale(n) vorrätig.",
+   "zeit": "2026-12-08T17:49:03.729Z"
+  },
   {
    "schluessel": "filiale:3117665:2040",
    "art": "Filiale",
@@ -182,19 +192,10 @@
    "link": "https://www.sneakersnstuff.com/products/jordan-air-jordan-4-retro-comic-ja1135-100",
    "text": "sneakersnstuff.com · Air Jordan 4 Retro \"Comic\"\nVerkauf ca. 220–320 € → Gewinn ca. +91,00 € (ROI 62 %)\nGröße prüfen, vorher verkaufte Preise checken.",
    "zeit": "2026-12-07T17:43:22.298Z"
-  },
-  {
-   "schluessel": "deal:https://www.overkillshop.com/products/nike-wmns-air-force-1-07-dd8959-100-white-white-white-white",
-   "art": "Deal",
-   "titel": "💰 Deal: Nike Air Force 1 (Collabs/Sonder) für 85,00 €",
-   "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/DD8959-100_1_665959b8-0c22-492e-a27e-ebc50357f049.jpg?v=1730107227",
-   "link": "https://www.overkillshop.com/products/nike-wmns-air-force-1-07-dd8959-100-white-white-white-white",
-   "text": "overkillshop.com · Wmns Air Force 1 '07\nVerkauf ca. 110–200 € → Gewinn ca. +49,50 € (ROI 58 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-07T17:43:22.298Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-08T17:34:09.350Z",
+  "stand": "2026-12-08T17:49:11.949Z",
   "filialen": 148,
   "produkte": [
    {
@@ -248,15 +249,6 @@
     ]
    },
    {
-    "dan": "3135923",
-    "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
-    "preis": 19.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
-    "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
-    "begriff": "adventskalender",
-    "vorrat": []
-   },
-   {
     "dan": "3118686",
     "name": "ebelin Adventskalender Beauty & Hair 2026, 1 St",
     "preis": 32.95,
@@ -264,6 +256,14 @@
     "link": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
     "begriff": "adventskalender",
     "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 7
+     },
      {
       "name": "dm Eschborn",
       "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
@@ -299,11 +299,20 @@
     ]
    },
    {
-    "dan": "3069881",
-    "name": "pukka Adventskalender 2026 Bio-Tee Wohlfühlkalender (24 Beutel), 1 St",
-    "preis": 12.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790721481/assets/pas/images/91d0a0bc-3d17-4bf7-a32d-c43346c483e9/pukka-adventskalender-2026-bio-tee-wohlfuehlkalender-24-beutel",
-    "link": "https://www.dm.de/p/d/3069881/pukka-adventskalender-2026-bio-tee-wohlfuehlkalender-24-beutel",
+    "dan": "3135923",
+    "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
+    "preis": 19.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
+    "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3069876",
+    "name": "CRAZE Adventskalender 2026 Kinder Badezusätze Dinorex, 1 St",
+    "preis": 19.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790981517/assets/pas/images/5787aca2-9f6d-434c-9ef8-779fce620ecd/craze-adventskalender-2026-kinder-badezusaetze-dinorex",
+    "link": "https://www.dm.de/p/d/3069876/craze-adventskalender-2026-kinder-badezusaetze-dinorex",
     "begriff": "adventskalender",
     "vorrat": []
    },
