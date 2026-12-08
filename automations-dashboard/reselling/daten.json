@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-08T12:09:07.810Z",
+ "stand": "2026-12-08T12:12:04.601Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118686:1390",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: ebelin Adventskalender Beauty & Hair 2026, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1216443,8.479672",
+   "shop": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
+   "text": "32,95 € · dm Liederbach am Taunus (5,8 km) · 7 Stück\nHöchster Straße 1, 65835 Liederbach am Taunus\nIm Umkreis in 5 Filiale(n) vorrätig.",
+   "zeit": "2026-12-08T12:12:04.601Z"
+  },
   {
    "schluessel": "filiale:3118148:3021",
    "art": "Filiale",
@@ -181,19 +191,10 @@
    "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
    "text": "24,95 € · dm Mörfelden-Walldorf (9,6 km) · 1 Stück\nFarmstraße 101, 64546 Mörfelden-Walldorf\nIm Umkreis in 4 Filiale(n) vorrätig.",
    "zeit": "2026-12-07T12:32:29.774Z"
-  },
-  {
-   "schluessel": "deal:https://www.asphaltgold.com/products/nike-air-jordan-4-retro-light-army-light-army-light-silver-cargo-khaki-phantom",
-   "art": "Deal",
-   "titel": "💰 Deal: Air Jordan 4 Retro für 199,00 €",
-   "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/5a29ctgkaas-JA5911-320_Nike_Air-Jordan-4-Retro-Light-Army-Light-Army-Light-Silver-Cargo-Khaki-Phantom_os-1.jpg?v=1792502530",
-   "link": "https://www.asphaltgold.com/products/nike-air-jordan-4-retro-light-army-light-army-light-silver-cargo-khaki-phantom",
-   "text": "asphaltgold.com · Nike Air Jordan 4 Retro *Light Army*\nVerkauf ca. 220–320 € → Gewinn ca. +39,00 € (ROI 20 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-07T10:36:59.272Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-08T11:57:10.397Z",
+  "stand": "2026-12-08T12:12:09.083Z",
   "filialen": 148,
   "produkte": [
    {
@@ -263,6 +264,14 @@
     "link": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
     "begriff": "adventskalender",
     "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 7
+     },
      {
       "name": "dm Eschborn",
       "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
@@ -1028,44 +1037,44 @@
   "ware": [],
   "top": [
    {
-    "titel": "bundesländer",
-    "menge": "500+"
+    "titel": "vanessa voigt",
+    "menge": "2000+"
    },
    {
-    "titel": "t-online nachrichten",
-    "menge": "200+"
-   },
-   {
-    "titel": "welt.de",
-    "menge": "100+"
-   },
-   {
-    "titel": "nicolò tresoldi",
+    "titel": "carsten linnemann",
     "menge": "1000+"
    },
    {
-    "titel": "luke humphries",
-    "menge": "500+"
-   },
-   {
-    "titel": "focus online",
+    "titel": "gladbach",
     "menge": "1000+"
    },
    {
-    "titel": "cnn",
+    "titel": "bild online",
     "menge": "500+"
    },
    {
-    "titel": "a92",
-    "menge": "500+"
-   },
-   {
-    "titel": "bbc",
+    "titel": "facharzt",
     "menge": "200+"
    },
    {
-    "titel": "zeit online",
-    "menge": "500+"
+    "titel": "b175",
+    "menge": "200+"
+   },
+   {
+    "titel": "darts wm 2027 spielplan",
+    "menge": "200+"
+   },
+   {
+    "titel": "brooks nader",
+    "menge": "200+"
+   },
+   {
+    "titel": "bild news",
+    "menge": "200+"
+   },
+   {
+    "titel": "bbc news",
+    "menge": "200+"
    }
   ]
  },
