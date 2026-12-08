@@ -1,10 +1,30 @@
 {
- "stand": "2026-12-08T15:58:51.326Z",
+ "stand": "2026-12-08T16:01:51.556Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118148:1500",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1434547,8.5023642",
+   "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
+   "text": "24,95 € · dm Bad Soden am Taunus (8,3 km) · 1 Stück\nKönigsteiner Straße 76, 65812 Bad Soden am Taunus\nIm Umkreis in 3 Filiale(n) vorrätig.",
+   "zeit": "2026-12-08T16:01:51.556Z"
+  },
+  {
+   "schluessel": "filiale:3118178:1865",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: share Adventskalender 2026 Teilen macht glücklich, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1779260728/assets/pas/images/11789cd3-4ff2-4ea6-b978-f8afef2eac0b/share-adventskalender-2026-teilen-macht-gluecklich",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1237366,8.5865988",
+   "shop": "https://www.dm.de/p/d/3118178/share-adventskalender-2026-teilen-macht-gluecklich",
+   "text": "49,95 € · dm Frankfurt am Main (9,3 km) · 2 Stück\nWesterbachstraße 152, 65936 Frankfurt am Main\nIm Umkreis in 5 Filiale(n) vorrätig.",
+   "zeit": "2026-12-08T16:01:51.556Z"
+  },
   {
    "schluessel": "drop:Nike Everyday Elevated Crew-Socken (1 Paar):2026-12-08T12:53:00.000Z",
    "art": "Drop",
@@ -171,29 +191,10 @@
    "link": "https://afew-store.com/products/air-jordan-4-retro-black-fire-red-cement-grey-summit-white-ix8180-001",
    "text": "afew-store.com · AIR JORDAN 4 RETRO OG\nVerkauf ca. 220–320 € → Gewinn ca. +28,01 € (ROI 13 %)\nGröße prüfen, vorher verkaufte Preise checken.",
    "zeit": "2026-12-07T15:41:25.354Z"
-  },
-  {
-   "schluessel": "filiale:3118196:2342",
-   "art": "Filiale",
-   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
-   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "link": "https://www.google.com/maps/dir/?api=1&destination=50.0477414,8.6770512",
-   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
-   "text": "24,95 € · dm Neu-Isenburg (13,8 km) · 1 Stück\nSchleussnerstraße 100b, 63263 Neu-Isenburg\nIm Umkreis in 3 Filiale(n) vorrätig.",
-   "zeit": "2026-12-07T15:35:18.713Z"
-  },
-  {
-   "schluessel": "deal:https://www.asphaltgold.com/products/nike-air-force-1-07-white-white",
-   "art": "Deal",
-   "titel": "💰 Deal: Nike Air Force 1 (Collabs/Sonder) für 89,00 €",
-   "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/Nusj91x62r8WxoARKYwC_CW2288-111-Nike-Air-Force-1-_2707-White-White-os-1.jpg?v=1749649611",
-   "link": "https://www.asphaltgold.com/products/nike-air-force-1-07-white-white",
-   "text": "asphaltgold.com · Nike Air Force 1 '07\nVerkauf ca. 110–200 € → Gewinn ca. +45,50 € (ROI 51 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-07T14:12:48.180Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-08T15:46:47.503Z",
+  "stand": "2026-12-08T16:01:56.250Z",
   "filialen": 148,
   "produkte": [
    {
@@ -204,6 +205,14 @@
     "link": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
     "begriff": "adventskalender",
     "vorrat": [
+     {
+      "name": "dm Bad Soden am Taunus",
+      "adresse": "Königsteiner Straße 76, 65812 Bad Soden am Taunus",
+      "km": 8.3,
+      "lat": 50.1434547,
+      "lon": 8.5023642,
+      "menge": 1
+     },
      {
       "name": "dm Frankfurt am Main",
       "adresse": "Leipziger Straße 41-43, 60487 Frankfurt am Main",
@@ -218,7 +227,7 @@
       "km": 13.4,
       "lat": 50.0537018,
       "lon": 8.3006459,
-      "menge": 1
+      "menge": 2
      }
     ]
    },
@@ -287,6 +296,14 @@
       "lat": 50.0815926,
       "lon": 8.4565918,
       "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
+      "km": 9.3,
+      "lat": 50.1237366,
+      "lon": 8.5865988,
+      "menge": 2
      },
      {
       "name": "dm Eschborn",
