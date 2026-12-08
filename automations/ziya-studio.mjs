@@ -53,7 +53,10 @@ const NEG = `static, still image, blurry, distorted, deformed, morphing, extra l
 // Gratis-Video-Spaces aus dem wöchentlichen Pool (leer, wenn die Datei fehlt).
 const POOL = (() => { try { return JSON.parse(readFileSync(resolve('ki-video/spaces.json'), 'utf8')); } catch { return {}; } })();
 
-const ffmpeg = (args) => execFileSync('ffmpeg', ['-loglevel', 'error', '-y', ...args], { stdio: 'pipe', timeout: 600000 });
+// 08.12.: 30 statt 10 Min. - der Endschnitt (14 Shots, 1080x1920 bei 60 fps, preset slow) brauchte >600 s und brach mit
+// spawnSync ffmpeg ETIMEDOUT ab (2 Nachtwerk-Läufe am 07./08.12. kurz vor dem Ziel). Der Job selbst darf 340 Min. laufen.
+const FFMPEG_MAX_MS = 1800000;
+const ffmpeg = (args) => execFileSync('ffmpeg', ['-loglevel', 'error', '-y', ...args], { stdio: 'pipe', timeout: FFMPEG_MAX_MS });
 
 // KI-Hochskalierer (Real-ESRGAN x4, CPU): kleine KI-Clips werden echt hochgerechnet statt gestreckt.
 // ZIYA_HD=aus schaltet ab; klappt es nicht, geht es mit dem Originalclip weiter.
