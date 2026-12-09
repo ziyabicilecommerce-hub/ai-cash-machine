@@ -1,9 +1,9 @@
 {
  "kanaele": {
   "futureflowx3": {
-   "idee": "klassik",
-   "seit": "2026-12-05T19:15:06.414Z",
-   "basis": 636,
+   "idee": "akte-provokant",
+   "seit": "2026-12-09T00:22:18.797Z",
+   "basis": 645,
    "status": "läuft",
    "verlauf": [
     {
@@ -45,14 +45,24 @@
      "sehdauer": 4.7,
      "basis": 682,
      "urteil": "kein Erfolg"
+    },
+    {
+     "idee": "klassik",
+     "seit": "2026-12-05T19:15:06.414Z",
+     "bis": "2026-12-09T00:22:18.797Z",
+     "n": 3,
+     "aufrufe": 493,
+     "sehdauer": 4.5,
+     "basis": 636,
+     "urteil": "kein Erfolg"
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-08T00:31:52.927Z",
+   "letzteAuswertung": "2026-12-09T00:22:18.797Z",
    "ergebnis": {
-    "n": 2,
-    "aufrufe": 676,
-    "sehdauer": 4.9
+    "n": 3,
+    "aufrufe": 493,
+    "sehdauer": 4.5
    }
   },
   "zyx_7851": {
@@ -101,9 +111,9 @@
    }
   },
   "futureflowxx": {
-   "idee": "akte-provokant",
-   "seit": "2026-12-05T19:15:06.414Z",
-   "basis": 609,
+   "idee": "akte",
+   "seit": "2026-12-09T00:22:18.797Z",
+   "basis": 554,
    "status": "läuft",
    "verlauf": [
     {
@@ -155,14 +165,26 @@
      "sehdauer": 4.3,
      "basis": 590,
      "urteil": "kein Erfolg"
+    },
+    {
+     "idee": "akte-provokant",
+     "seit": "2026-12-05T19:15:06.414Z",
+     "bis": "2026-12-09T00:22:18.797Z",
+     "n": 3,
+     "aufrufe": 176,
+     "sehdauer": 4.6,
+     "basis": 609,
+     "urteil": "kein Erfolg"
     }
    ],
-   "fehler": [],
-   "letzteAuswertung": "2026-12-08T00:31:52.927Z",
+   "fehler": [
+    "Wer schaut, bleibt - aber kaum jemand bekommt es zu sehen: eher Uhrzeit, Abstand oder Caption als das Video."
+   ],
+   "letzteAuswertung": "2026-12-09T00:22:18.797Z",
    "ergebnis": {
-    "n": 2,
-    "aufrufe": 168,
-    "sehdauer": 3.6
+    "n": 3,
+    "aufrufe": 176,
+    "sehdauer": 4.6
    }
   },
   "desk.rebel": {
@@ -213,11 +235,11 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-08T00:31:52.927Z",
+   "letzteAuswertung": "2026-12-09T00:22:18.797Z",
    "ergebnis": {
-    "n": 6,
-    "aufrufe": 89,
-    "sehdauer": 6.3
+    "n": 1,
+    "aufrufe": 144,
+    "sehdauer": 7.3
    }
   },
   "purivelle.785": {
@@ -237,14 +259,12 @@
      "urteil": "abgestürzt"
     }
    ],
-   "fehler": [
-    "Wer schaut, bleibt - aber kaum jemand bekommt es zu sehen: eher Uhrzeit, Abstand oder Caption als das Video."
-   ],
-   "letzteAuswertung": "2026-12-08T00:31:52.927Z",
+   "fehler": [],
+   "letzteAuswertung": "2026-12-09T00:22:18.797Z",
    "ergebnis": {
-    "n": 1,
-    "aufrufe": 20,
-    "sehdauer": 10.4
+    "n": 2,
+    "aufrufe": 83,
+    "sehdauer": 18.1
    }
   },
   "giyuuu sama": {
@@ -265,13 +285,13 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-08T00:31:52.927Z",
+   "letzteAuswertung": "2026-12-09T00:22:18.797Z",
    "ergebnis": {
-    "n": 33,
-    "aufrufe": 395,
+    "n": 35,
+    "aufrufe": 405,
     "sehdauer": 0
    }
   }
  },
- "stand": "2026-12-08T00:31:52.927Z"
+ "stand": "2026-12-09T00:22:18.797Z"
 }
