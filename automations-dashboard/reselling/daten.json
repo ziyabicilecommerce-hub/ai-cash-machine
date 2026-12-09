@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T13:35:00.803Z",
+ "stand": "2026-12-09T13:39:02.019Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -578,28 +578,29 @@
     "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Chillabell-ex",
     "preis": {
      "tief": 19.9,
-     "trend": 37.04,
-     "schnitt7": 38.03,
-     "schnitt30": 34.85
+     "trend": 36.79,
+     "schnitt7": 38.49,
+     "schnitt30": 34.91
     },
-    "prozent": 9,
-    "signal": "steigt",
+    "prozent": 10,
+    "signal": "stabil",
     "profi": {
      "einstieg": 19.9,
-     "ziel": 37.04,
-     "gewinn": 13.79,
-     "roi": 69,
-     "momentum": 9,
-     "spread": 17.14,
-     "score": 86,
+     "ziel": 36.79,
+     "gewinn": 13.55,
+     "roi": 68,
+     "momentum": 10,
+     "spread": 16.89,
+     "score": 87,
      "signal": "STRONG BUY"
     },
-    "nurBewegung": false,
+    "nurBewegung": true,
     "kurs": [
      37.04,
      37.04,
      37.04,
-     37.04
+     37.04,
+     36.79
     ]
    },
    {
@@ -613,21 +614,21 @@
     "bild": "https://assets.tcgdex.net/de/me/me06/114/low.webp",
     "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Evoli",
     "preis": {
-     "tief": 7.99,
-     "trend": 19.74,
-     "schnitt7": 19.78,
-     "schnitt30": 20.1
+     "tief": 7.9,
+     "trend": 19.83,
+     "schnitt7": 19.92,
+     "schnitt30": 20.17
     },
-    "prozent": -2,
+    "prozent": -1,
     "signal": "stabil",
     "profi": {
-     "einstieg": 7.99,
-     "ziel": 19.74,
-     "gewinn": 9.26,
-     "roi": 116,
-     "momentum": -2,
-     "spread": 11.75,
-     "score": 80,
+     "einstieg": 7.9,
+     "ziel": 19.83,
+     "gewinn": 9.44,
+     "roi": 119,
+     "momentum": -1,
+     "spread": 11.93,
+     "score": 82,
      "signal": "STRONG BUY"
     },
     "nurBewegung": true,
@@ -653,7 +654,8 @@
      19.74,
      19.83,
      19.74,
-     19.74
+     19.74,
+     19.83
     ]
    },
    {
@@ -668,20 +670,20 @@
     "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Skelabra-ex",
     "preis": {
      "tief": 15,
-     "trend": 25.69,
-     "schnitt7": 25.68,
-     "schnitt30": 24.03
+     "trend": 25.75,
+     "schnitt7": 25.54,
+     "schnitt30": 24.09
     },
-    "prozent": 7,
+    "prozent": 6,
     "signal": "stabil",
     "profi": {
      "einstieg": 15,
-     "ziel": 25.68,
-     "gewinn": 7.9,
-     "roi": 53,
-     "momentum": 7,
-     "spread": 10.69,
-     "score": 77,
+     "ziel": 25.54,
+     "gewinn": 7.76,
+     "roi": 52,
+     "momentum": 6,
+     "spread": 10.75,
+     "score": 75,
      "signal": "STRONG BUY"
     },
     "nurBewegung": true,
@@ -689,7 +691,8 @@
      25.69,
      25.69,
      25.69,
-     25.69
+     25.69,
+     25.75
     ]
    },
    {
@@ -723,6 +726,7 @@
     "nurBewegung": true,
     "kurs": [
      18.47,
+     18.79,
      18.79,
      18.79,
      18.79
@@ -779,7 +783,45 @@
      14.57,
      14.57,
      14.83,
+     14.83,
      14.83
+    ]
+   },
+   {
+    "id": "30th-153",
+    "name": "Feelinara-ex",
+    "nummer": "153",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "30 Jahre",
+    "setId": "30th",
+    "release": "2026-09-16",
+    "bild": "https://assets.tcgdex.net/de/me/30th/153/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Feelinara-ex",
+    "preis": {
+     "tief": 16,
+     "trend": 28.85,
+     "schnitt7": 29.13,
+     "schnitt30": 28.6
+    },
+    "prozent": 2,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 16,
+     "ziel": 28.85,
+     "gewinn": 9.91,
+     "roi": 62,
+     "momentum": 2,
+     "spread": 12.85,
+     "score": 73,
+     "signal": "BUY"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     28.63,
+     28.85,
+     28.63,
+     28.63,
+     28.85
     ]
    },
    {
@@ -815,43 +857,8 @@
      20.7,
      20.7,
      20.17,
+     20.17,
      20.17
-    ]
-   },
-   {
-    "id": "30th-153",
-    "name": "Feelinara-ex",
-    "nummer": "153",
-    "seltenheit": "Selten, besondere Illustration",
-    "set": "30 Jahre",
-    "setId": "30th",
-    "release": "2026-09-16",
-    "bild": "https://assets.tcgdex.net/de/me/30th/153/low.webp",
-    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Feelinara-ex",
-    "preis": {
-     "tief": 16,
-     "trend": 28.63,
-     "schnitt7": 29.05,
-     "schnitt30": 28.65
-    },
-    "prozent": 1,
-    "signal": "stabil",
-    "profi": {
-     "einstieg": 16,
-     "ziel": 28.63,
-     "gewinn": 9.7,
-     "roi": 61,
-     "momentum": 1,
-     "spread": 12.63,
-     "score": 71,
-     "signal": "BUY"
-    },
-    "nurBewegung": true,
-    "kurs": [
-     28.63,
-     28.85,
-     28.63,
-     28.63
     ]
    },
    {
@@ -866,19 +873,19 @@
     "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Starmie-ex",
     "preis": {
      "tief": 18.9,
-     "trend": 33.56,
-     "schnitt7": 34.04,
-     "schnitt30": 33.54
+     "trend": 33.35,
+     "schnitt7": 33.61,
+     "schnitt30": 33.3
     },
     "prozent": 1,
     "signal": "stabil",
     "profi": {
      "einstieg": 18.9,
-     "ziel": 33.56,
-     "gewinn": 11.48,
-     "roi": 61,
+     "ziel": 33.35,
+     "gewinn": 11.28,
+     "roi": 60,
      "momentum": 1,
-     "spread": 14.66,
+     "spread": 14.45,
      "score": 71,
      "signal": "BUY"
     },
@@ -887,41 +894,8 @@
      33.56,
      33.35,
      33.56,
-     33.56
-    ]
-   },
-   {
-    "id": "30th-c-028",
-    "name": "Zacian-V",
-    "nummer": "028",
-    "seltenheit": "Keine",
-    "set": "30 Jahre: Klassische Sammlung",
-    "setId": "30th-c",
-    "release": "2026-09-16",
-    "bild": "",
-    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Zacian-V",
-    "preis": {
-     "tief": 3,
-     "trend": 8.19,
-     "schnitt7": 8.41,
-     "schnitt30": 8.63
-    },
-    "prozent": -3,
-    "signal": "stabil",
-    "profi": {
-     "einstieg": 3,
-     "ziel": 8.19,
-     "gewinn": 3.28,
-     "roi": 109,
-     "momentum": -3,
-     "spread": 5.19,
-     "score": 71,
-     "signal": "BUY"
-    },
-    "nurBewegung": true,
-    "kurs": [
-     8.19,
-     8.19
+     33.56,
+     33.35
     ]
    },
    {
@@ -955,6 +929,7 @@
     "nurBewegung": true,
     "kurs": [
      36.62,
+     36.01,
      36.01,
      36.01,
      36.01
@@ -993,43 +968,45 @@
      8.95,
      9.17,
      9.17,
+     9.17,
      9.17
     ]
    },
    {
-    "id": "me03-094",
-    "name": "Piepi",
-    "nummer": "094",
-    "seltenheit": "Selten, Illustration",
+    "id": "me03-119",
+    "name": "Mega-Pixi-ex",
+    "nummer": "119",
+    "seltenheit": "Selten, besondere Illustration",
     "set": "Optimale Ordnung",
     "setId": "me03",
     "release": "2026-03-27",
-    "bild": "https://assets.tcgdex.net/de/me/me03/094/low.webp",
-    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Piepi",
+    "bild": "https://assets.tcgdex.net/de/me/me03/119/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Pixi-ex",
     "preis": {
-     "tief": 7.71,
-     "trend": 16.61,
-     "schnitt7": 15.2,
-     "schnitt30": 15.66
+     "tief": 19.96,
+     "trend": 34.05,
+     "schnitt7": 34.59,
+     "schnitt30": 34.51
     },
-    "prozent": -3,
+    "prozent": 0,
     "signal": "stabil",
     "profi": {
-     "einstieg": 7.71,
-     "ziel": 15.2,
-     "gewinn": 5.23,
-     "roi": 68,
-     "momentum": -3,
-     "spread": 8.9,
+     "einstieg": 19.96,
+     "ziel": 34.05,
+     "gewinn": 10.89,
+     "roi": 55,
+     "momentum": 0,
+     "spread": 14.09,
      "score": 67,
      "signal": "BUY"
     },
     "nurBewegung": true,
     "kurs": [
-     16.61,
-     16.61,
-     16.61,
-     16.61
+     35.19,
+     34.05,
+     35.19,
+     35.19,
+     34.05
     ]
    },
    {
@@ -1083,43 +1060,45 @@
      17.53,
      17.59,
      17.59,
+     17.59,
      17.59
     ]
    },
    {
-    "id": "me03-119",
-    "name": "Mega-Pixi-ex",
-    "nummer": "119",
-    "seltenheit": "Selten, besondere Illustration",
+    "id": "me03-094",
+    "name": "Piepi",
+    "nummer": "094",
+    "seltenheit": "Selten, Illustration",
     "set": "Optimale Ordnung",
     "setId": "me03",
     "release": "2026-03-27",
-    "bild": "https://assets.tcgdex.net/de/me/me03/119/low.webp",
-    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Pixi-ex",
+    "bild": "https://assets.tcgdex.net/de/me/me03/094/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Piepi",
     "preis": {
-     "tief": 19.96,
-     "trend": 35.19,
-     "schnitt7": 34.42,
-     "schnitt30": 34.81
+     "tief": 7.71,
+     "trend": 16.07,
+     "schnitt7": 15.1,
+     "schnitt30": 15.68
     },
-    "prozent": -1,
+    "prozent": -4,
     "signal": "stabil",
     "profi": {
-     "einstieg": 19.96,
-     "ziel": 34.42,
-     "gewinn": 11.24,
-     "roi": 56,
-     "momentum": -1,
-     "spread": 15.23,
-     "score": 66,
+     "einstieg": 7.71,
+     "ziel": 15.1,
+     "gewinn": 5.13,
+     "roi": 67,
+     "momentum": -4,
+     "spread": 8.36,
+     "score": 65,
      "signal": "BUY"
     },
     "nurBewegung": true,
     "kurs": [
-     35.19,
-     34.05,
-     35.19,
-     35.19
+     16.61,
+     16.61,
+     16.61,
+     16.61,
+     16.07
     ]
    },
    {
@@ -1173,43 +1152,8 @@
      10.17,
      10.17,
      10.28,
+     10.28,
      10.28
-    ]
-   },
-   {
-    "id": "me04-117",
-    "name": "Mega-Floette-ex",
-    "nummer": "117",
-    "seltenheit": "Selten, besondere Illustration",
-    "set": "Wachsendes Chaos",
-    "setId": "me04",
-    "release": "2026-05-22",
-    "bild": "https://assets.tcgdex.net/de/me/me04/117/low.webp",
-    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Floette-ex",
-    "preis": {
-     "tief": 12.8,
-     "trend": 20.32,
-     "schnitt7": 20.96,
-     "schnitt30": 21.05
-    },
-    "prozent": 0,
-    "signal": "stabil",
-    "profi": {
-     "einstieg": 12.8,
-     "ziel": 20.32,
-     "gewinn": 5,
-     "roi": 39,
-     "momentum": 0,
-     "spread": 7.52,
-     "score": 62,
-     "signal": "BUY"
-    },
-    "nurBewegung": true,
-    "kurs": [
-     20.32,
-     20.06,
-     20.32,
-     20.32
     ]
    },
    {
@@ -1244,6 +1188,7 @@
     "kurs": [
      47.01,
      47.01,
+     46.42,
      46.42,
      46.42
     ]
@@ -1299,6 +1244,7 @@
      18.24,
      18.24,
      18.65,
+     18.65,
      18.65
     ]
    },
@@ -1333,6 +1279,7 @@
     "nurBewegung": true,
     "kurs": [
      32.38,
+     32.88,
      32.88,
      32.88,
      32.88
@@ -1389,41 +1336,8 @@
      9.17,
      9.38,
      9.38,
+     9.38,
      9.38
-    ]
-   },
-   {
-    "id": "30th-c-018",
-    "name": "Gengar",
-    "nummer": "018",
-    "seltenheit": "Keine",
-    "set": "30 Jahre: Klassische Sammlung",
-    "setId": "30th-c",
-    "release": "2026-09-16",
-    "bild": "",
-    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Gengar",
-    "preis": {
-     "tief": 37,
-     "trend": 46.23,
-     "schnitt7": 46.88,
-     "schnitt30": 45.47
-    },
-    "prozent": 3,
-    "signal": "stabil",
-    "profi": {
-     "einstieg": 37,
-     "ziel": 46.23,
-     "gewinn": 5.42,
-     "roi": 15,
-     "momentum": 3,
-     "spread": 9.23,
-     "score": 58,
-     "signal": "HOLD"
-    },
-    "nurBewegung": true,
-    "kurs": [
-     46.23,
-     46.23
     ]
    },
    {
@@ -1438,19 +1352,19 @@
     "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Jirachi-ex",
     "preis": {
      "tief": 18,
-     "trend": 26.15,
-     "schnitt7": 27.1,
-     "schnitt30": 27.66
+     "trend": 26.27,
+     "schnitt7": 27.25,
+     "schnitt30": 27.7
     },
     "prozent": -2,
     "signal": "stabil",
     "profi": {
      "einstieg": 18,
-     "ziel": 26.15,
-     "gewinn": 5.34,
+     "ziel": 26.27,
+     "gewinn": 5.46,
      "roi": 30,
      "momentum": -2,
-     "spread": 8.15,
+     "spread": 8.27,
      "score": 56,
      "signal": "HOLD"
     },
@@ -1459,61 +1373,63 @@
      26.15,
      26.27,
      26.15,
-     26.15
+     26.15,
+     26.27
     ]
    },
    {
-    "id": "me06-137",
-    "name": "Mega-Golgantes-ex",
-    "nummer": "137",
+    "id": "me06-140",
+    "name": "Amalias Vertrauen",
+    "nummer": "140",
     "seltenheit": "Selten, besondere Illustration",
     "set": "Delta-Herrschaft",
     "setId": "me06",
     "release": "2026-11-06",
-    "bild": "https://assets.tcgdex.net/de/me/me06/137/low.webp",
-    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Golgantes-ex",
+    "bild": "https://assets.tcgdex.net/de/me/me06/140/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Amalias%20Vertrauen",
     "preis": {
-     "tief": 16,
-     "trend": 22.25,
-     "schnitt7": 22.02,
-     "schnitt30": 20.9
+     "tief": 14.9,
+     "trend": 20.88,
+     "schnitt7": 21.89,
+     "schnitt30": 21.13
     },
-    "prozent": 5,
+    "prozent": 4,
     "signal": "stabil",
     "profi": {
-     "einstieg": 16,
-     "ziel": 22.02,
-     "gewinn": 3.42,
-     "roi": 21,
-     "momentum": 5,
-     "spread": 6.25,
-     "score": 55,
+     "einstieg": 14.9,
+     "ziel": 20.88,
+     "gewinn": 3.44,
+     "roi": 23,
+     "momentum": 4,
+     "spread": 5.98,
+     "score": 54,
      "signal": "HOLD"
     },
     "nurBewegung": true,
     "kurs": [
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.25,
-     22.23,
-     22.25,
-     22.25
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.25,
+     20.88,
+     20.25,
+     20.25,
+     20.88
     ]
    },
    {
@@ -1547,6 +1463,7 @@
     "nurBewegung": true,
     "kurs": [
      35.46,
+     36.32,
      36.32,
      36.32,
      36.32
@@ -1585,6 +1502,7 @@
      13.99,
      13.99,
      14.25,
+     14.25,
      14.25
     ]
    },
@@ -1621,61 +1539,8 @@
      40.32,
      41.13,
      41.13,
+     41.13,
      41.13
-    ]
-   },
-   {
-    "id": "me06-140",
-    "name": "Amalias Vertrauen",
-    "nummer": "140",
-    "seltenheit": "Selten, besondere Illustration",
-    "set": "Delta-Herrschaft",
-    "setId": "me06",
-    "release": "2026-11-06",
-    "bild": "https://assets.tcgdex.net/de/me/me06/140/low.webp",
-    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Amalias%20Vertrauen",
-    "preis": {
-     "tief": 14.9,
-     "trend": 20.25,
-     "schnitt7": 21.71,
-     "schnitt30": 21.27
-    },
-    "prozent": 2,
-    "signal": "stabil",
-    "profi": {
-     "einstieg": 14.9,
-     "ziel": 20.25,
-     "gewinn": 2.84,
-     "roi": 19,
-     "momentum": 2,
-     "spread": 5.35,
-     "score": 50,
-     "signal": "HOLD"
-    },
-    "nurBewegung": true,
-    "kurs": [
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.25,
-     20.88,
-     20.25,
-     20.25
     ]
    },
    {
@@ -1729,6 +1594,7 @@
      26.33,
      26.81,
      26.81,
+     26.81,
      26.81
     ]
    },
@@ -1744,19 +1610,19 @@
     "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Kecleon",
     "preis": {
      "tief": 7,
-     "trend": 11.61,
-     "schnitt7": 11.85,
-     "schnitt30": 12.13
+     "trend": 11.69,
+     "schnitt7": 11.92,
+     "schnitt30": 12.14
     },
     "prozent": -2,
     "signal": "stabil",
     "profi": {
      "einstieg": 7,
-     "ziel": 11.61,
-     "gewinn": 2.53,
-     "roi": 36,
+     "ziel": 11.69,
+     "gewinn": 2.61,
+     "roi": 37,
      "momentum": -2,
-     "spread": 4.61,
+     "spread": 4.69,
      "score": 50,
      "signal": "HOLD"
     },
@@ -1783,41 +1649,199 @@
      11.61,
      11.69,
      11.61,
-     11.61
+     11.61,
+     11.69
     ]
    },
    {
-    "id": "me03-122",
-    "name": "Violette",
-    "nummer": "122",
-    "seltenheit": "Selten, besondere Illustration",
-    "set": "Optimale Ordnung",
-    "setId": "me03",
-    "release": "2026-03-27",
-    "bild": "https://assets.tcgdex.net/de/me/me03/122/low.webp",
-    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Violette",
+    "id": "30th-c-025",
+    "name": "Scherox ex",
+    "nummer": "025",
+    "seltenheit": "Keine",
+    "set": "30 Jahre: Klassische Sammlung",
+    "setId": "30th-c",
+    "release": "2026-09-16",
+    "bild": "",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Scherox%20ex",
     "preis": {
-     "tief": 11.9,
-     "trend": 17.82,
-     "schnitt7": 19.36,
-     "schnitt30": 19.62
+     "tief": 7.49,
+     "trend": 10.78,
+     "schnitt7": 11.33,
+     "schnitt30": 11.07
     },
-    "prozent": -1,
+    "prozent": 2,
     "signal": "stabil",
     "profi": {
-     "einstieg": 11.9,
-     "ziel": 17.82,
-     "gewinn": 3.53,
-     "roi": 30,
-     "momentum": -1,
-     "spread": 5.92,
+     "einstieg": 7.49,
+     "ziel": 10.78,
+     "gewinn": 1.25,
+     "roi": 17,
+     "momentum": 2,
+     "spread": 3.29,
      "score": 49,
      "signal": "HOLD"
     },
     "nurBewegung": true,
     "kurs": [
-     17.82,
-     17.82
+     10.78
+    ]
+   },
+   {
+    "id": "me06-137",
+    "name": "Mega-Golgantes-ex",
+    "nummer": "137",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "Delta-Herrschaft",
+    "setId": "me06",
+    "release": "2026-11-06",
+    "bild": "https://assets.tcgdex.net/de/me/me06/137/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Golgantes-ex",
+    "preis": {
+     "tief": 16.4,
+     "trend": 22.23,
+     "schnitt7": 21.27,
+     "schnitt30": 20.79
+    },
+    "prozent": 2,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 16.4,
+     "ziel": 21.27,
+     "gewinn": 2.31,
+     "roi": 14,
+     "momentum": 2,
+     "spread": 5.83,
+     "score": 48,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.25,
+     22.23,
+     22.25,
+     22.25,
+     22.23
+    ]
+   },
+   {
+    "id": "me04-117",
+    "name": "Mega-Floette-ex",
+    "nummer": "117",
+    "seltenheit": "Selten, besondere Illustration",
+    "set": "Wachsendes Chaos",
+    "setId": "me04",
+    "release": "2026-05-22",
+    "bild": "https://assets.tcgdex.net/de/me/me04/117/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Floette-ex",
+    "preis": {
+     "tief": 12.8,
+     "trend": 20.06,
+     "schnitt7": 20.64,
+     "schnitt30": 21.18
+    },
+    "prozent": -3,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 12.8,
+     "ziel": 20.06,
+     "gewinn": 4.76,
+     "roi": 37,
+     "momentum": -3,
+     "spread": 7.26,
+     "score": 48,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     20.32,
+     20.06,
+     20.32,
+     20.32,
+     20.06
+    ]
+   },
+   {
+    "id": "me03-113",
+    "name": "Poképad",
+    "nummer": "113",
+    "seltenheit": "Ultra Selten",
+    "set": "Optimale Ordnung",
+    "setId": "me03",
+    "release": "2026-03-27",
+    "bild": "https://assets.tcgdex.net/de/me/me03/113/low.webp",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Pok%C3%A9pad",
+    "preis": {
+     "tief": 6.97,
+     "trend": 10.53,
+     "schnitt7": 10.18,
+     "schnitt30": 10.12
+    },
+    "prozent": 1,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 6.97,
+     "ziel": 10.18,
+     "gewinn": 1.2,
+     "roi": 17,
+     "momentum": 1,
+     "spread": 3.56,
+     "score": 47,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     10.53
+    ]
+   },
+   {
+    "id": "30th-c-023",
+    "name": "M Guardevoir EX",
+    "nummer": "023",
+    "seltenheit": "Keine",
+    "set": "30 Jahre: Klassische Sammlung",
+    "setId": "30th-c",
+    "release": "2026-09-16",
+    "bild": "",
+    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=M%20Guardevoir%20EX",
+    "preis": {
+     "tief": 9,
+     "trend": 12.31,
+     "schnitt7": 12.64,
+     "schnitt30": 12.52
+    },
+    "prozent": 1,
+    "signal": "stabil",
+    "profi": {
+     "einstieg": 9,
+     "ziel": 12.31,
+     "gewinn": 1.19,
+     "roi": 13,
+     "momentum": 1,
+     "spread": 3.31,
+     "score": 46,
+     "signal": "HOLD"
+    },
+    "nurBewegung": true,
+    "kurs": [
+     12.31
     ]
    }
   ],
@@ -1877,16 +1901,16 @@
     "rat": "Älteres Set: Nachschub wird knapp - gefragte Karten und versiegelte Ware steigen eher."
    }
   ],
-  "geprueft": 668,
+  "geprueft": 899,
   "statistik": {
-   "karten": 668,
+   "karten": 899,
    "mitPreis": 668,
    "imBudget": 54,
-   "steigend": 2,
+   "steigend": 1,
    "fallend": 2
   },
-  "quelle": "TCGdex",
-  "stand": "2026-12-09T12:40:03.818Z"
+  "quelle": "TCGdex + pokemontcg.io",
+  "stand": "2026-12-09T13:38:42.912Z"
  },
  "trends": {
   "ware": [],
