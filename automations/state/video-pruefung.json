@@ -1,13 +1,6 @@
 {
  "laeufe": [
   {
-   "datum": "2026-10-11T11:40:39.742Z",
-   "geprueft": 5,
-   "ok": 5,
-   "repariert": 0,
-   "abgelehnt": []
-  },
-  {
    "datum": "2026-10-13T20:02:11.090Z",
    "geprueft": 4,
    "ok": 4,
@@ -587,8 +580,15 @@
    "ok": 0,
    "repariert": 2,
    "abgelehnt": []
+  },
+  {
+   "datum": "2026-12-10T21:05:12.238Z",
+   "geprueft": 2,
+   "ok": 0,
+   "repariert": 2,
+   "abgelehnt": []
   }
  ],
  "nachbauen": [],
- "stand": "2026-12-09T19:06:34.348Z"
+ "stand": "2026-12-10T21:05:12.238Z"
 }
