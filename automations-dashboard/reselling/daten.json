@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T11:20:53.211Z",
+ "stand": "2026-12-10T11:23:51.897Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -198,35 +198,9 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-10T11:08:58.843Z",
+  "stand": "2026-12-10T11:23:57.122Z",
   "filialen": 148,
   "produkte": [
-   {
-    "dan": "3118151",
-    "name": "trend !t up Adventskalender 2026 Days of Glow, 24 St",
-    "preis": 28.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
-    "link": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
-    "begriff": "adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Liederbach am Taunus",
-      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
-      "km": 5.8,
-      "lat": 50.1216443,
-      "lon": 8.479672,
-      "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
-      "km": 10.9,
-      "lat": 50.1086268,
-      "lon": 8.6273783,
-      "menge": 15
-     }
-    ]
-   },
    {
     "dan": "3117665",
     "name": "alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
@@ -272,7 +246,7 @@
    {
     "dan": "3118686",
     "name": "ebelin Adventskalender Beauty & Hair 2026, 1 St",
-    "preis": 19.95,
+    "preis": 32.95,
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
     "link": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
     "begriff": "adventskalender",
@@ -330,11 +304,29 @@
     ]
    },
    {
+    "dan": "3118199",
+    "name": "Freche Freunde Adventskalender 2026 Wichtelhaus, 1 St",
+    "preis": 34.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790893225/assets/pas/images/cc74b33e-9549-4968-992a-a79f50a7aa67/freche-freunde-adventskalender-2026-wichtelhaus",
+    "link": "https://www.dm.de/p/d/3118199/freche-freunde-adventskalender-2026-wichtelhaus",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
     "dan": "3135923",
     "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
     "preis": 19.95,
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
     "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3135925",
+    "name": "Kneipp Adventskalender 2026, 1 St",
+    "preis": 34.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787669510/assets/pas/images/321352a2-0628-4dc8-93c1-66808ea5ec53/kneipp-adventskalender-2026",
+    "link": "https://www.dm.de/p/d/3135925/kneipp-adventskalender-2026",
     "begriff": "adventskalender",
     "vorrat": []
    },
@@ -370,6 +362,41 @@
       "lat": 50.1086268,
       "lon": 8.6273783,
       "menge": 1
+     }
+    ]
+   },
+   {
+    "dan": "3118676",
+    "name": "MAYBELLINE NEW YORK Adventskalender 2026 Happy Holidays, 1 St",
+    "preis": 52.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1795822881/assets/pas/images/bb70b2aa-3803-444c-9389-50b981a838b4/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "link": "https://www.dm.de/p/d/3118676/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3118151",
+    "name": "trend !t up Adventskalender 2026 Days of Glow, 24 St",
+    "preis": 28.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
+    "link": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
+      "km": 10.9,
+      "lat": 50.1086268,
+      "lon": 8.6273783,
+      "menge": 15
      }
     ]
    }
@@ -2664,6 +2691,10 @@
   "ware": [],
   "top": [
    {
+    "titel": "schlachtung",
+    "menge": "200+"
+   },
+   {
     "titel": "lotterie",
     "menge": "2000+"
    },
@@ -2681,7 +2712,7 @@
    },
    {
     "titel": "kriegsverbrechen",
-    "menge": "500+"
+    "menge": "1000+"
    },
    {
     "titel": "rostock",
@@ -2698,10 +2729,6 @@
    {
     "titel": "thomas jessulat",
     "menge": "1000+"
-   },
-   {
-    "titel": "kressbronn am bodensee",
-    "menge": "500+"
    }
   ]
  },
