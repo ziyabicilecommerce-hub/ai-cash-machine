@@ -1,52 +1,81 @@
 {
- "stand": "2026-12-10T03:34:36.624Z",
- "gesamt": 79,
- "ok": 78,
- "probleme": [],
- "neugestartet": [],
+ "stand": "2026-12-10T18:52:49.729Z",
+ "gesamt": 88,
+ "ok": 87,
+ "probleme": [
+  {
+   "art": "absturz",
+   "name": "112 · Reselling-Radar (App)",
+   "text": "letzter Lauf fehlgeschlagen",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48558441082",
+   "diagnose": {
+    "art": "code",
+    "selbst": false,
+    "text": "Programmfehler",
+    "loesung": "Muss im Code behoben werden - in Claude Code mit „Fehler-Doktor: <Workflow> reparieren“ beauftragen.",
+    "beleg": "could not create workflow dispatch event: HTTP 500: Failed to run workflow dispatch (https://api.github.com/repos/ziyabicilecommerce-hub/ai-cash-machine/actions/workflows/402251953/dispatches)"
+   }
+  },
+  {
+   "art": "haengt",
+   "name": "99 · Direkt-Poster",
+   "text": "seit 21 h kein Lauf",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48412667390"
+  },
+  {
+   "art": "haengt",
+   "name": "Kommentar-Agent",
+   "text": "seit 22 h kein Lauf",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48408229882"
+  }
+ ],
+ "neugestartet": [
+  "99 · Direkt-Poster (nachgeholt)",
+  "Kommentar-Agent (nachgeholt)"
+ ],
  "workflows": [
   {
    "name": "🎬 Serie: 100 Tage KI-Firma (@futureflowx3 + YouTube, 18:30)",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48460640033",
-   "letzterLauf": "2026-12-10T02:57:39Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48485777911",
+   "letzterLauf": "2026-12-10T06:14:39Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48460640033,
+   "runId": 48485777911,
    "neuerer": false,
-   "laeufe24h": 3,
+   "laeufe24h": 4,
    "fehler24h": 0
   },
   {
    "name": "🎬 Videobot Autopilot (abends + nachts ein Horror-Video pro Konto)",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48461606980",
-   "letzterLauf": "2026-12-10T03:05:11Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48598126761",
+   "letzterLauf": "2026-12-10T16:52:10Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48461606980,
+   "runId": 48598126761,
    "neuerer": false,
    "laeufe24h": 13,
    "fehler24h": 0
   },
   {
    "name": "🤖 NACHTWERK-Tagesbot (jeden Tag ein Video)",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48304816101",
-   "letzterLauf": "2026-12-09T12:44:58Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48579375932",
+   "letzterLauf": "2026-12-10T15:22:00Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48304816101,
+   "runId": 48579375932,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 2,
    "fehler24h": 0
   },
   {
    "name": "🧪 Ideen-Labor (täglich: Views prüfen, Fehler suchen, Idee wechseln)",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48448991429",
-   "letzterLauf": "2026-12-10T01:30:43Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48486403837",
+   "letzterLauf": "2026-12-10T06:19:22Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48448991429,
+   "runId": 48486403837,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 3,
    "fehler24h": 0
   },
   {
@@ -62,13 +91,13 @@
   },
   {
    "name": "02 · KI-Kundenservice",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48383963586",
-   "letzterLauf": "2026-12-09T19:16:44Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48503977465",
+   "letzterLauf": "2026-12-10T08:22:23Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48383963586,
+   "runId": 48503977465,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 2,
    "fehler24h": 0
   },
   {
@@ -128,57 +157,57 @@
   },
   {
    "name": "103 · TikTok-Viral-Zentrale",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48296437519",
-   "letzterLauf": "2026-12-09T11:56:17Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48465350609",
+   "letzterLauf": "2026-12-10T03:34:04Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48296437519,
+   "runId": 48465350609,
    "neuerer": true,
    "laeufe24h": 1,
    "fehler24h": 0
   },
   {
    "name": "105 · Buchhaltungs-Bot",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48408015794",
-   "letzterLauf": "2026-12-09T21:20:36Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48518224192",
+   "letzterLauf": "2026-12-10T09:47:37Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48408015794,
+   "runId": 48518224192,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 2,
    "fehler24h": 0
   },
   {
    "name": "106 · Bewerbungs-Bot",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48388832625",
-   "letzterLauf": "2026-12-09T19:41:16Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48468453199",
+   "letzterLauf": "2026-12-10T03:58:52Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48388832625,
+   "runId": 48468453199,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 2,
    "fehler24h": 0
   },
   {
    "name": "107 · Bewerbungs-Postfach",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48377817480",
-   "letzterLauf": "2026-12-09T18:46:07Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48500159390",
+   "letzterLauf": "2026-12-10T07:57:31Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48377817480,
+   "runId": 48500159390,
    "neuerer": false,
    "laeufe24h": 1,
    "fehler24h": 0
   },
   {
    "name": "109 · Initiativbewerbung",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48430895344",
-   "letzterLauf": "2026-12-09T23:29:08Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48486083073",
+   "letzterLauf": "2026-12-10T06:16:54Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48430895344,
+   "runId": 48486083073,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 2,
    "fehler24h": 0
   },
   {
@@ -205,33 +234,33 @@
   },
   {
    "name": "112 · Reselling-Radar (App)",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48464667377",
-   "letzterLauf": "2026-12-10T03:28:50Z",
-   "ergebnis": "success",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48558441082",
+   "letzterLauf": "2026-12-10T13:37:58Z",
+   "ergebnis": "failure",
    "versuch": 1,
-   "runId": 48464667377,
-   "neuerer": true,
-   "laeufe24h": 425,
-   "fehler24h": 0
+   "runId": 48558441082,
+   "neuerer": false,
+   "laeufe24h": 372,
+   "fehler24h": 1
   },
   {
    "name": "113 · Buffer-Verteiler (Horror IG+YT, Fakten - 5+ Posts am Tag)",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48453983220",
-   "letzterLauf": "2026-12-10T02:07:43Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48552635849",
+   "letzterLauf": "2026-12-10T13:06:33Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48453983220,
+   "runId": 48552635849,
    "neuerer": false,
-   "laeufe24h": 23,
+   "laeufe24h": 20,
    "fehler24h": 0
   },
   {
    "name": "114 · Trend-Radar (neue Horror-Geschichten zu aktuellen Themen)",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48346824594",
-   "letzterLauf": "2026-12-09T16:16:02Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48609783039",
+   "letzterLauf": "2026-12-10T17:54:17Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48346824594,
+   "runId": 48609783039,
    "neuerer": false,
    "laeufe24h": 1,
    "fehler24h": 0
@@ -260,13 +289,35 @@
   },
   {
    "name": "15 · Warenkorb-Sequenz 3.0",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48425136728",
-   "letzterLauf": "2026-12-09T22:54:34Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48530254123",
+   "letzterLauf": "2026-12-10T10:56:39Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48425136728,
+   "runId": 48530254123,
    "neuerer": false,
    "laeufe24h": 2,
+   "fehler24h": 0
+  },
+  {
+   "name": "16 · Cross-Sell-Radar",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48479522477",
+   "letzterLauf": "2026-12-10T05:26:14Z",
+   "ergebnis": "success",
+   "versuch": 1,
+   "runId": 48479522477,
+   "neuerer": false,
+   "laeufe24h": 1,
+   "fehler24h": 0
+  },
+  {
+   "name": "18 · Multi-Plattform-Poster",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48484410820",
+   "letzterLauf": "2026-12-10T06:04:31Z",
+   "ergebnis": "success",
+   "versuch": 1,
+   "runId": 48484410820,
+   "neuerer": false,
+   "laeufe24h": 1,
    "fehler24h": 0
   },
   {
@@ -325,6 +376,39 @@
    "fehler24h": 0
   },
   {
+   "name": "29 · Zahlungs-Retter",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48474240316",
+   "letzterLauf": "2026-12-10T04:44:36Z",
+   "ergebnis": "success",
+   "versuch": 1,
+   "runId": 48474240316,
+   "neuerer": false,
+   "laeufe24h": 1,
+   "fehler24h": 0
+  },
+  {
+   "name": "30 · Bewertungs-Antwort-Bot",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48467919866",
+   "letzterLauf": "2026-12-10T03:54:32Z",
+   "ergebnis": "success",
+   "versuch": 1,
+   "runId": 48467919866,
+   "neuerer": false,
+   "laeufe24h": 1,
+   "fehler24h": 0
+  },
+  {
+   "name": "32 · UGC-Anfrage-Automat",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48479014461",
+   "letzterLauf": "2026-12-10T05:22:15Z",
+   "ergebnis": "success",
+   "versuch": 1,
+   "runId": 48479014461,
+   "neuerer": false,
+   "laeufe24h": 1,
+   "fehler24h": 0
+  },
+  {
    "name": "33 · Feiertags-Radar",
    "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48419966228",
    "letzterLauf": "2026-12-09T22:24:59Z",
@@ -358,12 +442,23 @@
    "fehler24h": 0
   },
   {
-   "name": "41 · Post-Purchase-Sofort-Upsell",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48447364596",
-   "letzterLauf": "2026-12-10T01:19:11Z",
+   "name": "40 · Kunden-Feedback-Sammler",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48486370845",
+   "letzterLauf": "2026-12-10T06:19:07Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48447364596,
+   "runId": 48486370845,
+   "neuerer": false,
+   "laeufe24h": 1,
+   "fehler24h": 0
+  },
+  {
+   "name": "41 · Post-Purchase-Sofort-Upsell",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48593287083",
+   "letzterLauf": "2026-12-10T16:29:04Z",
+   "ergebnis": "success",
+   "versuch": 1,
+   "runId": 48593287083,
    "neuerer": false,
    "laeufe24h": 2,
    "fehler24h": 0
@@ -381,22 +476,22 @@
   },
   {
    "name": "43 · Meta-Ads-Notbremse",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48397095561",
-   "letzterLauf": "2026-12-09T20:23:27Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48512994767",
+   "letzterLauf": "2026-12-10T09:17:23Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48397095561,
+   "runId": 48512994767,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 2,
    "fehler24h": 0
   },
   {
    "name": "46 · Großbestellung-Radar",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48415666156",
-   "letzterLauf": "2026-12-09T22:01:37Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48531374235",
+   "letzterLauf": "2026-12-10T11:03:07Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48415666156,
+   "runId": 48531374235,
    "neuerer": false,
    "laeufe24h": 2,
    "fehler24h": 0
@@ -435,6 +530,17 @@
    "fehler24h": 0
   },
   {
+   "name": "60 · Chef-Agent",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48506523886",
+   "letzterLauf": "2026-12-10T08:38:30Z",
+   "ergebnis": "success",
+   "versuch": 1,
+   "runId": 48506523886,
+   "neuerer": false,
+   "laeufe24h": 1,
+   "fehler24h": 0
+  },
+  {
    "name": "61 · Pricing-Agent",
    "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48412432485",
    "letzterLauf": "2026-12-09T21:43:59Z",
@@ -447,11 +553,11 @@
   },
   {
    "name": "62 · Risk-Guard-Agent",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48316071643",
-   "letzterLauf": "2026-12-09T13:46:36Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48474070754",
+   "letzterLauf": "2026-12-10T04:43:15Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48316071643,
+   "runId": 48474070754,
    "neuerer": false,
    "laeufe24h": 1,
    "fehler24h": 0
@@ -480,11 +586,11 @@
   },
   {
    "name": "65 · Inventory-Guardian-Agent",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48342250145",
-   "letzterLauf": "2026-12-09T15:54:33Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48493591988",
+   "letzterLauf": "2026-12-10T07:11:58Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48342250145,
+   "runId": 48493591988,
    "neuerer": false,
    "laeufe24h": 1,
    "fehler24h": 0
@@ -513,33 +619,33 @@
   },
   {
    "name": "68 · Sonderwunsch-Flagger",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48403410360",
-   "letzterLauf": "2026-12-09T20:56:35Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48524469760",
+   "letzterLauf": "2026-12-10T10:23:22Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48403410360,
+   "runId": 48524469760,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 2,
    "fehler24h": 0
   },
   {
    "name": "69 · DSGVO-Anfragen-Wächter",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48411998094",
-   "letzterLauf": "2026-12-09T21:41:39Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48528731438",
+   "letzterLauf": "2026-12-10T10:47:48Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48411998094,
+   "runId": 48528731438,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 2,
    "fehler24h": 0
   },
   {
    "name": "70 · Produkt-Launch-Hype-Agent",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48410302941",
-   "letzterLauf": "2026-12-09T21:32:33Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48571767415",
+   "letzterLauf": "2026-12-10T14:45:48Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48410302941,
+   "runId": 48571767415,
    "neuerer": false,
    "laeufe24h": 2,
    "fehler24h": 0
@@ -563,16 +669,16 @@
    "versuch": 1,
    "runId": 48374992129,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 0,
    "fehler24h": 0
   },
   {
    "name": "74 · Refund-Concierge-Agent",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48366203079",
-   "letzterLauf": "2026-12-09T17:48:51Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48496395146",
+   "letzterLauf": "2026-12-10T07:31:47Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48366203079,
+   "runId": 48496395146,
    "neuerer": false,
    "laeufe24h": 1,
    "fehler24h": 0
@@ -601,13 +707,13 @@
   },
   {
    "name": "80 · Agenten-Status-Sammler",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48394756257",
-   "letzterLauf": "2026-12-09T20:11:31Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48558193283",
+   "letzterLauf": "2026-12-10T13:36:38Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48394756257,
+   "runId": 48558193283,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 2,
    "fehler24h": 0
   },
   {
@@ -618,7 +724,7 @@
    "versuch": 1,
    "runId": 48463437115,
    "neuerer": false,
-   "laeufe24h": 2,
+   "laeufe24h": 1,
    "fehler24h": 0
   },
   {
@@ -667,11 +773,11 @@
   },
   {
    "name": "86 · Insider-Buy-Radar",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48242143942",
-   "letzterLauf": "2026-12-09T06:14:16Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48520694526",
+   "letzterLauf": "2026-12-10T10:01:49Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48242143942,
+   "runId": 48520694526,
    "neuerer": false,
    "laeufe24h": 1,
    "fehler24h": 0
@@ -711,11 +817,11 @@
   },
   {
    "name": "93 · MCP-Analyse",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48349598660",
-   "letzterLauf": "2026-12-09T16:29:05Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48610819480",
+   "letzterLauf": "2026-12-10T17:59:39Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48349598660,
+   "runId": 48610819480,
    "neuerer": false,
    "laeufe24h": 1,
    "fehler24h": 0
@@ -728,18 +834,18 @@
    "versuch": 1,
    "runId": 48376769457,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 0,
    "fehler24h": 0
   },
   {
    "name": "95 · Anime-Serie",
    "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48460745592",
    "letzterLauf": "2026-12-10T02:58:30Z",
-   "ergebnis": "in_progress",
+   "ergebnis": "success",
    "versuch": 1,
    "runId": 48460745592,
    "neuerer": false,
-   "laeufe24h": 0,
+   "laeufe24h": 1,
    "fehler24h": 0
   },
   {
@@ -754,6 +860,17 @@
    "fehler24h": 0
   },
   {
+   "name": "97 · Marathon-Fabrik",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48580639821",
+   "letzterLauf": "2026-12-10T15:27:52Z",
+   "ergebnis": "success",
+   "versuch": 1,
+   "runId": 48580639821,
+   "neuerer": false,
+   "laeufe24h": 1,
+   "fehler24h": 0
+  },
+  {
    "name": "98 · Podcast-Fabrik",
    "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48372511840",
    "letzterLauf": "2026-12-09T18:19:59Z",
@@ -761,7 +878,7 @@
    "versuch": 1,
    "runId": 48372511840,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 0,
    "fehler24h": 0
   },
   {
@@ -776,23 +893,34 @@
    "fehler24h": 0
   },
   {
-   "name": "Deploy Site to GitHub Pages",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48465176808",
-   "letzterLauf": "2026-12-10T03:32:43Z",
+   "name": "Community-Agent",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48485364409",
+   "letzterLauf": "2026-12-10T06:11:33Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48465176808,
+   "runId": 48485364409,
+   "neuerer": false,
+   "laeufe24h": 1,
+   "fehler24h": 0
+  },
+  {
+   "name": "Deploy Site to GitHub Pages",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48621125722",
+   "letzterLauf": "2026-12-10T18:51:13Z",
+   "ergebnis": "success",
+   "versuch": 1,
+   "runId": 48621125722,
    "neuerer": false,
    "laeufe24h": 8,
    "fehler24h": 0
   },
   {
    "name": "Engpass-Chef (Agenten-Fließband)",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48358986668",
-   "letzterLauf": "2026-12-09T17:13:38Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48620274766",
+   "letzterLauf": "2026-12-10T18:46:58Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48358986668,
+   "runId": 48620274766,
    "neuerer": false,
    "laeufe24h": 1,
    "fehler24h": 0
@@ -810,25 +938,25 @@
   },
   {
    "name": "Leistungs-Sammler + Trend-Radar",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48353563854",
-   "letzterLauf": "2026-12-09T16:47:48Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48614121932",
+   "letzterLauf": "2026-12-10T18:15:55Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48353563854,
+   "runId": 48614121932,
    "neuerer": false,
    "laeufe24h": 1,
    "fehler24h": 0
   },
   {
    "name": "pages build and deployment",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48465122533",
-   "letzterLauf": "2026-12-10T03:32:18Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48620326211",
+   "letzterLauf": "2026-12-10T18:47:13Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48465122533,
+   "runId": 48620326211,
    "neuerer": false,
-   "laeufe24h": 447,
-   "fehler24h": 0
+   "laeufe24h": 398,
+   "fehler24h": 3
   },
   {
    "name": "Shop-Doktor + Produkt-Feeds",
@@ -838,16 +966,16 @@
    "versuch": 1,
    "runId": 48372928177,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 0,
    "fehler24h": 0
   },
   {
    "name": "System-Wächter",
-   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48296428016",
-   "letzterLauf": "2026-12-09T11:56:14Z",
+   "url": "https://github.com/ziyabicilecommerce-hub/ai-cash-machine/actions/runs/48465335101",
+   "letzterLauf": "2026-12-10T03:33:57Z",
    "ergebnis": "success",
    "versuch": 1,
-   "runId": 48296428016,
+   "runId": 48465335101,
    "neuerer": true,
    "laeufe24h": 1,
    "fehler24h": 0
@@ -860,7 +988,7 @@
    "versuch": 1,
    "runId": 48361029127,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 0,
    "fehler24h": 0
   },
   {
@@ -871,7 +999,7 @@
    "versuch": 1,
    "runId": 48374086432,
    "neuerer": false,
-   "laeufe24h": 1,
+   "laeufe24h": 0,
    "fehler24h": 0
   }
  ]
