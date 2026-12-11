@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T19:10:27.732Z",
+ "stand": "2026-12-11T19:13:23.910Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -189,35 +189,9 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-11T18:58:20.165Z",
+  "stand": "2026-12-11T19:13:28.372Z",
   "filialen": 148,
   "produkte": [
-   {
-    "dan": "3118151",
-    "name": "trend !t up Adventskalender 2026 Days of Glow, 24 St",
-    "preis": 28.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
-    "link": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
-    "begriff": "adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Liederbach am Taunus",
-      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
-      "km": 5.8,
-      "lat": 50.1216443,
-      "lon": 8.479672,
-      "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
-      "km": 10.9,
-      "lat": 50.1086268,
-      "lon": 8.6273783,
-      "menge": 12
-     }
-    ]
-   },
    {
     "dan": "3117665",
     "name": "alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
@@ -263,7 +237,7 @@
    {
     "dan": "3118686",
     "name": "ebelin Adventskalender Beauty & Hair 2026, 1 St",
-    "preis": 19.95,
+    "preis": 32.95,
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
     "link": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
     "begriff": "adventskalender",
@@ -305,11 +279,29 @@
     ]
    },
    {
+    "dan": "3118199",
+    "name": "Freche Freunde Adventskalender 2026 Wichtelhaus, 1 St",
+    "preis": 34.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790893225/assets/pas/images/cc74b33e-9549-4968-992a-a79f50a7aa67/freche-freunde-adventskalender-2026-wichtelhaus",
+    "link": "https://www.dm.de/p/d/3118199/freche-freunde-adventskalender-2026-wichtelhaus",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
     "dan": "3135923",
     "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
     "preis": 19.95,
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
     "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3135925",
+    "name": "Kneipp Adventskalender 2026, 1 St",
+    "preis": 34.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787669510/assets/pas/images/321352a2-0628-4dc8-93c1-66808ea5ec53/kneipp-adventskalender-2026",
+    "link": "https://www.dm.de/p/d/3135925/kneipp-adventskalender-2026",
     "begriff": "adventskalender",
     "vorrat": []
    },
@@ -344,7 +336,42 @@
       "km": 10.4,
       "lat": 50.1401538,
       "lon": 8.5824016,
-      "menge": 4
+      "menge": 5
+     }
+    ]
+   },
+   {
+    "dan": "3118676",
+    "name": "MAYBELLINE NEW YORK Adventskalender 2026 Happy Holidays, 1 St",
+    "preis": 52.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1795822881/assets/pas/images/bb70b2aa-3803-444c-9389-50b981a838b4/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "link": "https://www.dm.de/p/d/3118676/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3118151",
+    "name": "trend !t up Adventskalender 2026 Days of Glow, 24 St",
+    "preis": 28.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
+    "link": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
+      "km": 10.9,
+      "lat": 50.1086268,
+      "lon": 8.6273783,
+      "menge": 12
      }
     ]
    }
@@ -3214,6 +3241,14 @@
   "ware": [],
   "top": [
    {
+    "titel": "kreuzfahrtschiff",
+    "menge": "500+"
+   },
+   {
+    "titel": "waffenruhe",
+    "menge": "200+"
+   },
+   {
     "titel": "block-prozess",
     "menge": "2000+"
    },
@@ -3223,7 +3258,7 @@
    },
    {
     "titel": "immer wieder weihnachten 2026",
-    "menge": "100+"
+    "menge": "200+"
    },
    {
     "titel": "hsv – schalke",
@@ -3235,7 +3270,7 @@
    },
    {
     "titel": "dune",
-    "menge": "500+"
+    "menge": "1000+"
    },
    {
     "titel": "kevin kühnert",
@@ -3243,14 +3278,6 @@
    },
    {
     "titel": "andré schünke",
-    "menge": "200+"
-   },
-   {
-    "titel": "wu yize",
-    "menge": "200+"
-   },
-   {
-    "titel": "ngo sachsen anhalt",
     "menge": "200+"
    }
   ]
@@ -3573,11 +3600,11 @@
     "begriff": "new balance"
    },
    {
-    "titel": "Air Force 1 07 WB",
+    "titel": "Wmns Air Force 1 '07",
     "preis": 119,
     "verfuegbar": true,
-    "url": "https://www.overkillshop.com/products/nike-air-force-1-07-wb-cj9179-200-flax-wheat-gum-light-brown-black",
-    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/CJ9179-200_1_1ca4bead-463b-4b94-9317-25bc0f0648c2.jpg?v=1729854054",
+    "url": "https://www.overkillshop.com/products/nike-wmns-air-force-1-07-dd8959-100-white-white-white-white",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/DD8959-100_1_665959b8-0c22-492e-a27e-ebc50357f049.jpg?v=1730107227",
     "laden": "overkillshop.com",
     "begriff": "dunk"
    },
