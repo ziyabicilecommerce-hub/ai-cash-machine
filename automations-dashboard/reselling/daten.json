@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T10:49:47.730Z",
+ "stand": "2026-12-12T10:52:43.329Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -190,24 +190,32 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-12T10:36:41.895Z",
+  "stand": "2026-12-12T10:52:49.619Z",
   "filialen": 148,
   "produkte": [
    {
-    "dan": "3118148",
-    "name": "Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
-    "preis": 24.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
-    "link": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
+    "dan": "3118151",
+    "name": "trend !t up Adventskalender 2026 Days of Glow, 24 St",
+    "preis": 28.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
+    "link": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
     "begriff": "adventskalender",
     "vorrat": [
      {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 1
+     },
+     {
       "name": "dm Frankfurt am Main",
-      "adresse": "Leipziger Straße 41-43, 60487 Frankfurt am Main",
-      "km": 12.8,
-      "lat": 50.122246,
-      "lon": 8.6463548,
-      "menge": 3
+      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
+      "km": 10.9,
+      "lat": 50.1086268,
+      "lon": 8.6273783,
+      "menge": 12
      }
     ]
    },
@@ -324,32 +332,6 @@
     "link": "https://www.dm.de/p/d/3118676/maybelline-new-york-adventskalender-2026-happy-holidays",
     "begriff": "adventskalender",
     "vorrat": []
-   },
-   {
-    "dan": "3118151",
-    "name": "trend !t up Adventskalender 2026 Days of Glow, 24 St",
-    "preis": 28.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
-    "link": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
-    "begriff": "adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Liederbach am Taunus",
-      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
-      "km": 5.8,
-      "lat": 50.1216443,
-      "lon": 8.479672,
-      "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
-      "km": 10.9,
-      "lat": 50.1086268,
-      "lon": 8.6273783,
-      "menge": 12
-     }
-    ]
    },
    {
     "dan": "3118197",
@@ -3591,6 +3573,18 @@
   "ware": [],
   "top": [
    {
+    "titel": "tesla, inc.",
+    "menge": "500+"
+   },
+   {
+    "titel": "wrestlepalooza 2026",
+    "menge": "100+"
+   },
+   {
+    "titel": "demo hamburg",
+    "menge": "100+"
+   },
+   {
     "titel": "putin",
     "menge": "2000+"
    },
@@ -3600,7 +3594,7 @@
    },
    {
     "titel": "mindestlohn",
-    "menge": "500+"
+    "menge": "1000+"
    },
    {
     "titel": "kaya baysal",
@@ -3617,18 +3611,6 @@
    {
     "titel": "wilder bakole",
     "menge": "2000+"
-   },
-   {
-    "titel": "microsoft update",
-    "menge": "500+"
-   },
-   {
-    "titel": "erzurumspor – kasımpaşa",
-    "menge": "500+"
-   },
-   {
-    "titel": "george r. r. martin",
-    "menge": "200+"
    }
   ]
  },
