@@ -1,9 +1,9 @@
 {
  "kanaele": {
   "futureflowx3": {
-   "idee": "akte-provokant",
-   "seit": "2026-12-09T00:22:18.797Z",
-   "basis": 645,
+   "idee": "akte",
+   "seit": "2026-12-12T04:12:04.037Z",
+   "basis": 663,
    "status": "läuft",
    "verlauf": [
     {
@@ -55,14 +55,26 @@
      "sehdauer": 4.5,
      "basis": 636,
      "urteil": "kein Erfolg"
+    },
+    {
+     "idee": "akte-provokant",
+     "seit": "2026-12-09T00:22:18.797Z",
+     "bis": "2026-12-12T04:12:04.037Z",
+     "n": 3,
+     "aufrufe": 577,
+     "sehdauer": 5.4,
+     "basis": 645,
+     "urteil": "kein Erfolg"
     }
    ],
-   "fehler": [],
-   "letzteAuswertung": "2026-12-11T04:24:43.861Z",
+   "fehler": [
+    "Seit 24 Std. kein Video - Posten prüfen (Workflow, Buffer-Verbindung)."
+   ],
+   "letzteAuswertung": "2026-12-12T04:12:04.037Z",
    "ergebnis": {
-    "n": 2,
-    "aufrufe": 629,
-    "sehdauer": 5.7
+    "n": 3,
+    "aufrufe": 577,
+    "sehdauer": 5.4
    }
   },
   "zyx_7851": {
@@ -111,9 +123,9 @@
    }
   },
   "futureflowxx": {
-   "idee": "akte",
-   "seit": "2026-12-09T00:22:18.797Z",
-   "basis": 554,
+   "idee": "akte-direkt",
+   "seit": "2026-12-12T04:12:04.037Z",
+   "basis": 341,
    "status": "läuft",
    "verlauf": [
     {
@@ -175,16 +187,27 @@
      "sehdauer": 4.6,
      "basis": 609,
      "urteil": "kein Erfolg"
+    },
+    {
+     "idee": "akte",
+     "seit": "2026-12-09T00:22:18.797Z",
+     "bis": "2026-12-12T04:12:04.037Z",
+     "n": 3,
+     "aufrufe": 263,
+     "sehdauer": 4.6,
+     "basis": 554,
+     "urteil": "kein Erfolg"
     }
    ],
    "fehler": [
+    "Seit 24 Std. kein Video - Posten prüfen (Workflow, Buffer-Verbindung).",
     "Wer schaut, bleibt - aber kaum jemand bekommt es zu sehen: eher Uhrzeit, Abstand oder Caption als das Video."
    ],
-   "letzteAuswertung": "2026-12-11T04:24:43.861Z",
+   "letzteAuswertung": "2026-12-12T04:12:04.037Z",
    "ergebnis": {
-    "n": 2,
-    "aufrufe": 232,
-    "sehdauer": 4.4
+    "n": 3,
+    "aufrufe": 263,
+    "sehdauer": 4.6
    }
   },
   "desk.rebel": {
@@ -244,14 +267,12 @@
      "urteil": "kein Erfolg"
     }
    ],
-   "fehler": [
-    "Seit 24 Std. kein Video - Posten prüfen (Workflow, Buffer-Verbindung)."
-   ],
-   "letzteAuswertung": "2026-12-11T04:24:43.861Z",
+   "fehler": [],
+   "letzteAuswertung": "2026-12-12T04:12:04.037Z",
    "ergebnis": {
     "n": 1,
     "aufrufe": 135,
-    "sehdauer": 13.3
+    "sehdauer": 13.2
    }
   },
   "purivelle.785": {
@@ -282,10 +303,9 @@
     }
    ],
    "fehler": [
-    "Seit 24 Std. kein Video - Posten prüfen (Workflow, Buffer-Verbindung).",
-    "2 Videos der letzten 3 Tage mit 0 Aufrufen - womöglich nicht veröffentlicht oder gesperrt."
+    "3 Videos der letzten 3 Tage mit 0 Aufrufen - womöglich nicht veröffentlicht oder gesperrt."
    ],
-   "letzteAuswertung": "2026-12-11T04:24:43.861Z",
+   "letzteAuswertung": "2026-12-12T04:12:04.037Z",
    "ergebnis": {
     "n": 0,
     "aufrufe": 0,
@@ -295,7 +315,7 @@
   "giyuuu sama": {
    "idee": "akte-direkt",
    "seit": "2026-11-20T01:08:25.606Z",
-   "basis": 414,
+   "basis": 415,
    "status": "jackpot",
    "verlauf": [
     {
@@ -312,13 +332,13 @@
    "fehler": [
     "Seit 24 Std. kein Video - Posten prüfen (Workflow, Buffer-Verbindung)."
    ],
-   "letzteAuswertung": "2026-12-11T04:24:43.861Z",
+   "letzteAuswertung": "2026-12-12T04:12:04.037Z",
    "ergebnis": {
     "n": 40,
-    "aufrufe": 414,
+    "aufrufe": 415,
     "sehdauer": 0
    }
   }
  },
- "stand": "2026-12-11T04:24:43.861Z"
+ "stand": "2026-12-12T04:12:04.037Z"
 }
