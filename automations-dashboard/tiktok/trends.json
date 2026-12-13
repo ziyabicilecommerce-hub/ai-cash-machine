@@ -1,22 +1,20 @@
 {
- "stand": "2026-12-12T18:01:20.838Z",
+ "stand": "2026-12-13T17:21:41.652Z",
  "themen": [
   {
-   "thema": "Möbel stehen morgens anders",
-   "quelle": "wikipedia",
-   "anstieg": 1.27,
+   "thema": "Jemand steht am Fußende des Bettes",
+   "quelle": "welt (Indien, Tokio)",
    "inspiration": ""
   },
   {
-   "thema": "Die neue Wohnung war zu billig",
-   "quelle": "wikipedia",
-   "anstieg": 1.2,
-   "inspiration": ""
+   "thema": "Adventskalender mit einem Türchen zu viel",
+   "inspiration": "",
+   "quelle": "saison"
   },
   {
-   "thema": "Die Sage aus meiner Kindheit stimmt",
-   "quelle": "welt (China, Tokio)",
-   "inspiration": ""
+   "thema": "Weihnachtsmarkt nach Mitternacht",
+   "inspiration": "",
+   "quelle": "saison"
   }
  ],
  "radar": {
@@ -24,67 +22,67 @@
    {
     "name": "Poltergeist",
     "thema": "Möbel stehen morgens anders",
-    "anstieg": 1.27,
-    "proTag": 507
-   },
-   {
-    "name": "Spukhaus",
-    "thema": "Die neue Wohnung war zu billig",
-    "anstieg": 1.2,
-    "proTag": 186
+    "anstieg": 1.13,
+    "proTag": 465
    },
    {
     "name": "Stromausfall",
     "thema": "Stromausfall, aber ein Zimmer bleibt hell",
-    "anstieg": 1.18,
-    "proTag": 218
+    "anstieg": 1.12,
+    "proTag": 209
    },
    {
-    "name": "Zeitschleife",
-    "thema": "Derselbe Anruf jede Nacht um 3:12 Uhr",
-    "anstieg": 1.17,
-    "proTag": 252
-   },
-   {
-    "name": "Polarlicht",
-    "thema": "Polarlicht über Deutschland - und etwas darin",
-    "anstieg": 1.11,
-    "proTag": 2495
-   },
-   {
-    "name": "Nahtoderfahrung",
-    "thema": "Am Ende des Tunnels wartet jemand",
+    "name": "Spukhaus",
+    "thema": "Die neue Wohnung war zu billig",
     "anstieg": 1.1,
-    "proTag": 562
+    "proTag": 171
    },
    {
     "name": "Analog Horror",
     "thema": "Eine alte Notfallsendung im Fernsehen",
-    "anstieg": 1.08,
-    "proTag": 778
+    "anstieg": 1.06,
+    "proTag": 772
    },
    {
-    "name": "Mimic",
-    "thema": "Etwas lernt meine Stimme",
-    "anstieg": 1.08,
-    "proTag": 278
+    "name": "Nahtoderfahrung",
+    "thema": "Am Ende des Tunnels wartet jemand",
+    "anstieg": 1.05,
+    "proTag": 540
+   },
+   {
+    "name": "Zeitschleife",
+    "thema": "Derselbe Anruf jede Nacht um 3:12 Uhr",
+    "anstieg": 1.03,
+    "proTag": 233
    },
    {
     "name": "Schattenmenschen",
     "thema": "Ein Schatten ohne Menschen dazu",
-    "anstieg": 1.04,
-    "proTag": 450
+    "anstieg": 1.01,
+    "proTag": 439
    },
    {
-    "name": "Uncanny Valley",
-    "thema": "Ein Gesicht, das fast menschlich ist",
-    "anstieg": 1.03,
-    "proTag": 1754
+    "name": "Vollmond",
+    "thema": "Vollmondnacht, der Hund heult",
+    "anstieg": 1.01,
+    "proTag": 325
+   },
+   {
+    "name": "Polarlicht",
+    "thema": "Polarlicht über Deutschland - und etwas darin",
+    "anstieg": 0.99,
+    "proTag": 2283
+   },
+   {
+    "name": "Schlafparalyse",
+    "thema": "Schlafparalyse: jemand sitzt nachts auf meiner Brust",
+    "anstieg": 0.98,
+    "proTag": 957
    }
   ],
   "himmel": {
    "vollmond": false,
-   "kp": 0.33,
+   "kp": 0,
    "polarlicht": false,
    "nasa": ""
   },
@@ -94,28 +92,28 @@
    "en": []
   },
   "trendsDE": [
-   "iraker",
-   "florian wirtz",
-   "olivia jones",
-   "al leong",
-   "muse ki bei whatsapp entfernen",
-   "michael schulte",
-   "jürgen klopp haus auf sylt",
-   "tor des monats",
-   "fcsb - sepsi",
-   "schwedische königsfamilie"
+   "patrick duffy",
+   "fisnik asllani",
+   "stuttgart – rb leipzig",
+   "kader loth",
+   "αεκ εναντίον βόλοσ",
+   "real sociedad – getafe",
+   "parma – fiorentina",
+   "hoffenheim - bayern münih",
+   "nathaniel brown",
+   "deen castronovo"
   ],
   "trendsUS": [
-   "palmeiras",
-   "morgan rogers",
-   "cristiano ronaldo",
-   "emmanuel emegha",
-   "quentin ndjantou",
-   "cortland football",
-   "texas a&amp;m vs nebraska",
-   "devils vs bruins",
-   "canadiens vs blue jackets",
-   "georgia tech vs florida"
+   "buccaneers vs ravens",
+   "games today",
+   "penn state wrestling",
+   "darren waller",
+   "parma - fiorentina",
+   "is jayden daniels playing",
+   "real sociedad - getafe",
+   "is deebo samuel playing this week",
+   "ban vs sa",
+   "healthcare marketplace"
   ],
   "welt": [
    {
@@ -123,118 +121,108 @@
     "flagge": "🇨🇳",
     "horror": [
      {
+      "name": "Nebel",
+      "anstieg": 1.18,
+      "proTag": 28
+     },
+     {
       "name": "Moderne Sagen",
-      "anstieg": 1.53,
-      "proTag": 133
+      "anstieg": 1.09,
+      "proTag": 104
      },
      {
       "name": "Klartraum",
-      "anstieg": 1.28,
-      "proTag": 31
+      "anstieg": 1.06,
+      "proTag": 26
      },
      {
       "name": "Polarlicht",
-      "anstieg": 1.12,
-      "proTag": 107
+      "anstieg": 1.05,
+      "proTag": 102
      },
      {
-      "name": "Creepypasta",
-      "anstieg": 1.08,
-      "proTag": 20
-     },
-     {
-      "name": "Nebel",
-      "anstieg": 1.02,
-      "proTag": 24
+      "name": "Backrooms",
+      "anstieg": 0.98,
+      "proTag": 133
      }
     ],
     "trends": [
-     "聚焦发展 “G20时间”的中国声音",
-     "央视曝光康养水骗局",
-     "顺丰真正的问题是什么",
-     "追雪航线火了",
-     "国补还在 但变了"
+     "一起“秒懂”G20 迈阿密峰会谈什么",
+     "习近平抵达美国迈阿密出席G20峰会",
+     "特朗普：将为G20与会政要举行晚宴",
+     "从APEC到G20 中国方案汇聚发展合力",
+     "8省区部分地区有大到暴雪"
     ],
     "quelle": [
      "wikipedia-zh",
      "baidu"
     ],
-    "gemessen": 16
+    "gemessen": 13
    },
    {
     "name": "Indien",
     "flagge": "🇮🇳",
     "horror": [
      {
-      "name": "Exorzismus",
-      "anstieg": 1.46,
-      "proTag": 5
-     },
-     {
       "name": "Geister",
       "anstieg": 1.34,
       "proTag": 32
      },
      {
-      "name": "Polarlicht",
-      "anstieg": 1.19,
-      "proTag": 5
-     },
-     {
       "name": "Nebel",
-      "anstieg": 1.08,
+      "anstieg": 1,
       "proTag": 6
      }
     ],
     "trends": [
-     "bigg boss malayalam season 8",
-     "nayanthara",
-     "roadies",
-     "málaga cf vs fc barcelona lineups",
-     "lecce vs sassuolo"
+     "nicolas jackson",
+     "real madrid vs osasuna",
+     "star",
+     "real sociedad vs getafe",
+     "bigg boss 10 telugu voting"
     ],
     "quelle": [
      "wikipedia-hi",
      "google-trends"
     ],
-    "gemessen": 4
+    "gemessen": 2
    },
    {
     "name": "Tokio",
     "flagge": "🇯🇵",
     "horror": [
      {
-      "name": "Bloody Mary",
-      "anstieg": 1.55,
-      "proTag": 43
+      "name": "Geister",
+      "anstieg": 1.39,
+      "proTag": 20
      },
      {
-      "name": "Moderne Sagen",
-      "anstieg": 1.48,
-      "proTag": 278
+      "name": "Stromausfall",
+      "anstieg": 1.31,
+      "proTag": 26
      },
      {
       "name": "Uncanny Valley",
-      "anstieg": 1.42,
-      "proTag": 210
+      "anstieg": 1.28,
+      "proTag": 189
      },
      {
-      "name": "Friedhof",
-      "anstieg": 1.29,
-      "proTag": 21
+      "name": "Liminal Spaces",
+      "anstieg": 1.18,
+      "proTag": 193
      },
      {
-      "name": "Vollmond",
-      "anstieg": 1.16,
-      "proTag": 50
+      "name": "Bloody Mary",
+      "anstieg": 1.04,
+      "proTag": 31
      }
     ],
     "trends": [
-     "赤楚衛二",
-     "進撃の巨人",
-     "ボルシアmg 対 フランクフルト",
-     "psg vs paris fc",
-     "málaga vs barcelona"
+     "ソシエダ 対 ヘタフェ",
+     "ホッフェンハイム 対 バイエルン",
+     "sa vs ban",
+     "レンヌ 対 モナコ",
+     "居谷 匠真 格闘技"
     ],
     "quelle": [
      "wikipedia-ja",
@@ -247,80 +235,80 @@
     "flagge": "🇫🇷",
     "horror": [
      {
-      "name": "Mimic",
-      "anstieg": 1.13,
-      "proTag": 24
-     },
-     {
       "name": "Exorzismus",
-      "anstieg": 1.11,
-      "proTag": 37
-     },
-     {
-      "name": "Geister",
-      "anstieg": 1.08,
-      "proTag": 58
+      "anstieg": 1.07,
+      "proTag": 38
      },
      {
       "name": "Backrooms",
-      "anstieg": 1.04,
-      "proTag": 136
+      "anstieg": 1.06,
+      "proTag": 138
      },
      {
-      "name": "Friedhof",
-      "anstieg": 0.97,
-      "proTag": 30
+      "name": "Geister",
+      "anstieg": 1.02,
+      "proTag": 55
+     },
+     {
+      "name": "Poltergeist",
+      "anstieg": 0.99,
+      "proTag": 48
+     },
+     {
+      "name": "Schlafparalyse",
+      "anstieg": 0.96,
+      "proTag": 82
      }
     ],
     "trends": [
-     "les feux de l&apos;amour",
-     "villarreal – rayo vallecano de madrid",
-     "miss cote d azur 2027",
-     "stade malherbe caen",
-     "esther abrami"
+     "real sociedad – getafe",
+     "olivier galzi",
+     "france allemagne handball",
+     "racing 92 – gloucester",
+     "espagne italie u17"
     ],
     "quelle": [
      "wikipedia-fr",
      "google-trends"
     ],
-    "gemessen": 24
+    "gemessen": 23
    },
    {
     "name": "New York",
     "flagge": "🇺🇸",
     "horror": [
      {
-      "name": "Poltergeist",
-      "anstieg": 1.27,
-      "proTag": 468
+      "name": "Stromausfall",
+      "anstieg": 1.15,
+      "proTag": 188
      },
      {
-      "name": "Stromausfall",
-      "anstieg": 1.21,
-      "proTag": 196
+      "name": "Poltergeist",
+      "anstieg": 1.12,
+      "proTag": 425
      },
      {
       "name": "Spukhaus",
-      "anstieg": 1.2,
-      "proTag": 179
+      "anstieg": 1.09,
+      "proTag": 162
      },
      {
-      "name": "Zeitschleife",
-      "anstieg": 1.15,
-      "proTag": 232
+      "name": "Nahtoderfahrung",
+      "anstieg": 1.07,
+      "proTag": 481
      },
      {
-      "name": "Polarlicht",
-      "anstieg": 1.15,
-      "proTag": 2228
+      "name": "Analog Horror",
+      "anstieg": 1.06,
+      "proTag": 762
      }
     ],
     "trends": [
-     "devils vs bruins",
-     "georgetown basketball",
-     "cheers actor tim cunningham passes",
-     "villanova basketball",
-     "al leong"
+     "broncos vs jets",
+     "chiefs vs bengals",
+     "deen castronovo",
+     "ban vs sa",
+     "bayern munich"
     ],
     "quelle": [
      "wikipedia-en",
@@ -331,32 +319,14 @@
   ],
   "weltweit": [
    {
-    "name": "Moderne Sagen",
+    "name": "Geister",
     "wo": [
-     "China",
+     "Indien",
      "Tokio"
     ]
    },
    {
-    "name": "Klartraum",
-    "wo": [
-     "China"
-    ]
-   },
-   {
-    "name": "Exorzismus",
-    "wo": [
-     "Indien"
-    ]
-   },
-   {
-    "name": "Geister",
-    "wo": [
-     "Indien"
-    ]
-   },
-   {
-    "name": "Bloody Mary",
+    "name": "Stromausfall",
     "wo": [
      "Tokio"
     ]
@@ -365,30 +335,6 @@
     "name": "Uncanny Valley",
     "wo": [
      "Tokio"
-    ]
-   },
-   {
-    "name": "Friedhof",
-    "wo": [
-     "Tokio"
-    ]
-   },
-   {
-    "name": "Poltergeist",
-    "wo": [
-     "New York"
-    ]
-   },
-   {
-    "name": "Stromausfall",
-    "wo": [
-     "New York"
-    ]
-   },
-   {
-    "name": "Spukhaus",
-    "wo": [
-     "New York"
     ]
    }
   ]
