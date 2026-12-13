@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T05:49:06.843Z",
+ "stand": "2026-12-13T05:52:54.928Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -563,6 +563,7 @@
      35.48,
      35.48,
      35.48,
+     35.48,
      35.48
     ]
    },
@@ -698,6 +699,7 @@
      19.34,
      19.34,
      19.34,
+     19.34,
      19.34
     ]
    },
@@ -815,6 +817,7 @@
      19.42,
      19.42,
      19.42,
+     19.42,
      19.42
     ]
    },
@@ -848,6 +851,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     13.65,
      13.65,
      13.65,
      13.65,
@@ -1000,6 +1004,7 @@
      20.03,
      20.03,
      20.03,
+     20.03,
      20.03
     ]
    },
@@ -1101,6 +1106,7 @@
      29.25,
      29.25,
      29.25,
+     29.72,
      29.72,
      29.72,
      29.72,
@@ -1252,6 +1258,7 @@
      15.13,
      15.13,
      15.13,
+     15.13,
      15.13
     ]
    },
@@ -1353,6 +1360,7 @@
      9.25,
      9.25,
      9.25,
+     9.38,
      9.38,
      9.38,
      9.38,
@@ -1486,6 +1494,7 @@
      20.16,
      20.16,
      20.16,
+     20.16,
      20.16
     ]
    },
@@ -1587,6 +1596,7 @@
      34.47,
      34.47,
      34.47,
+     34.48,
      34.48,
      34.48,
      34.48,
@@ -1738,6 +1748,7 @@
      21.71,
      21.71,
      21.71,
+     21.71,
      21.71
     ]
    },
@@ -1839,6 +1850,7 @@
      25.68,
      25.68,
      25.68,
+     25.4,
      25.4,
      25.4,
      25.4,
@@ -1972,6 +1984,7 @@
      42.44,
      42.44,
      42.44,
+     42.44,
      42.44
     ]
    },
@@ -2073,6 +2086,7 @@
      33.96,
      33.96,
      33.96,
+     32.82,
      32.82,
      32.82,
      32.82,
@@ -2206,6 +2220,7 @@
      36.95,
      36.95,
      36.95,
+     36.95,
      36.95
     ]
    },
@@ -2264,6 +2279,7 @@
      47,
      47,
      47,
+     46.74,
      46.74,
      46.74,
      46.74,
@@ -2415,6 +2431,7 @@
      10.61,
      10.61,
      10.61,
+     10.61,
      10.61
     ]
    },
@@ -2515,6 +2532,7 @@
      33.53,
      33.53,
      33.53,
+     34.89,
      34.89,
      34.89,
      34.89,
@@ -2667,6 +2685,7 @@
      9.44,
      9.44,
      9.44,
+     9.44,
      9.44
     ]
    },
@@ -2742,6 +2761,7 @@
      12.52,
      12.52,
      12.52,
+     12.52,
      12.52
     ]
    },
@@ -2775,6 +2795,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     17.5,
      17.5,
      17.5,
      17.5,
@@ -2859,6 +2880,7 @@
      12.58,
      12.58,
      12.58,
+     12.83,
      12.83,
      12.83,
      12.83,
@@ -2993,6 +3015,7 @@
      26.68,
      26.68,
      26.68,
+     26.68,
      26.68
     ]
    },
@@ -3043,6 +3066,7 @@
      36.71,
      36.71,
      36.71,
+     36.71,
      36.71
     ]
    },
@@ -3076,6 +3100,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     29.26,
      29.26,
      29.26,
      29.26,
@@ -3193,6 +3218,7 @@
      15.57,
      15.57,
      15.57,
+     14.99,
      14.99,
      14.99,
      14.99,
@@ -3344,6 +3370,7 @@
      11.91,
      11.91,
      11.91,
+     11.91,
      11.91
     ]
    },
@@ -3463,6 +3490,7 @@
      17.24,
      17.24,
      17.24,
+     17.21,
      17.21,
      17.21,
      17.21,
@@ -3614,6 +3642,7 @@
      27.72,
      27.72,
      27.72,
+     27.72,
      27.72
     ]
    },
@@ -3647,6 +3676,7 @@
     },
     "nurBewegung": true,
     "kurs": [
+     44.2,
      44.2,
      44.2,
      44.2,
@@ -3732,11 +3762,23 @@
    "fallend": 2
   },
   "quelle": "TCGdex",
-  "stand": "2026-12-13T04:55:50.737Z"
+  "stand": "2026-12-13T05:52:27.555Z"
  },
  "trends": {
   "ware": [],
   "top": [
+   {
+    "titel": "tatort heilung",
+    "menge": "200+"
+   },
+   {
+    "titel": "pogoda",
+    "menge": "500+"
+   },
+   {
+    "titel": "καιρόσ",
+    "menge": "500+"
+   },
    {
     "titel": "weather",
     "menge": "1000+"
@@ -3750,32 +3792,20 @@
     "menge": "100+"
    },
    {
+    "titel": "leichtflugzeug",
+    "menge": "20000+"
+   },
+   {
+    "titel": "greifswald",
+    "menge": "100+"
+   },
+   {
     "titel": "jazz – nuggets",
     "menge": "100+"
    },
    {
     "titel": "whatsapp",
     "menge": "500+"
-   },
-   {
-    "titel": "ludwigshafen am rhein",
-    "menge": "200+"
-   },
-   {
-    "titel": "g20",
-    "menge": "10000+"
-   },
-   {
-    "titel": "tiere",
-    "menge": "200+"
-   },
-   {
-    "titel": "wetter hamburg",
-    "menge": "200+"
-   },
-   {
-    "titel": "thomas müller",
-    "menge": "200+"
    }
   ]
  },
@@ -3863,20 +3893,20 @@
     "begriff": "cap"
    },
    {
-    "titel": "Kith & '47 for the New York Yankees Franchise LS Cap - Navy",
-    "preis": 64,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/khm051547-413",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHM051547-413-Front.jpg?v=1772131115",
-    "laden": "kith.com",
-    "begriff": "cap"
-   },
-   {
     "titel": "Kith & New Era for the New York Yankees 59FIFTY Low Profile Cap - Black",
     "preis": 64,
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/kh5936-100",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KH5936-100-Front_9761d2a0-d3c8-4f2b-b1d3-ffbf195b9cb3.jpg?v=1755618429",
+    "laden": "kith.com",
+    "begriff": "cap"
+   },
+   {
+    "titel": "Kith & '47 for the New York Yankees Franchise LS Cap - Navy",
+    "preis": 64,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/khm051547-413",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHM051547-413-Front.jpg?v=1772131115",
     "laden": "kith.com",
     "begriff": "cap"
    },
@@ -4115,11 +4145,11 @@
     "begriff": "new balance"
    },
    {
-    "titel": "Air Force 1 '07",
+    "titel": "Wmns Air Force 1 '07",
     "preis": 119,
     "verfuegbar": true,
-    "url": "https://www.overkillshop.com/products/nike-air-force-1-07-cw2288-001-black-black",
-    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/CW2288-001_1.jpg?v=1728638361",
+    "url": "https://www.overkillshop.com/products/nike-wmns-air-force-1-07-dd8959-100-white-white-white-white",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/DD8959-100_1_665959b8-0c22-492e-a27e-ebc50357f049.jpg?v=1730107227",
     "laden": "overkillshop.com",
     "begriff": "dunk"
    },
