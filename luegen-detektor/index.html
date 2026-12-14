@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111318">
+<title>Lügen-Detektor</title>
+<meta name="description" content="Lügen-Detektor – 2 Wahrheiten, 1 Lüge. Das Partyspiel für dich und deine Freunde, jeder am eigenen Handy.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Caveat:wght@600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root { --nacht:#111318; --karte:#1b1e26; --karte2:#252a35; --linie:#343b4a; --text:#f1f3f8; --leise:#9aa3b5; --band:#ffd400; --rot:#ff3b3b; --gruen:#26d07c; --papier:#fff6dc; --tinte:#1e2a4a; }
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html { background:var(--nacht); overflow-x:hidden; }
+body { overflow-x:hidden; }
+body { margin:0; color:var(--text); font:16px/1.45 Inter, system-ui, sans-serif; min-height:100vh;
+  background: radial-gradient(700px 420px at 50% -8%, rgba(255,212,0,.16), transparent 65%), repeating-linear-gradient(135deg, rgba(255,255,255,.018) 0 2px, transparent 2px 14px), var(--nacht); background-attachment:fixed; }
+main { max-width:720px; margin:0 auto; padding:12px 16px 56px; }
+.band { height:22px; margin:0 -16px 14px; background:repeating-linear-gradient(-45deg, var(--band) 0 22px, #111 22px 44px); box-shadow:0 4px 18px rgba(0,0,0,.5); display:flex; align-items:center; justify-content:center; font:12px Bungee, sans-serif; color:#111; letter-spacing:3px; }
+.band span { background:var(--band); padding:0 10px; }
+header { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.logo { font:clamp(28px, 8vw, 42px)/1 Bungee, sans-serif; margin:4px 0 2px; color:#fff; text-shadow:3px 3px 0 var(--rot); }
+.unter { color:var(--leise); margin:4px 0 16px; font-weight:600; }
+.versteckt { display:none !important; }
+.karte { background:var(--karte); border:1px solid var(--linie); border-radius:18px; padding:18px; box-shadow:0 16px 36px rgba(0,0,0,.4); margin-bottom:14px; }
+h2 { font:22px/1.2 Bungee, sans-serif; margin:0 0 12px; letter-spacing:.5px; }
+button { font:800 16px/1 Inter, sans-serif; border:0; border-radius:14px; padding:14px 18px; cursor:pointer; color:#111; background:var(--band); box-shadow:0 5px 0 #a88a00, 0 10px 22px rgba(255,212,0,.18); transition:transform .08s, box-shadow .08s; }
+button:active { transform:translateY(4px); box-shadow:0 1px 0 #a88a00; }
+button.zweit { background:var(--karte2); color:var(--text); box-shadow:0 5px 0 #08090c; border:1px solid var(--linie); }
+button.klein { padding:9px 12px; font-size:14px; border-radius:11px; }
+button:disabled { filter:grayscale(1); opacity:.5; cursor:default; }
+input, textarea { font:600 17px Inter, sans-serif; padding:13px 14px; border-radius:14px; border:1px solid var(--linie); background:#0c0e12; color:var(--text); width:100%; }
+textarea { resize:none; min-height:62px; line-height:1.35; }
+input:focus, textarea:focus { outline:2px solid var(--band); }
+.reihe { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+.avatare { display:flex; gap:6px; flex-wrap:wrap; margin:10px 0 2px; }
+.ava { font-size:24px; padding:6px 9px; border-radius:12px; background:var(--karte2); box-shadow:none; border:2px solid transparent; }
+.ava.an { border-color:var(--band); }
+.gross { width:100%; padding:18px; font-size:19px; }
+.hinweis { color:var(--band); min-height:22px; margin:10px 0 0; font-weight:700; }
+.leise { color:var(--leise); font-size:14px; }
+.regeln { margin:0; padding-left:20px; color:var(--leise); } .regeln li { margin:4px 0; } .regeln b { color:var(--text); }
+.code { font:clamp(40px, 12vw, 62px)/1 Bungee, sans-serif; letter-spacing:8px; text-align:center; margin:6px 0 12px; color:var(--band); }
+.liste { list-style:none; padding:0; margin:0 0 14px; display:grid; gap:8px; }
+.liste li { background:var(--karte2); border-radius:14px; padding:11px 14px; font-weight:700; display:flex; gap:8px; align-items:center; }
+.liste small { color:var(--leise); font-weight:600; margin-left:auto; }
+.chips { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0 14px; }
+.chip { padding:9px 13px; border-radius:999px; background:var(--karte2); color:var(--text); box-shadow:none; border:1px solid var(--linie); font-size:14px; }
+.chip.an { background:var(--band); color:#111; border-color:transparent; }
+.satz { position:relative; margin-bottom:12px; }
+.satz .nr { position:absolute; left:-6px; top:-8px; background:var(--band); color:#111; font:14px Bungee; width:26px; height:26px; border-radius:50%; display:grid; place-items:center; z-index:1; }
+.satz label { display:inline-flex; gap:6px; align-items:center; margin-top:6px; color:var(--leise); font-weight:700; font-size:14px; cursor:pointer; }
+.satz input[type=radio] { width:20px; height:20px; accent-color:var(--rot); }
+.satz.luege textarea { border-color:var(--rot); box-shadow:0 0 0 2px rgba(255,59,59,.35); }
+.satz.luege label { color:var(--rot); }
+.kopf { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px; font-weight:800; color:var(--leise); }
+.zeitbox { height:10px; border-radius:99px; background:#0c0e12; overflow:hidden; margin-bottom:14px; }
+.zeit { height:100%; width:100%; background:var(--band); transition:width .1s linear; }
+.zeit.knapp { background:var(--rot); }
+.verdaechtig { display:flex; align-items:center; gap:12px; margin-bottom:6px; }
+.verdaechtig .bild { font-size:46px; background:var(--karte2); border-radius:16px; width:72px; height:72px; display:grid; place-items:center; border:2px dashed var(--band); }
+.verdaechtig .wer { font:24px/1.1 Bungee, sans-serif; } .verdaechtig .was { color:var(--leise); font-weight:700; }
+.zettel { display:grid; gap:26px; margin:16px 0 18px; }
+.notiz { position:relative; text-align:left; width:100%; background:var(--papier); color:var(--tinte); font:700 clamp(21px, 5.4vw, 26px)/1.2 Caveat, cursive; padding:16px 18px 16px 52px; border-radius:6px; box-shadow:0 8px 0 rgba(0,0,0,.35), 0 14px 28px rgba(0,0,0,.35); transform:rotate(var(--dreh, -.6deg)); min-height:70px; }
+.notiz:nth-child(2) { --dreh:.7deg; } .notiz:nth-child(3) { --dreh:-.3deg; }
+.notiz b { position:absolute; left:14px; top:14px; font:18px Bungee; color:#fff; background:var(--tinte); width:28px; height:28px; border-radius:50%; display:grid; place-items:center; }
+.notiz.gewaehlt { outline:5px solid var(--band); outline-offset:3px; }
+.gesperrt .notiz { cursor:default; }
+.notiz.eigene::after { content:'deine Lüge'; position:absolute; right:10px; top:6px; font:12px Inter; font-weight:800; color:var(--rot); }
+.stempel { position:absolute; right:10px; bottom:-18px; transform:rotate(-8deg) scale(2.4); opacity:0; font:18px Bungee; padding:3px 10px; border:3px solid currentColor; border-radius:8px; background:var(--papier); box-shadow:0 4px 10px rgba(0,0,0,.35); transition:transform .35s cubic-bezier(.2,1.6,.4,1), opacity .2s; pointer-events:none; }
+.stempel.da { opacity:1; transform:rotate(-8deg) scale(1); }
+.stempel.wahr { color:var(--gruen); } .stempel.luege { color:var(--rot); }
+.notiz.ist-luege { animation:wackel .5s .1s; }
+@keyframes wackel { 20%, 60% { transform:rotate(-2.5deg) translateX(-4px); } 40%, 80% { transform:rotate(2.5deg) translateX(4px); } }
+.stimmen { position:absolute; left:52px; bottom:-12px; display:flex; gap:2px; font-size:18px; }
+.stimmen i { font-style:normal; background:var(--karte2); border-radius:50%; width:28px; height:28px; display:grid; place-items:center; border:2px solid var(--nacht); }
+.leiste { display:grid; grid-template-columns:repeat(auto-fill, minmax(84px, 1fr)); gap:8px; padding:4px 0; margin-bottom:6px; }
+.sp { min-width:0; background:var(--karte2); border-radius:14px; padding:8px 10px; border:2px solid transparent; position:relative; }
+.sp.ich { border-color:var(--band); } .sp.autor { border-style:dashed; border-color:var(--rot); } .sp.weg { opacity:.4; }
+.sp .a { font-size:22px; } .sp .n { display:block; font-size:13px; color:var(--leise); max-width:100px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.sp b { font:18px Bungee; } .sp .ok { position:absolute; top:6px; right:8px; font-size:14px; } .sp .plus { position:absolute; bottom:8px; right:8px; font-weight:800; font-size:13px; color:var(--gruen); }
+.ergebnis { font:20px/1.3 Bungee, sans-serif; margin:22px 0 6px; text-align:center; }
+.podest { display:flex; align-items:flex-end; justify-content:center; gap:10px; margin:10px 0 16px; }
+.stufe { flex:1; max-width:150px; text-align:center; }
+.stufe .a { font-size:40px; } .stufe .nm { font-weight:800; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } .stufe .pk { color:var(--leise); font-size:14px; }
+.stufe .koerper { border-radius:12px 12px 4px 4px; padding:10px 6px; font:28px Bungee; color:#111; }
+.p1 .koerper { height:120px; background:var(--band); } .p2 .koerper { height:90px; background:#c9ced9; } .p3 .koerper { height:66px; background:#d08a4e; }
+.titel { display:grid; gap:10px; margin-bottom:14px; }
+.titel div { background:var(--karte2); border-radius:14px; padding:12px 14px; font-weight:700; }
+.titel big { display:block; font:16px Bungee; margin-bottom:2px; }
+.banner { position:fixed; left:12px; right:12px; bottom:12px; background:#7a1f2b; padding:12px; border-radius:14px; text-align:center; font-weight:700; z-index:6; }
+#konfetti { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:5; }
+#konfetti i { position:absolute; top:-12px; width:9px; height:14px; border-radius:2px; animation:fall 3.2s linear forwards; }
+@keyframes fall { to { transform:translateY(105vh) rotate(720deg); } }
+footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px; }
+</style>
+</head>
+<body>
+<div id="konfetti"></div>
+<main>
+  <div class="band"><span>TATORT · NICHT BETRETEN</span></div>
+  <header>
+    <h1 class="logo">LÜGEN-DETEKTOR</h1>
+    <button id="tonKnopf" class="zweit klein" aria-label="Ton an oder aus">🔊</button>
+  </header>
+  <p class="unter">2 Wahrheiten, 1 Lüge – wer durchschaut seine Freunde?</p>
+
+  <section id="startSeite">
+    <div class="karte">
+      <h2>Wer ermittelt?</h2>
+      <input id="name" maxlength="14" placeholder="Dein Name" autocomplete="nickname">
+      <div id="avatare" class="avatare"></div>
+    </div>
+    <button id="btnHost" class="gross">🕵️ Raum erstellen</button>
+    <button id="btnProbe" class="zweit gross" style="margin-top:12px">🤖 Probe-Runde mit 3 Bots</button>
+    <div class="karte" style="margin-top:14px">
+      <h2>🔗 Beitreten</h2>
+      <div class="reihe"><input id="code" maxlength="5" placeholder="CODE" style="flex:1;min-width:140px;text-transform:uppercase;letter-spacing:4px"><button id="btnBeitreten">Beitreten</button></div>
+      <p id="hinweis" class="hinweis"></p>
+    </div>
+    <div class="karte">
+      <h2>So geht's</h2>
+      <ol class="regeln">
+        <li>Jeder schreibt <b>3 Sätze über sich</b>: 2 sind wahr, <b>1 ist gelogen</b>.</li>
+        <li>Reihum ist einer dran. Die anderen tippen, welcher Satz <b>gelogen</b> ist.</li>
+        <li>Richtig erkannt: <b>100 Punkte</b> plus Tempo-Bonus. Wer andere täuscht, bekommt <b>75 Punkte pro Opfer</b>.</li>
+        <li>Am Ende gibt es den <b>Meister-Lügner</b> und den <b>Lügen-Detektor</b>.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="lobbySeite" class="versteckt">
+    <div class="karte">
+      <h2>Raum-Code</h2>
+      <div id="lobbyCode" class="code">-----</div>
+      <p id="lobbyInfo" class="leise"></p>
+      <ul id="lobbyListe" class="liste"></ul>
+      <div id="hostOptionen"><div class="leise">Zeit zum Raten</div><div id="chipZeit" class="chips"></div></div>
+      <div class="reihe">
+        <button id="teilen" class="zweit">📤 Link teilen</button>
+        <span id="hostKnoepfe" class="reihe"><button id="botDazu" class="zweit">🤖 Bot dazu</button><button id="losGehts">Los geht's!</button></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="schreibSeite" class="versteckt">
+    <div id="schreibBox" class="karte">
+      <h2>✍️ Deine 3 Sätze</h2>
+      <p class="leise" style="margin-top:-4px">2 wahre Sätze und 1 Lüge über dich. Tipp auf „Lüge“ beim gelogenen Satz.</p>
+      <div id="saetze"></div>
+      <div class="leise">💡 Ideen (antippen):</div>
+      <div id="ideen" class="chips"></div>
+      <div class="reihe"><button id="abgeben">✅ Abgeben</button><button id="neueIdeen" class="zweit klein">🔀 Andere Ideen</button></div>
+      <p id="schreibHinweis" class="hinweis"></p>
+    </div>
+    <div id="warteBox" class="karte versteckt">
+      <h2>⏳ Warte auf die anderen …</h2>
+      <ul id="bereitListe" class="liste"></ul>
+      <div class="reihe"><button id="jetztStarten" class="versteckt">▶ Jetzt starten</button><button id="aendern" class="zweit">✏️ Ändern</button></div>
+    </div>
+  </section>
+
+  <section id="ratenSeite" class="versteckt">
+    <div class="karte">
+      <div class="kopf"><span id="rundeText">Runde 1/3</span><span id="zeitText"></span></div>
+      <div class="zeitbox"><div id="zeit" class="zeit"></div></div>
+      <div class="verdaechtig"><div id="autorBild" class="bild">🦊</div><div><div id="autorName" class="wer">Ali</div><div id="aufgabe" class="was">Was ist gelogen?</div></div></div>
+      <div id="zettel" class="zettel"></div>
+      <div id="ergebnis" class="ergebnis"></div>
+      <div id="leiste" class="leiste"></div>
+    </div>
+  </section>
+
+  <section id="endeSeite" class="versteckt">
+    <div class="karte">
+      <h2 id="endeTitel" style="text-align:center">🏆 Fall abgeschlossen</h2>
+      <div id="podest" class="podest"></div>
+      <div id="titel" class="titel"></div>
+      <ul id="endeListe" class="liste"></ul>
+      <div class="reihe" style="justify-content:center"><button id="nochmal">🔁 Neue Runde</button><button id="zurStart" class="zweit">Startseite</button></div>
+    </div>
+  </section>
+
+  <footer>Online direkt von Handy zu Handy · ohne Anmeldung · 2 bis 8 Spieler</footer>
+</main>
+<div id="banner" class="banner versteckt"></div>
+<script type="module" src="ui.js?v=1"></script>
+</body>
+</html>
