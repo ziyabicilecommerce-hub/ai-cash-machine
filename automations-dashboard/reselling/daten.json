@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T17:56:02.519Z",
+ "stand": "2026-12-14T17:59:01.391Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -197,35 +197,9 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-14T17:43:59.555Z",
+  "stand": "2026-12-14T17:59:08.829Z",
   "filialen": 148,
   "produkte": [
-   {
-    "dan": "3118151",
-    "name": "trend !t up Adventskalender 2026 Days of Glow, 24 St",
-    "preis": 28.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
-    "link": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
-    "begriff": "adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Liederbach am Taunus",
-      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
-      "km": 5.8,
-      "lat": 50.1216443,
-      "lon": 8.479672,
-      "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
-      "km": 10.9,
-      "lat": 50.1086268,
-      "lon": 8.6273783,
-      "menge": 5
-     }
-    ]
-   },
    {
     "dan": "3118148",
     "name": "Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
@@ -248,33 +222,7 @@
       "km": 14.3,
       "lat": 50.1570945,
       "lon": 8.6340124,
-      "menge": 1
-     }
-    ]
-   },
-   {
-    "dan": "3118178",
-    "name": "share Adventskalender 2026 Teilen macht glücklich, 1 St",
-    "preis": 49.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1779260728/assets/pas/images/11789cd3-4ff2-4ea6-b978-f8afef2eac0b/share-adventskalender-2026-teilen-macht-gluecklich",
-    "link": "https://www.dm.de/p/d/3118178/share-adventskalender-2026-teilen-macht-gluecklich",
-    "begriff": "adventskalender",
-    "vorrat": [
-     {
-      "name": "dm Kriftel",
-      "adresse": "Kapellenstraße 48, 65830 Kriftel",
-      "km": 2.5,
-      "lat": 50.0815926,
-      "lon": 8.4565918,
-      "menge": 1
-     },
-     {
-      "name": "dm Frankfurt am Main",
-      "adresse": "Kaiserstraße 75, 60329 Frankfurt am Main",
-      "km": 13.5,
-      "lat": 50.107657,
-      "lon": 8.666246,
-      "menge": 1
+      "menge": 2
      }
     ]
    },
@@ -383,6 +331,32 @@
     "link": "https://www.dm.de/p/d/3118676/maybelline-new-york-adventskalender-2026-happy-holidays",
     "begriff": "adventskalender",
     "vorrat": []
+   },
+   {
+    "dan": "3118151",
+    "name": "trend !t up Adventskalender 2026 Days of Glow, 24 St",
+    "preis": 28.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784673576/assets/pas/images/9f3e9b87-6c3d-477b-99f0-25fa0632aac5/trend-t-up-adventskalender-2026-days-of-glow",
+    "link": "https://www.dm.de/p/d/3118151/trend-t-up-adventskalender-2026-days-of-glow",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Liederbach am Taunus",
+      "adresse": "Höchster Straße 1, 65835 Liederbach am Taunus",
+      "km": 5.8,
+      "lat": 50.1216443,
+      "lon": 8.479672,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
+      "km": 10.9,
+      "lat": 50.1086268,
+      "lon": 8.6273783,
+      "menge": 5
+     }
+    ]
    }
   ]
  },
