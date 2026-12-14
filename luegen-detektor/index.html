@@ -11,7 +11,8 @@
 <style>
 :root { --nacht:#111318; --karte:#1b1e26; --karte2:#252a35; --linie:#343b4a; --text:#f1f3f8; --leise:#9aa3b5; --band:#ffd400; --rot:#ff3b3b; --gruen:#26d07c; --papier:#fff6dc; --tinte:#1e2a4a; }
 * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-html { background:var(--nacht); }
+html { background:var(--nacht); overflow-x:hidden; }
+body { overflow-x:hidden; }
 body { margin:0; color:var(--text); font:16px/1.45 Inter, system-ui, sans-serif; min-height:100vh;
   background: radial-gradient(700px 420px at 50% -8%, rgba(255,212,0,.16), transparent 65%), repeating-linear-gradient(135deg, rgba(255,255,255,.018) 0 2px, transparent 2px 14px), var(--nacht); background-attachment:fixed; }
 main { max-width:720px; margin:0 auto; padding:12px 16px 56px; }
