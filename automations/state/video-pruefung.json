@@ -1,21 +1,6 @@
 {
  "laeufe": [
   {
-   "datum": "2026-10-16T09:40:28.944Z",
-   "geprueft": 2,
-   "ok": 0,
-   "repariert": 1,
-   "abgelehnt": [
-    {
-     "datei": "2026-10-16-1-vorher-nachher-gaming-setup-schreibtisch-zubehoer.mp4",
-     "thema": "Vorher-Nachher: Gaming-Setup und Schreibtisch-Zubehoer",
-     "gruende": [
-      "Anfang schwarz – Bild 1 zeigt weder Produkt noch Hook"
-     ]
-    }
-   ]
-  },
-  {
    "datum": "2026-10-17T09:13:17.292Z",
    "geprueft": 2,
    "ok": 0,
@@ -579,8 +564,31 @@
    "ok": 0,
    "repariert": 2,
    "abgelehnt": []
+  },
+  {
+   "datum": "2026-12-14T22:17:27.130Z",
+   "geprueft": 2,
+   "ok": 0,
+   "repariert": 1,
+   "abgelehnt": [
+    {
+     "datei": "2026-12-14-2-gaming-setup-2026-diese-trends-willst-du-nicht-ver.mp4",
+     "thema": "Trends 2026: Gaming-Setup und Schreibtisch-Zubehoer",
+     "gruende": [
+      "Bild friert ein (57–61 s)"
+     ]
+    }
+   ]
   }
  ],
- "nachbauen": [],
- "stand": "2026-12-13T20:08:32.190Z"
+ "nachbauen": [
+  {
+   "thema": "Trends 2026: Gaming-Setup und Schreibtisch-Zubehoer",
+   "datum": "2026-12-14",
+   "gruende": [
+    "Bild friert ein (57–61 s)"
+   ]
+  }
+ ],
+ "stand": "2026-12-14T22:17:27.130Z"
 }
