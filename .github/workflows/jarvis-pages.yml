@@ -11,6 +11,7 @@ on:
       - 'uebersicht/**'
       - 'kiezkoenig/**'
       - 'deutsch-arena/**'
+      - 'luegen-detektor/**'
       - 'brand-assassin/**'
       - 'automations-dashboard/**'
       - 'finance-cockpit/**'
@@ -129,6 +130,7 @@ jobs:
           cp -r uebersicht _site/uebersicht
           cp -r kiezkoenig _site/kiezkoenig
           cp -r deutsch-arena _site/deutsch-arena
+          cp -r luegen-detektor _site/luegen-detektor
           mkdir -p _site/trading-bot-worker
           cp -r trading-bot-worker/lib _site/trading-bot-worker/lib
 
