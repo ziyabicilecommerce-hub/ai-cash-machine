@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#120c2e">
+<title>Deutsch-Arena</title>
+<meta name="description" content="Deutsch-Arena – Deutsch-Test von A2 bis C2. Allein, gegen Bots oder online 1 gegen 1 gegen 1 mit deinen Freunden.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root { --nacht:#120c2e; --karte:#1d1645; --karte2:#271e5a; --linie:#3a2f7a; --text:#f3f0ff; --leise:#a49fd0; --neon:#7c5cff; --neon2:#ff4fd8; --gold:#ffc83d;
+  --a:#ff5d73; --b:#4d7cff; --c:#ffb627; --d:#19c39a; }
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html { background:var(--nacht); }
+body { margin:0; color:var(--text); font:16px/1.45 Inter, system-ui, sans-serif; min-height:100vh;
+  background: radial-gradient(900px 600px at 15% -10%, rgba(124,92,255,.35), transparent 60%), radial-gradient(800px 500px at 110% 10%, rgba(255,79,216,.22), transparent 60%), var(--nacht); background-attachment:fixed; }
+main { max-width:760px; margin:0 auto; padding:14px 16px 56px; }
+header { display:flex; align-items:center; justify-content:space-between; gap:10px; margin:4px 0 14px; }
+.logo { font:900 clamp(28px, 7vw, 40px)/1 Rubik, sans-serif; letter-spacing:.5px; margin:0; background:linear-gradient(90deg, #fff, #c9b8ff 40%, var(--neon2)); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 18px rgba(124,92,255,.45)); }
+.logo small { display:block; font:600 13px/1.3 Inter, sans-serif; color:var(--leise); -webkit-text-fill-color:var(--leise); letter-spacing:0; margin-top:6px; }
+.versteckt { display:none !important; }
+.karte { background:linear-gradient(180deg, rgba(39,30,90,.92), rgba(29,22,69,.92)); border:1px solid var(--linie); border-radius:20px; padding:18px; box-shadow:0 18px 40px rgba(0,0,0,.35); margin-bottom:14px; }
+h2 { font:800 20px/1.2 Rubik, sans-serif; margin:0 0 12px; }
+button { font:700 16px/1 Rubik, sans-serif; border:0; border-radius:14px; padding:14px 16px; cursor:pointer; color:#fff; background:linear-gradient(180deg, #9277ff, var(--neon)); box-shadow:0 5px 0 #4b33b8, 0 10px 24px rgba(124,92,255,.35); transition:transform .08s, box-shadow .08s, filter .15s; }
+button:active { transform:translateY(4px); box-shadow:0 1px 0 #4b33b8; }
+button.zweit { background:var(--karte2); box-shadow:0 5px 0 #0d0924; border:1px solid var(--linie); }
+button.klein { padding:9px 12px; font-size:14px; border-radius:11px; }
+button:disabled { filter:grayscale(1); opacity:.5; cursor:default; }
+input { font:600 17px Inter, sans-serif; padding:13px 14px; border-radius:14px; border:1px solid var(--linie); background:#0f0a28; color:var(--text); width:100%; }
+input:focus { outline:2px solid var(--neon); }
+.reihe { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+.raster { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:12px; }
+.modus { text-align:left; padding:16px; line-height:1.25; }
+.modus big { display:block; font:900 19px Rubik, sans-serif; margin-bottom:4px; }
+.modus span { font:500 13px Inter, sans-serif; opacity:.85; }
+.m-host { background:linear-gradient(135deg, #ff4fd8, #7c5cff); box-shadow:0 5px 0 #6b1f9e, 0 10px 24px rgba(255,79,216,.3); }
+.m-bots { background:linear-gradient(135deg, #4d7cff, #19c3d9); box-shadow:0 5px 0 #1f4aa8; }
+.m-train { background:linear-gradient(135deg, #19c39a, #6ad35d); box-shadow:0 5px 0 #0f7a5f; }
+.m-test { background:linear-gradient(135deg, #ffb627, #ff7a3d); box-shadow:0 5px 0 #a35214; }
+.avatare { display:flex; gap:6px; flex-wrap:wrap; margin:10px 0 2px; }
+.ava { font-size:24px; padding:6px 9px; border-radius:12px; background:var(--karte2); box-shadow:none; border:2px solid transparent; }
+.ava.an { border-color:var(--gold); background:#3b2f86; }
+.hinweis { color:var(--gold); min-height:22px; margin:10px 0 0; font-weight:600; }
+.leise { color:var(--leise); font-size:14px; }
+.chips { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0 14px; }
+.chip { padding:10px 14px; border-radius:999px; background:var(--karte2); box-shadow:none; border:1px solid var(--linie); font-size:15px; }
+.chip.an { background:linear-gradient(180deg, #9277ff, var(--neon)); border-color:transparent; box-shadow:0 0 0 3px rgba(124,92,255,.35); }
+.code { font:900 clamp(40px, 12vw, 64px)/1 Rubik, sans-serif; letter-spacing:8px; text-align:center; margin:8px 0 14px; color:#fff; text-shadow:0 0 24px rgba(255,79,216,.6); }
+.lobby { list-style:none; padding:0; margin:0 0 14px; display:grid; gap:8px; }
+.lobby li { background:var(--karte2); border-radius:14px; padding:12px 14px; font-weight:700; font-size:17px; }
+.lobby small { color:var(--leise); font-weight:600; }
+.badge { display:inline-block; padding:5px 10px; border-radius:999px; font:900 14px Rubik, sans-serif; color:#fff; }
+.n-A2 { background:#2ec27e; } .n-B1 { background:#19a8c4; } .n-B2 { background:#4d7cff; } .n-C1 { background:#a259ff; } .n-C2 { background:linear-gradient(90deg, #ffb627, #ff4fd8); }
+.kopf { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px; font-weight:700; color:var(--leise); }
+.zeitbox { position:relative; height:12px; border-radius:99px; background:#0f0a28; overflow:hidden; margin-bottom:14px; }
+.zeit { height:100%; width:100%; background:linear-gradient(90deg, #19c39a, #7c5cff); border-radius:99px; transition:width .1s linear; }
+.zeit.knapp { background:linear-gradient(90deg, #ff5d73, #ffb627); }
+.sek { position:absolute; right:8px; top:-22px; font:900 16px Rubik, sans-serif; }
+.leiste { display:flex; gap:8px; overflow-x:auto; padding-bottom:4px; margin-bottom:12px; }
+.sp { flex:1 0 auto; min-width:96px; background:var(--karte2); border-radius:14px; padding:8px 10px; border:2px solid transparent; position:relative; }
+.sp.ich { border-color:var(--neon2); }
+.sp .ava2 { font-size:22px; } .sp b { display:block; font:900 18px Rubik, sans-serif; }
+.sp .n { font-size:13px; color:var(--leise); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:110px; display:block; }
+.sp .ok { position:absolute; top:6px; right:8px; font-size:14px; }
+.sp .plus { position:absolute; bottom:8px; right:8px; font:900 13px Rubik; color:#6dffb6; }
+.sp.weg { opacity:.45; }
+.lesetext { background:#0f0a28; border-left:4px solid var(--gold); border-radius:12px; padding:12px 14px; margin-bottom:12px; font-size:15px; line-height:1.55; }
+.frage { font:800 clamp(20px, 5vw, 26px)/1.3 Rubik, sans-serif; margin:4px 0 16px; }
+.antworten { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+@media (max-width:520px) { .antworten { grid-template-columns:1fr; } }
+.antwort { display:flex; align-items:center; gap:12px; text-align:left; min-height:64px; padding:12px 14px; font:700 16px/1.25 Inter, sans-serif; position:relative; }
+.antwort b { font:900 18px Rubik; background:rgba(0,0,0,.18); border-radius:9px; width:32px; height:32px; display:grid; place-items:center; flex:0 0 32px; }
+.f0 { background:var(--a); box-shadow:0 5px 0 #a8243a; } .f1 { background:var(--b); box-shadow:0 5px 0 #2546a8; }
+.f2 { background:var(--c); color:#2a1a00; box-shadow:0 5px 0 #a8740f; } .f3 { background:var(--d); box-shadow:0 5px 0 #0c7a5f; }
+.antwort.gewaehlt { outline:4px solid #fff; outline-offset:2px; }
+.gesperrt .antwort { cursor:default; }
+.antwort.blass { opacity:.35; filter:saturate(.4); }
+.antwort.richtig { outline:4px solid #6dffb6; outline-offset:2px; animation:hupf .5s; }
+.antwort.falsch { outline:4px solid #fff; opacity:.7; }
+.antwort .wer { font-style:normal; font-size:18px; } .antwort .wer:first-of-type { margin-left:auto; }
+@keyframes hupf { 30% { transform:scale(1.04); } 60% { transform:scale(.98); } }
+.erklaerung { margin-top:14px; background:#0f0a28; border-radius:16px; padding:14px; border:1px solid var(--linie); }
+.ergebnis { font:900 20px Rubik, sans-serif; margin-bottom:6px; }
+.podest { display:flex; align-items:flex-end; justify-content:center; gap:10px; margin:12px 0 18px; }
+.stufe { flex:1; max-width:150px; text-align:center; }
+.stufe .koerper { border-radius:14px 14px 6px 6px; padding:10px 6px; font:900 28px Rubik; color:#fff; }
+.stufe .a { font-size:40px; } .stufe .nm { font-weight:800; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .stufe .pk { color:var(--leise); font-size:14px; }
+.p1 .koerper { height:130px; background:linear-gradient(180deg, #ffd65a, #ff9f1c); }
+.p2 .koerper { height:96px; background:linear-gradient(180deg, #d9dcf0, #9aa0c4); }
+.p3 .koerper { height:72px; background:linear-gradient(180deg, #e7a56b, #b06a33); }
+.niveau-gross { font:900 clamp(64px, 22vw, 110px)/1 Rubik; text-align:center; margin:6px 0; }
+.balken { display:grid; grid-template-columns:44px 1fr 52px; gap:8px; align-items:center; margin:6px 0; font-weight:700; }
+.balken .spur { height:12px; background:#0f0a28; border-radius:99px; overflow:hidden; } .balken .voll { height:100%; background:linear-gradient(90deg, #19c39a, #7c5cff); }
+#konfetti { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:5; }
+#konfetti i { position:absolute; top:-12px; width:9px; height:14px; border-radius:2px; animation:fall 3.2s linear forwards; }
+@keyframes fall { to { transform:translateY(105vh) rotate(720deg); } }
+.banner { position:fixed; left:12px; right:12px; bottom:12px; background:#7a1f2b; padding:12px; border-radius:14px; text-align:center; font-weight:700; z-index:6; }
+footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px; }
+</style>
+</head>
+<body>
+<div id="konfetti"></div>
+<main>
+  <header>
+    <h1 class="logo">DEUTSCH·ARENA<small>Deutsch-Test von A2 bis C2 · 1 gegen 1 gegen 1</small></h1>
+    <button id="tonKnopf" class="zweit klein" aria-label="Ton an oder aus">🔊</button>
+  </header>
+
+  <section id="startSeite">
+    <div class="karte">
+      <h2>Wer spielt?</h2>
+      <input id="name" maxlength="14" placeholder="Dein Name" autocomplete="nickname">
+      <div id="avatare" class="avatare"></div>
+      <p id="meinNiveau" class="leise versteckt"></p>
+    </div>
+    <div class="raster">
+      <button id="btnHost" class="modus m-host"><big>⚔️ Online-Duell</big><span>Raum erstellen und den Link an deine Freunde schicken – bis zu 4 Spieler</span></button>
+      <button id="btnBots" class="modus m-bots"><big>🤖 Gegen 2 Bots</big><span>1 gegen 1 gegen 1 – sofort loslegen</span></button>
+      <button id="btnTraining" class="modus m-train"><big>🎯 Training</big><span>Ohne Zeitdruck, mit Erklärung zu jeder Frage</span></button>
+      <button id="btnEinstufung" class="modus m-test"><big>📊 Einstufungstest</big><span>Welches Niveau hast du? Von A2 bis C2</span></button>
+    </div>
+    <div class="karte" style="margin-top:14px">
+      <h2>🔗 Einem Raum beitreten</h2>
+      <div class="reihe"><input id="code" maxlength="5" placeholder="CODE" style="flex:1;min-width:140px;text-transform:uppercase;letter-spacing:4px"><button id="btnBeitreten">Beitreten</button></div>
+      <p id="hinweis" class="hinweis"></p>
+    </div>
+  </section>
+
+  <section id="optionenSeite" class="versteckt">
+    <div class="karte">
+      <h2 id="optTitel">Einstellungen</h2>
+      <div class="leise">Niveau</div><div id="chipNiveau" class="chips"></div>
+      <div class="leise">Anzahl Fragen</div><div id="chipAnzahl" class="chips"></div>
+      <div id="zeitWahl"><div class="leise">Zeit pro Frage</div><div id="chipZeit" class="chips"></div></div>
+      <div class="reihe"><button id="optWeiter">Weiter ▶</button><button id="optZurueck" class="zweit">Zurück</button></div>
+    </div>
+  </section>
+
+  <section id="lobbySeite" class="versteckt">
+    <div class="karte">
+      <h2>Raum-Code</h2>
+      <div id="lobbyCode" class="code">-----</div>
+      <p id="lobbyInfo" class="leise"></p>
+      <ul id="lobbyListe" class="lobby"></ul>
+      <div class="reihe">
+        <button id="teilen" class="zweit">📤 Link teilen</button>
+        <span id="hostKnoepfe" class="reihe"><button id="botDazu" class="zweit">🤖 Bot dazu</button><button id="losGehts">Los geht's!</button></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="spielSeite" class="versteckt">
+    <div class="karte">
+      <div class="kopf"><span id="fortschritt">Frage 1/10</span><span><span id="art"></span> <span id="niveau" class="badge">B1</span></span></div>
+      <div id="zeitbox" class="zeitbox"><div id="zeit" class="zeit"></div></div>
+      <div id="leiste" class="leiste"></div>
+      <div id="lesetext" class="lesetext versteckt"></div>
+      <div id="frage" class="frage"></div>
+      <div id="antworten" class="antworten"></div>
+      <div id="erklaerung" class="erklaerung versteckt">
+        <div id="ergebnis" class="ergebnis"></div>
+        <div id="erklaerungText"></div>
+        <div class="reihe" style="margin-top:12px"><button id="weiter" class="versteckt">Weiter ▶</button><span id="gleich" class="leise"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="endeSeite" class="versteckt">
+    <div class="karte">
+      <h2 id="endeTitel" style="text-align:center">🏆 Ergebnis</h2>
+      <div id="podest" class="podest"></div>
+      <div id="endeListe"></div>
+      <p id="endeStatistik" class="leise" style="text-align:center"></p>
+      <div class="reihe" style="justify-content:center"><button id="nochmal">🔁 Nochmal</button><button id="zurStart" class="zweit">Startseite</button></div>
+    </div>
+  </section>
+
+  <section id="einstufungSeite" class="versteckt">
+    <div class="karte">
+      <h2 style="text-align:center">Dein Niveau</h2>
+      <div id="einstufungNiveau" class="niveau-gross"></div>
+      <p id="einstufungText" style="text-align:center"></p>
+      <div id="einstufungBalken"></div>
+      <div class="reihe" style="justify-content:center;margin-top:14px"><button id="einstufungTraining">🎯 Passend trainieren</button><button id="einstufungStart" class="zweit">Startseite</button></div>
+    </div>
+  </section>
+
+  <footer>Alle Fragen selbst geschrieben im Stil der Prüfungen A2–C2 · Online direkt von Handy zu Handy, ohne Anmeldung</footer>
+</main>
+<div id="banner" class="banner versteckt"></div>
+<script type="module" src="ui.js?v=1"></script>
+</body>
+</html>
