@@ -1,5 +1,5 @@
 // Flitz & Quaki – Physik ohne Grafik (auch in Node testbar). Einheiten: Kacheln, Sekunden; y wächst nach unten.
-import { HOEHE, schwierigkeit } from './level.js?v=2';
+import { HOEHE, schwierigkeit, BOSS_GROESSE } from './level.js?v=3';
 
 export const G = 52, SPRUNG = 19.5, LAUF = 8.2, BESCHL = 60, BREMS = 48, MAX_FALL = 24, STAMPF = 13;
 const FEST = new Set(['#', 'B', 'G', 'X', 'K']);
@@ -21,7 +21,7 @@ export function gegnerNeu(g, i, level) {
   return basis;
 }
 
-export function bossNeu(b) { return { ...b, maxHp: b.hp, vx: -3, vy: 0, w: b.typ === 'baron' ? 2.6 : 2.2, h: b.typ === 'baron' ? 2.4 : 2.6, schutz: 0, takt: 2, lebt: true, funkenTreffer: 0, startY: b.y, wut: 0 }; }
+export function bossNeu(b) { const [w, h] = BOSS_GROESSE[b.typ] || BOSS_GROESSE.waechter; return { ...b, maxHp: b.hp, vx: -3, vy: 0, w, h, hVoll: h, schutz: 0, takt: 2, lebt: true, funkenTreffer: 0, startY: b.y, wut: 0, muede: 0, spruenge: 0 }; }
 
 export function spielerNeu(nr, x, y) {
   return { nr, x, y, vx: 0, vy: 0, w: 0.7, h: 0.92, amBoden: false, blick: 1, coyote: 0, puffer: 0, doppelBereit: false,
@@ -103,7 +103,7 @@ export function verletzen(s) {
 }
 
 export const ueberlappt = (a, b) => a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
-export const STAMPFBAR = new Set(['mampfer', 'springer', 'flatter', 'kugel']);
+export const STAMPFBAR = new Set(['mampfer', 'springer', 'flatter', 'kugel', 'blase']);   // Stampfwellen muss man überspringen
 
 // Gegner, Kanonenkugeln, Funken und Boss bewegen (nur beim Spielleiter bzw. allein)
 export function gegnerSchritt(w, spieler, dt) {
@@ -138,11 +138,38 @@ function bossSchritt(w, spieler, dt) {
   const b = w.boss, ziel = spieler.find((s) => !s.tot) || spieler[0];
   b.schutz = Math.max(0, b.schutz - dt); b.takt -= dt;
   const tempo = 3 + b.wut * 0.9 + (b.maxHp - b.hp) * 0.5;
-  if (b.typ === 'waechter') {
-    b.vx = Math.sign((ziel.x - b.x) || 1) * tempo;
-    if (b.takt <= 0 && b.amBoden) { b.vy = -15; b.takt = 2.2 - Math.min(1.2, b.wut * 0.2); }
+  if (b.typ === 'waechter' || b.typ === 'krabbe') {
+    const krabbe = b.typ === 'krabbe';
+    b.vx = Math.sign((ziel.x - b.x) || 1) * tempo * (krabbe ? 1.3 : 1);
+    if (b.takt <= 0 && b.amBoden) {
+      if (krabbe) {   // Panzer-Krabbe spuckt zwei Blasen und hüpft, wenn sie wütend ist
+        b.takt = 2.5 - Math.min(1.2, b.wut * 0.2);
+        for (const r of [-1, 1]) w.kugeln.push({ id: `bl${w.zeit.toFixed(2)}${r}`, typ: 'blase', x: b.x + b.w / 2 - 0.35 + r * 1.3, y: b.y + 0.1, w: 0.7, h: 0.7, vx: r * 3.4, startY: b.y + 0.1, leben: 5, lebt: true });
+        w.ereignisse.push('kanone');
+        if (b.wut > 1) b.vy = -10;
+      } else { b.vy = -15; b.takt = 2.2 - Math.min(1.2, b.wut * 0.2); }
+    }
     b.vy = Math.min(MAX_FALL, b.vy + G * dt);
     const r = bewegen(w, b, dt, { einweg: false }); b.amBoden = r.boden;
+    b.x = Math.max(w.level.arena, Math.min(w.level.breite - 1 - b.w, b.x));
+  } else if (b.typ === 'koloss') {
+    // König Kloß: stapft, springt hoch und landet mit Stampfwellen; nach jedem 2. Sprung sitzt er erschöpft da (draufspringen!)
+    if (b.muede > 0) {
+      b.muede -= dt; b.vx = 0;
+      if (b.muede <= 0) { b.y -= b.hVoll - b.h; b.h = b.hVoll; b.takt = 1.1; }
+    } else {
+      b.vx = Math.sign((ziel.x + ziel.w / 2 - b.x - b.w / 2) || 1) * (1.6 + b.wut * 0.35);
+      if (b.takt <= 0 && b.amBoden && !b.springt) { b.vy = -17; b.springt = true; }
+    }
+    b.vy = Math.min(MAX_FALL, b.vy + G * dt);
+    const r = bewegen(w, b, dt, { einweg: false }); b.amBoden = r.boden;
+    if (b.springt && r.boden) {
+      b.springt = false; b.spruenge++; w.ereignisse.push('bumm', 'stampfwelle');
+      const boden = b.y + b.h;
+      for (const rr of [-1, 1]) w.kugeln.push({ id: `sw${w.zeit.toFixed(2)}${rr}`, typ: 'welle', x: rr < 0 ? b.x - 0.95 : b.x + b.w + 0.05, y: boden - 0.7, w: 0.9, h: 0.7, vx: rr * (6.5 + b.wut * 0.5), leben: 4, lebt: true });
+      if (b.spruenge % 2 === 0) { b.muede = Math.max(1.4, 2.4 - b.wut * 0.15); b.y += b.hVoll * 0.45; b.h = b.hVoll * 0.55; }
+      else b.takt = Math.max(0.5, 1.2 - b.wut * 0.1);
+    }
     b.x = Math.max(w.level.arena, Math.min(w.level.breite - 1 - b.w, b.x));
   } else {
     // Baron Blechbart schwebt auf seinem Dampf-Fass, wirft Bomben und stößt regelmäßig herab
@@ -155,6 +182,7 @@ function bossSchritt(w, spieler, dt) {
     b.bombenTakt = (b.bombenTakt ?? 1) - dt;
     if (!tief && b.bombenTakt <= 0) { b.bombenTakt = Math.max(0.5, 1.4 - b.wut * 0.15); w.kugeln.push({ id: `b${w.zeit.toFixed(2)}`, typ: 'bombe', x: b.x + b.w / 2 - 0.35, y: b.y + b.h, w: 0.7, h: 0.7, vx: (ziel.x - b.x) * 0.35, vy: 0, leben: 4, lebt: true }); }
   }
+  for (const k of w.kugeln) if (k.typ === 'blase') k.y = k.startY + Math.sin((5 - k.leben) * 4) * 0.5;
   for (const k of w.kugeln) if (k.typ === 'bombe') { k.vy = (k.vy || 0) + G * 0.5 * dt; k.y += k.vy * dt; if (fest(w, Math.floor(k.x + 0.35), Math.floor(k.y + 0.7))) { k.lebt = false; w.ereignisse.push('bumm'); } }
 }
 
@@ -162,6 +190,7 @@ function bossSchritt(w, spieler, dt) {
 export function bossTreffer(w) {
   const b = w.boss; if (!b?.lebt || b.schutz > 0) return false;
   b.hp--; b.schutz = 1.3; b.wut++; b.takt = 1.5;
+  if (b.typ === 'koloss') b.muede = Math.min(b.muede, 0.5);   // nach dem Treffer steht er wütend auf
   if (b.hp <= 0) { b.lebt = false; w.zielOffen = true; }
   return true;
 }

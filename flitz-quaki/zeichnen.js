@@ -1,7 +1,8 @@
 // Flitz & Quaki – Welt zeichnen: Hintergrund mit 3 Ebenen je Welt, Kacheln mit Details, Münzen, Items, Portal, Partikel.
 // Kamera: x/y in Kacheln, T = Pixel pro Kachel. Figuren kommen aus figuren.js.
-import { HOEHE } from './level.js?v=2';
-import { figurenZeichner } from './figuren.js?v=2';
+import { HOEHE } from './level.js?v=3';
+import { figurenZeichner, HELDEN, heldVon } from './figuren.js?v=3';
+const heldName = (s) => (HELDEN.find((h) => h.id === heldVon(s)) || HELDEN[0]).name;
 
 export const LOOK = {
   wiese: { himmel: ['#5ab8ff', '#d4f0ff'], berge: '#8fc9a0', huegel: '#5fbf6d', nah: '#3f9b4c', boden: '#8a5a32', boden2: '#6f4524', oben: '#5fd34f', oben2: '#3fae35', stein: '#c98a52', sonne: '#fff3a0', deko: 'baum' },
@@ -208,7 +209,7 @@ export function zeichner(canvas) {
       for (const s of spieler) {
         if ((s.tot && s.respawn < 0) || (s.unverwundbar > 0 && Math.floor(t * 14) % 2)) continue;
         F.held(s, sx(s.x), sy(s.y), s.w * T, s.h * T, t + s.nr * 1.7, merk.get(s.nr)?.landung || 0);
-        if (spieler.length > 1 && s !== ich) { g.font = `800 ${Math.round(T * 0.32)}px Inter, sans-serif`; g.textAlign = 'center'; g.fillStyle = 'rgba(0,0,0,.45)'; g.fillText(s.nr === 0 ? 'Flitz' : 'Quaki', sx(s.x + s.w / 2) + 1, sy(s.y) - T * 0.45 + 1); g.fillStyle = '#fff'; g.fillText(s.nr === 0 ? 'Flitz' : 'Quaki', sx(s.x + s.w / 2), sy(s.y) - T * 0.45); }
+        if (spieler.length > 1 && s !== ich) { g.font = `800 ${Math.round(T * 0.32)}px Inter, sans-serif`; g.textAlign = 'center'; g.fillStyle = 'rgba(0,0,0,.45)'; g.fillText(heldName(s), sx(s.x + s.w / 2) + 1, sy(s.y) - T * 0.45 + 1); g.fillStyle = '#fff'; g.fillText(heldName(s), sx(s.x + s.w / 2), sy(s.y) - T * 0.45); }
       }
       for (const p of partikel) {
         p.leben -= dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += (p.art === 'staub' ? 0 : 20) * dt;

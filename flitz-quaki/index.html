@@ -29,6 +29,10 @@ button.zweit { background:var(--karte2); color:var(--text); box-shadow:0 5px 0 #
 button.gross { width:100%; padding:18px; font-size:19px; }
 input { font:600 17px Inter, sans-serif; padding:13px 14px; border-radius:14px; border:1px solid var(--linie); background:#150c36; color:var(--text); width:100%; }
 .reihe { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+.helden { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:6px; }
+.helden button { min-width:0; padding:6px 2px 8px; background:var(--karte2); color:var(--text); box-shadow:none; border:2px solid transparent; display:flex; flex-direction:column; align-items:center; gap:2px; font:800 14px Inter; }
+.helden button canvas { width:100%; max-width:72px; height:auto; aspect-ratio:1; } .helden button.an { border-color:var(--gelb); background:#4b33a0; }
+.level button.riese { background:linear-gradient(180deg, #7c9bff, #4a63d6); color:#fff; box-shadow:0 5px 0 #23306b; }
 .modi { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:12px; margin-bottom:14px; }
 .modus { text-align:left; padding:16px; line-height:1.25; }
 .modus big { display:block; font:22px 'Lilita One', sans-serif; margin-bottom:4px; letter-spacing:.3px; } .modus span { font:600 13px Inter; opacity:.85; }
@@ -78,9 +82,16 @@ footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px;
 
   <section id="startSeite">
     <div class="karte"><input id="name" maxlength="14" placeholder="Dein Name (für Online)" autocomplete="nickname"></div>
+    <div class="karte">
+      <h2>🦸 Wähle deine Helden</h2>
+      <p class="leise" style="margin:0 0 8px">Spieler 1 (allein und online bist das du):</p>
+      <div id="held1" class="helden"></div>
+      <p class="leise" style="margin:14px 0 8px">Spieler 2 (zu zweit an einem Gerät):</p>
+      <div id="held2" class="helden"></div>
+    </div>
     <div class="modi">
-      <button id="btnSolo" class="modus m1"><big>🦊 Allein spielen</big><span>Du bist Flitz der Fuchs</span></button>
-      <button id="btnLokal" class="modus m2"><big>👫 Zu zweit an einem Gerät</big><span>Flitz + Quaki · Handy quer oder Tastatur (WASD + Pfeile)</span></button>
+      <button id="btnSolo" class="modus m1"><big>🎮 Allein spielen</big><span id="soloText">Du bist Flitz der Fuchs</span></button>
+      <button id="btnLokal" class="modus m2"><big>👫 Zu zweit an einem Gerät</big><span id="lokalText">Flitz + Quaki · Handy quer oder Tastatur (WASD + Pfeile)</span></button>
       <button id="btnOnline" class="modus m3"><big>🌐 Online zu zweit</big><span>Raum erstellen und Link an deinen Freund schicken</span></button>
     </div>
     <div class="karte">
@@ -90,7 +101,7 @@ footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px;
     </div>
     <div class="karte">
       <h2>So geht's</h2>
-      <p class="leise" style="margin:0">Laufen und springen, auf Gegner draufhüpfen, Münzen sammeln. Von unten gegen <b>Geschenkboxen</b> springen: 🍓 Schutz (ein Treffer frei) · 👟 Doppelsprung · ✨ Funken werfen · 💚 Extraleben. Stacheln (🦔 Igel) nicht anspringen! Jedes 10. Level wartet ein Boss in der Blechburg, und in Level 1000 kommt der Endkampf gegen <b>Baron Blechbart</b>. Am PC: A/D + W (Spieler 1), Pfeiltasten (Spieler 2), F bzw. Enter = Funken.</p>
+      <p class="leise" style="margin:0">Laufen und springen, auf Gegner draufhüpfen, Münzen sammeln. Von unten gegen <b>Geschenkboxen</b> springen: 🍓 Schutz (ein Treffer frei) · 👟 Doppelsprung · ✨ Funken werfen · 💚 Extraleben. Stacheln (🦔 Igel) nicht anspringen! Alle 10 Level wartet ein Boss (🤖 Blech-Wächter oder 🦀 Panzer-Krabbe), alle 25 Level der Riesen-Boss <b>👑 König Kloß</b> – spring drauf, wenn er erschöpft dasitzt! Alle 100 Level kommt <b>Baron Blechbart</b>, in Level 1000 der Endkampf. Am PC: A/D + W (Spieler 1), Pfeiltasten (Spieler 2), F bzw. Enter = Funken.</p>
     </div>
   </section>
 
@@ -137,6 +148,6 @@ footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px;
   <div id="touch2" class="versteckt"><div id="t2links" class="steuer"><button id="p2Links">◀</button><button id="p2Rechts">▶</button></div><div id="t2rechts" class="steuer"><button id="p2Aktion">✨</button><button id="p2Sprung">⤒</button></div></div>
 </section>
 <div id="banner" class="banner versteckt"></div>
-<script type="module" src="ui.js?v=2"></script>
+<script type="module" src="ui.js?v=3"></script>
 </body>
 </html>
