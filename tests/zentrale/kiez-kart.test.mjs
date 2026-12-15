@@ -123,6 +123,16 @@ test('Dateien: gleiche ?v=-Version und unter 500 Zeilen (außer three.js)', () =
   assert.equal(versionen.size, 1, `verschiedene Versionen: ${[...versionen]}`);
 });
 
+test('Fahrer: 8 Menschen-Figuren mit eigenem Aussehen und eindeutigem Avatar', () => {
+  assert.equal(FAHRER.length, 8);
+  assert.equal(new Set(FAHRER.map((f) => f.avatar)).size, 8, 'Avatare eindeutig (Bots und Online nutzen sie als Schlüssel)');
+  assert.equal(new Set(FAHRER.map((f) => f.farbe)).size, 8, 'jede Kart-Farbe nur einmal');
+  for (const f of FAHRER) {
+    assert.ok(['tuch', 'helm', 'muetze', 'dutt', 'vollhelm', 'glatze', 'igel', 'kappe'].includes(f.kopf), `${f.name}: Kopf ${f.kopf}`);
+    for (const k of ['haut', 'haare', 'hut', 'jacke']) assert.equal(typeof f[k], 'number', `${f.name}: ${k}`);
+  }
+});
+
 test('Cups, Punkte und Klassen passen zusammen', () => {
   for (const c of CUPS) { assert.ok(c.strecken.length >= 3); for (const id of c.strecken) assert.ok(STRECKEN.some((s) => s.id === id), `${c.name}: ${id} fehlt`); }
   assert.equal(PUNKTE.length, 8); assert.ok(PUNKTE.every((p, i) => i === 0 || p < PUNKTE[i - 1]));

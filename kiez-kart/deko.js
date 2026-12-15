@@ -1,6 +1,6 @@
 // Kiez-Kart – Landschaft neben der Strecke (pro Strecke ein eigener Look) und die Turbo-Felder und Rampen auf der Fahrbahn.
 import * as THREE from './three.module.min.js';
-import { PROBEN } from './physik.js?v=2';
+import { PROBEN } from './physik.js?v=3';
 
 const lambert = (color, extra = {}) => new THREE.MeshLambertMaterial({ color, ...extra });
 

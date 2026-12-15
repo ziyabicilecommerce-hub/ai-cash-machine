@@ -1,15 +1,10 @@
 // Kiez-Kart – 3D-Welt mit three.js (Fahrbahn, Deko, Turbo-Felder, Rampen, Karts, Items, Partikel, Verfolger-Kamera).
 import * as THREE from './three.module.min.js';
-import { PROBEN } from './physik.js?v=2';
-import { dekoBauen, felderZeichnen } from './deko.js?v=2';
+import { PROBEN } from './physik.js?v=3';
+import { dekoBauen, felderZeichnen } from './deko.js?v=3';
+import { fahrerVon } from './strecken.js?v=3';
+import { fahrerFigur } from './figur3d.js?v=3';
 
-function emojiTextur(text, groesse = 128) {
-  const c = document.createElement('canvas'); c.width = c.height = groesse;
-  const g = c.getContext('2d'); g.textAlign = 'center'; g.textBaseline = 'middle';
-  g.font = `${Math.round(groesse * 0.78)}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;
-  g.fillText(text, groesse / 2, groesse / 2 + groesse * 0.05);
-  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
-}
 function schildTextur(text) {
   const c = document.createElement('canvas'); c.width = 256; c.height = 64;
   const g = c.getContext('2d'); g.fillStyle = 'rgba(0,0,0,.55)'; g.beginPath(); g.roundRect(8, 8, 240, 48, 20); g.fill();
@@ -45,8 +40,8 @@ function kartModell(kart) {
   const fluegel = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.12, 0.5), lack); fluegel.position.set(0, 1.25, -1.35); g.add(fluegel);
   const rad = new THREE.CylinderGeometry(0.45, 0.45, 0.42, 14); rad.rotateZ(Math.PI / 2);
   for (const [x, z] of [[-1.05, 0.95], [1.05, 0.95], [-1.05, -0.95], [1.05, -0.95]]) { const r = new THREE.Mesh(rad, schwarz); r.position.set(x, 0.45, z); g.add(r); }
-  const kopf = new THREE.Sprite(new THREE.SpriteMaterial({ map: emojiTextur(kart.avatar), depthWrite: false })); kopf.scale.set(1.7, 1.7, 1); kopf.position.set(0, 1.75, -0.25); g.add(kopf);
-  const schild = new THREE.Sprite(new THREE.SpriteMaterial({ map: schildTextur(kart.name), depthWrite: false, transparent: true })); schild.scale.set(3.2, 0.8, 1); schild.position.set(0, 3.05, 0); g.add(schild);
+  g.add(fahrerFigur(fahrerVon(kart.avatar)));   // Mensch im Kart statt Emoji-Kopf
+  const schild = new THREE.Sprite(new THREE.SpriteMaterial({ map: schildTextur(kart.name), depthWrite: false, transparent: true })); schild.scale.set(3.2, 0.8, 1); schild.position.set(0, 4.1, 0); g.add(schild);
   const flamme = new THREE.Mesh(new THREE.ConeGeometry(0.35, 1.4, 10), new THREE.MeshBasicMaterial({ color: 0xff8a00 })); flamme.rotation.x = -Math.PI / 2; flamme.position.set(0, 0.6, -2.05); g.add(flamme);
   const funken = [-0.9, 0.9].map((x) => { const f = new THREE.Mesh(new THREE.SphereGeometry(0.22, 8, 6), new THREE.MeshBasicMaterial({ color: 0xffe066 })); f.position.set(x, 0.25, -1.4); g.add(f); return f; });
   const blase = new THREE.Mesh(new THREE.SphereGeometry(2.3, 20, 14), new THREE.MeshStandardMaterial({ color: 0x9be7ff, transparent: true, opacity: 0.28, roughness: 0.1 })); blase.position.y = 1; g.add(blase);

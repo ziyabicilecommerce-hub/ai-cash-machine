@@ -55,16 +55,19 @@ export const KLASSEN = [
   { id: 'wahnsinn', name: '💀 Wahnsinn', faktor: 1.18, bots: 1.15 },
 ];
 
+// Eigene Fahrer-Figuren (Menschen im Comic-Stil): Aussehen für das 3D-Modell im Kart und das gezeichnete Porträt.
+// kopf: tuch (Bandana) · helm (Fahrradhelm) · muetze (Strickmütze) · dutt (zwei Haarknoten) · vollhelm · glatze · igel · kappe (verkehrt herum)
 export const FAHRER = [
-  { avatar: '🦊', farbe: 0xff7a1a, name: 'Flitz' },
-  { avatar: '🐼', farbe: 0x2b2b2b, name: 'Bambus' },
-  { avatar: '🐸', farbe: 0x3ccf5b, name: 'Quaki' },
-  { avatar: '🐯', farbe: 0xffb627, name: 'Tigra' },
-  { avatar: '🐧', farbe: 0x3a86ff, name: 'Pingo' },
-  { avatar: '🦄', farbe: 0xd65cff, name: 'Glitzi' },
-  { avatar: '🐨', farbe: 0x9aa3b5, name: 'Kuschel' },
-  { avatar: '🐙', farbe: 0xff4f6d, name: 'Tenta' },
+  { avatar: '🧔', name: 'Rocco', farbe: 0xff7a1a, haut: 0xe8b48a, haare: 0x4a2e1c, kopf: 'tuch', hut: 0xff7a1a, jacke: 0x1fa39a, bart: true },
+  { avatar: '👧', name: 'Mila', farbe: 0x9b4dff, haut: 0xb97a52, haare: 0x2b1a12, kopf: 'helm', hut: 0x9b4dff, jacke: 0xffc83d, zopf: true, sommersprossen: true },
+  { avatar: '👨', name: 'Bruno', farbe: 0xe63946, haut: 0xf2c6a0, haare: 0x7a4a24, kopf: 'muetze', hut: 0x2d3a8c, jacke: 0xe63946, gross: true },
+  { avatar: '👩', name: 'Lina', farbe: 0xff6fb5, haut: 0xf7d2b6, haare: 0xff6fb5, kopf: 'dutt', hut: 0xff6fb5, jacke: 0xffffff },
+  { avatar: '🧑', name: 'Kemal', farbe: 0x3a86ff, haut: 0xc98a5e, haare: 0x1c1410, kopf: 'vollhelm', hut: 0x3a86ff, jacke: 0x1c2240 },
+  { avatar: '👴', name: 'Opa Heinz', farbe: 0x9c6b3c, haut: 0xf0c8a8, haare: 0xeeeeee, kopf: 'glatze', hut: 0xeeeeee, jacke: 0x6b8e4e, brille: true },
+  { avatar: '👱', name: 'Zoe', farbe: 0x22c5d9, haut: 0xe6b58e, haare: 0x22c5d9, kopf: 'igel', hut: 0x22c5d9, jacke: 0x26232e },
+  { avatar: '👦', name: 'Ben', farbe: 0xffc83d, haut: 0x8d5a3b, haare: 0x1c1410, kopf: 'kappe', hut: 0xffc83d, jacke: 0x3ccf5b, sommersprossen: true },
 ];
+export const fahrerVon = (avatar) => FAHRER.find((f) => f.avatar === avatar) || FAHRER[0];
 
 // Items – eigene Ideen: Turbo-Dose, Ölfleck (nach hinten), Wasserbombe (nach vorne), Schutzblase,
 // Wirbelsturm (jagt den Kart vor dir die Strecke entlang), Schockwelle (dreht alle in deiner Nähe)

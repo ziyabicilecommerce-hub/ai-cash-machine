@@ -1,10 +1,11 @@
 // Kiez-Kart – Menü, Fahrer-, Strecken-, Cup- und Klassenwahl, Grand Prix, Online-Lobby und Ergebnis.
 // Bei jeder Änderung ?v= in ALLEN Imports und in index.html hochzählen (sonst mischt das Handy alte und neue Dateien).
-import * as P from './physik.js?v=2';
-import { STRECKEN, FAHRER, CUPS, KLASSEN, PUNKTE } from './strecken.js?v=2';
-import { rennenStarten } from './rennen.js?v=2';
-import { ton } from './klang.js?v=2';
-import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=2';
+import * as P from './physik.js?v=3';
+import { STRECKEN, FAHRER, CUPS, KLASSEN, PUNKTE } from './strecken.js?v=3';
+import { rennenStarten } from './rennen.js?v=3';
+import { portraet, kopfBild } from './gesichter.js?v=3';
+import { ton } from './klang.js?v=3';
+import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=3';
 
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -43,7 +44,7 @@ const sichtbar = (id) => !$(id).classList.contains('versteckt');
 
 $('name').value = speicher.lesen('kk-name') || '';
 function fahrerZeichnen() {
-  $('fahrer').innerHTML = FAHRER.map((f, i) => `<button class="${i === fahrerNr ? 'an' : ''}" data-i="${i}"><span>${f.avatar}</span>${esc(f.name)}<i style="background:${farbeCss(f.farbe)}"></i></button>`).join('');
+  $('fahrer').innerHTML = FAHRER.map((f, i) => `<button class="${i === fahrerNr ? 'an' : ''}" data-i="${i}"><img src="${portraet(f)}" alt="">${esc(f.name)}<i style="background:${farbeCss(f.farbe)}"></i></button>`).join('');
 }
 $('fahrer').onclick = (e) => { const b = e.target.closest('[data-i]'); if (b) { fahrerNr = Number(b.dataset.i); speicher.schreiben('kk-fahrer', fahrerNr); fahrerZeichnen(); } };
 
@@ -135,7 +136,7 @@ function gpZeichnen(w) {
   if (!w) { $('gpBox').classList.add('versteckt'); return; }
   $('gpBox').classList.remove('versteckt');
   $('gpTitel').textContent = w.fertig ? `${w.titel} – Endstand` : `${w.titel} – Wertung nach Rennen ${w.nr}/${w.von}`;
-  $('gpListe').innerHTML = w.stand.map((s, i) => `<li class="${s.id === meineId ? 'ich' : ''}"><span>${i + 1}.</span> ${esc(s.avatar)} ${esc(s.name)}${s.bot ? ' 🤖' : ''}<small>+${Number(s.plus) || 0} · <b>${Number(s.punkte) || 0} P</b></small></li>`).join('');
+  $('gpListe').innerHTML = w.stand.map((s, i) => `<li class="${s.id === meineId ? 'ich' : ''}"><span>${i + 1}.</span> ${kopfBild(s.avatar)} ${esc(s.name)}${s.bot ? ' 🤖' : ''}<small>+${Number(s.plus) || 0} · <b>${Number(s.punkte) || 0} P</b></small></li>`).join('');
   const platz = w.stand.findIndex((s) => s.id === meineId);
   $('pokal').classList.toggle('versteckt', !w.fertig);
   if (w.fertig) {
@@ -152,8 +153,8 @@ function ergebnisZeigen(liste) {
   if (!liste) { if (modus === 'host' || modus === 'gast') aufraeumen(); gp = null; auswahlZeichnen(); zeige('startSeite'); return; }
   zeige('ergebnisSeite');
   const reihe = [liste[1], liste[0], liste[2]].map((s, k) => (s ? { s, stufe: [2, 1, 3][k] } : null)).filter(Boolean);
-  $('podest').innerHTML = reihe.map(({ s, stufe }) => `<div class="stufe p${stufe}"><div class="a">${esc(s.avatar)}</div><div class="nm">${esc(s.name)}</div><div class="pk">${s.fertig ? zeitText(s.zeit) : 'nicht im Ziel'}</div><div class="koerper">${stufe}</div></div>`).join('');
-  $('ergebnisListe').innerHTML = liste.map((s, i) => `<li class="${s.id === meineId ? 'ich' : ''}"><span>${i + 1}.</span> ${esc(s.avatar)} ${esc(s.name)}${s.bot ? ' 🤖' : ''}<small>${s.fertig ? zeitText(s.zeit) : 'nicht im Ziel'}</small></li>`).join('');
+  $('podest').innerHTML = reihe.map(({ s, stufe }) => `<div class="stufe p${stufe}"><div class="a">${kopfBild(s.avatar, 'gross')}</div><div class="nm">${esc(s.name)}</div><div class="pk">${s.fertig ? zeitText(s.zeit) : 'nicht im Ziel'}</div><div class="koerper">${stufe}</div></div>`).join('');
+  $('ergebnisListe').innerHTML = liste.map((s, i) => `<li class="${s.id === meineId ? 'ich' : ''}"><span>${i + 1}.</span> ${kopfBild(s.avatar)} ${esc(s.name)}${s.bot ? ' 🤖' : ''}<small>${s.fertig ? zeitText(s.zeit) : 'nicht im Ziel'}</small></li>`).join('');
   const platz = liste.findIndex((s) => s.id === meineId);
   $('ergebnisTitel').textContent = platz === 0 ? '🏆 Du hast gewonnen!' : `🏁 Platz ${platz + 1}`;
   $('nochmal').classList.toggle('versteckt', modus === 'gast');
@@ -174,7 +175,7 @@ $('nochmal').onclick = () => {
 };
 
 // ---------- Online: Gastgeber ----------
-const lobbyListe = (liste) => { $('lobbyListe').innerHTML = liste.map((p, i) => `<li>${esc(p.avatar)} ${esc(p.name)}<i style="width:22px;height:6px;border-radius:3px;background:${farbeCss(p.farbe)}"></i><small>${p.bot ? 'Bot' : i === 0 ? '👑 Gastgeber' : ''}</small></li>`).join(''); };
+const lobbyListe = (liste) => { $('lobbyListe').innerHTML = liste.map((p, i) => `<li>${kopfBild(p.avatar)} ${esc(p.name)}<i style="width:22px;height:6px;border-radius:3px;background:${farbeCss(p.farbe)}"></i><small>${p.bot ? 'Bot' : i === 0 ? '👑 Gastgeber' : ''}</small></li>`).join(''); };
 function lobbyZeigen(gastgeber, a = auswahl, kid = klasseId) {
   zeige('lobbySeite'); $('lobbyCode').textContent = raumCode;
   $('hostKnoepfe').classList.toggle('versteckt', !gastgeber); $('lobbyAuswahl').classList.toggle('versteckt', !gastgeber);
