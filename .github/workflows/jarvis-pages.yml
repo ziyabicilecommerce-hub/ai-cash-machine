@@ -13,6 +13,7 @@ on:
       - 'deutsch-arena/**'
       - 'luegen-detektor/**'
       - 'kiez-kart/**'
+      - 'flitz-quaki/**'
       - 'brand-assassin/**'
       - 'automations-dashboard/**'
       - 'finance-cockpit/**'
@@ -133,6 +134,7 @@ jobs:
           cp -r deutsch-arena _site/deutsch-arena
           cp -r luegen-detektor _site/luegen-detektor
           cp -r kiez-kart _site/kiez-kart
+          cp -r flitz-quaki _site/flitz-quaki
           mkdir -p _site/trading-bot-worker
           cp -r trading-bot-worker/lib _site/trading-bot-worker/lib
 
