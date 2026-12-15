@@ -52,7 +52,7 @@ input { font:600 17px Inter, sans-serif; padding:13px 14px; border-radius:14px; 
 .hud { position:absolute; top:calc(8px + env(safe-area-inset-top)); font:800 15px Inter, sans-serif; color:#fff; text-shadow:0 2px 0 rgba(0,0,0,.6); background:rgba(0,0,0,.28); padding:6px 10px; border-radius:12px; pointer-events:none; }
 #hudLevel { left:10px; } #hudLeben { left:50%; transform:translateX(-50%); } #hudMuenzen { right:10px; } #hudPower { right:10px; top:calc(44px + env(safe-area-inset-top)); font-size:20px; background:none; }
 #pause { position:absolute; left:10px; top:calc(44px + env(safe-area-inset-top)); padding:6px 10px; font-size:14px; border-radius:10px; background:rgba(0,0,0,.35); color:#fff; box-shadow:none; }
-#bossLeiste { position:absolute; left:50%; transform:translateX(-50%); top:calc(46px + env(safe-area-inset-top)); width:min(60vw, 420px); text-align:center; font:16px 'Lilita One'; color:#fff; text-shadow:0 2px 0 #000; pointer-events:none; }
+#bossLeiste { position:absolute; left:50%; transform:translateX(-50%); bottom:calc(16px + env(safe-area-inset-bottom)); width:min(42vw, 360px); text-align:center; font:16px 'Lilita One'; color:#fff; text-shadow:0 2px 0 #000; pointer-events:none; }
 #bossLeiste .spur { height:12px; background:rgba(0,0,0,.5); border-radius:99px; overflow:hidden; margin-top:4px; border:2px solid #fff; } #bossHp { height:100%; background:linear-gradient(90deg, #ff3b3b, #ffb03b); transition:width .3s; }
 .steuer { position:absolute; bottom:calc(12px + env(safe-area-inset-bottom)); display:flex; gap:10px; }
 .steuer button { width:78px; height:78px; border-radius:50%; padding:0; font:28px 'Lilita One'; color:#fff; background:rgba(255,255,255,.16); border:2px solid rgba(255,255,255,.4); box-shadow:none; touch-action:none; }
@@ -137,6 +137,6 @@ footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px;
   <div id="touch2" class="versteckt"><div id="t2links" class="steuer"><button id="p2Links">◀</button><button id="p2Rechts">▶</button></div><div id="t2rechts" class="steuer"><button id="p2Aktion">✨</button><button id="p2Sprung">⤒</button></div></div>
 </section>
 <div id="banner" class="banner versteckt"></div>
-<script type="module" src="ui.js?v=1"></script>
+<script type="module" src="ui.js?v=2"></script>
 </body>
 </html>
