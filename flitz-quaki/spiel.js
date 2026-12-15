@@ -1,8 +1,8 @@
 // Flitz & Quaki – ein Level spielen. modus: solo · lokal2 (zu zweit an einem Gerät) · host · gast (online zu zweit).
 // Spielleiter (solo/lokal2/host) rechnet Gegner, Boss und Boxen; der Gast rechnet nur seine eigene Figur.
-import { levelBauen, THEMA_NAME } from './level.js?v=1';
-import * as P from './physik.js?v=1';
-import { zeichner } from './zeichnen.js?v=1';
+import { levelBauen, THEMA_NAME, HOEHE } from './level.js?v=2';
+import * as P from './physik.js?v=2';
+import { zeichner } from './zeichnen.js?v=2';
 
 const $ = (id) => document.getElementById(id);
 const lies = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
@@ -58,7 +58,7 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
   const ichNr = modus === 'gast' ? 1 : 0, ich = spieler[ichNr];
   const lokal = modus === 'lokal2' ? [0, 1] : [ichNr];
   const leiter = modus !== 'gast';
-  let leben = startLeben, camX = 0, laeuft = true, ende = false, letztes = performance.now(), takt = 0, wackeln = 0, checkpoint = false, gesamtMuenzen = 0, itemZaehler = 0;
+  let leben = startLeben, camX = 0, camY = null, camBoden = null, zoom = null, laeuft = true, ende = false, letztes = performance.now(), takt = 0, wackeln = 0, checkpoint = false, gesamtMuenzen = 0, itemZaehler = 0;
   musikStart(level.thema);
   $('hudLevel').textContent = `Level ${nr} · ${THEMA_NAME[level.thema]}`;
 
@@ -190,15 +190,31 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
       if (takt > 1 / 20) { takt = 0; senden({ typ: 'p', s: kurz(ich) }); }
     }
     // Kamera: allein/online folgt sie mir, zu zweit an einem Gerät beiden (keiner darf aus dem Bild)
-    const T = $('leinwand').height / 15, sicht = $('leinwand').width / T;
-    const lebende = spieler.filter((s, i) => lokal.includes(i) && !s.tot);
+    // Nah dran wie bei großen Jump-'n'-Runs: ca. 9,6 Kachelreihen sichtbar (zu zweit etwas mehr), Kamera folgt auch nach oben
+    const c = $('leinwand'), lebende = spieler.filter((s, i) => lokal.includes(i) && !s.tot);
+    // im Bosskampf weiter rauszoomen, damit der ganze Boss zu sehen ist
+    const bossNah = w.boss?.lebt && level.arena != null && lebende.some((s) => s.x > level.arena - 3);
+    const zielZeilen = bossNah ? 12.5 : modus === 'lokal2' ? 10.5 : 8.4;
+    zoom = zoom === null ? zielZeilen : zoom + (zielZeilen - zoom) * Math.min(1, dt * 2);
+    const T = Math.max(c.height / HOEHE, Math.min(c.height / zoom, c.width / (zoom * 0.95))), sicht = c.width / T, hoch = c.height / T;
     const mitte = lebende.length ? lebende.reduce((a, s) => a + s.x, 0) / lebende.length : ich.x;
+    const fuesse = lebende.length ? lebende.reduce((a, s) => a + s.y + s.h, 0) / lebende.length : ich.y + ich.h;
     const zielX = Math.max(0, Math.min(level.breite - sicht, mitte - sicht * 0.42));
+    // Kamera-Höhe richtet sich nach dem Boden, auf dem man zuletzt stand – bei normalen Sprüngen bleibt sie ruhig
+    if (camBoden === null || lebende.some((s) => s.amBoden)) camBoden = fuesse;
+    let zielY = camBoden - hoch * 0.72;
+    if (lebende.length) {
+      const oben = Math.min(...lebende.map((s) => s.y)), unten = Math.max(...lebende.map((s) => s.y + s.h));
+      if (oben - 1.3 < zielY) zielY = oben - 1.3;
+      if (unten + 0.6 > zielY + hoch) zielY = unten + 0.6 - hoch;
+    }
+    zielY = Math.max(0, Math.min(HOEHE - hoch, zielY));
     camX += (zielX - camX) * Math.min(1, dt * 6);
+    camY = camY === null ? zielY : camY + (zielY - camY) * Math.min(1, dt * 4);
     if (modus === 'lokal2') for (const s of spieler) if (!s.tot) s.x = Math.max(camX + 0.2, Math.min(camX + sicht - s.w - 0.2, s.x));
     neu.clear(); touchNeu[0].clear(); touchNeu[1].clear();
     hud();
-    z.zeichnen(w, spieler, camX, ich, dt, wackeln);
+    z.zeichnen(w, spieler, { x: camX, y: camY, T }, ich, dt, wackeln);
     requestAnimationFrame(schritt);
   }
   const kurz = (s) => ({ x: +s.x.toFixed(3), y: +s.y.toFixed(3), vx: +s.vx.toFixed(2), vy: +s.vy.toFixed(2), blick: s.blick, tot: s.tot, schild: s.schild, schuhe: s.schuhe, funken: s.funken, amBoden: s.amBoden, lauf: +s.lauf.toFixed(2), muenzen: s.muenzen, unverwundbar: s.unverwundbar });
