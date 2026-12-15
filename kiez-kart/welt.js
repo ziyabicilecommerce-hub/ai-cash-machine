@@ -1,9 +1,9 @@
 // Kiez-Kart – 3D-Welt mit three.js (Fahrbahn, Deko, Turbo-Felder, Rampen, Karts, Items, Partikel, Verfolger-Kamera).
 import * as THREE from './three.module.min.js';
-import { PROBEN } from './physik.js?v=3';
-import { dekoBauen, felderZeichnen } from './deko.js?v=3';
-import { fahrerVon } from './strecken.js?v=3';
-import { fahrerFigur } from './figur3d.js?v=3';
+import { PROBEN } from './physik.js?v=4';
+import { dekoBauen, felderZeichnen } from './deko.js?v=4';
+import { fahrerVon } from './strecken.js?v=4';
+import { fahrerFigur } from './figur3d.js?v=4';
 
 function schildTextur(text) {
   const c = document.createElement('canvas'); c.width = 256; c.height = 64;

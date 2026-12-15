@@ -53,6 +53,10 @@ input:focus { outline:2px solid var(--gelb); }
 .liste small { color:var(--leise); font-weight:600; margin-left:auto; }
 /* Rennen */
 #rennSeite { position:fixed; inset:0; z-index:3; }
+/* Hält jemand das Handy hochkant, wird das Rennen um 90° gedreht angezeigt – gefahren wird immer quer */
+@media (orientation:portrait) {
+  body.rennt #rennSeite { inset:auto; top:0; left:100vw; width:100vh; height:100vw; width:100dvh; height:100dvw; transform-origin:0 0; transform:rotate(90deg); }
+}
 #leinwand { position:absolute; inset:0; width:100%; height:100%; display:block; }
 .hud { position:absolute; font:22px Bungee, sans-serif; color:#fff; text-shadow:0 2px 0 rgba(0,0,0,.6), 0 0 12px rgba(0,0,0,.5); pointer-events:none; }
 #platz { top:calc(10px + env(safe-area-inset-top)); left:14px; font-size:44px; line-height:1; } #platz small { font-size:20px; opacity:.85; }
@@ -76,8 +80,6 @@ input:focus { outline:2px solid var(--gelb); }
 #driftKnopf { width:96px; height:96px; font-size:15px; } #driftKnopf.lade1 { border-color:#ff8a00; box-shadow:0 0 18px #ff8a00; } #driftKnopf.lade2 { border-color:#6aa8ff; box-shadow:0 0 22px #6aa8ff; }
 #itemKnopf { width:70px; height:70px; font-size:34px; margin-bottom:60px; } #itemKnopf.voll { background:rgba(255,210,63,.4); border-color:var(--gelb); animation:puls 1s infinite; }
 @keyframes puls { 50% { transform:scale(1.08); } }
-#querTipp { bottom:130px; left:0; right:0; text-align:center; font:700 14px Inter; opacity:.85; }
-@media (orientation:landscape) { #querTipp { display:none; } }
 /* Ergebnis */
 .podest { display:flex; align-items:flex-end; justify-content:center; gap:10px; margin:10px 0 16px; }
 .stufe { flex:1; max-width:150px; text-align:center; } .stufe .a { font-size:42px; } .stufe .nm { font-weight:800; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } .stufe .pk { color:var(--leise); font-size:14px; }
@@ -164,11 +166,10 @@ footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px;
   <canvas id="minimap" width="220" height="220"></canvas>
   <div id="countdown" class="hud"></div>
   <div id="meldung" class="hud"></div>
-  <div id="querTipp" class="hud">📱 Tipp: Handy quer halten</div>
   <div class="steuer l"><button id="links">◀</button><button id="rechts">▶</button></div>
   <div class="steuer r"><button id="itemKnopf">–</button><button id="driftKnopf">DRIFT</button></div>
 </section>
 <div id="banner" class="banner versteckt"></div>
-<script type="module" src="ui.js?v=3"></script>
+<script type="module" src="ui.js?v=4"></script>
 </body>
 </html>

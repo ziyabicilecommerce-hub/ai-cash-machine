@@ -1,5 +1,5 @@
 // Flitz & Quaki – Physik ohne Grafik (auch in Node testbar). Einheiten: Kacheln, Sekunden; y wächst nach unten.
-import { HOEHE, schwierigkeit, BOSS_GROESSE } from './level.js?v=3';
+import { HOEHE, schwierigkeit, BOSS_GROESSE } from './level.js?v=4';
 
 export const G = 52, SPRUNG = 19.5, LAUF = 8.2, BESCHL = 60, BREMS = 48, MAX_FALL = 24, STAMPF = 13;
 const FEST = new Set(['#', 'B', 'G', 'X', 'K']);

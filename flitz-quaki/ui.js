@@ -1,9 +1,9 @@
 // Flitz & Quaki – Menüs: Modus, Weltkarte (100 Welten × 10 Level), Online-Lobby, Ergebnis.
 // Bei jeder Änderung ?v= in ALLEN Imports und in index.html hochzählen (sonst mischt das Handy alte und neue Dateien).
-import { spielStarten, tonUmschalten } from './spiel.js?v=3';
-import { LEVEL_MAX, THEMA_NAME, istBossLevel, istBaronLevel, istRiesenLevel, themaVon } from './level.js?v=3';
-import { figurenZeichner, HELDEN } from './figuren.js?v=3';
-import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=3';
+import { spielStarten, tonUmschalten } from './spiel.js?v=4';
+import { LEVEL_MAX, THEMA_NAME, istBossLevel, istBaronLevel, istRiesenLevel, themaVon } from './level.js?v=4';
+import { figurenZeichner, HELDEN } from './figuren.js?v=4';
+import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=4';
 
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -19,8 +19,21 @@ let weltSeite = Math.ceil(maxLevel / 10);
 
 // ---------- Seiten ----------
 const SEITEN = ['startSeite', 'karteSeite', 'lobbySeite', 'ergebnisSeite'];
+// Querformat wie bei Handy-Spielen (Brawl-Stars-Art): beim Spielstart Vollbild + Querformat sperren (Android/Chrome).
+// Wo das nicht geht (iPhone/Safari), dreht das CSS das Spielbild, solange das Handy hochkant gehalten wird.
+function querformat() {
+  try {
+    const sperren = () => screen.orientation?.lock?.('landscape').catch(() => {});
+    if (!document.fullscreenElement && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen({ navigationUI: 'hide' }).then(sperren, () => {});
+    else sperren();
+  } catch { /* kein Vollbild möglich - CSS übernimmt */ }
+}
+function querformatFrei() {
+  try { screen.orientation?.unlock?.(); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch { /* egal */ }
+}
 function zeige(id) {
   const imSpiel = id === 'spielSeite';
+  if (imSpiel) querformat(); else if (id === 'startSeite') querformatFrei();
   $('menue').classList.toggle('versteckt', imSpiel); $('spielSeite').classList.toggle('versteckt', !imSpiel);
   document.body.classList.toggle('spielt', imSpiel);
   SEITEN.forEach((s) => $(s).classList.toggle('versteckt', s !== id)); window.scrollTo(0, 0);

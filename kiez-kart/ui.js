@@ -1,11 +1,11 @@
 // Kiez-Kart – Menü, Fahrer-, Strecken-, Cup- und Klassenwahl, Grand Prix, Online-Lobby und Ergebnis.
 // Bei jeder Änderung ?v= in ALLEN Imports und in index.html hochzählen (sonst mischt das Handy alte und neue Dateien).
-import * as P from './physik.js?v=3';
-import { STRECKEN, FAHRER, CUPS, KLASSEN, PUNKTE } from './strecken.js?v=3';
-import { rennenStarten } from './rennen.js?v=3';
-import { portraet, kopfBild } from './gesichter.js?v=3';
-import { ton } from './klang.js?v=3';
-import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=3';
+import * as P from './physik.js?v=4';
+import { STRECKEN, FAHRER, CUPS, KLASSEN, PUNKTE } from './strecken.js?v=4';
+import { rennenStarten } from './rennen.js?v=4';
+import { portraet, kopfBild } from './gesichter.js?v=4';
+import { ton } from './klang.js?v=4';
+import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=4';
 
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -33,8 +33,21 @@ if (!/^(cup|strecke):/.test(auswahl) || (auswahl.startsWith('cup:') && !cup(ausw
 
 // ---------- Seiten ----------
 const SEITEN = ['startSeite', 'lobbySeite', 'ergebnisSeite'];
+// Querformat wie bei Handy-Spielen (Brawl-Stars-Art): beim Spielstart Vollbild + Querformat sperren (Android/Chrome).
+// Wo das nicht geht (iPhone/Safari), dreht das CSS das Spielbild, solange das Handy hochkant gehalten wird.
+function querformat() {
+  try {
+    const sperren = () => screen.orientation?.lock?.('landscape').catch(() => {});
+    if (!document.fullscreenElement && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen({ navigationUI: 'hide' }).then(sperren, () => {});
+    else sperren();
+  } catch { /* kein Vollbild möglich - CSS übernimmt */ }
+}
+function querformatFrei() {
+  try { screen.orientation?.unlock?.(); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch { /* egal */ }
+}
 function zeige(id) {
   const imRennen = id === 'rennSeite';
+  if (imRennen) querformat(); else if (id === 'startSeite') querformatFrei();
   $('menue').classList.toggle('versteckt', imRennen); $('rennSeite').classList.toggle('versteckt', !imRennen);
   document.body.classList.toggle('rennt', imRennen);
   SEITEN.forEach((s) => $(s).classList.toggle('versteckt', s !== id)); window.scrollTo(0, 0);
