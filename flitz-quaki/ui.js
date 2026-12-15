@@ -1,9 +1,9 @@
 // Flitz & Quaki – Menüs: Modus, Weltkarte (100 Welten × 10 Level), Online-Lobby, Ergebnis.
 // Bei jeder Änderung ?v= in ALLEN Imports und in index.html hochzählen (sonst mischt das Handy alte und neue Dateien).
-import { spielStarten, tonUmschalten } from './spiel.js?v=6';
-import { LEVEL_MAX, THEMA_NAME, istBossLevel, istBaronLevel, istRiesenLevel, themaVon } from './level.js?v=6';
-import { figurenZeichner, HELDEN } from './figuren.js?v=6';
-import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=6';
+import { spielStarten, tonUmschalten } from './spiel.js?v=7';
+import { LEVEL_MAX, THEMA_NAME, istBossLevel, istBaronLevel, istRiesenLevel, themaVon } from './level.js?v=7';
+import { figurenZeichner, HELDEN } from './figuren.js?v=7';
+import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=7';
 
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
