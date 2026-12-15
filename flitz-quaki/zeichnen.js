@@ -1,7 +1,7 @@
 // Flitz & Quaki – Welt zeichnen: Hintergrund mit 3 Ebenen je Welt, Kacheln mit Details, Münzen, Items, Portal, Partikel.
 // Kamera: x/y in Kacheln, T = Pixel pro Kachel. Figuren kommen aus figuren.js.
-import { HOEHE } from './level.js?v=3';
-import { figurenZeichner, HELDEN, heldVon } from './figuren.js?v=3';
+import { HOEHE } from './level.js?v=4';
+import { figurenZeichner, HELDEN, heldVon } from './figuren.js?v=4';
 const heldName = (s) => (HELDEN.find((h) => h.id === heldVon(s)) || HELDEN[0]).name;
 
 export const LOOK = {

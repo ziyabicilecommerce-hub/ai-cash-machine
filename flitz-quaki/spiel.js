@@ -1,9 +1,9 @@
 // Flitz & Quaki – ein Level spielen. modus: solo · lokal2 (zu zweit an einem Gerät) · host · gast (online zu zweit).
 // Spielleiter (solo/lokal2/host) rechnet Gegner, Boss und Boxen; der Gast rechnet nur seine eigene Figur.
-import { levelBauen, THEMA_NAME, HOEHE, BOSS_NAME } from './level.js?v=3';
-import * as P from './physik.js?v=3';
-import { zeichner } from './zeichnen.js?v=3';
-import { HELDEN, heldVon } from './figuren.js?v=3';
+import { levelBauen, THEMA_NAME, HOEHE, BOSS_NAME } from './level.js?v=4';
+import * as P from './physik.js?v=4';
+import { zeichner } from './zeichnen.js?v=4';
+import { HELDEN, heldVon } from './figuren.js?v=4';
 const heldEmoji = (s) => (HELDEN.find((h) => h.id === heldVon(s)) || HELDEN[0]).emoji;
 
 const $ = (id) => document.getElementById(id);
