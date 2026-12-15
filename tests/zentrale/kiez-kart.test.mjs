@@ -3,13 +3,13 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import * as P from '../../kiez-kart/physik.js';
-import { STRECKEN, FAHRER, ITEMS } from '../../kiez-kart/strecken.js';
+import { STRECKEN, FAHRER, ITEMS, CUPS, KLASSEN, PUNKTE } from '../../kiez-kart/strecken.js';
 
 const zufall = (seed = 1) => () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 const kart = (id, extra = {}) => P.neuerKart({ id, name: id, avatar: '🦊', farbe: 0xff0000, ...extra });
 
 test('Strecken: geschlossen, gleichmäßig, ohne Überschneidung', () => {
-  assert.ok(STRECKEN.length >= 3 && FAHRER.length >= 8 && Object.keys(ITEMS).length === 4);
+  assert.ok(STRECKEN.length >= 6 && FAHRER.length >= 8 && Object.keys(ITEMS).length === 6);
   for (const def of STRECKEN) {
     const s = P.streckeBauen(def);
     assert.equal(s.punkte.length, P.PROBEN);
@@ -121,4 +121,74 @@ test('Dateien: gleiche ?v=-Version und unter 500 Zeilen (außer three.js)', () =
     for (const m of text.matchAll(/\.js\?v=(\d+)/g)) versionen.add(m[1]);
   }
   assert.equal(versionen.size, 1, `verschiedene Versionen: ${[...versionen]}`);
+});
+
+test('Cups, Punkte und Klassen passen zusammen', () => {
+  for (const c of CUPS) { assert.ok(c.strecken.length >= 3); for (const id of c.strecken) assert.ok(STRECKEN.some((s) => s.id === id), `${c.name}: ${id} fehlt`); }
+  assert.equal(PUNKTE.length, 8); assert.ok(PUNKTE.every((p, i) => i === 0 || p < PUNKTE[i - 1]));
+  assert.deepEqual(KLASSEN.map((k) => k.id), ['gemuetlich', 'schnell', 'wahnsinn']);
+});
+
+test('Turbo-Felder und Rampen: auf jeder Strecke, nicht auf Start oder Kristallen', () => {
+  for (const def of STRECKEN) {
+    const s = P.streckeBauen(def), { rampen, boost } = s.felder;
+    assert.ok(rampen.length >= 1 && boost.length >= 3, `${def.name}: ${rampen.length} Rampen, ${boost.length} Felder`);
+    const ring = (a, b) => Math.min(Math.abs(a - b), P.PROBEN - Math.abs(a - b));
+    for (const f of [...rampen, ...boost]) {
+      assert.ok(ring(f.i, 0) > 30, `${def.name}: Feld zu nah am Start`);
+      for (const a of [0.28, 0.62, 0.88]) assert.ok(ring(f.i, Math.floor(P.PROBEN * a)) > 10, `${def.name}: Feld auf Kristallen`);
+    }
+  }
+});
+
+test('Rampe: Sprung, Trick in der Luft gibt Turbo bei der Landung; Turbo-Feld schiebt an', () => {
+  const s = P.streckeBauen(STRECKEN[0]), r = s.felder.rampen[0];
+  const setzeVor = (k, i, seite = 0) => { const q = s.punkte[(i - 6 + P.PROBEN) % P.PROBEN]; Object.assign(k, { x: q.x + q.nx * seite, z: q.z + q.nz * seite, w: Math.atan2(q.tx, q.tz), v: P.MAX, idx: (i - 6 + P.PROBEN) % P.PROBEN }); };
+  const a = kart('a'); setzeVor(a, r.i);
+  let ev = []; for (let n = 0; n < 30 && !ev.includes('sprung'); n++) ev = ev.concat(P.kartSchritt(a, { lenk: 0 }, 1 / 60, s, 0));
+  assert.ok(ev.includes('sprung') && a.hv > 0, 'Kart springt an der Rampe');
+  ev = ev.concat(P.kartSchritt(a, { lenk: 0, drift: true }, 1 / 60, s, 0));
+  assert.ok(ev.includes('trick') && a.trick);
+  for (let n = 0; n < 120 && a.h > 0; n++) ev = ev.concat(P.kartSchritt(a, { lenk: 0, drift: false }, 1 / 60, s, 0));
+  assert.ok(ev.includes('trickturbo') && a.turbo > 0, 'Trick bringt Turbo');
+  const b = kart('b'), f = s.felder.boost.find((x) => x.seite !== 0) || s.felder.boost[0]; setzeVor(b, f.i, f.seite);
+  ev = []; for (let n = 0; n < 40 && !ev.includes('boostfeld'); n++) ev = ev.concat(P.kartSchritt(b, { lenk: 0 }, 1 / 60, s, 0));
+  assert.ok(ev.includes('boostfeld') && b.turbo > 0, 'Turbo-Feld gibt Turbo');
+  const oel = { art: 'oel', x: a.x, z: a.z }; a.h = 1.5; assert.equal(P.trifft(oel, a), false, 'über Öl springen');
+});
+
+test('Wirbelsturm jagt den Kart davor, Schockwelle trifft alle in der Nähe', () => {
+  const s = P.streckeBauen(STRECKEN[1]);
+  const werfer = kart('w'), opfer = kart('o'), weit = kart('x'); P.startAufstellen([werfer], s);
+  const setze = (k, i) => { const q = s.punkte[i % P.PROBEN]; Object.assign(k, { x: q.x, z: q.z, idx: i % P.PROBEN, runde: 1 }); };
+  setze(werfer, 50); setze(opfer, 140); setze(weit, 300); werfer.runde = 1;
+  werfer.item = 'wirbel'; const o = P.itemBenutzen(werfer, [werfer, opfer, weit]);
+  assert.equal(o.art, 'wirbel'); assert.equal(o.ziel, 'o', 'zielt auf den nächsten Kart davor');
+  let getroffen = false;
+  for (let t = 0; t < 6 && !getroffen; t += 1 / 30) { P.objektSchritt(o, 1 / 30, s, [werfer, opfer, weit]); getroffen = P.trifft(o, opfer); }
+  assert.ok(getroffen, 'Wirbelsturm erreicht sein Ziel');
+  const a = kart('a'), b = kart('b'), c = kart('c'); setze(a, 200); setze(b, 203); setze(c, 260);
+  a.item = 'welle'; const w = P.itemBenutzen(a, [a, b, c]);
+  for (let t = 0; t < P.WELLE_DAUER; t += 1 / 30) P.objektSchritt(w, 1 / 30, s, [a, b, c]);
+  assert.ok(P.trifft(w, b), 'naher Kart getroffen'); assert.equal(P.trifft(w, c), false, 'weit entfernter Kart nicht');
+});
+
+test('Gummiband: Bots hinten schneller, nie bei reinen Bot-Rennen', () => {
+  const ich = kart('ich'), vorne = kart('v', { bot: true }), hinten = kart('h', { bot: true });
+  ich.runde = 2; ich.idx = 100; vorne.runde = 2; vorne.idx = 500; hinten.runde = 1; hinten.idx = 300;
+  P.gummiband([ich, vorne, hinten]);
+  assert.ok(hinten.gummi > 1 && vorne.gummi < 1 && ich.gummi === 1);
+  P.gummiband([vorne, hinten]); assert.ok(vorne.gummi === 1 && hinten.gummi === 1);
+});
+
+test('8 Bots kommen auch in der Klasse „Wahnsinn“ auf allen Strecken ins Ziel', () => {
+  const faktor = KLASSEN[2].faktor;
+  for (const def of STRECKEN) {
+    const s = P.streckeBauen(def), rnd = zufall(9);
+    const karts = [0.95, 0.88, 0.82, 0.76, 0.7, 0.64, 0.58, 0.5].map((st, i) => Object.assign(kart(`bot${i}`, { bot: true, staerke: st }), { faktor }));
+    P.startAufstellen(karts, s);
+    let t = 0;
+    while (t < 200 && !karts.every((k) => k.fertig)) { for (const k of karts) { P.kartSchritt(k, P.botEingabe(k, s, karts, rnd), 1 / 30, s, t); P.schubsen(k, karts); } t += 1 / 30; }
+    assert.ok(karts.every((k) => k.fertig), `${def.name}: nicht alle im Ziel`);
+  }
 });
