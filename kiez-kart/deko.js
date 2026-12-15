@@ -1,6 +1,7 @@
 // Kiez-Kart – Landschaft neben der Strecke (pro Strecke ein eigener Look) und die Turbo-Felder und Rampen auf der Fahrbahn.
 import * as THREE from './three.module.min.js';
-import { PROBEN } from './physik.js?v=4';
+import { PROBEN } from './physik.js?v=5';
+import { verschmelzen } from './verschmelzen.js?v=5';
 
 const lambert = (color, extra = {}) => new THREE.MeshLambertMaterial({ color, ...extra });
 
@@ -56,6 +57,7 @@ function regenbogen(rnd) {
 }
 
 export function dekoBauen(szene, strecke, look) {
+  const gruppe = new THREE.Group();
   const P = strecke.punkte, rnd = ((s) => () => { s = (s * 16807) % 2147483647; return s / 2147483647; })(look.himmel % 99991 + 7);
   const frei = (x, z, rand = 12) => P.every((q, i) => i % 6 || Math.hypot(q.x - x, q.z - z) > strecke.breite / 2 + rand);
   for (let n = 0; n < 170; n++) {
@@ -63,18 +65,51 @@ export function dekoBauen(szene, strecke, look) {
     const x = q.x + q.nx * s, z = q.z + q.nz * s; if (!frei(x, z)) continue;
     const m = { berg: () => tanne(rnd), neon: () => hochhaus(rnd, n), strand: () => palme(rnd), vulkan: () => vulkanFels(rnd),
       wolken: () => (n % 7 === 0 ? regenbogen(rnd) : wolke(rnd)) }[look.deko]?.() ?? container(rnd);
-    m.position.x = x; m.position.z = z; m.rotation.y = rnd() * Math.PI; szene.add(m);
+    m.position.x = x; m.position.z = z; m.rotation.y = rnd() * Math.PI; gruppe.add(m);
   }
   // Besonderes je Strecke: Meer am Strand, großer Vulkan in der Mitte
   if (look.deko === 'strand') {
     const meer = new THREE.Mesh(new THREE.PlaneGeometry(3000, 3000), lambert(0x1fa3d6, { emissive: 0x0b4f7a, emissiveIntensity: 0.3 }));
-    meer.rotation.x = -Math.PI / 2; meer.position.set(1840, -0.03, 0); szene.add(meer);
+    meer.rotation.x = -Math.PI / 2; meer.position.set(1840, -0.03, 0); gruppe.add(meer);
   }
   if (look.deko === 'vulkan') {
     const xs = P.map((q) => q.x), zs = P.map((q) => q.z);
     const mx = (Math.min(...xs) + Math.max(...xs)) / 2, mz = (Math.min(...zs) + Math.max(...zs)) / 2 + 330;
-    const berg = new THREE.Mesh(new THREE.ConeGeometry(110, 120, 12, 1, true), lambert(0x2a1c1c)); berg.position.set(mx, 60, mz); szene.add(berg);
-    const krater = new THREE.Mesh(new THREE.CircleGeometry(22, 16), new THREE.MeshBasicMaterial({ color: 0xff5a1f })); krater.rotation.x = -Math.PI / 2; krater.position.set(mx, 99, mz); szene.add(krater);
+    const berg = new THREE.Mesh(new THREE.ConeGeometry(110, 120, 12, 1, true), lambert(0x2a1c1c)); berg.position.set(mx, 60, mz); gruppe.add(berg);
+    const krater = new THREE.Mesh(new THREE.CircleGeometry(22, 16), new THREE.MeshBasicMaterial({ color: 0xff5a1f })); krater.rotation.x = -Math.PI / 2; krater.position.set(mx, 99, mz); gruppe.add(krater);
+  }
+  rennstreckenKram(gruppe, strecke, look, frei);
+  szene.add(verschmelzen(gruppe));
+}
+
+// Reifenstapel und Fahnen entlang der Leitplanke, Tribüne mit Zuschauern an der Startgeraden
+function rennstreckenKram(gruppe, strecke, look, frei) {
+  const P = strecke.punkte, b = strecke.breite / 2;
+  const reifenGeo = new THREE.TorusGeometry(0.62, 0.3, 6, 12), stangeGeo = new THREE.CylinderGeometry(0.08, 0.08, 6, 6);
+  for (let i = 14, n = 0; i < PROBEN - 30; i += 21, n++) {
+    const q = P[i], s = n % 2 ? 1 : -1, d = b + 8.6, x = q.x + q.nx * s * d, z = q.z + q.nz * s * d;
+    for (let k = 0; k < 3; k++) { const r = new THREE.Mesh(reifenGeo, lambert(k === 1 ? look.rand[1] : 0x1d1d22)); r.rotation.x = Math.PI / 2; r.position.set(x, 0.3 + k * 0.55, z); gruppe.add(r); }
+    if (n % 2 === 0) {
+      const fx = q.x - q.nx * s * (d + 1.4), fz = q.z - q.nz * s * (d + 1.4);
+      const stange = new THREE.Mesh(stangeGeo, lambert(0xdddddd)); stange.position.set(fx, 3, fz); gruppe.add(stange);
+      const fahne = new THREE.Mesh(new THREE.BoxGeometry(0.06, 1.1, 1.8), lambert([look.rand[0], look.rand[1], 0xffd23f][n % 3])); fahne.position.set(fx, 5.3, fz + 0.9); gruppe.add(fahne);
+    }
+  }
+  // Tribüne links der Startgeraden
+  const leute = [0xff4d4d, 0x3a86ff, 0xffd23f, 0x3ccf5b, 0xff6fb5, 0xffffff, 0x9b5de5, 0xff8a00];
+  for (let i = 10; i < 70; i += 5) {
+    const q = P[i], d = b + 13, x = q.x - q.nx * d, z = q.z - q.nz * d;
+    if (!frei(x, z, 9)) continue;
+    const w = Math.atan2(q.tx, q.tz);
+    for (let stufe = 0; stufe < 3; stufe++) {
+      const ox = -q.nx * stufe * 1.6, oz = -q.nz * stufe * 1.6;
+      const block = new THREE.Mesh(new THREE.BoxGeometry(1.6, 1 + stufe * 1.1, 9.2), lambert(stufe % 2 ? 0x8d96a6 : 0x6d7686));
+      block.position.set(x + ox, (1 + stufe * 1.1) / 2, z + oz); block.rotation.y = w; gruppe.add(block);
+      for (let p = -3; p <= 3; p++) {
+        const kopf = new THREE.Mesh(new THREE.SphereGeometry(0.42, 6, 5), lambert(leute[(i + stufe * 3 + p + 8) % leute.length]));
+        kopf.position.set(x + ox + q.tx * p * 1.25, 1.5 + stufe * 1.1, z + oz + q.tz * p * 1.25); gruppe.add(kopf);
+      }
+    }
   }
 }
 

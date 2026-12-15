@@ -6,6 +6,8 @@ export const PROBEN = 600;              // Punkte auf der Mittellinie (gleichmä
 export const MAX = 30, MAX_GRAS = 13, MAX_TURBO = 43;
 export const KART_RADIUS = 1.6;
 export const SCHWERKRAFT = 30;
+export const BOX_ANTEILE = [0.17, 0.39, 0.62, 0.86];          // Reihen mit Item-Kristallen
+export const MUENZ_MAX = 10, MUENZ_BONUS = 0.012;              // jede Münze +1,2 % Höchsttempo, höchstens 10
 
 // ---------- Strecke ----------
 function catmull(p0, p1, p2, p3, t) {
@@ -45,7 +47,7 @@ const vorwaerts = (von, bis) => (bis - von + PROBEN) % PROBEN;   // wie viele Pr
 export function felderBauen(strecke) {
   const P = strecke.punkte;
   const kruemmung = P.map((q, i) => { const a = P[(i - 15 + PROBEN) % PROBEN], b = P[(i + 15) % PROBEN]; return Math.abs(Math.atan2(a.tx * b.tz - a.tz * b.tx, a.tx * b.tx + a.tz * b.tz)); });
-  const besetzt = [[0, 40], [PROBEN - 12, 22], ...[0.28, 0.62, 0.88].map((a) => [Math.floor(PROBEN * a), 14])];
+  const besetzt = [[0, 40], [PROBEN - 12, 22], ...BOX_ANTEILE.map((a) => [Math.floor(PROBEN * a), 14])];
   const frei = (i, extra = 0) => besetzt.every(([b, d]) => abstandRing(i, b) > d + extra);
   const reihe = P.map((_, i) => i).filter((i) => i % 2 === 0).sort((a, b) => kruemmung[a] - kruemmung[b]);
   const rampen = [], boost = [];
@@ -77,14 +79,14 @@ export function naechster(strecke, x, z, hinweis) {
 export function neuerKart({ id, name, avatar, farbe, bot = false, staerke = 0.8 }) {
   return { id, name, avatar, farbe, bot, staerke, x: 0, z: 0, w: 0, v: 0, drift: 0, ladung: 0, turbo: 0, dreh: 0, blase: 0,
     item: null, runde: 0, idx: 0, letzterIdx: 0, fertig: false, zeit: null, gras: false,
-    h: 0, hv: 0, trick: false, trickZeit: 0, dv: false, feldSperre: 0, falsch: 0, faktor: 1, gummi: 1 };
+    h: 0, hv: 0, trick: false, trickZeit: 0, dv: false, feldSperre: 0, falsch: 0, faktor: 1, gummi: 1, muenzen: 0 };
 }
 
 export function startAufstellen(karts, strecke) {
   karts.forEach((k, j) => {
     const i = (PROBEN - 4 - j * 3) % PROBEN, q = strecke.punkte[i], seite = j % 2 ? 3.6 : -3.6;
     Object.assign(k, { x: q.x + q.nx * seite, z: q.z + q.nz * seite, w: Math.atan2(q.tx, q.tz), v: 0, idx: i, letzterIdx: i, runde: 0, fertig: false, zeit: null, item: null, turbo: 0, dreh: 0, blase: 0, drift: 0, ladung: 0,
-      h: 0, hv: 0, trick: false, trickZeit: 0, dv: false, feldSperre: 0, falsch: 0 });
+      h: 0, hv: 0, trick: false, trickZeit: 0, dv: false, feldSperre: 0, falsch: 0, muenzen: 0 });
   });
 }
 
@@ -106,7 +108,7 @@ export function kartSchritt(k, eingabe, dt, strecke, uhr = 0) {
     if (eingabe.drift && !k.dv && !k.trick) { k.trick = true; k.trickZeit = 0.45; ereignisse.push('trick'); }
     k.w -= lenk * 0.7 * dt; k.drift = 0; k.ladung = 0;
   } else {
-    const ziel = (k.turbo > 0 ? MAX_TURBO : k.gras ? MAX_GRAS : MAX) * (k.faktor || 1) * (k.gummi || 1);
+    const ziel = (k.turbo > 0 ? MAX_TURBO : k.gras ? MAX_GRAS : MAX) * (k.faktor || 1) * (k.gummi || 1) * (1 + (k.muenzen || 0) * MUENZ_BONUS);
     k.v += (ziel - k.v) * Math.min(1, dt * (k.v > ziel ? 3 : 1.15));
     if (eingabe.drift && !k.drift && lenk && k.v > 14) k.drift = Math.sign(lenk);
     if (!eingabe.drift && k.drift) {
@@ -177,17 +179,36 @@ export function schubsen(k, andere) {
 export function drehen(k) {
   if (k.blase > 0) { k.blase = 0; return false; }   // die Blase fängt einen Treffer ab
   if (k.dreh > 0 || k.fertig) return false;
-  k.dreh = 1.15; return true;
+  k.dreh = 1.15; k.muenzen = Math.max(0, (k.muenzen || 0) - 3); return true;   // getroffen: 3 Münzen weg
 }
 
 // ---------- Items ----------
 export function boxenBauen(strecke) {
   const boxen = [];
-  for (const anteil of [0.28, 0.62, 0.88]) {
+  for (const anteil of BOX_ANTEILE) {
     const q = strecke.punkte[Math.floor(PROBEN * anteil)];
     for (const s of [-5.4, -1.8, 1.8, 5.4]) boxen.push({ x: q.x + q.nx * s, z: q.z + q.nz * s, wiederDa: 0 });
   }
   return boxen;
+}
+
+// Münzen: kurze Reihen auf der Fahrbahn (mal links, mal Mitte, mal rechts), kommen nach 12 s wieder
+export function muenzenBauen(strecke) {
+  const muenzen = [];
+  [0.08, 0.27, 0.32, 0.5, 0.55, 0.73, 0.79, 0.93].forEach((anteil, r) => {
+    const seite = [-4, 0, 4][r % 3];
+    for (let k = 0; k < 4; k++) { const i = (Math.floor(PROBEN * anteil) + k * 3) % PROBEN, q = strecke.punkte[i]; muenzen.push({ x: q.x + q.nx * seite, z: q.z + q.nz * seite, i, wiederDa: 0 }); }
+  });
+  return muenzen;
+}
+export function muenzenPruefen(k, muenzen, uhr) {
+  let n = 0;
+  if (k.fertig || (k.h || 0) > 1.5) return n;
+  for (const m of muenzen) {
+    if (uhr < m.wiederDa || Math.hypot(k.x - m.x, k.z - m.z) > 2) continue;
+    m.wiederDa = uhr + 12; k.muenzen = Math.min(MUENZ_MAX, (k.muenzen || 0) + 1); n++;
+  }
+  return n;
 }
 
 // Hinten liegende Karts bekommen öfter Turbo, Bomben und Wirbelstürme, vorne eher Öl und Blase
@@ -289,7 +310,7 @@ export function botEingabe(k, strecke, karts, rnd = Math.random) {
   else if (k.item === 'bombe') item = karts.some((o) => o !== k && -vorsprung(o) > 3 && -vorsprung(o) < 30);
   else if (k.item === 'wirbel') item = karts.some((o) => o !== k && !o.fertig && -vorsprung(o) > 0 && -vorsprung(o) < 160);
   else if (k.item === 'welle') item = karts.some((o) => o !== k && !o.fertig && Math.hypot(o.x - k.x, o.z - k.z) < 11);
-  if (item && rnd() < 0.5) item = false;   // nicht sofort – wirkt menschlicher
+  if (item && rnd() < 0.25) item = false;   // nicht immer sofort – wirkt menschlicher
   // in der Luft einen Trick machen (gute Bots)
   if (k.h > 0.3 && !k.trick && k.staerke > 0.55 && rnd() < 0.3) return { lenk: lenk * 0.3, drift: true, item };
   return { lenk, drift: k.h > 0 ? false : drift, item };

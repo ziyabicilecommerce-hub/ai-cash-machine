@@ -74,10 +74,17 @@ input:focus { outline:2px solid var(--gelb); }
 .hudKnoepfe { position:absolute; top:calc(64px + env(safe-area-inset-top)); left:12px; display:flex; gap:8px; }
 .hudKnoepfe button { width:40px; height:40px; padding:0; border-radius:12px; font-size:18px; background:rgba(0,0,0,.35); color:#fff; box-shadow:none; border:1px solid rgba(255,255,255,.3); }
 .steuer { position:absolute; bottom:calc(14px + env(safe-area-inset-bottom)); display:flex; gap:12px; align-items:flex-end; }
-.steuer.l { left:14px; } .steuer.r { right:14px; }
+.steuer.r { right:14px; }
+#lenkZone { position:absolute; left:0; bottom:0; width:48%; height:68%; touch-action:none; }
+#lenkHinweis { position:absolute; left:16px; bottom:calc(22px + env(safe-area-inset-bottom)); font:800 13px Inter; color:#fff; opacity:.75; text-shadow:0 2px 6px rgba(0,0,0,.6); pointer-events:none; }
+#lenkBasis { position:absolute; width:130px; height:130px; margin:-65px 0 0 -65px; border-radius:50%; background:rgba(255,255,255,.14); border:2px solid rgba(255,255,255,.4); display:none; pointer-events:none; }
+#lenkBasis.da { display:block; } #lenkBasis.da ~ #lenkHinweis, #lenkZone:has(#lenkBasis.da) #lenkHinweis { opacity:0; }
+#lenkKnopf { position:absolute; left:50%; top:50%; width:62px; height:62px; border-radius:50%; background:rgba(255,210,63,.8); box-shadow:0 0 18px rgba(255,210,63,.6); transform:translate(-50%, -50%); }
+#muenzAnzeige { top:calc(112px + env(safe-area-inset-top)); left:14px; font-size:20px; }
+#muenzAnzeige.pop { animation:pop .35s; }
 .steuer button { width:84px; height:84px; border-radius:50%; font:26px Bungee; padding:0; background:rgba(255,255,255,.16); color:#fff; border:2px solid rgba(255,255,255,.35); box-shadow:none; backdrop-filter:blur(4px); touch-action:none; }
 .steuer button.gedrueckt { background:rgba(255,210,63,.55); transform:scale(.94); }
-#driftKnopf { width:96px; height:96px; font-size:15px; } #driftKnopf.lade1 { border-color:#ff8a00; box-shadow:0 0 18px #ff8a00; } #driftKnopf.lade2 { border-color:#6aa8ff; box-shadow:0 0 22px #6aa8ff; }
+#driftKnopf { width:112px; height:112px; font-size:17px; } #driftKnopf.lade1 { border-color:#ff8a00; box-shadow:0 0 18px #ff8a00; } #driftKnopf.lade2 { border-color:#6aa8ff; box-shadow:0 0 22px #6aa8ff; }
 #itemKnopf { width:70px; height:70px; font-size:34px; margin-bottom:60px; } #itemKnopf.voll { background:rgba(255,210,63,.4); border-color:var(--gelb); animation:puls 1s infinite; }
 @keyframes puls { 50% { transform:scale(1.08); } }
 /* Ergebnis */
@@ -166,10 +173,11 @@ footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px;
   <canvas id="minimap" width="220" height="220"></canvas>
   <div id="countdown" class="hud"></div>
   <div id="meldung" class="hud"></div>
-  <div class="steuer l"><button id="links">◀</button><button id="rechts">▶</button></div>
+  <div id="lenkZone"><div id="lenkHinweis">◀ wischen zum Lenken ▶</div><div id="lenkBasis"><div id="lenkKnopf"></div></div></div>
+  <div id="muenzAnzeige" class="hud">🪙 0/10</div>
   <div class="steuer r"><button id="itemKnopf">–</button><button id="driftKnopf">DRIFT</button></div>
 </section>
 <div id="banner" class="banner versteckt"></div>
-<script type="module" src="ui.js?v=4"></script>
+<script type="module" src="ui.js?v=5"></script>
 </body>
 </html>

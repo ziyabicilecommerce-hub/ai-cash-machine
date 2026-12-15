@@ -1,5 +1,5 @@
 // Kiez-Kart – gezeichnete Porträts der Fahrer (Menü, Lobby, Siegerpodest). Gleiches Aussehen wie das 3D-Modell.
-import { FAHRER } from './strecken.js?v=4';
+import { FAHRER } from './strecken.js?v=5';
 
 const css = (f) => `#${Number(f).toString(16).padStart(6, '0')}`;
 const dunkler = (f, k = 0.8) => { const n = Number(f); return css((Math.round(((n >> 16) & 255) * k) << 16) | (Math.round(((n >> 8) & 255) * k) << 8) | Math.round((n & 255) * k)); };

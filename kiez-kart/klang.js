@@ -14,7 +14,7 @@ const EFFEKTE = {
   zaehl: [440, 440, 0.15, 'square'], los: [880, 880, 0.4, 'square'], item: [520, 1040, 0.2, 'triangle'], turbo: [200, 700, 0.4, 'sawtooth'],
   treffer: [300, 70, 0.5, 'sawtooth'], runde: [660, 990, 0.3, 'triangle'], sprung: [250, 520, 0.25, 'triangle'], trick: [700, 1400, 0.18, 'square'],
   boost: [300, 900, 0.3, 'sawtooth'], welle: [160, 40, 0.6, 'sawtooth'], wirbel: [600, 200, 0.5, 'triangle'], roulette: [900, 900, 0.04, 'square'],
-  landung: [140, 90, 0.12, 'triangle'], schutz: [900, 1300, 0.25, 'sine'], start: [440, 1320, 0.6, 'sawtooth'],
+  landung: [140, 90, 0.12, 'triangle'], muenze: [988, 1568, 0.12, 'square'], schutz: [900, 1300, 0.25, 'sine'], start: [440, 1320, 0.6, 'sawtooth'],
 };
 export function ton(art) {
   if (!tonAn) return;

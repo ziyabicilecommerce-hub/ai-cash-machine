@@ -1,9 +1,9 @@
 // Kiez-Kart – ein Rennen: Spielschleife, Steuerung, HUD, Items, Bots und Abgleich übers Netz.
 // rolle: 'solo' (gegen Bots), 'host' (Online-Gastgeber, rechnet auch die Bots), 'gast' (rechnet nur das eigene Kart).
-import * as P from './physik.js?v=4';
-import { ITEMS } from './strecken.js?v=4';
-import { weltBauen } from './welt.js?v=4';
-import { ton, musikStart, musikStop, musikTempo, motorStart, motorSetzen, motorStop, umschalten, istAn } from './klang.js?v=4';
+import * as P from './physik.js?v=5';
+import { ITEMS } from './strecken.js?v=5';
+import { weltBauen } from './welt.js?v=5';
+import { ton, musikStart, musikStop, musikTempo, motorStart, motorSetzen, motorStop, umschalten, istAn } from './klang.js?v=5';
 
 const $ = (id) => document.getElementById(id);
 const autopilot = new URLSearchParams(location.search).has('autopilot');   // Testhilfe: eigenes Kart fährt allein
@@ -15,7 +15,8 @@ export function rennenStarten({ strecke, karts, meineId, rolle, senden = () => {
   const welt = weltBauen($('leinwand'), strecke);
   const ich = karts.find((k) => k.id === meineId);
   const lokal = (k) => k === ich || (rolle !== 'gast' && k.bot);   // diese Karts rechne ich selbst
-  const boxen = P.boxenBauen(strecke);
+  const boxen = P.boxenBauen(strecke), muenzen = P.muenzenBauen(strecke);
+  const ruetteln = (ms) => { try { navigator.vibrate?.(ms); } catch { /* geht nicht überall */ } };
   let objekte = [], zaehler = 0, uhr = -3, laeuft = true, letztes = performance.now(), sendeTakt = 0, erstesZiel = null, ergebnisDa = false;
   let startDruck = null, roulette = 0, letzterPlatz = 0, platzPop = 0;
   const weg = new Set();
@@ -37,7 +38,25 @@ export function rennenStarten({ strecke, karts, meineId, rolle, senden = () => {
     const aus = (e) => { e.preventDefault(); taste[feld] = false; el.classList.remove('gedrueckt'); };
     el.onpointerdown = an; el.onpointerup = aus; el.onpointercancel = aus; el.onpointerleave = aus;
   };
-  halten('links', 'links'); halten('rechts', 'rechts'); halten('driftKnopf', 'drift');
+  halten('driftKnopf', 'drift');
+  // Lenk-Stick wie bei Handy-Spielen: Daumen links irgendwo hinlegen und seitlich wischen = stufenlos lenken
+  let lenkTouch = null, lenkId = null, lenkStart = 0;
+  const zone = $('lenkZone'), basis = $('lenkBasis'), knopf = $('lenkKnopf');
+  const hochkant = () => matchMedia('(orientation: portrait)').matches;   // Spielseite ist dann um 90° gedreht
+  const punkt = (e) => { const r = zone.getBoundingClientRect(); return hochkant() ? { x: e.clientY - r.top, y: r.right - e.clientX } : { x: e.clientX - r.left, y: e.clientY - r.top }; };
+  zone.onpointerdown = (e) => {
+    e.preventDefault(); if (lenkId !== null) return;
+    lenkId = e.pointerId; try { zone.setPointerCapture(e.pointerId); } catch { /* egal */ }
+    const p = punkt(e); lenkStart = p.x; lenkTouch = 0;
+    basis.style.left = `${p.x}px`; basis.style.top = `${p.y}px`; knopf.style.transform = 'translate(-50%, -50%)'; basis.classList.add('da');
+  };
+  zone.onpointermove = (e) => {
+    if (e.pointerId !== lenkId) return;
+    const dx = punkt(e).x - lenkStart; lenkTouch = Math.max(-1, Math.min(1, dx / 55));
+    knopf.style.transform = `translate(calc(-50% + ${lenkTouch * 42}px), -50%)`;
+  };
+  const lenkAus = (e) => { if (e.pointerId !== lenkId) return; lenkId = null; lenkTouch = null; basis.classList.remove('da'); };
+  zone.onpointerup = lenkAus; zone.onpointercancel = lenkAus;
   $('itemKnopf').onpointerdown = (e) => { e.preventDefault(); itemWunsch = true; };
   const tasten = { ArrowLeft: 'links', KeyA: 'links', ArrowRight: 'rechts', KeyD: 'rechts', Space: 'drift', ShiftLeft: 'drift', ShiftRight: 'drift' };
   const runter = (e) => { if (tasten[e.code]) { taste[tasten[e.code]] = true; e.preventDefault(); } if (['KeyE', 'ArrowUp', 'Enter', 'KeyW'].includes(e.code)) itemWunsch = true; };
@@ -112,17 +131,18 @@ export function rennenStarten({ strecke, karts, meineId, rolle, senden = () => {
       roulette = Math.max(0, roulette - dt);
       for (const k of karts) {
         if (!lokal(k)) continue;
-        const eingabe = k.bot || (k === ich && autopilot) ? P.botEingabe(k, strecke, karts) : { lenk: (taste.rechts ? 1 : 0) - (taste.links ? 1 : 0), drift: taste.drift };
+        const eingabe = k.bot || (k === ich && autopilot) ? P.botEingabe(k, strecke, karts) : { lenk: lenkTouch ?? (taste.rechts ? 1 : 0) - (taste.links ? 1 : 0), drift: taste.drift };
         const ereignisse = P.kartSchritt(k, eingabe, dt, strecke, uhr);
         P.schubsen(k, karts);
         const neu = P.boxenPruefen(k, boxen, uhr, rang.indexOf(k), karts.length);
+        if (P.muenzenPruefen(k, muenzen, uhr) && k === ich) { ton('muenze'); $('muenzAnzeige').classList.remove('pop'); void $('muenzAnzeige').offsetWidth; $('muenzAnzeige').classList.add('pop'); }
         if (k === ich) {
           if (neu) { roulette = 0.9; setTimeout(() => { if (ich.item === neu) { ton('item'); meldung(`${ITEMS[neu].emoji} ${ITEMS[neu].name}!`, 0.9); } }, 900); }
           if (ereignisse.includes('sprung')) ton('sprung');
           if (ereignisse.includes('trick')) { ton('trick'); meldung('🤸 TRICK!', 0.6); }
           if (ereignisse.includes('trickturbo')) { ton('turbo'); welt.wackeln(0.3); }
           if (ereignisse.includes('landung')) { ton('landung'); welt.wackeln(0.35); }
-          if (ereignisse.includes('boostfeld')) { ton('boost'); welt.wackeln(0.2); }
+          if (ereignisse.includes('boostfeld')) { ton('boost'); welt.wackeln(0.2); ruetteln(20); }
           if (ereignisse.includes('miniturbo')) { meldung('🔥 Mini-Turbo!', 0.8); ton('turbo'); }
           if (ereignisse.includes('superturbo')) { meldung('💙 Super-Turbo!', 0.9); ton('turbo'); }
           if (ereignisse.includes('runde') && k.runde === P.RUNDEN) { meldung('🏁 Letzte Runde!', 1.6); ton('runde'); musikTempo(1.15); }
@@ -143,7 +163,7 @@ export function rennenStarten({ strecke, karts, meineId, rolle, senden = () => {
           if (gedreht) welt.explosion(k.x, k.z, o.art === 'oel' ? 0x444444 : o.art === 'bombe' ? 0x3aa0ff : 0xffd23f, 14);
           if (k === ich) {
             meldung(gedreht ? { oel: '🛢️ Ausgerutscht!', bombe: '💦 Getroffen!', wirbel: '🌪️ Vom Wirbelsturm erwischt!', welle: '💥 Schockwelle!' }[o.art] : '🫧 Blase hat geschützt!', 1.2);
-            ton(gedreht ? 'treffer' : 'schutz'); if (gedreht) welt.wackeln(0.9);
+            ton(gedreht ? 'treffer' : 'schutz'); if (gedreht) { welt.wackeln(0.9); ruetteln(120); }
           }
           if (o.art !== 'welle') { objektWeg(o.oid); break; }
         }
@@ -159,6 +179,7 @@ export function rennenStarten({ strecke, karts, meineId, rolle, senden = () => {
         else if (z.f && !k.fertig) Object.assign(k, { fertig: true, zeit: z.zt });
       }
       boxen.forEach((b) => { b.sichtbar = uhr >= b.wiederDa; });
+      muenzen.forEach((m) => { m.sichtbar = uhr >= m.wiederDa; });
       sendeTakt += dt;
       if (sendeTakt > 1 / 15) {
         sendeTakt = 0;
@@ -184,7 +205,8 @@ export function rennenStarten({ strecke, karts, meineId, rolle, senden = () => {
     $('driftKnopf').classList.toggle('lade2', ich.ladung > 1.6);
     if (performance.now() > meldungBis) $('meldung').classList.remove('da');
     minimap();
-    welt.aktualisieren(karts, objekte, boxen, ich, dt);
+    $('muenzAnzeige').textContent = `🪙 ${ich.muenzen || 0}/${P.MUENZ_MAX}`;
+    welt.aktualisieren(karts, objekte, boxen, ich, dt, muenzen);
     welt.render();
     requestAnimationFrame(schritt);
   }
