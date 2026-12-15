@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#2b1a5e">
+<title>Flitz & Quaki</title>
+<meta name="description" content="Flitz & Quaki – Jump'n'Run mit 1000 Leveln. Allein, zu zweit an einem Gerät oder online zu zweit gegen Baron Blechbart.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root { --nacht:#1a1040; --karte:#2b1a5e; --karte2:#3a2580; --linie:#5a43b0; --text:#fff8ee; --leise:#c9bff0; --gelb:#ffd23f; --orange:#ff7a1a; --gruen:#3ccf5b; }
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html { background:var(--nacht); overflow-x:hidden; }
+body { margin:0; color:var(--text); font:16px/1.45 Inter, system-ui, sans-serif; min-height:100vh; overflow-x:hidden;
+  background: radial-gradient(900px 520px at 50% -12%, rgba(255,122,26,.35), transparent 60%), linear-gradient(180deg, #2b1a5e, #120a2e); background-attachment:fixed; }
+body.spielt { overflow:hidden; touch-action:none; user-select:none; -webkit-user-select:none; }
+main { max-width:780px; margin:0 auto; padding:14px 16px 56px; }
+.logo { font:clamp(38px, 11vw, 64px)/1 'Lilita One', sans-serif; margin:8px 0 0; text-align:center; color:#fff; text-shadow:0 4px 0 #c24d00, 0 8px 0 #7a2f00, 0 0 30px rgba(255,122,26,.5); letter-spacing:1px; }
+.logo span { color:var(--orange); } .logo b { color:var(--gruen); font-weight:400; }
+.unter { color:var(--leise); margin:10px 0 16px; text-align:center; font-weight:600; }
+.helden { text-align:center; font-size:56px; margin:4px 0; filter:drop-shadow(0 6px 10px rgba(0,0,0,.4)); }
+.versteckt { display:none !important; }
+.karte { background:linear-gradient(180deg, rgba(58,37,128,.92), rgba(43,26,94,.92)); border:1px solid var(--linie); border-radius:22px; padding:18px; margin-bottom:14px; box-shadow:0 16px 36px rgba(0,0,0,.35); }
+h2 { font:24px/1.2 'Lilita One', sans-serif; margin:0 0 12px; letter-spacing:.5px; }
+button { font:800 16px/1 Inter, sans-serif; border:0; border-radius:16px; padding:14px 18px; cursor:pointer; color:#2a1400; background:linear-gradient(180deg, #ffe680, var(--gelb) 50%, #ff9f1c); box-shadow:0 5px 0 #b06b00, 0 10px 22px rgba(255,159,28,.25); transition:transform .08s, box-shadow .08s; }
+button:active { transform:translateY(4px); box-shadow:0 1px 0 #b06b00; }
+button.zweit { background:var(--karte2); color:var(--text); box-shadow:0 5px 0 #120a2e; border:1px solid var(--linie); }
+button.gross { width:100%; padding:18px; font-size:19px; }
+input { font:600 17px Inter, sans-serif; padding:13px 14px; border-radius:14px; border:1px solid var(--linie); background:#150c36; color:var(--text); width:100%; }
+.reihe { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+.modi { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:12px; margin-bottom:14px; }
+.modus { text-align:left; padding:16px; line-height:1.25; }
+.modus big { display:block; font:22px 'Lilita One', sans-serif; margin-bottom:4px; letter-spacing:.3px; } .modus span { font:600 13px Inter; opacity:.85; }
+.m1 { background:linear-gradient(135deg, #ff9f1c, #ff5a1f); color:#fff; box-shadow:0 5px 0 #9c3200; }
+.m2 { background:linear-gradient(135deg, #3ccf5b, #17a2b8); color:#fff; box-shadow:0 5px 0 #0d6b56; }
+.m3 { background:linear-gradient(135deg, #a64dff, #ff4fd8); color:#fff; box-shadow:0 5px 0 #6b1f9e; }
+.weltkopf { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:12px; }
+.weltkopf h2 { margin:0; text-align:center; flex:1; }
+.level { display:grid; grid-template-columns:repeat(5, 1fr); gap:10px; }
+.level button { padding:16px 0; font:22px 'Lilita One', sans-serif; letter-spacing:.5px; }
+.level button.zu { filter:grayscale(1); opacity:.45; } .level button.boss { background:linear-gradient(180deg, #ff6b6b, #c0392b); color:#fff; box-shadow:0 5px 0 #6b1212; }
+.level button.baron { background:linear-gradient(180deg, #4b4550, #1a1a22); color:var(--gelb); box-shadow:0 5px 0 #000; }
+.level button.geschafft::after { content:' ⭐'; font-size:14px; }
+.hinweis { color:var(--gelb); min-height:22px; margin:10px 0 0; font-weight:700; }
+.leise { color:var(--leise); font-size:14px; }
+.code { font:clamp(40px, 12vw, 62px)/1 'Lilita One', sans-serif; letter-spacing:8px; text-align:center; margin:6px 0 12px; color:var(--gelb); }
+.liste { list-style:none; padding:0; margin:0 0 14px; display:grid; gap:8px; } .liste li { background:var(--karte2); border-radius:14px; padding:11px 14px; font-weight:700; }
+/* Spiel */
+#spielSeite { position:fixed; inset:0; z-index:3; background:#000; }
+#leinwand { position:absolute; inset:0; width:100%; height:100%; display:block; image-rendering:auto; }
+.hud { position:absolute; top:calc(8px + env(safe-area-inset-top)); font:800 15px Inter, sans-serif; color:#fff; text-shadow:0 2px 0 rgba(0,0,0,.6); background:rgba(0,0,0,.28); padding:6px 10px; border-radius:12px; pointer-events:none; }
+#hudLevel { left:10px; } #hudLeben { left:50%; transform:translateX(-50%); } #hudMuenzen { right:10px; } #hudPower { right:10px; top:calc(44px + env(safe-area-inset-top)); font-size:20px; background:none; }
+#pause { position:absolute; left:10px; top:calc(44px + env(safe-area-inset-top)); padding:6px 10px; font-size:14px; border-radius:10px; background:rgba(0,0,0,.35); color:#fff; box-shadow:none; }
+#bossLeiste { position:absolute; left:50%; transform:translateX(-50%); top:calc(46px + env(safe-area-inset-top)); width:min(60vw, 420px); text-align:center; font:16px 'Lilita One'; color:#fff; text-shadow:0 2px 0 #000; pointer-events:none; }
+#bossLeiste .spur { height:12px; background:rgba(0,0,0,.5); border-radius:99px; overflow:hidden; margin-top:4px; border:2px solid #fff; } #bossHp { height:100%; background:linear-gradient(90deg, #ff3b3b, #ffb03b); transition:width .3s; }
+.steuer { position:absolute; bottom:calc(12px + env(safe-area-inset-bottom)); display:flex; gap:10px; }
+.steuer button { width:78px; height:78px; border-radius:50%; padding:0; font:28px 'Lilita One'; color:#fff; background:rgba(255,255,255,.16); border:2px solid rgba(255,255,255,.4); box-shadow:none; touch-action:none; }
+.steuer button.gedrueckt { background:rgba(255,210,63,.5); transform:scale(.94); }
+#t1links { left:12px; } #t1rechts { right:12px; }
+body.zuzweit #t1rechts { right:auto; left:190px; } body.zuzweit .steuer button { width:62px; height:62px; font-size:22px; }
+#t2links { right:150px; } #t2rechts { right:12px; }
+/* Ergebnis */
+.gross-emoji { font-size:64px; text-align:center; margin:4px 0; }
+.banner { position:fixed; left:12px; right:12px; bottom:12px; background:#7a1f2b; padding:12px; border-radius:14px; text-align:center; font-weight:700; z-index:6; }
+#konfetti { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:7; }
+#konfetti i { position:absolute; top:-12px; width:9px; height:14px; border-radius:2px; animation:fall 3.2s linear forwards; }
+@keyframes fall { to { transform:translateY(105vh) rotate(720deg); } }
+footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px; }
+</style>
+</head>
+<body>
+<div id="konfetti"></div>
+<main id="menue">
+  <h1 class="logo"><span>FLITZ</span> &amp; <b>QUAKI</b></h1>
+  <div class="helden">🦊 🐸</div>
+  <p class="unter">1000 Level · allein oder zu zweit · besiegt Baron Blechbart!</p>
+
+  <section id="startSeite">
+    <div class="karte"><input id="name" maxlength="14" placeholder="Dein Name (für Online)" autocomplete="nickname"></div>
+    <div class="modi">
+      <button id="btnSolo" class="modus m1"><big>🦊 Allein spielen</big><span>Du bist Flitz der Fuchs</span></button>
+      <button id="btnLokal" class="modus m2"><big>👫 Zu zweit an einem Gerät</big><span>Flitz + Quaki · Handy quer oder Tastatur (WASD + Pfeile)</span></button>
+      <button id="btnOnline" class="modus m3"><big>🌐 Online zu zweit</big><span>Raum erstellen und Link an deinen Freund schicken</span></button>
+    </div>
+    <div class="karte">
+      <h2>🔗 Online beitreten</h2>
+      <div class="reihe"><input id="code" maxlength="5" placeholder="CODE" style="flex:1;min-width:140px;text-transform:uppercase;letter-spacing:4px"><button id="btnBeitreten">Beitreten</button></div>
+      <p id="hinweis" class="hinweis"></p>
+    </div>
+    <div class="karte">
+      <h2>So geht's</h2>
+      <p class="leise" style="margin:0">Laufen und springen, auf Gegner draufhüpfen, Münzen sammeln. Von unten gegen <b>Geschenkboxen</b> springen: 🍓 Schutz (ein Treffer frei) · 👟 Doppelsprung · ✨ Funken werfen · 💚 Extraleben. Stacheln (🦔 Igel) nicht anspringen! Jedes 10. Level wartet ein Boss in der Blechburg, und in Level 1000 kommt der Endkampf gegen <b>Baron Blechbart</b>. Am PC: A/D + W (Spieler 1), Pfeiltasten (Spieler 2), F bzw. Enter = Funken.</p>
+    </div>
+  </section>
+
+  <section id="karteSeite" class="versteckt">
+    <div class="karte">
+      <div class="weltkopf"><button id="weltZurueck" class="zweit">◀</button><h2 id="weltTitel">Welt 1</h2><button id="weltVor" class="zweit">▶</button></div>
+      <div id="levelRaster" class="level"></div>
+      <p id="karteInfo" class="leise" style="text-align:center;margin:12px 0 0"></p>
+    </div>
+    <div class="reihe"><button id="weiterSpielen" class="gross">▶ Weiter</button><button id="karteZurueck" class="zweit">Zurück</button></div>
+  </section>
+
+  <section id="lobbySeite" class="versteckt">
+    <div class="karte">
+      <h2>Raum-Code</h2>
+      <div id="lobbyCode" class="code">-----</div>
+      <p id="lobbyInfo" class="leise"></p>
+      <ul id="lobbyListe" class="liste"></ul>
+      <div class="reihe"><button id="teilen" class="zweit">📤 Link teilen</button><button id="levelWaehlen" class="versteckt">🗺️ Level wählen</button><button id="lobbyZurueck" class="zweit">Abbrechen</button></div>
+    </div>
+  </section>
+
+  <section id="ergebnisSeite" class="versteckt">
+    <div class="karte" style="text-align:center">
+      <div id="ergebnisEmoji" class="gross-emoji">🏁</div>
+      <h2 id="ergebnisTitel">Level geschafft!</h2>
+      <p id="ergebnisText" class="leise"></p>
+      <div class="reihe" style="justify-content:center"><button id="naechstes">▶ Nächstes Level</button><button id="nochmal" class="zweit">🔁 Nochmal</button><button id="zurKarte" class="zweit">🗺️ Karte</button></div>
+    </div>
+  </section>
+  <footer>Eigene Helden, eigene Welten, eigener Bösewicht · 1000 Level aus einem Level-Baukasten · online direkt von Gerät zu Gerät</footer>
+</main>
+
+<section id="spielSeite" class="versteckt">
+  <canvas id="leinwand"></canvas>
+  <div id="hudLevel" class="hud">Level 1</div>
+  <div id="hudLeben" class="hud">❤️ 5</div>
+  <div id="hudMuenzen" class="hud">🪙 0</div>
+  <div id="hudPower" class="hud"></div>
+  <button id="pause">✖ Menü</button>
+  <div id="bossLeiste" class="versteckt"><span id="bossName">Boss</span><div class="spur"><div id="bossHp"></div></div></div>
+  <div id="t1links" class="steuer"><button id="p1Links">◀</button><button id="p1Rechts">▶</button></div>
+  <div id="t1rechts" class="steuer"><button id="p1Aktion">✨</button><button id="p1Sprung">⤒</button></div>
+  <div id="touch2" class="versteckt"><div id="t2links" class="steuer"><button id="p2Links">◀</button><button id="p2Rechts">▶</button></div><div id="t2rechts" class="steuer"><button id="p2Aktion">✨</button><button id="p2Sprung">⤒</button></div></div>
+</section>
+<div id="banner" class="banner versteckt"></div>
+<script type="module" src="ui.js?v=1"></script>
+</body>
+</html>
