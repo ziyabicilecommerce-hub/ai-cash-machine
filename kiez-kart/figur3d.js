@@ -1,8 +1,9 @@
 // Kiez-Kart – Fahrer als 3D-Figur im Kart: großer Kopf (Comic-Stil), Körper, Arme am Lenkrad, Kopfbedeckung je Fahrer.
 // Blick nach +z (Fahrtrichtung des Karts). Aussehen kommt aus FAHRER in strecken.js.
 import * as THREE from './three.module.min.js';
+import { verschmelzen, material } from './verschmelzen.js?v=5';
 
-const mat = (farbe, extra = {}) => new THREE.MeshStandardMaterial({ color: farbe, roughness: 0.6, metalness: 0.05, ...extra });
+const mat = (farbe, extra = {}) => material('MeshStandardMaterial', farbe, { roughness: 0.6, metalness: 0.05, ...extra });
 const kugel = (r, farbe, x, y, z, teil = null) => {
   const geo = teil ? new THREE.SphereGeometry(r, 20, 14, 0, Math.PI * 2, teil[0], teil[1]) : new THREE.SphereGeometry(r, 20, 14);
   const m = new THREE.Mesh(geo, mat(farbe)); m.position.set(x, y, z); return m;
@@ -73,5 +74,5 @@ export function fahrerFigur(f) {
     for (const s of [-1, 1]) { const glas = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.03, 6, 18), mat(0x222222)); glas.position.set(s * 0.22, KY + 0.07, KZ + 0.6); g.add(glas); }
   }
   g.scale.setScalar(f.gross ? 1.38 : 1.25);   // große Comic-Figuren wie bei den bekannten Kart-Spielen
-  return g;
+  return verschmelzen(g);   // ~30 Teile -> eine Handvoll Meshes
 }

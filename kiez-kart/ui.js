@@ -1,11 +1,11 @@
 // Kiez-Kart – Menü, Fahrer-, Strecken-, Cup- und Klassenwahl, Grand Prix, Online-Lobby und Ergebnis.
 // Bei jeder Änderung ?v= in ALLEN Imports und in index.html hochzählen (sonst mischt das Handy alte und neue Dateien).
-import * as P from './physik.js?v=4';
-import { STRECKEN, FAHRER, CUPS, KLASSEN, PUNKTE } from './strecken.js?v=4';
-import { rennenStarten } from './rennen.js?v=4';
-import { portraet, kopfBild } from './gesichter.js?v=4';
-import { ton } from './klang.js?v=4';
-import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=4';
+import * as P from './physik.js?v=5';
+import { STRECKEN, FAHRER, CUPS, KLASSEN, PUNKTE } from './strecken.js?v=5';
+import { rennenStarten } from './rennen.js?v=5';
+import { portraet, kopfBild } from './gesichter.js?v=5';
+import { ton } from './klang.js?v=5';
+import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=5';
 
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
