@@ -1,12 +1,12 @@
 // Flitz & Quaki – Physik ohne Grafik (auch in Node testbar). Einheiten: Kacheln, Sekunden; y wächst nach unten.
-import { HOEHE, schwierigkeit, BOSS_GROESSE } from './level.js?v=6';
+import { HOEHE, schwierigkeit, BOSS_GROESSE } from './level.js?v=7';
 
 export const G = 52, SPRUNG = 19.5, LAUF = 8.2, BESCHL = 60, BREMS = 48, MAX_FALL = 24, STAMPF = 13;
 const FEST = new Set(['#', 'B', 'G', 'X', 'K']);
 
 export function welt(level) {
   return { level, kacheln: level.kacheln.map((r) => [...r]), gegner: level.gegner.map((g, i) => gegnerNeu(g, i, level)),
-    muenzen: level.muenzen.map((m) => ({ ...m, da: true })), items: [], kugeln: [], funken: [], plattformen: level.plattformen.map((p) => ({ ...p, px: p.x, py: p.y, dx: 0, dy: 0 })),
+    muenzen: level.muenzen.map((m) => ({ ...m, da: true })), items: (level.items || []).map((it, i) => ({ id: `l${i}`, art: it.art, x: it.x, y: it.y, vx: 0, vy: 0, w: 0.8, h: 0.8, schwebt: true })), kugeln: [], funken: [], plattformen: level.plattformen.map((p) => ({ ...p, px: p.x, py: p.y, dx: 0, dy: 0 })),
     boss: level.boss ? bossNeu(level.boss) : null, zielOffen: !level.boss, zeit: 0, ereignisse: [] };
 }
 
@@ -25,7 +25,8 @@ export function bossNeu(b) { const [w, h] = BOSS_GROESSE[b.typ] || BOSS_GROESSE.
 
 export function spielerNeu(nr, x, y) {
   return { nr, x, y, vx: 0, vy: 0, w: 0.82, h: 1.1, amBoden: false, blick: 1, coyote: 0, puffer: 0, doppelBereit: false,
-    schild: false, schuhe: false, funken: false, unverwundbar: 0, tot: false, respawn: 0, muenzen: 0, lauf: 0, imZiel: false };
+    schild: false, schuhe: false, funken: false, unverwundbar: 0, tot: false, respawn: 0, muenzen: 0, lauf: 0, imZiel: false,
+    stern: 0, magnet: 0, blitz: 0, ballon: 0, sicher: { x, y } };   // Zeit-Power-ups in Sekunden · sicher = letzter fester Stand
 }
 
 export const fest = (w, tx, ty) => (tx < 0 ? true : ty < 0 || ty >= HOEHE || tx >= w.level.breite ? false : FEST.has(w.kacheln[ty][tx]));
@@ -70,7 +71,8 @@ export function spielerSchritt(w, s, e, dt) {
   const ev = [];
   if (s.tot) { s.respawn -= dt; return ev; }
   s.unverwundbar = Math.max(0, s.unverwundbar - dt);
-  const ziel = ((e.rechts ? 1 : 0) - (e.links ? 1 : 0)) * LAUF;
+  for (const k of ZEIT_POWER) if (s[k] > 0) s[k] = Math.max(0, s[k] - dt);
+  const ziel = ((e.rechts ? 1 : 0) - (e.links ? 1 : 0)) * LAUF * (s.blitz > 0 ? 1.45 : 1);
   if (ziel) s.blick = Math.sign(ziel);
   // Richtungswechsel greift schneller (fühlt sich direkter an)
   const a = !ziel ? BREMS : s.vx && Math.sign(ziel) !== Math.sign(s.vx) ? BESCHL * 1.8 : BESCHL;
@@ -82,17 +84,27 @@ export function spielerSchritt(w, s, e, dt) {
   if (!e.sprung && s.vy < -6) s.vy = -6;   // kurz tippen = kleiner Sprung
   // am höchsten Punkt kurz schweben, solange Springen gehalten wird
   s.vy = Math.min(MAX_FALL, s.vy + G * (e.sprung && Math.abs(s.vy) < 4 ? 0.65 : 1) * dt);
+  if (s.ballon > 0 && e.sprung && s.vy > 2.5) s.vy = 2.5;   // 🎈 Sprung halten = langsam schweben
   const r = bewegen(w, s, dt);
   s.amBoden = r.boden;
   if (r.plattform) { s.x += r.plattform.dx; s.y += r.plattform.dy; }
   if (r.decke) ev.push(`kiste:${r.decke[0]},${r.decke[1]}`);
   if (s.amBoden) s.doppelBereit = s.schuhe;
   s.lauf += Math.abs(s.vx) * dt;
-  // Gefahren: Stacheln, Lava, Absturz
-  const mitte = Math.floor(s.x + s.w / 2), fuss = Math.floor(s.y + s.h - 0.1);
-  const c = kachel(w, mitte, fuss);
-  if (c === 'S' || c === 'L') ev.push('autsch');
+  // Gefahren: Stacheln und Lava unter irgendeinem Fuß -> sofort zurück zur letzten sicheren Stelle; Absturz genauso
+  const fuss = Math.floor(s.y + s.h - 0.1), links = Math.floor(s.x + 0.15), rechts = Math.floor(s.x + s.w - 0.15);
+  let gefahr = false;
+  for (let tx = links; tx <= rechts; tx++) { const c = kachel(w, tx, fuss); if (c === 'S' || c === 'L') gefahr = true; }
+  if (gefahr && !(s.stern > 0)) ev.push('stachel');
   if (s.y > HOEHE + 1) ev.push('absturz');
+  // sichere Stelle merken: fest auf echtem Boden (nicht auf beweglicher Plattform) und keine Gefahr daneben
+  if (s.amBoden && !r.plattform && !gefahr) {
+    const unten = Math.floor(s.y + s.h + 0.05);
+    let ok = true;
+    for (let tx = links - 1; tx <= rechts + 1 && ok; tx++) { const c = kachel(w, tx, fuss); if (c === 'S' || c === 'L') ok = false; }
+    for (let tx = links; tx <= rechts && ok; tx++) if (!fest(w, tx, unten)) ok = false;
+    if (ok) s.sicher = { x: s.x, y: s.y };
+  }
   if (e.aktionNeu && s.funken) { w.funken.push({ x: s.x + s.w / 2, y: s.y + 0.3, vx: s.blick * 13, vy: 2, leben: 1.6, von: s.nr }); ev.push('funke'); }
   return ev;
 }
@@ -104,6 +116,8 @@ export function verletzen(s) {
   s.tot = true; s.respawn = 1.6; s.vy = -12; s.funken = false; s.schuhe = false; return 'tot';
 }
 
+export const ZEIT_POWER = ['stern', 'magnet', 'blitz', 'ballon'];
+export const POWER_DAUER = { stern: 10, magnet: 15, blitz: 12, ballon: 15 };
 export const ueberlappt = (a, b) => a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
 export const STAMPFBAR = new Set(['mampfer', 'springer', 'flatter', 'kugel', 'blase']);   // Stampfwellen muss man überspringen
 

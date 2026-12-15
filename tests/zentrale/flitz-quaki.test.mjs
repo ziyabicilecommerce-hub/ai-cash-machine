@@ -93,8 +93,8 @@ test('Kiste von unten, Stacheln, Absturz, Schild', () => {
   for (let i = 0; i < 40 && !ev.some((e) => e.startsWith('kiste')); i++) ev = P.spielerSchritt(w, s, { sprung: true }, 1 / 60);
   assert.ok(ev.includes('kiste:4,8'), `Kiste getroffen: ${ev}`);
   const t = P.spielerNeu(0, 5.1, 11.5); let autsch = false;
-  for (let i = 0; i < 30; i++) autsch ||= P.spielerSchritt(w, t, {}, 1 / 60).includes('autsch');
-  assert.ok(autsch, 'Stacheln tun weh');
+  for (let i = 0; i < 30; i++) autsch ||= P.spielerSchritt(w, t, {}, 1 / 60).includes('stachel');
+  assert.ok(autsch, 'Stacheln schicken zurück');
   t.schild = true; assert.equal(P.verletzen(t), 'schild'); assert.equal(P.verletzen(t), null, 'kurz unverwundbar');
   t.unverwundbar = 0; assert.equal(P.verletzen(t), 'tot');
   const f = P.spielerNeu(0, 2, 20); assert.ok(P.spielerSchritt(w, f, {}, 1 / 60).includes('absturz'));
@@ -152,4 +152,31 @@ test('Dateien: gleiche ?v=-Version und unter 500 Zeilen', () => {
     for (const m of text.matchAll(/\.js\?v=(\d+)/g)) versionen.add(m[1]);
   }
   assert.equal(versionen.size, 1, `verschiedene Versionen: ${[...versionen]}`);
+});
+
+test('Stacheln: schon ein Fuß reicht, sichere Stelle wird gemerkt, ⭐ schützt', () => {
+  const w = testWelt(['..........S.........', ...boden(20)]);
+  const s = P.spielerNeu(0, 2, 11.5);
+  for (let i = 0; i < 30; i++) P.spielerSchritt(w, s, {}, 1 / 60);
+  assert.ok(s.amBoden && Math.abs(s.sicher.x - 2) < 0.01, 'Startplatz ist sicher');
+  let ev = [];
+  for (let i = 0; i < 120 && !ev.includes('stachel'); i++) ev = P.spielerSchritt(w, s, { rechts: true }, 1 / 60);
+  assert.ok(ev.includes('stachel'), 'reinlaufen = zurück');
+  assert.ok(s.x + s.w > 10 && s.x < 10, `nur mit einem Fuß drauf: x=${s.x.toFixed(2)}`);
+  assert.ok(s.sicher.x < 8.5, `sichere Stelle vor den Stacheln: ${s.sicher.x.toFixed(2)}`);
+  const st = P.spielerNeu(0, 9.6, 11.5); st.stern = 5;
+  for (let i = 0; i < 30; i++) assert.ok(!P.spielerSchritt(w, st, {}, 1 / 60).includes('stachel'), '⭐ schützt');
+});
+
+test('Viele Power-ups: in Kisten, frei schwebend, Turbo und Ballon wirken', () => {
+  let kisten = 0, power = 0, frei = 0;
+  for (let nr = 1; nr <= 60; nr++) { const lv = L.levelBauen(nr); const inh = Object.values(lv.inhalt); kisten += inh.length; power += inh.filter((a) => a !== 'muenze').length; frei += lv.items.length; }
+  assert.ok(power / kisten > 0.6, `meist Power-ups in Kisten: ${power}/${kisten}`);
+  assert.ok(frei >= 60 && kisten >= 300, `frei ${frei}, Kisten ${kisten}`);
+  const arten = new Set(); for (let i = 0; i < 400; i++) arten.add(L.powerZiehen()); assert.equal(arten.size, L.POWER.length);
+  const w = testWelt(boden(80));
+  const lauf = (blitz) => { const s = P.spielerNeu(0, 2, 11.5); s.blitz = blitz; for (let i = 0; i < 60; i++) P.spielerSchritt(w, s, { rechts: true }, 1 / 60); return s.x; };
+  assert.ok(lauf(10) - 2 > (lauf(0) - 2) * 1.3, 'Turbo ist schneller');
+  const fall = (ballon) => { const s = P.spielerNeu(0, 2, 2); s.ballon = ballon; for (let i = 0; i < 30; i++) P.spielerSchritt(w, s, { sprung: true }, 1 / 60); return s.y; };
+  assert.ok(fall(10) < fall(0) - 1, 'Ballon fällt langsamer');
 });

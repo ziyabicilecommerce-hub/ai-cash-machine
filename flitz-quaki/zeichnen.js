@@ -2,8 +2,8 @@
 // Kamera: x/y in Kacheln, T = Pixel pro Kachel. Figuren kommen aus figuren.js.
 // Schnell auch auf dem Handy: Berge, Wolken, Bäume und alle festen Kacheln werden einmal in Zwischenbilder gemalt
 // und danach nur noch kopiert. Jedes Bild neu gezeichnet werden nur bewegte Dinge (Kisten, Lava, Figuren, Effekte).
-import { HOEHE } from './level.js?v=6';
-import { figurenZeichner, HELDEN, heldVon } from './figuren.js?v=6';
+import { HOEHE } from './level.js?v=7';
+import { figurenZeichner, HELDEN, heldVon } from './figuren.js?v=7';
 const heldName = (s) => (HELDEN.find((h) => h.id === heldVon(s)) || HELDEN[0]).name;
 
 export const LOOK = {
@@ -20,6 +20,7 @@ const T0 = 80;          // Pixel pro Kachel in den Zwischenbildern von Wolken un
 const N = 12;           // Kacheln pro Stück im Kachel-Zwischenspeicher
 const T_MAX = 120;      // größere Kacheln werden hochskaliert, damit der Speicher klein bleibt
 const neueLeinwand = (w, h) => { const c = document.createElement('canvas'); c.width = Math.max(1, Math.ceil(w)); c.height = Math.max(1, Math.ceil(h)); return c; };
+const ITEM_EMOJI = { beere: '🍓', schuhe: '👟', funken: '✨', leben: '💚', magnet: '🧲', stern: '⭐', blitz: '⚡', ballon: '🎈' };
 const LEBEN = { baum: 'falter', kaktus: 'sand', tanne: 'schnee', waldbaum: 'blatt', kristall: 'glitzer', wolke: 'herz', turm: 'glut' };
 const ANZAHL = { falter: 8, sand: 18, schnee: 40, blatt: 16, glitzer: 22, herz: 12, glut: 28 };
 
@@ -362,9 +363,10 @@ export function zeichner(canvas) {
       const sx = (x) => (x - cam.x) * T, sy = (y) => (y - cam.y) * T;
       for (const it of w.items) {
         const x = sx(it.x + 0.4), y = sy(it.y + 0.55) + Math.sin(t * 4 + it.x) * T * 0.08;
-        kreis(x, y, T * 0.5, 'rgba(255,255,255,.35)');
+        g.save(); g.translate(x, y); g.rotate(t * 1.5); g.fillStyle = 'rgba(255,240,150,.35)'; for (let i = 0; i < 6; i++) { g.rotate(Math.PI / 3); g.beginPath(); g.moveTo(0, 0); g.lineTo(T * 0.8, -T * 0.12); g.lineTo(T * 0.8, T * 0.12); g.fill(); } g.restore();
+        kreis(x, y, T * 0.5, 'rgba(255,255,255,.4)');
         g.font = `${Math.round(T * 0.85)}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
-        g.fillText({ beere: '🍓', schuhe: '👟', funken: '✨', leben: '💚' }[it.art], x, y); g.textBaseline = 'alphabetic';
+        g.fillText(ITEM_EMOJI[it.art] || '🎁', x, y); g.textBaseline = 'alphabetic';
       }
       for (const e of w.gegner) if (e.lebt) F.gegner(e, sx(e.x), sy(e.y), e.w * T, e.h * T, t);
       for (const k of w.kugeln) F.kugel(k, sx(k.x), sy(k.y), k.w * T, t);
@@ -372,6 +374,16 @@ export function zeichner(canvas) {
       if (w.boss?.lebt && !(w.boss.schutz > 0 && Math.floor(t * 16) % 2)) F.boss(w.boss, sx(w.boss.x), sy(w.boss.y), w.boss.w * T, w.boss.h * T, t);
       for (const s of spieler) {
         if ((s.tot && s.respawn < 0) || (s.unverwundbar > 0 && Math.floor(t * 14) % 2)) continue;
+        const mx = sx(s.x + s.w / 2), my = sy(s.y + s.h / 2);
+        if (s.stern > 0 && !s.tot) { kreis(mx, my, T * (0.95 + Math.sin(t * 12) * 0.08), `hsla(${(t * 540) % 360},100%,62%,.45)`); if (Math.random() < 0.5) partikel.push({ art: 'stern', x: s.x + Math.random() * s.w, y: s.y + Math.random() * s.h, vx: 0, vy: -1, leben: 0.4, max: 0.4 }); }
+        if (s.magnet > 0 && !s.tot) { g.strokeStyle = `rgba(255,90,90,${0.25 + Math.sin(t * 8) * 0.15})`; g.lineWidth = Math.max(2, T * 0.05); g.beginPath(); g.arc(mx, my, T * (1.6 + ((t * 1.5) % 1) * 0.8), 0, Math.PI * 2); g.stroke(); }
+        if (s.blitz > 0 && !s.tot && Math.abs(s.vx) > 6) partikel.push({ art: 'blitz', x: s.x + s.w / 2 - Math.sign(s.vx) * 0.4, y: s.y + 0.2 + Math.random() * s.h * 0.7, vx: -Math.sign(s.vx) * 4, vy: 0, leben: 0.25, max: 0.25 });
+        if (s.ballon > 0 && !s.tot) {   // 🎈 Ballon über dem Kopf
+          const bx = mx + Math.sin(t * 3) * T * 0.15, by = sy(s.y) - T * 1.1;
+          g.strokeStyle = '#fff'; g.lineWidth = Math.max(1, T * 0.025); g.beginPath(); g.moveTo(mx, sy(s.y) - T * 0.1); g.quadraticCurveTo(mx - T * 0.15, by + T * 0.6, bx, by + T * 0.42); g.stroke();
+          g.fillStyle = '#ff3b5c'; g.beginPath(); g.ellipse(bx, by, T * 0.34, T * 0.42, 0, 0, Math.PI * 2); g.fill(); umriss(Math.max(1.5, T * 0.04));
+          kreis(bx - T * 0.11, by - T * 0.14, T * 0.08, 'rgba(255,255,255,.7)');
+        }
         F.held(s, sx(s.x), sy(s.y), s.w * T, s.h * T, t + s.nr * 1.7, merk.get(s.nr)?.landung || 0);
         if (spieler.length > 1 && s !== ich) { g.font = `800 ${Math.round(T * 0.32)}px Inter, sans-serif`; g.textAlign = 'center'; g.fillStyle = 'rgba(0,0,0,.45)'; g.fillText(heldName(s), sx(s.x + s.w / 2) + 1, sy(s.y) - T * 0.45 + 1); g.fillStyle = '#fff'; g.fillText(heldName(s), sx(s.x + s.w / 2), sy(s.y) - T * 0.45); }
       }
@@ -380,6 +392,7 @@ export function zeichner(canvas) {
         const a = Math.max(0, p.leben / p.max); g.globalAlpha = a;
         if (p.art === 'staub') kreis(sx(p.x), sy(p.y), T * (0.1 + (1 - a) * 0.16), 'rgba(255,255,255,.55)');
         else if (p.art === 'stern') stern(sx(p.x), sy(p.y), T * 0.16, '#fff6b0');
+        else if (p.art === 'blitz') { g.fillStyle = '#ffe14d'; g.fillRect(sx(p.x) - T * 0.3, sy(p.y), T * 0.6 * a, Math.max(2, T * 0.05)); }
         else kreis(sx(p.x), sy(p.y), T * 0.09, p.farbe);
       }
       g.globalAlpha = 1;

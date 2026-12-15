@@ -21,6 +21,9 @@ export const BOSS_NAME = { waechter: '🤖 Blech-Wächter', krabbe: '🦀 Panzer
 export const welt = (nr) => Math.ceil(nr / 10);
 export const themaVon = (nr) => (istBossLevel(nr) ? 'burg' : THEMEN[(welt(nr) - 1) % THEMEN.length]);
 export const schwierigkeit = (nr) => Math.min(1, (nr - 1) / 350);
+// Power-ups mit Gewicht: 🍓 Schutz · 👟 Doppelsprung · ✨ Funken · 💚 Leben · 🧲 Magnet · ⭐ Unbesiegbar · ⚡ Turbo · 🎈 Ballon
+export const POWER = [['beere', 2], ['schuhe', 1.4], ['funken', 1.6], ['leben', 0.45], ['magnet', 1.2], ['stern', 0.8], ['blitz', 1.2], ['ballon', 1]];
+export const powerZiehen = (rnd = Math.random) => { let r = rnd() * POWER.reduce((a, [, g]) => a + g, 0); for (const [art, g] of POWER) if ((r -= g) <= 0) return art; return POWER[0][0]; };
 
 export function levelBauen(nr) {
   nr = Math.max(1, Math.min(LEVEL_MAX, Math.floor(nr)));
@@ -31,7 +34,7 @@ export function levelBauen(nr) {
   const schluss = istBossLevel(nr) ? 34 : 16;
   let breite = lauflaenge + schluss + 40;   // Puffer: der letzte Baustein darf überstehen, wird am Ende zugeschnitten
   const k = Array.from({ length: HOEHE }, () => Array(breite).fill('.'));
-  const gegner = [], muenzen = [], plattformen = [], inhalt = {};
+  const gegner = [], muenzen = [], plattformen = [], inhalt = {}, items = [];
   const setze = (x, y, c) => { if (x >= 0 && x < breite && y >= 0 && y < HOEHE) k[y][x] = c; };
   const boden = (x, gy) => { for (let y = gy; y < HOEHE; y++) setze(x, y, '#'); };
   const muenze = (x, y) => muenzen.push({ x: x + 0.5, y: y + 0.5 });
@@ -42,8 +45,9 @@ export function levelBauen(nr) {
   };
   const box = (x, y) => {
     setze(x, y, 'G');
-    inhalt[`${x},${y}`] = ziehe([['muenze', 6], ['beere', 1.6], ['schuhe', 1], ['funken', 1.1], ['leben', 0.25]]);
+    inhalt[`${x},${y}`] = rnd() < 0.3 ? 'muenze' : powerZiehen(rnd);   // meistens ein Power-up
   };
+  const gabe = (x, y) => items.push({ art: powerZiehen(rnd), x: x + 0.1, y: y + 0.1 });   // frei schwebendes Power-up
 
   let x = 0, gy = 12;
   const flach = (n, mitFeinden = true) => {
@@ -53,10 +57,12 @@ export function levelBauen(nr) {
     }
   };
   flach(12, false);
+  gabe(8, gy - 3);   // gleich am Anfang ein Power-up
 
   const bausteine = {
     flach: () => {
       const s = x, n = 5 + Math.floor(rnd() * 7); flach(n);
+      if (n >= 7 && rnd() < 0.3) box(s + 3, gy - 4);
       if (n >= 6 && rnd() < 0.6) { const hoch = rnd() < 0.5 ? 2 : 3; for (let i = 1; i < Math.min(n - 1, 6); i++) muenze(s + i, gy - hoch); }   // Münzreihe zum Springen
     },
     luecke: () => {
@@ -76,14 +82,14 @@ export function levelBauen(nr) {
     kisten: () => {
       const start = x; flach(9);
       const n = 3 + Math.floor(rnd() * 3);
-      for (let i = 0; i < n; i++) { const bx = start + 2 + i; if (rnd() < 0.6) box(bx, gy - 4); else setze(bx, gy - 4, 'B'); muenze(bx, gy - 5); }
+      for (let i = 0; i < n; i++) { const bx = start + 2 + i; if (rnd() < 0.7) box(bx, gy - 4); else setze(bx, gy - 4, 'B'); muenze(bx, gy - 5); }
     },
     schweben: () => {
       flach(2, false);
       const w = 7 + Math.floor(rnd() * 3), anz = 2 + Math.floor(rnd() * 2);
       for (let p = 0; p < anz; p++) {
         const px = x + 1 + Math.floor((p * w) / anz), py = gy - 1 - Math.floor(rnd() * 3);
-        for (let i = 0; i < 2; i++) { setze(px + i, py, '='); muenze(px + i, py - 1); }
+        for (let i = 0; i < 2; i++) { setze(px + i, py, '='); if (i === 1 && rnd() < 0.25) gabe(px + i, py - 2); else muenze(px + i, py - 1); }
       }
       x += w; flach(3, false);
     },
@@ -108,9 +114,9 @@ export function levelBauen(nr) {
     },
     kanone: () => { flach(3, false); boden(x, gy); setze(x, gy - 1, 'K'); gegner.push({ typ: 'kanone', x, y: gy - 1 }); x++; flach(5); },
     flieger: () => { flach(8, false); for (let i = 0; i < 1 + Math.floor(rnd() * 2); i++) gegner.push({ typ: 'flatter', x: x - 3 - i * 3, y: gy - 3 - Math.floor(rnd() * 2) }); },
-    bogen: () => { const s = x; flach(7, false); for (let i = 0; i < 5; i++) muenze(s + 1 + i, gy - 2 - [0, 1, 2, 1, 0][i]); },
+    bogen: () => { const s = x, mitGabe = rnd() < 0.35; flach(7, false); for (let i = 0; i < 5; i++) if (i === 2 && mitGabe) gabe(s + 3, gy - 5); else muenze(s + 1 + i, gy - 2 - [0, 1, 2, 1, 0][i]); },
   };
-  const gewichte = [['flach', 3], ['luecke', 2 + d * 1.5], ['stufe', 2], ['treppe', 1], ['kisten', 2.6], ['schweben', 1 + d], ['bogen', 1.8],
+  const gewichte = [['flach', 3], ['luecke', 2 + d * 1.5], ['stufe', 2], ['treppe', 1], ['kisten', 3.2], ['schweben', 1 + d], ['bogen', 1.8],
     ['stacheln', d > 0.05 ? 1.2 + d : 0], ['beweglich', d > 0.12 ? 1 + d : 0], ['aufzug', d > 0.25 ? 0.8 : 0], ['kanone', d > 0.2 ? 0.8 + d : 0], ['flieger', d > 0.15 ? 0.8 : 0]];
   const ende = lauflaenge;
   let checkpoint = null;
@@ -130,7 +136,7 @@ export function levelBauen(nr) {
   const boss = typ ? { typ, x: breite - 6 - BOSS_GROESSE[typ][0], y: typ === 'baron' ? 3 : zielGy - BOSS_GROESSE[typ][1] - 0.05,
     hp: typ === 'baron' ? (nr === LEVEL_MAX ? 10 : 5 + Math.floor(nr / 250)) : typ === 'koloss' ? 5 + Math.floor(nr / 200) : 3 + Math.floor(nr / 300) } : null;
   return {
-    nr, breite, hoehe: HOEHE, thema, kacheln: k, gegner, muenzen, plattformen, inhalt, boss, arena,
+    nr, breite, hoehe: HOEHE, thema, kacheln: k, gegner, muenzen, plattformen, inhalt, items: items.filter((it) => it.x < breite - 8), boss, arena,
     start: { x: 2, y: 12 - 1.6 }, checkpoint: checkpoint || { x: 2, y: 10.4 }, ziel: { x: zielX, y: zielGy - 2 },
   };
 }
