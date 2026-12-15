@@ -1,9 +1,9 @@
 // Flitz & Quaki – Menüs: Modus, Weltkarte (100 Welten × 10 Level), Online-Lobby, Ergebnis.
 // Bei jeder Änderung ?v= in ALLEN Imports und in index.html hochzählen (sonst mischt das Handy alte und neue Dateien).
-import { spielStarten, tonUmschalten } from './spiel.js?v=4';
-import { LEVEL_MAX, THEMA_NAME, istBossLevel, istBaronLevel, istRiesenLevel, themaVon } from './level.js?v=4';
-import { figurenZeichner, HELDEN } from './figuren.js?v=4';
-import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=4';
+import { spielStarten, tonUmschalten } from './spiel.js?v=5';
+import { LEVEL_MAX, THEMA_NAME, istBossLevel, istBaronLevel, istRiesenLevel, themaVon } from './level.js?v=5';
+import { figurenZeichner, HELDEN } from './figuren.js?v=5';
+import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=5';
 
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -78,17 +78,22 @@ function konfetti() {
 }
 function aufraeumen() { spiel?.stoppen(); spiel = null; raum?.schliessen(); raum = null; partner = null; modus = null; }
 
+// Sterne je Level (bestes Ergebnis) – nur auf diesem Gerät gespeichert
+const sterneLesen = () => { try { const o = JSON.parse(speicher.lesen('fq-sterne') || '{}'); return o && typeof o === 'object' ? o : {}; } catch { return {}; } };
+
 // ---------- Weltkarte ----------
 function karteZeigen() {
   zeige('karteSeite');
   const w = weltSeite, thema = themaVon(w * 10 - 1);
   $('weltTitel').textContent = `${THEMA_EMOJI[thema]} Welt ${w} · ${THEMA_NAME[thema]}`;
+  const sterne = sterneLesen();
   $('levelRaster').innerHTML = Array.from({ length: 10 }, (_, i) => {
-    const nr = (w - 1) * 10 + i + 1, zu = nr > maxLevel;
+    const nr = (w - 1) * 10 + i + 1, zu = nr > maxLevel, st = Math.max(nr < maxLevel ? 1 : 0, Math.min(3, Number(sterne[nr]) || 0));
     const art = istBaronLevel(nr) ? 'baron' : istRiesenLevel(nr) ? 'riese' : istBossLevel(nr) ? 'boss' : '';
-    return `<button class="${art} ${zu ? 'zu' : ''} ${nr < maxLevel ? 'geschafft' : ''}" data-nr="${nr}" ${zu ? 'disabled' : ''}>${zu ? '🔒' : art === 'riese' ? `👑${nr}` : nr}</button>`;
+    return `<button class="${art} ${zu ? 'zu' : ''} ${nr < maxLevel ? 'geschafft' : ''}" data-nr="${nr}" ${zu ? 'disabled' : ''}>${zu ? '🔒' : art === 'riese' ? `👑${nr}` : nr}${st ? `<small>${'★'.repeat(st)}${'☆'.repeat(3 - st)}</small>` : ''}</button>`;
   }).join('');
-  $('karteInfo').textContent = `Freigeschaltet: Level ${maxLevel} von ${LEVEL_MAX} · rot = Boss · 👑 alle 25 Level: Riesen-Boss König Kloß · ☠️ alle 100: Baron Blechbart`;
+  const summe = Object.values(sterne).reduce((a, b) => a + (Number(b) || 0), 0);
+  $('karteInfo').textContent = `⭐ ${summe} Sterne gesammelt · Freigeschaltet: Level ${maxLevel} von ${LEVEL_MAX} · rot = Boss · 👑 alle 25 Level: Riesen-Boss König Kloß · ☠️ alle 100: Baron Blechbart`;
   $('weiterSpielen').textContent = `▶ Weiter bei Level ${maxLevel}`;
   $('weltZurueck').disabled = w <= 1; $('weltVor').disabled = w >= LEVEL_MAX / 10;
 }
@@ -131,7 +136,11 @@ function ergebnis(d) {
   $('ergebnisEmoji').textContent = ende ? '👑' : geschafft ? (istBossLevel(d.nr) ? '🏆' : '🏁') : '💥';
   $('ergebnisTitel').textContent = ende ? 'Baron Blechbart ist besiegt! Ihr habt alle 1000 Level geschafft!' : geschafft ? (istBossLevel(d.nr) ? `Boss besiegt – Level ${d.nr} geschafft!` : `Level ${d.nr} geschafft!`) : 'Game Over';
   const namen = Array.isArray(d.helden) ? d.helden : [];
-  $('ergebnisText').textContent = `${(d.muenzen || []).map((m, i) => `${(HELDEN.find((h) => h.id === namen[i]) || HELDEN[i] || HELDEN[0]).emoji} ${heldName(namen[i] || HELDEN[i]?.id)}: ${Number(m) || 0} Münzen`).join(' · ')}${geschafft ? '' : ' – probier es gleich nochmal!'}`;
+  const sterne = geschafft ? Math.max(1, Math.min(3, Number(d.sterne) || 1)) : 0;
+  if (geschafft) { const alle = sterneLesen(); if (sterne > (Number(alle[d.nr]) || 0)) { alle[d.nr] = sterne; speicher.schreiben('fq-sterne', JSON.stringify(alle)); } }
+  $('ergebnisSterne').innerHTML = geschafft ? [0, 1, 2].map((i) => `<span class="${i < sterne ? '' : 'leer'}" style="animation-delay:${0.3 + i * 0.3}s">⭐</span>`).join('') : '';
+  $('ergebnisPunkte').textContent = `🏅 ${(Number(d.punkte) || 0).toLocaleString('de-DE')} Punkte`;
+  $('ergebnisText').textContent = `${(d.muenzen || []).map((m, i) => `${(HELDEN.find((h) => h.id === namen[i]) || HELDEN[i] || HELDEN[0]).emoji} ${heldName(namen[i] || HELDEN[i]?.id)}: ${Number(m) || 0} Münzen`).join(' · ')}${geschafft ? ` · ${Number(d.anteil) || 0} % der Level-Münzen${sterne < 3 ? ' · ⭐ für 60 % Münzen, ⭐ für kein verlorenes Leben' : ' · Alle 3 Sterne!'}` : ' – probier es gleich nochmal!'}`;
   $('naechstes').classList.toggle('versteckt', !geschafft || ende || modus === 'gast');
   $('nochmal').classList.toggle('versteckt', modus === 'gast');
   $('zurKarte').textContent = modus === 'gast' ? '⏳ Warte auf den Gastgeber' : '🗺️ Karte';
