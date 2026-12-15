@@ -1,10 +1,10 @@
 // Kiez-Kart – 3D-Welt mit three.js (Fahrbahn, Deko, Turbo-Felder, Rampen, Karts, Items, Partikel, Verfolger-Kamera).
 import * as THREE from './three.module.min.js';
-import { PROBEN } from './physik.js?v=5';
-import { dekoBauen, felderZeichnen } from './deko.js?v=5';
-import { fahrerVon } from './strecken.js?v=5';
-import { fahrerFigur } from './figur3d.js?v=5';
-import { verschmelzen, material } from './verschmelzen.js?v=5';
+import { PROBEN } from './physik.js?v=6';
+import { dekoBauen, felderZeichnen } from './deko.js?v=6';
+import { fahrerVon } from './strecken.js?v=6';
+import { fahrerFigur } from './figur3d.js?v=6';
+import { verschmelzen, material } from './verschmelzen.js?v=6';
 
 function schildTextur(text) {
   const c = document.createElement('canvas'); c.width = 256; c.height = 64;
@@ -56,7 +56,7 @@ function kartModell(kart) {
     g.add(rad); return rad;
   });
   g.add(fahrerFigur(fahrerVon(kart.avatar)));   // Mensch im Kart
-  const schild = new THREE.Sprite(new THREE.SpriteMaterial({ map: schildTextur(kart.name), depthWrite: false, transparent: true })); schild.scale.set(3.2, 0.8, 1); schild.position.set(0, 4.1, 0); g.add(schild);
+  const schild = new THREE.Sprite(new THREE.SpriteMaterial({ map: schildTextur(kart.name), depthWrite: false, transparent: true })); schild.scale.set(3.2, 0.8, 1); schild.position.set(0, 5, 0); g.add(schild);
   const flamme = new THREE.Mesh(new THREE.ConeGeometry(0.35, 1.4, 10), new THREE.MeshBasicMaterial({ color: 0xff8a00 })); flamme.rotation.x = -Math.PI / 2; flamme.position.set(0, 0.75, -2.25); g.add(flamme);
   const funken = [-0.9, 0.9].map((x) => { const f = new THREE.Mesh(new THREE.SphereGeometry(0.22, 8, 6), new THREE.MeshBasicMaterial({ color: 0xffe066 })); f.position.set(x, 0.25, -1.4); g.add(f); return f; });
   const blase = new THREE.Mesh(new THREE.SphereGeometry(2.3, 20, 14), new THREE.MeshStandardMaterial({ color: 0x9be7ff, transparent: true, opacity: 0.28, roughness: 0.1 })); blase.position.y = 1; g.add(blase);
@@ -226,7 +226,7 @@ export function weltBauen(canvas, strecke) {
     }
     if (ich) {
       const vx = Math.sin(ich.w), vz = Math.cos(ich.w), h = ich.h || 0;
-      const ziel = new THREE.Vector3(ich.x - vx * 9.5, 4.6 + h * 0.6, ich.z - vz * 9.5);
+      const ziel = new THREE.Vector3(ich.x - vx * 10, 5.3 + h * 0.6, ich.z - vz * 10);
       kamera.position.lerp(ziel, Math.min(1, dt * 6));
       wackelStaerke = Math.max(0, wackelStaerke - dt * 2.2);
       if (wackelStaerke > 0) kamera.position.add(new THREE.Vector3((Math.random() - 0.5) * wackelStaerke, (Math.random() - 0.5) * wackelStaerke, (Math.random() - 0.5) * wackelStaerke));
@@ -235,7 +235,7 @@ export function weltBauen(canvas, strecke) {
     }
   }
 
-  function kameraSetzen(k) { const vx = Math.sin(k.w), vz = Math.cos(k.w); kamera.position.set(k.x - vx * 9.5, 4.6, k.z - vz * 9.5); kamera.lookAt(k.x + vx * 6, 1.2, k.z + vz * 6); }
+  function kameraSetzen(k) { const vx = Math.sin(k.w), vz = Math.cos(k.w); kamera.position.set(k.x - vx * 10, 5.3, k.z - vz * 10); kamera.lookAt(k.x + vx * 6, 1.2, k.z + vz * 6); }
 
   return {
     aktualisieren, kameraSetzen, wackeln, explosion,

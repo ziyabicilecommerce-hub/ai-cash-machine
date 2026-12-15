@@ -1,5 +1,5 @@
 // Flitz & Quaki – Physik ohne Grafik (auch in Node testbar). Einheiten: Kacheln, Sekunden; y wächst nach unten.
-import { HOEHE, schwierigkeit, BOSS_GROESSE } from './level.js?v=5';
+import { HOEHE, schwierigkeit, BOSS_GROESSE } from './level.js?v=6';
 
 export const G = 52, SPRUNG = 19.5, LAUF = 8.2, BESCHL = 60, BREMS = 48, MAX_FALL = 24, STAMPF = 13;
 const FEST = new Set(['#', 'B', 'G', 'X', 'K']);
@@ -24,7 +24,7 @@ export function gegnerNeu(g, i, level) {
 export function bossNeu(b) { const [w, h] = BOSS_GROESSE[b.typ] || BOSS_GROESSE.waechter; return { ...b, maxHp: b.hp, vx: -3, vy: 0, w, h, hVoll: h, schutz: 0, takt: 2, lebt: true, funkenTreffer: 0, startY: b.y, wut: 0, muede: 0, spruenge: 0 }; }
 
 export function spielerNeu(nr, x, y) {
-  return { nr, x, y, vx: 0, vy: 0, w: 0.7, h: 0.92, amBoden: false, blick: 1, coyote: 0, puffer: 0, doppelBereit: false,
+  return { nr, x, y, vx: 0, vy: 0, w: 0.82, h: 1.1, amBoden: false, blick: 1, coyote: 0, puffer: 0, doppelBereit: false,
     schild: false, schuhe: false, funken: false, unverwundbar: 0, tot: false, respawn: 0, muenzen: 0, lauf: 0, imZiel: false };
 }
 

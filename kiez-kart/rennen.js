@@ -1,9 +1,9 @@
 // Kiez-Kart – ein Rennen: Spielschleife, Steuerung, HUD, Items, Bots und Abgleich übers Netz.
 // rolle: 'solo' (gegen Bots), 'host' (Online-Gastgeber, rechnet auch die Bots), 'gast' (rechnet nur das eigene Kart).
-import * as P from './physik.js?v=5';
-import { ITEMS } from './strecken.js?v=5';
-import { weltBauen } from './welt.js?v=5';
-import { ton, musikStart, musikStop, musikTempo, motorStart, motorSetzen, motorStop, umschalten, istAn } from './klang.js?v=5';
+import * as P from './physik.js?v=6';
+import { ITEMS } from './strecken.js?v=6';
+import { weltBauen } from './welt.js?v=6';
+import { ton, musikStart, musikStop, musikTempo, motorStart, motorSetzen, motorStop, umschalten, istAn } from './klang.js?v=6';
 
 const $ = (id) => document.getElementById(id);
 const autopilot = new URLSearchParams(location.search).has('autopilot');   // Testhilfe: eigenes Kart fährt allein

@@ -1,9 +1,9 @@
 // Flitz & Quaki – ein Level spielen. modus: solo · lokal2 (zu zweit an einem Gerät) · host · gast (online zu zweit).
 // Spielleiter (solo/lokal2/host) rechnet Gegner, Boss und Boxen; der Gast rechnet nur seine eigene Figur.
-import { levelBauen, THEMA_NAME, HOEHE, BOSS_NAME } from './level.js?v=5';
-import * as P from './physik.js?v=5';
-import { zeichner } from './zeichnen.js?v=5';
-import { HELDEN, heldVon } from './figuren.js?v=5';
+import { levelBauen, THEMA_NAME, HOEHE, BOSS_NAME } from './level.js?v=6';
+import * as P from './physik.js?v=6';
+import { zeichner } from './zeichnen.js?v=6';
+import { HELDEN, heldVon } from './figuren.js?v=6';
 const heldEmoji = (s) => (HELDEN.find((h) => h.id === heldVon(s)) || HELDEN[0]).emoji;
 
 const $ = (id) => document.getElementById(id);
@@ -234,7 +234,7 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
     const c = $('leinwand'), lebende = spieler.filter((s, i) => lokal.includes(i) && !s.tot);
     // im Bosskampf weiter rauszoomen, damit der ganze Boss zu sehen ist
     const bossNah = w.boss?.lebt && level.arena != null && lebende.some((s) => s.x > level.arena - 3);
-    const zielZeilen = bossNah ? 12.5 : modus === 'lokal2' ? 10.5 : 8.4;
+    const zielZeilen = bossNah ? 12.5 : modus === 'lokal2' ? 10 : 8;
     zoom = zoom === null ? zielZeilen : zoom + (zielZeilen - zoom) * Math.min(1, dt * 2);
     const T = Math.max(c.height / HOEHE, Math.min(c.height / zoom, c.width / (zoom * 0.95))), sicht = c.width / T, hoch = c.height / T;
     const mitte = lebende.length ? lebende.reduce((a, s) => a + s.x, 0) / lebende.length : ich.x;

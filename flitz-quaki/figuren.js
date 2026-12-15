@@ -8,8 +8,8 @@ export const HELDEN = [
 export const heldVon = (s) => s.held || (s.nr ? 'quaki' : 'flitz');
 
 export function figurenZeichner(g) {
-  const lw = (n = 3.6) => { g.lineWidth = n; g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = RAND; };
-  const form = (fuell, baue, rand = true, breite = 3.6) => { g.beginPath(); baue(); g.fillStyle = fuell; g.fill(); if (rand) { lw(breite); g.stroke(); } };
+  const lw = (n = 4.4) => { g.lineWidth = n; g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = RAND; };
+  const form = (fuell, baue, rand = true, breite = 4.4) => { g.beginPath(); baue(); g.fillStyle = fuell; g.fill(); if (rand) { lw(breite); g.stroke(); } };
   const ellipse = (x, y, rx, ry, fuell, rand = true, w = 0) => form(fuell, () => g.ellipse(x, y, rx, ry, w, 0, Math.PI * 2), rand);
   const kreis = (x, y, r, fuell, rand = true) => ellipse(x, y, r, r, fuell, rand);
   const glanz = (x, y, r) => { g.fillStyle = 'rgba(255,255,255,.85)'; g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fill(); };
@@ -189,7 +189,7 @@ export function figurenZeichner(g) {
     if (s.tot) { g.translate(0, -h / 2); g.rotate(Math.PI); g.translate(0, h / 2); }
     // Quetschen beim Landen / Strecken beim Springen
     const st = landung > 0 ? 1 - landung * 0.9 : !s.amBoden ? (s.vy < 0 ? 1.07 : 0.97) : 1;
-    g.scale((s.blick || 1) * u / 100 * (2 - st), u / 100 * st);
+    g.scale((s.blick || 1) * u / 100 * (2 - st) * 1.1, u / 100 * st);   // etwas breiter = knuffiger
     if (s.schild) { g.fillStyle = 'rgba(120,220,255,.25)'; g.strokeStyle = 'rgba(160,240,255,.8)'; g.lineWidth = 3; g.beginPath(); g.ellipse(4, -48, 52, 56, 0, 0, Math.PI * 2); g.fill(); g.stroke(); }
     ({ flitz: fuchs, quaki: frosch, rocco, mila }[heldVon(s)] || fuchs)(s, zeit);
     g.restore();
@@ -197,7 +197,7 @@ export function figurenZeichner(g) {
 
   // ---------- Gegner ----------
   function gegner(e, x, y, w, h, zeit) {
-    const u = h * 1.25, r = e.vx > 0 ? 1 : -1, schritt = Math.sin(zeit * 10 + e.id);
+    const u = h * 1.4, r = e.vx > 0 ? 1 : -1, schritt = Math.sin(zeit * 10 + e.id);
     g.save(); g.translate(x + w / 2, y + h); g.scale(r * u / 100, u / 100);
     if (e.typ === 'mampfer') {
       for (const [fx, ph] of [[-14, 0], [14, Math.PI]]) ellipse(fx + Math.sin(zeit * 10 + ph) * 4, -6, 13, 7, '#4a2a7a');

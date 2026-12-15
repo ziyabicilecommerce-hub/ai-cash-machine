@@ -2,8 +2,8 @@
 // Kamera: x/y in Kacheln, T = Pixel pro Kachel. Figuren kommen aus figuren.js.
 // Schnell auch auf dem Handy: Berge, Wolken, Bäume und alle festen Kacheln werden einmal in Zwischenbilder gemalt
 // und danach nur noch kopiert. Jedes Bild neu gezeichnet werden nur bewegte Dinge (Kisten, Lava, Figuren, Effekte).
-import { HOEHE } from './level.js?v=5';
-import { figurenZeichner, HELDEN, heldVon } from './figuren.js?v=5';
+import { HOEHE } from './level.js?v=6';
+import { figurenZeichner, HELDEN, heldVon } from './figuren.js?v=6';
 const heldName = (s) => (HELDEN.find((h) => h.id === heldVon(s)) || HELDEN[0]).name;
 
 export const LOOK = {
