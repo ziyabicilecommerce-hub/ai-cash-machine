@@ -1,6 +1,11 @@
 // Flitz & Quaki – eigene Figuren als Vektorgrafik mit Umriss: Fuchs Flitz, Frosch Quaki, Gegner und Bosse.
 // Jede Figur wird in einem 100er-Raster gezeichnet: Ursprung = Mitte unten (Füße), y nach oben negativ, Blick nach rechts.
 const RAND = '#24160f';
+export const HELDEN = [
+  { id: 'flitz', name: 'Flitz', emoji: '🦊' }, { id: 'quaki', name: 'Quaki', emoji: '🐸' },
+  { id: 'rocco', name: 'Rocco', emoji: '🧔' }, { id: 'mila', name: 'Mila', emoji: '👧' },
+];
+export const heldVon = (s) => s.held || (s.nr ? 'quaki' : 'flitz');
 
 export function figurenZeichner(g) {
   const lw = (n = 3.6) => { g.lineWidth = n; g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = RAND; };
@@ -116,6 +121,67 @@ export function figurenZeichner(g) {
     g.restore();
   }
 
+  // ---------- Menschen: Rocco (Bandana, Bart, Kapuzenpulli) und Mila (Fahrradhelm, Pferdeschwanz, gelbe Jacke) ----------
+  function menschBeine(p, s, hose, hose2, schuh, schuh2, streifen) {
+    const [a1, a2] = p.luft ? (p.hoch ? [-0.7, 0.6] : [-0.25, 0.35]) : [p.schwung * 0.75, -p.schwung * 0.75];
+    const fuss = (f) => (l) => { ellipse(5, l + 2, 10, 6, s.schuhe ? '#ff4fa8' : f); form(streifen, () => g.roundRect(-3, l + 3, 15, 3, 1.5), false); };
+    glied(-5, -24, a2, 18, 11, hose2, fuss(schuh2));
+    glied(6, -24, a1, 18, 12, hose, fuss(schuh));
+  }
+  function rocco(s, zeit) {
+    const p = pose(s, zeit), H = '#e8b48a', H2 = '#cf9468', PULLI = '#1fa39a', PULLI2 = '#157f78', BART = '#4a2e1c', TUCH = '#ff7a1a';
+    g.save(); g.translate(0, p.wippen);
+    const wind = 6 + p.tempo * 12, fl = Math.sin(zeit * 14) * 3;
+    form(TUCH, () => { g.moveTo(-15, -84); g.quadraticCurveTo(-26 - wind, -86 + fl, -32 - wind, -78 + fl); g.lineTo(-27 - wind * 0.8, -74 + fl); g.quadraticCurveTo(-22, -78, -15, -78); g.closePath(); });
+    glied(-6, -48, 0.3 - p.schwung * 0.8 + (p.luft ? -1.4 : 0), 15, 10, PULLI2, (l) => kreis(0, l + 2, 6, H2));
+    menschBeine(p, s, '#7a5a3a', '#5e4329', '#e03a3a', '#b8302a', '#fff');
+    form(PULLI, () => g.roundRect(-18, -56, 36, 36, 12));
+    form(PULLI2, () => g.roundRect(-7, -36, 22, 10, 4), false);
+    lw(2.2); g.beginPath(); g.moveTo(8, -54); g.lineTo(9, -45); g.moveTo(14, -54); g.lineTo(15, -47); g.stroke();
+    form('#7a5a3a', () => g.roundRect(-17, -26, 34, 7, 3));
+    kreis(-9, -70, 5, H);
+    kreis(4, -72, 21, H);
+    form(BART, () => { g.moveTo(-9, -68); g.quadraticCurveTo(-8, -50, 10, -50); g.quadraticCurveTo(28, -50, 27, -66); g.quadraticCurveTo(18, -61, 10, -61); g.quadraticCurveTo(0, -61, -9, -68); g.closePath(); });
+    form(BART, () => { g.moveTo(-16, -80); g.lineTo(-23, -74); g.lineTo(-15, -73); g.lineTo(-20, -66); g.lineTo(-11, -69); g.closePath(); });
+    form(TUCH, () => { g.moveTo(-19, -74); g.bezierCurveTo(-20, -103, 28, -103, 26, -77); g.quadraticCurveTo(4, -84, -19, -74); g.closePath(); });
+    for (const [px, py] of [[-8, -88], [4, -94], [14, -88], [-2, -80], [18, -80]]) kreis(px, py, 1.8, '#fff', false);
+    kreis(-17, -79, 4, TUCH);
+    auge(14, -73, 5, 6.5, p.blinzeln, '#3a2414', 1.2);
+    lw(4); g.beginPath(); g.moveTo(8, -82); g.quadraticCurveTo(14, -85, 21, -81); g.stroke();
+    ellipse(26, -66, 7, 6, H2);
+    lw(2.6); g.beginPath(); g.arc(16, -58, 5, 0.3, Math.PI - 0.5); g.stroke();
+    glied(8, -48, -0.55 + p.schwung * 0.8 + (p.luft ? (p.hoch ? -2.4 : -1.6) : 0), 15, 10.5, PULLI, (l) => kreis(0, l + 2, 6.5, H));
+    if (s.funken) { g.fillStyle = `rgba(255,225,77,${0.5 + Math.sin(zeit * 14) * 0.3})`; g.beginPath(); g.arc(22, -30, 9, 0, Math.PI * 2); g.fill(); }
+    g.restore();
+  }
+  function mila(s, zeit) {
+    const p = pose(s, zeit), H = '#b97a52', H2 = '#9c6340', HAAR = '#2b1a12', JACKE = '#ffc83d', JACKE2 = '#e0a020', HELM = '#9b4dff';
+    g.save(); g.translate(0, p.wippen);
+    g.save(); g.translate(-15, -82); g.rotate(0.15 + Math.sin(zeit * (p.rennt ? 12 : 3)) * 0.2 + (p.luft ? 0.3 : 0) + p.tempo * 0.45); g.scale(0.8, 0.8);
+    form(HAAR, () => { g.moveTo(0, -4); g.bezierCurveTo(-14, 0, -20, 18, -12, 34); g.bezierCurveTo(-6, 22, 0, 12, 6, 4); g.closePath(); });
+    kreis(0, 0, 4.5, '#ff4fa8');
+    g.restore();
+    glied(-6, -48, 0.3 - p.schwung * 0.8 + (p.luft ? -1.4 : 0), 15, 9.5, JACKE2, (l) => kreis(0, l + 2, 5.5, H2));
+    menschBeine(p, s, '#2d3a8c', '#222c6e', '#ffffff', '#e6e6ee', '#ff4fa8');
+    form(JACKE, () => g.roundRect(-16, -55, 32, 33, 11));
+    lw(2.4); g.beginPath(); g.moveTo(4, -54); g.lineTo(4, -24); g.stroke();
+    form(JACKE2, () => { g.moveTo(-10, -56); g.lineTo(4, -48); g.lineTo(18, -56); g.lineTo(12, -58); g.lineTo(4, -52); g.lineTo(-4, -58); g.closePath(); });
+    kreis(-9, -70, 4.5, H);
+    kreis(4, -72, 20, H);
+    form(HAAR, () => { g.moveTo(-18, -78); g.quadraticCurveTo(4, -86, 24, -80); g.lineTo(22, -75); g.lineTo(17, -78); g.lineTo(13, -74); g.lineTo(8, -78); g.lineTo(3, -75); g.lineTo(-2, -79); g.lineTo(-10, -74); g.closePath(); });
+    form(HELM, () => { g.moveTo(-21, -76); g.bezierCurveTo(-22, -104, 28, -104, 26, -79); g.quadraticCurveTo(2, -86, -21, -76); g.closePath(); });
+    form('#fff', () => { g.moveTo(-4, -98); g.quadraticCurveTo(8, -100, 16, -95); g.lineTo(15, -92); g.quadraticCurveTo(8, -96, -3, -95); g.closePath(); }, false);
+    form('#6f2fd0', () => { g.moveTo(18, -82); g.lineTo(34, -80); g.lineTo(32, -76); g.lineTo(19, -78); g.closePath(); });
+    auge(14, -70, 5, 6.5, p.blinzeln, '#3a2414', 1.2);
+    if (!p.blinzeln) { lw(2); g.beginPath(); g.moveTo(17, -77); g.lineTo(20, -80); g.moveTo(19, -75); g.lineTo(22, -77); g.stroke(); }
+    for (const [fx, fy] of [[6, -63], [10, -61], [8, -59]]) kreis(fx, fy, 1, '#7a4a2a', false);
+    ellipse(23, -66, 3.5, 3, H2);
+    lw(2.6); g.beginPath(); g.arc(16, -60, 4.5, 0.3, Math.PI - 0.4); g.stroke();
+    glied(8, -48, -0.55 + p.schwung * 0.8 + (p.luft ? (p.hoch ? -2.4 : -1.6) : 0), 15, 10, JACKE, (l) => kreis(0, l + 2, 6, H));
+    if (s.funken) { g.fillStyle = `rgba(255,225,77,${0.5 + Math.sin(zeit * 14) * 0.3})`; g.beginPath(); g.arc(22, -30, 9, 0, Math.PI * 2); g.fill(); }
+    g.restore();
+  }
+
   // Held an Weltposition zeichnen (größer als die Trefferbox, Füße auf der Box-Unterkante)
   function held(s, x, y, w, h, zeit, landung = 0) {
     const u = h * 1.42;
@@ -125,7 +191,7 @@ export function figurenZeichner(g) {
     const st = landung > 0 ? 1 - landung * 0.9 : !s.amBoden ? (s.vy < 0 ? 1.07 : 0.97) : 1;
     g.scale((s.blick || 1) * u / 100 * (2 - st), u / 100 * st);
     if (s.schild) { g.fillStyle = 'rgba(120,220,255,.25)'; g.strokeStyle = 'rgba(160,240,255,.8)'; g.lineWidth = 3; g.beginPath(); g.ellipse(4, -48, 52, 56, 0, 0, Math.PI * 2); g.fill(); g.stroke(); }
-    (s.nr === 0 ? fuchs : frosch)(s, zeit);
+    ({ flitz: fuchs, quaki: frosch, rocco, mila }[heldVon(s)] || fuchs)(s, zeit);
     g.restore();
   }
 
@@ -168,7 +234,16 @@ export function figurenZeichner(g) {
   function kugel(k, x, y, w, zeit) {
     const r = w / 2;
     g.save(); g.translate(x + r, y + r); g.scale(r / 40, r / 40);
-    if (k.typ === 'bombe') {
+    if (k.typ === 'blase') {
+      g.fillStyle = 'rgba(150,230,255,.35)'; g.beginPath(); g.arc(0, 0, 36, 0, Math.PI * 2); g.fill();
+      lw(3); g.strokeStyle = 'rgba(40,120,170,.9)'; g.stroke();
+      glanz(-12, -14, 9); glanz(10, 12, 3);
+    } else if (k.typ === 'welle') {
+      // Stampfwelle: Staub und Steinchen, die über den Boden rollen
+      const z = Math.sin(zeit * 30) * 3;
+      for (let i = 0; i < 5; i++) kreis(-28 + i * 14, 22 - Math.sin((i / 4) * Math.PI) * 34 + z * (i % 2 ? 1 : -1), 14 - Math.abs(i - 2) * 2, i % 2 ? '#e8d2a8' : '#c9a36b');
+      g.fillStyle = 'rgba(255,255,255,.7)'; for (let i = 0; i < 3; i++) g.fillRect(-46 - i * 10, -10 + i * 14, 18, 4);
+    } else if (k.typ === 'bombe') {
       kreis(0, 0, 38, '#26232e'); form('rgba(255,255,255,.3)', () => g.ellipse(-14, -14, 10, 7, -0.6, 0, Math.PI * 2), false);
       form('#8d6e3f', () => g.roundRect(-6, -48, 12, 12, 3));
       lw(3); g.strokeStyle = '#6b4a2b'; g.beginPath(); g.moveTo(0, -48); g.quadraticCurveTo(10, -60, 18, -54); g.stroke();
@@ -184,7 +259,9 @@ export function figurenZeichner(g) {
   // ---------- Bosse ----------
   function boss(b, x, y, w, h, zeit) {
     g.save(); g.translate(x + w / 2, y + h); g.scale(w / 100, h / 100);
-    if (b.typ === 'baron') {
+    if (b.typ === 'koloss') koloss(b, zeit);
+    else if (b.typ === 'krabbe') krabbe(b, zeit);
+    else if (b.typ === 'baron') {
       // Dampf-Fass mit Propeller-Dampf
       for (let i = 0; i < 3; i++) kreis(-28 + i * 28, 6 + Math.sin(zeit * 9 + i) * 3, 8 + Math.sin(zeit * 7 + i) * 2, 'rgba(235,235,240,.75)', false);
       form('#7a4a24', () => g.roundRect(-52, -40, 104, 40, 14));
@@ -226,6 +303,57 @@ export function figurenZeichner(g) {
       form('#d64545', () => { g.moveTo(-4, -112); g.quadraticCurveTo(10, -132 + Math.sin(zeit * 8) * 3, 20, -124); g.quadraticCurveTo(8, -118, 4, -112); g.closePath(); });
     }
     g.restore();
+  }
+
+  // König Kloß: riesiger, dicker Kloß-König mit Krone, Umhang und Stummelbeinen
+  function koloss(b, zeit) {
+    const muede = b.muede > 0, stampf = b.amBoden && !muede ? Math.sin(zeit * 6) * 4 : 0;
+    form('#c0392b', () => { g.moveTo(-40, -78); g.quadraticCurveTo(-70, -30, -58, -6); g.lineTo(58, -6); g.quadraticCurveTo(70, -30, 40, -78); g.closePath(); });
+    ellipse(-26 + stampf, -6, 17, 8, '#3a2a5e'); ellipse(26 - stampf, -6, 17, 8, '#3a2a5e');
+    ellipse(0, -48, 50, 45, '#5b7cfa');
+    ellipse(0, -36, 33, 27, '#c9d6ff', false);
+    lw(3); g.beginPath(); g.arc(0, -30, 4, 0.3, Math.PI - 0.3); g.stroke();
+    form('rgba(255,255,255,.3)', () => g.ellipse(-24, -74, 12, 7, -0.5, 0, Math.PI * 2), false);
+    const winken = muede ? 0.2 : Math.sin(zeit * 5) * 0.35;
+    glied(-46, -56, 0.9 + winken, 16, 13, '#5b7cfa', (l) => kreis(0, l + 3, 9, '#4a63d6'));
+    glied(46, -56, -0.9 - winken, 16, 13, '#5b7cfa', (l) => kreis(0, l + 3, 9, '#4a63d6'));
+    if (muede) {
+      // erschöpft: Spiralaugen, Zunge raus, Sterne kreisen
+      for (const ax of [-16, 16]) { kreis(ax, -66, 9, '#fff'); lw(2.4); g.beginPath(); for (let a = 0; a < 12; a += 0.4) g.lineTo(ax + Math.cos(a + zeit * 8) * a * 0.6, -66 + Math.sin(a + zeit * 8) * a * 0.6); g.stroke(); }
+      ellipse(0, -48, 14, 7, '#3a0d18'); ellipse(4, -42, 7, 6, '#ff7a9a');
+      for (let i = 0; i < 3; i++) { const a = zeit * 4 + i * 2.1; g.fillStyle = '#ffe14d'; g.beginPath(); for (let k = 0; k < 10; k++) { const r = k % 2 ? 3 : 7, aa = (k / 10) * Math.PI * 2; g.lineTo(Math.cos(a) * 30 + Math.cos(aa) * r, -104 + Math.sin(a) * 8 + Math.sin(aa) * r); } g.fill(); }
+    } else {
+      auge(-16, -66, 9, 10, false, '#7a1010', 2); auge(16, -66, 9, 10, false, '#7a1010', 2);
+      lw(5); g.beginPath(); g.moveTo(-28, -82); g.lineTo(-6, -74); g.moveTo(28, -82); g.lineTo(6, -74); g.stroke();
+      form('#3a0d18', () => g.ellipse(0, -48, 20, 9 + Math.abs(Math.sin(zeit * 3)) * 3, 0, 0, Math.PI * 2));
+      form('#fff', () => { g.moveTo(-12, -42); g.lineTo(-8, -52); g.lineTo(-4, -42); g.closePath(); }); form('#fff', () => { g.moveTo(4, -42); g.lineTo(8, -52); g.lineTo(12, -42); g.closePath(); });
+    }
+    ellipse(-32, -54, 6, 4, 'rgba(255,120,150,.5)', false); ellipse(32, -54, 6, 4, 'rgba(255,120,150,.5)', false);
+    // Krone
+    form('#ffd23f', () => { g.moveTo(-22, -88); g.lineTo(-24, -106); g.lineTo(-12, -96); g.lineTo(0, -110); g.lineTo(12, -96); g.lineTo(24, -106); g.lineTo(22, -88); g.closePath(); });
+    kreis(0, -97, 3.5, '#ff3b5c', false); kreis(-14, -94, 2.5, '#3ad0ff', false); kreis(14, -94, 2.5, '#3ccf5b', false);
+  }
+
+  // Panzer-Krabbe: gepanzerter Krabbenpanzer mit Nieten, Stielaugen und schnappenden Scheren
+  function krabbe(b, zeit) {
+    const schnapp = Math.abs(Math.sin(zeit * 6)) * 0.5, lauf = Math.sin(zeit * 14);
+    for (const seite of [-1, 1]) for (let i = 0; i < 3; i++) {
+      const bx = seite * (16 + i * 10), phase = (i % 2 ? lauf : -lauf) * 4;
+      lw(5); g.beginPath(); g.moveTo(bx, -24); g.lineTo(bx + seite * 14, -14 + phase); g.lineTo(bx + seite * 18, 0); g.stroke();
+    }
+    for (const seite of [-1, 1]) {
+      glied(seite * 34, -46, seite * -1.2, 18, 12, '#c63b2b');
+      g.save(); g.translate(seite * 60, -64); g.scale(seite * 1.3, 1.3);
+      form('#e5533d', () => { g.moveTo(0, 0); g.arc(0, 0, 16, -0.4 - schnapp, Math.PI * 1.5); g.closePath(); });
+      form('#e5533d', () => { g.moveTo(0, 0); g.arc(0, 0, 16, Math.PI * 1.5 + 0.3, Math.PI * 2 - 0.2 + schnapp * 0.3); g.closePath(); });
+      g.restore();
+    }
+    form('#e5533d', () => { g.moveTo(-48, -20); g.bezierCurveTo(-50, -70, 50, -70, 48, -20); g.quadraticCurveTo(0, -8, -48, -20); g.closePath(); });
+    form('#ff8a6b', () => { g.moveTo(-36, -30); g.bezierCurveTo(-36, -58, 36, -58, 36, -30); g.quadraticCurveTo(0, -24, -36, -30); g.closePath(); }, false);
+    for (let i = 0; i < 5; i++) kreis(-28 + i * 14, -36 - Math.sin((i / 4) * Math.PI) * 10, 2.6, '#ffd23f', false);
+    for (const ax of [-12, 12]) { lw(4); g.beginPath(); g.moveTo(ax, -54); g.lineTo(ax * 1.2, -74); g.stroke(); auge(ax * 1.2, -78, 7, 8, false, '#2b1b14', 1); }
+    lw(4); g.beginPath(); g.moveTo(-14, -88); g.lineTo(-4, -84); g.moveTo(14, -88); g.lineTo(4, -84); g.stroke();
+    lw(3); g.beginPath(); g.moveTo(-8, -26); g.quadraticCurveTo(0, -30, 8, -26); g.stroke();
   }
 
   return { held, gegner, kugel, boss };

@@ -1,8 +1,9 @@
 // Flitz & Quaki – Menüs: Modus, Weltkarte (100 Welten × 10 Level), Online-Lobby, Ergebnis.
 // Bei jeder Änderung ?v= in ALLEN Imports und in index.html hochzählen (sonst mischt das Handy alte und neue Dateien).
-import { spielStarten, tonUmschalten } from './spiel.js?v=2';
-import { LEVEL_MAX, THEMA_NAME, istBossLevel, istBaronLevel, themaVon } from './level.js?v=2';
-import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=2';
+import { spielStarten, tonUmschalten } from './spiel.js?v=3';
+import { LEVEL_MAX, THEMA_NAME, istBossLevel, istBaronLevel, istRiesenLevel, themaVon } from './level.js?v=3';
+import { figurenZeichner, HELDEN } from './figuren.js?v=3';
+import { raumOeffnen, raumBeitreten, neuerCode } from './netz.js?v=3';
 
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -33,11 +34,29 @@ if (einladung) { $('code').value = einladung.toUpperCase().slice(0, 5); hinweis(
 // Ton-Schalter unter den Modus-Knöpfen
 const tonReihe = document.createElement('div'); tonReihe.className = 'reihe'; tonReihe.style.cssText = 'justify-content:center;margin-bottom:14px';
 tonReihe.innerHTML = '<button id="musikKnopf" class="zweit"></button><button id="tonKnopf" class="zweit"></button>';
-$('startSeite').insertBefore(tonReihe, $('startSeite').children[2]);
+$('startSeite').querySelector('.modi').after(tonReihe);
 const tonText = () => { $('musikKnopf').textContent = speicher.lesen('fq-musik') === 'aus' ? '🎵 Musik: aus' : '🎵 Musik: an'; $('tonKnopf').textContent = speicher.lesen('fq-ton') === 'aus' ? '🔇 Töne: aus' : '🔊 Töne: an'; };
 $('musikKnopf').onclick = () => { tonUmschalten('musik'); tonText(); };
 $('tonKnopf').onclick = () => { tonUmschalten('ton'); tonText(); };
 tonText();
+
+// ---------- Heldenwahl (Spieler 1 = du, Spieler 2 = zweiter Spieler am selben Gerät) ----------
+const heldOk = (id, ersatz) => (HELDEN.some((h) => h.id === id) ? id : ersatz);
+const wahl = [heldOk(speicher.lesen('fq-held1'), 'flitz'), heldOk(speicher.lesen('fq-held2'), 'quaki')];
+const heldName = (id) => (HELDEN.find((h) => h.id === id) || HELDEN[0]).name;
+function heldenZeichnen() {
+  [0, 1].forEach((nr) => {
+    $(`held${nr + 1}`).innerHTML = HELDEN.map((h) => `<button class="${wahl[nr] === h.id ? 'an' : ''}" data-h="${h.id}"><canvas width="144" height="144"></canvas>${esc(h.name)}</button>`).join('');
+    $(`held${nr + 1}`).querySelectorAll('canvas').forEach((c, i) => {
+      const g = c.getContext('2d'), F = figurenZeichner(g);
+      F.held({ amBoden: true, vx: 0, vy: 0, lauf: 0, blick: 1, nr, held: HELDEN[i].id }, 72 - 30, 138 - 80, 60, 80, 0.6 + i);
+    });
+  });
+  $('soloText').textContent = `Du spielst ${heldName(wahl[0])}`;
+  $('lokalText').textContent = `${heldName(wahl[0])} + ${heldName(wahl[1])} · Handy quer oder Tastatur (WASD + Pfeile)`;
+}
+[0, 1].forEach((nr) => { $(`held${nr + 1}`).onclick = (e) => { const b = e.target.closest('[data-h]'); if (!b) return; wahl[nr] = b.dataset.h; speicher.schreiben(`fq-held${nr + 1}`, wahl[nr]); heldenZeichnen(); }; });
+heldenZeichnen();
 
 function konfetti() {
   const farben = ['#ffd23f', '#ff7a1a', '#3ccf5b', '#a64dff', '#fff'];
@@ -53,10 +72,10 @@ function karteZeigen() {
   $('weltTitel').textContent = `${THEMA_EMOJI[thema]} Welt ${w} · ${THEMA_NAME[thema]}`;
   $('levelRaster').innerHTML = Array.from({ length: 10 }, (_, i) => {
     const nr = (w - 1) * 10 + i + 1, zu = nr > maxLevel;
-    const art = istBaronLevel(nr) ? 'baron' : istBossLevel(nr) ? 'boss' : '';
-    return `<button class="${art} ${zu ? 'zu' : ''} ${nr < maxLevel ? 'geschafft' : ''}" data-nr="${nr}" ${zu ? 'disabled' : ''}>${zu ? '🔒' : nr}</button>`;
+    const art = istBaronLevel(nr) ? 'baron' : istRiesenLevel(nr) ? 'riese' : istBossLevel(nr) ? 'boss' : '';
+    return `<button class="${art} ${zu ? 'zu' : ''} ${nr < maxLevel ? 'geschafft' : ''}" data-nr="${nr}" ${zu ? 'disabled' : ''}>${zu ? '🔒' : art === 'riese' ? `👑${nr}` : nr}</button>`;
   }).join('');
-  $('karteInfo').textContent = `Freigeschaltet: Level ${maxLevel} von ${LEVEL_MAX} · 🏰 = Boss · ☠️ jedes 100. Level: Baron Blechbart`;
+  $('karteInfo').textContent = `Freigeschaltet: Level ${maxLevel} von ${LEVEL_MAX} · rot = Boss · 👑 alle 25 Level: Riesen-Boss König Kloß · ☠️ alle 100: Baron Blechbart`;
   $('weiterSpielen').textContent = `▶ Weiter bei Level ${maxLevel}`;
   $('weltZurueck').disabled = w <= 1; $('weltVor').disabled = w >= LEVEL_MAX / 10;
 }
@@ -81,7 +100,8 @@ function spielLos(nr, m) {
   letzteNr = nr; spiel?.stoppen();
   document.body.classList.toggle('zuzweit', m === 'lokal2');
   zeige('spielSeite');
-  spiel = spielStarten({ nr, modus: m, senden: (d) => (m === 'host' ? raum?.alle(d) : m === 'gast' ? raum?.senden(d) : null), beiEnde: ergebnis });
+  const helden = m === 'gast' ? ['flitz', wahl[0]] : m === 'host' ? [wahl[0], 'quaki'] : [wahl[0], wahl[1]];
+  spiel = spielStarten({ nr, modus: m, helden, senden: (d) => (m === 'host' ? raum?.alle(d) : m === 'gast' ? raum?.senden(d) : null), beiEnde: ergebnis });
 }
 $('pause').onclick = () => {
   spiel?.stoppen(); spiel = null;
@@ -97,7 +117,8 @@ function ergebnis(d) {
   const ende = geschafft && d.nr === LEVEL_MAX;
   $('ergebnisEmoji').textContent = ende ? '👑' : geschafft ? (istBossLevel(d.nr) ? '🏆' : '🏁') : '💥';
   $('ergebnisTitel').textContent = ende ? 'Baron Blechbart ist besiegt! Ihr habt alle 1000 Level geschafft!' : geschafft ? (istBossLevel(d.nr) ? `Boss besiegt – Level ${d.nr} geschafft!` : `Level ${d.nr} geschafft!`) : 'Game Over';
-  $('ergebnisText').textContent = `${d.muenzen.map((m, i) => `${i ? '🐸 Quaki' : '🦊 Flitz'}: ${m} Münzen`).join(' · ')}${geschafft ? '' : ' – probier es gleich nochmal!'}`;
+  const namen = Array.isArray(d.helden) ? d.helden : [];
+  $('ergebnisText').textContent = `${(d.muenzen || []).map((m, i) => `${(HELDEN.find((h) => h.id === namen[i]) || HELDEN[i] || HELDEN[0]).emoji} ${heldName(namen[i] || HELDEN[i]?.id)}: ${Number(m) || 0} Münzen`).join(' · ')}${geschafft ? '' : ' – probier es gleich nochmal!'}`;
   $('naechstes').classList.toggle('versteckt', !geschafft || ende || modus === 'gast');
   $('nochmal').classList.toggle('versteckt', modus === 'gast');
   $('zurKarte').textContent = modus === 'gast' ? '⏳ Warte auf den Gastgeber' : '🗺️ Karte';

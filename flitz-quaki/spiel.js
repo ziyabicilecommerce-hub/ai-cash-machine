@@ -1,8 +1,10 @@
 // Flitz & Quaki – ein Level spielen. modus: solo · lokal2 (zu zweit an einem Gerät) · host · gast (online zu zweit).
 // Spielleiter (solo/lokal2/host) rechnet Gegner, Boss und Boxen; der Gast rechnet nur seine eigene Figur.
-import { levelBauen, THEMA_NAME, HOEHE } from './level.js?v=2';
-import * as P from './physik.js?v=2';
-import { zeichner } from './zeichnen.js?v=2';
+import { levelBauen, THEMA_NAME, HOEHE, BOSS_NAME } from './level.js?v=3';
+import * as P from './physik.js?v=3';
+import { zeichner } from './zeichnen.js?v=3';
+import { HELDEN, heldVon } from './figuren.js?v=3';
+const heldEmoji = (s) => (HELDEN.find((h) => h.id === heldVon(s)) || HELDEN[0]).emoji;
 
 const $ = (id) => document.getElementById(id);
 const lies = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
@@ -16,7 +18,7 @@ export function ton(art) {
     const a = ctx(), t = a.currentTime, o = a.createOscillator(), g = a.createGain();
     const [v, b, d, typ] = { sprung: [330, 660, 0.14, 'square'], doppelsprung: [500, 900, 0.14, 'square'], muenze: [988, 1319, 0.12, 'square'], stampf: [220, 110, 0.14, 'triangle'],
       kiste: [180, 260, 0.1, 'square'], power: [400, 1200, 0.4, 'triangle'], autsch: [300, 90, 0.4, 'sawtooth'], funke: [800, 400, 0.1, 'sawtooth'], boss: [120, 60, 0.5, 'sawtooth'],
-      ziel: [523, 1046, 0.6, 'triangle'], kanone: [90, 60, 0.15, 'square'], bumm: [80, 40, 0.3, 'sawtooth'], leben: [660, 1320, 0.5, 'triangle'] }[art] || [440, 440, 0.1, 'sine'];
+      ziel: [523, 1046, 0.6, 'triangle'], kanone: [90, 60, 0.15, 'square'], bumm: [80, 40, 0.3, 'sawtooth'], stampfwelle: [70, 25, 0.7, 'sawtooth'], leben: [660, 1320, 0.5, 'triangle'] }[art] || [440, 440, 0.1, 'sine'];
     o.type = typ; o.frequency.setValueAtTime(v, t); o.frequency.exponentialRampToValueAtTime(b, t + d);
     g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.09, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t + d);
     o.connect(g).connect(a.destination); o.start(t); o.stop(t + d + 0.05);
@@ -48,11 +50,12 @@ export function tonUmschalten(art) {
 }
 
 // ---------- Ein Level ----------
-export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: startLeben = 5 }) {
+export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: startLeben = 5, helden = [] }) {
   const level = levelBauen(nr), w = P.welt(level), z = zeichner($('leinwand'));
   const zwei = modus !== 'solo';
   const spieler = [P.spielerNeu(0, level.start.x, level.start.y)];
   if (zwei) spieler.push(P.spielerNeu(1, level.start.x + 1.2, level.start.y));
+  spieler.forEach((s, i) => { if (HELDEN.some((h) => h.id === helden[i])) s.held = helden[i]; });
   const testStart = new URLSearchParams(location.search).get('startx');   // Testhilfe: ?startx=boss oder Kachel-Nummer
   if (testStart) { const tx = testStart === 'boss' && level.arena ? level.arena + 2 : Number(testStart); if (tx > 0) spieler.forEach((s, i) => { s.x = Math.min(level.breite - 8, tx + i); s.y = 2; }); }
   const ichNr = modus === 'gast' ? 1 : 0, ich = spieler[ichNr];
@@ -88,11 +91,11 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
   // ---------- Spielregeln ----------
   function hud() {
     $('hudLeben').textContent = `❤️ ${Math.max(0, leben)}`;
-    $('hudMuenzen').textContent = spieler.map((s) => `${s.nr ? '🐸' : '🦊'} ${s.muenzen}`).join('  ·  ') + '  🪙';
+    $('hudMuenzen').textContent = spieler.map((s) => `${heldEmoji(s)} ${s.muenzen}`).join('  ·  ') + '  🪙';
     $('hudPower').textContent = [ich.schild && '🍓', ich.schuhe && '👟', ich.funken && '✨'].filter(Boolean).join(' ');
     const b = w.boss;
     $('bossLeiste').classList.toggle('versteckt', !b || !b.lebt || ich.x < level.arena - 4);
-    if (b) { $('bossName').textContent = b.typ === 'baron' ? (nr === 1000 ? '☠️ BARON BLECHBART – Endkampf!' : '☠️ Baron Blechbart') : '🤖 Blech-Wächter'; $('bossHp').style.width = `${(b.hp / b.maxHp) * 100}%`; }
+    if (b) { $('bossName').textContent = nr === 1000 ? '☠️ BARON BLECHBART – Endkampf!' : b.muede > 0 ? '😵 König Kloß ist erschöpft – spring drauf!' : BOSS_NAME[b.typ]; $('bossHp').style.width = `${(b.hp / b.maxHp) * 100}%`; }
   }
   const lebenDazu = () => { leben++; ton('leben'); z.funkeln(ich.x, ich.y, '#6dff8a', 16); if (modus === 'host') senden({ typ: 'leben', leben }); };
   function muenzeFuer(s) { s.muenzen++; gesamtMuenzen++; ton('muenze'); if (gesamtMuenzen % 100 === 0 && leiter) lebenDazu(); }
@@ -127,7 +130,7 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
   }
   function beenden(status) {
     if (ende) return; ende = true; ton(status === 'geschafft' ? 'ziel' : 'autsch');
-    const daten = { status, nr, muenzen: spieler.map((s) => s.muenzen), leben: Math.max(0, leben) };
+    const daten = { status, nr, muenzen: spieler.map((s) => s.muenzen), helden: spieler.map(heldVon), leben: Math.max(0, leben) };
     if (modus === 'host') senden({ typ: 'ende', ...daten });
     setTimeout(() => { stoppen(); beiEnde(daten); }, status === 'geschafft' ? 1300 : 900);
   }
@@ -177,13 +180,13 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
         for (const e of w.gegner) if (e.lebt && e.typ !== 'kanone' && P.ueberlappt(f, e)) { e.lebt = false; f.leben = 0; ton('stampf'); z.funkeln(e.x + 0.4, e.y + 0.4, '#ffb03b', 10); }
         if (w.boss?.lebt && f.leben > 0 && P.ueberlappt(f, w.boss)) { f.leben = 0; if (++w.boss.funkenTreffer % 3 === 0) { P.bossTreffer(w); ton('boss'); } }
       }
-      for (const ev of w.ereignisse.splice(0)) { ton(ev); if (ev === 'bumm') wackeln = 0.12; }
+      for (const ev of w.ereignisse.splice(0)) { ton(ev); if (ev === 'bumm') wackeln = 0.12; if (ev === 'stampfwelle') wackeln = 0.6; }
       if (w.boss && !w.boss.lebt && !w.bossGefeiert) { w.bossGefeiert = true; wackeln = 0.8; z.funkeln(w.boss.x + 1, w.boss.y + 1, '#ffd23f', 50, 12); ton('ziel'); }
       takt += dt;
       if (modus === 'host' && takt > 1 / 15) {
         takt = 0;
         senden({ typ: 'welt', p: kurz(spieler[0]), g: w.gegner.map((e) => [e.x, e.y, e.lebt ? 1 : 0, e.vx]), k: w.kugeln.map((k) => ({ id: k.id, typ: k.typ, x: k.x, y: k.y, w: k.w, h: k.h })),
-          f: w.funken.map((f) => [f.x, f.y]), b: w.boss && { x: w.boss.x, y: w.boss.y, hp: w.boss.hp, lebt: w.boss.lebt, schutz: w.boss.schutz, wut: w.boss.wut }, offen: w.zielOffen, leben });
+          f: w.funken.map((f) => [f.x, f.y]), b: w.boss && { x: w.boss.x, y: w.boss.y, h: w.boss.h, hp: w.boss.hp, lebt: w.boss.lebt, schutz: w.boss.schutz, wut: w.boss.wut, muede: w.boss.muede }, offen: w.zielOffen, leben });
       }
     } else {
       takt += dt;
@@ -217,7 +220,7 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
     z.zeichnen(w, spieler, { x: camX, y: camY, T }, ich, dt, wackeln);
     requestAnimationFrame(schritt);
   }
-  const kurz = (s) => ({ x: +s.x.toFixed(3), y: +s.y.toFixed(3), vx: +s.vx.toFixed(2), vy: +s.vy.toFixed(2), blick: s.blick, tot: s.tot, schild: s.schild, schuhe: s.schuhe, funken: s.funken, amBoden: s.amBoden, lauf: +s.lauf.toFixed(2), muenzen: s.muenzen, unverwundbar: s.unverwundbar });
+  const kurz = (s) => ({ held: heldVon(s), x: +s.x.toFixed(3), y: +s.y.toFixed(3), vx: +s.vx.toFixed(2), vy: +s.vy.toFixed(2), blick: s.blick, tot: s.tot, schild: s.schild, schuhe: s.schuhe, funken: s.funken, amBoden: s.amBoden, lauf: +s.lauf.toFixed(2), muenzen: s.muenzen, unverwundbar: s.unverwundbar });
   function groesse() { const c = $('leinwand'), r = Math.min(window.devicePixelRatio || 1, 2); c.width = Math.floor(c.clientWidth * r); c.height = Math.floor(c.clientHeight * r); }
   groesse(); window.addEventListener('resize', groesse);
   requestAnimationFrame((t) => { letztes = t; schritt(t); });

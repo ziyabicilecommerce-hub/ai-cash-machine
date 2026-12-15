@@ -18,9 +18,10 @@ test('alle 1000 Level werden gebaut, sind gleich bei gleicher Nummer und haben S
     assert.ok(lv.kacheln.every((r) => r.length === lv.breite));
     assert.ok(oberkante(lv, 2) !== null && oberkante(lv, Math.floor(lv.ziel.x)) !== null, `Level ${nr}: Start/Ziel ohne Boden`);
     assert.ok(lv.checkpoint.x > 2 && lv.checkpoint.x < lv.ziel.x, `Level ${nr}: Checkpoint`);
-    if (nr % 10 === 0) {
+    if (nr % 10 === 0 || nr % 25 === 0) {
       assert.ok(lv.boss && lv.arena > 0, `Level ${nr}: Boss fehlt`);
-      assert.equal(lv.boss.typ, nr % 100 === 0 ? 'baron' : 'waechter');
+      assert.equal(lv.boss.typ, nr % 100 === 0 ? 'baron' : nr % 25 === 0 ? 'koloss' : (nr / 10) % 2 === 1 ? 'waechter' : 'krabbe');
+      assert.ok(lv.boss.x > lv.arena && lv.boss.x + L.BOSS_GROESSE[lv.boss.typ][0] < lv.breite - 1, `Level ${nr}: Boss passt nicht in die Arena`);
       assert.equal(lv.thema, 'burg');
     } else assert.equal(lv.boss, null);
   }
@@ -109,6 +110,38 @@ test('Gegner drehen an Kanten um, Boss braucht mehrere Treffer und öffnet das Z
   assert.equal(bw.zielOffen, false);
   for (let i = 0; i < lv.boss.hp; i++) { bw.boss.schutz = 0; assert.ok(P.bossTreffer(bw)); }
   assert.equal(bw.boss.lebt, false); assert.equal(bw.zielOffen, true);
+});
+
+test('Mehr Bosse: alle 25 Level der Riesen-Boss, abwechselnd Wächter und Krabbe', () => {
+  const bosse = Array.from({ length: L.LEVEL_MAX }, (_, i) => L.bossTyp(i + 1)).filter(Boolean);
+  assert.equal(bosse.length, 120, `${bosse.length} Bosse (vorher 100)`);
+  assert.equal(L.bossTyp(25), 'koloss'); assert.equal(L.bossTyp(50), 'koloss'); assert.equal(L.bossTyp(75), 'koloss');
+  assert.equal(L.bossTyp(10), 'waechter'); assert.equal(L.bossTyp(20), 'krabbe'); assert.equal(L.bossTyp(100), 'baron'); assert.equal(L.bossTyp(24), null);
+  const [kw, kh] = L.BOSS_GROESSE.koloss; assert.ok(kw >= 4 && kh >= 4, 'König Kloß ist richtig groß');
+});
+
+test('König Kloß: Sprung macht Stampfwellen, nach 2 Sprüngen sitzt er erschöpft (dann erreichbar), Treffer weckt ihn', () => {
+  const lv = L.levelBauen(25), w = P.welt(lv), b = w.boss, s = P.spielerNeu(0, lv.arena + 2, 10.4);
+  const boden = b.y + b.h;
+  let wellen = 0, muedeGesehen = false;
+  for (let i = 0; i < 60 * 12 && !muedeGesehen; i++) {
+    w.zeit += 1 / 60; P.gegnerSchritt(w, [s], 1 / 60);
+    wellen = Math.max(wellen, w.kugeln.filter((k) => k.typ === 'welle').length);
+    if (b.muede > 0) muedeGesehen = true;
+  }
+  assert.ok(wellen >= 2, 'Landung schickt Stampfwellen in beide Richtungen');
+  assert.ok(muedeGesehen, 'nach dem 2. Sprung ist er erschöpft');
+  assert.ok(Math.abs(b.y + b.h - boden) < 0.2, 'Füße bleiben am Boden');
+  assert.ok(b.h < 3, `sitzend klein genug zum Draufspringen: ${b.h}`);
+  assert.ok(!P.STAMPFBAR.has('welle'), 'Wellen muss man überspringen');
+  b.schutz = 0; assert.ok(P.bossTreffer(w)); assert.ok(b.muede <= 0.5, 'nach dem Treffer steht er auf');
+});
+
+test('Panzer-Krabbe spuckt Blasen, Blasen sind zerstampfbar', () => {
+  const lv = L.levelBauen(20), w = P.welt(lv), s = P.spielerNeu(0, lv.arena + 2, 10.4);
+  for (let i = 0; i < 60 * 4; i++) { w.zeit += 1 / 60; P.gegnerSchritt(w, [s], 1 / 60); }
+  assert.ok(w.kugeln.some((k) => k.typ === 'blase') || w.boss.takt > 0, 'Krabbe greift an');
+  assert.ok(P.STAMPFBAR.has('blase'));
 });
 
 test('Dateien: gleiche ?v=-Version und unter 500 Zeilen', () => {

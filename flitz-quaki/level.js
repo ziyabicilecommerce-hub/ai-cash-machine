@@ -10,8 +10,14 @@ export function zufall(seed) {
   return () => { s = (s + 0x6d2b79f5) >>> 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 }
 
-export const istBossLevel = (nr) => nr % 10 === 0;
+// Bosse: alle 10 Level abwechselnd Blech-Wächter und Panzer-Krabbe, alle 25 Level der Riesen-Boss König Kloß,
+// alle 100 Level Baron Blechbart (Level 1000 = Endkampf).
+export const istBossLevel = (nr) => nr % 10 === 0 || nr % 25 === 0;
 export const istBaronLevel = (nr) => nr % 100 === 0;
+export const istRiesenLevel = (nr) => nr % 25 === 0 && nr % 100 !== 0;
+export const bossTyp = (nr) => (istBaronLevel(nr) ? 'baron' : istRiesenLevel(nr) ? 'koloss' : !istBossLevel(nr) ? null : (nr / 10) % 2 === 1 ? 'waechter' : 'krabbe');
+export const BOSS_GROESSE = { waechter: [2.2, 2.6], baron: [2.6, 2.4], krabbe: [3.2, 2], koloss: [4.6, 4.4] };
+export const BOSS_NAME = { waechter: '🤖 Blech-Wächter', krabbe: '🦀 Panzer-Krabbe', koloss: '👑 König Kloß – Riesen-Boss!', baron: '☠️ Baron Blechbart' };
 export const welt = (nr) => Math.ceil(nr / 10);
 export const themaVon = (nr) => (istBossLevel(nr) ? 'burg' : THEMEN[(welt(nr) - 1) % THEMEN.length]);
 export const schwierigkeit = (nr) => Math.min(1, (nr - 1) / 350);
@@ -117,8 +123,9 @@ export function levelBauen(nr) {
   const zielX = breite - 6;
   const zielGy = (() => { for (let y = 0; y < HOEHE; y++) if (k[y][zielX] === '#') return y; return 12; })();
   const arena = istBossLevel(nr) ? breite - 32 : null;
-  const boss = istBossLevel(nr) ? { typ: istBaronLevel(nr) ? 'baron' : 'waechter', x: breite - 10, y: istBaronLevel(nr) ? 3 : zielGy - 2.6,
-    hp: istBaronLevel(nr) ? (nr === LEVEL_MAX ? 10 : 5 + Math.floor(nr / 250)) : 3 + Math.floor(nr / 300) } : null;
+  const typ = bossTyp(nr);
+  const boss = typ ? { typ, x: breite - 6 - BOSS_GROESSE[typ][0], y: typ === 'baron' ? 3 : zielGy - BOSS_GROESSE[typ][1] - 0.05,
+    hp: typ === 'baron' ? (nr === LEVEL_MAX ? 10 : 5 + Math.floor(nr / 250)) : typ === 'koloss' ? 5 + Math.floor(nr / 200) : 3 + Math.floor(nr / 300) } : null;
   return {
     nr, breite, hoehe: HOEHE, thema, kacheln: k, gegner, muenzen, plattformen, inhalt, boss, arena,
     start: { x: 2, y: 12 - 1.6 }, checkpoint: checkpoint || { x: 2, y: 10.4 }, ziel: { x: zielX, y: zielGy - 2 },
