@@ -1,7 +1,7 @@
 // Kiez-Kart – Fahrer als 3D-Figur im Kart: großer Kopf (Comic-Stil), Körper, Arme am Lenkrad, Kopfbedeckung je Fahrer.
 // Blick nach +z (Fahrtrichtung des Karts). Aussehen kommt aus FAHRER in strecken.js.
 import * as THREE from './three.module.min.js';
-import { verschmelzen, material } from './verschmelzen.js?v=5';
+import { verschmelzen, material } from './verschmelzen.js?v=6';
 
 const mat = (farbe, extra = {}) => material('MeshStandardMaterial', farbe, { roughness: 0.6, metalness: 0.05, ...extra });
 const kugel = (r, farbe, x, y, z, teil = null) => {
@@ -21,10 +21,10 @@ export function fahrerFigur(f) {
   const g = new THREE.Group(), KY = 2.15, KZ = -0.35, R = 0.62;
   const hautDunkel = new THREE.Color(f.haut).multiplyScalar(0.82).getHex();
   // Körper, Arme, Hände, Lenkrad
-  const koerper = new THREE.Mesh(new THREE.CapsuleGeometry(0.42, 0.35, 6, 12), mat(f.jacke)); koerper.position.set(0, 1.3, -0.4); koerper.rotation.x = -0.15; g.add(koerper);
+  const koerper = new THREE.Mesh(new THREE.CapsuleGeometry(0.52, 0.35, 6, 12), mat(f.jacke)); koerper.position.set(0, 1.3, -0.4); koerper.rotation.x = -0.15; g.add(koerper);
   for (const s of [-1, 1]) {
-    g.add(stab([s * 0.42, 1.55, -0.35], [s * 0.27, 1.22, 0.36], 0.13, f.jacke));
-    g.add(kugel(0.14, f.haut, s * 0.27, 1.22, 0.38));
+    g.add(stab([s * 0.5, 1.55, -0.35], [s * 0.27, 1.22, 0.36], 0.16, f.jacke));
+    g.add(kugel(0.17, f.haut, s * 0.27, 1.22, 0.38));
   }
   const lenkrad = new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.05, 8, 22), mat(0x15161b)); lenkrad.position.set(0, 1.2, 0.45); lenkrad.rotation.x = -0.45; g.add(lenkrad);
   // Kopf mit Ohren, Augen, Nase
@@ -73,6 +73,6 @@ export function fahrerFigur(f) {
   if (f.brille) {
     for (const s of [-1, 1]) { const glas = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.03, 6, 18), mat(0x222222)); glas.position.set(s * 0.22, KY + 0.07, KZ + 0.6); g.add(glas); }
   }
-  g.scale.setScalar(f.gross ? 1.38 : 1.25);   // große Comic-Figuren wie bei den bekannten Kart-Spielen
+  g.scale.setScalar(f.gross ? 1.65 : 1.5); g.position.y = -0.12;   // große Comic-Figuren wie bei den bekannten Kart-Spielen
   return verschmelzen(g);   // ~30 Teile -> eine Handvoll Meshes
 }
