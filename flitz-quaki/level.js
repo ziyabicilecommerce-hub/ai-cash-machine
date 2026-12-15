@@ -49,13 +49,16 @@ export function levelBauen(nr) {
   const flach = (n, mitFeinden = true) => {
     for (let i = 0; i < n; i++, x++) {
       boden(x, gy);
-      if (mitFeinden && i > 1 && i < n - 1 && x > 16 && rnd() < 0.05 + 0.13 * d) feind(x, gy);
+      if (mitFeinden && i > 1 && i < n - 1 && x > 16 && rnd() < 0.075 + 0.13 * d) feind(x, gy);
     }
   };
   flach(12, false);
 
   const bausteine = {
-    flach: () => flach(5 + Math.floor(rnd() * 7)),
+    flach: () => {
+      const s = x, n = 5 + Math.floor(rnd() * 7); flach(n);
+      if (n >= 6 && rnd() < 0.6) { const hoch = rnd() < 0.5 ? 2 : 3; for (let i = 1; i < Math.min(n - 1, 6); i++) muenze(s + i, gy - hoch); }   // Münzreihe zum Springen
+    },
     luecke: () => {
       flach(2, false);
       const w = 2 + Math.floor(rnd() * (1.4 + 2 * d));
@@ -73,7 +76,7 @@ export function levelBauen(nr) {
     kisten: () => {
       const start = x; flach(9);
       const n = 3 + Math.floor(rnd() * 3);
-      for (let i = 0; i < n; i++) { const bx = start + 2 + i; if (rnd() < 0.45) box(bx, gy - 4); else setze(bx, gy - 4, 'B'); muenze(bx, gy - 5); }
+      for (let i = 0; i < n; i++) { const bx = start + 2 + i; if (rnd() < 0.6) box(bx, gy - 4); else setze(bx, gy - 4, 'B'); muenze(bx, gy - 5); }
     },
     schweben: () => {
       flach(2, false);
@@ -107,7 +110,7 @@ export function levelBauen(nr) {
     flieger: () => { flach(8, false); for (let i = 0; i < 1 + Math.floor(rnd() * 2); i++) gegner.push({ typ: 'flatter', x: x - 3 - i * 3, y: gy - 3 - Math.floor(rnd() * 2) }); },
     bogen: () => { const s = x; flach(7, false); for (let i = 0; i < 5; i++) muenze(s + 1 + i, gy - 2 - [0, 1, 2, 1, 0][i]); },
   };
-  const gewichte = [['flach', 3], ['luecke', 2 + d * 1.5], ['stufe', 2], ['treppe', 1], ['kisten', 2], ['schweben', 1 + d], ['bogen', 1.2],
+  const gewichte = [['flach', 3], ['luecke', 2 + d * 1.5], ['stufe', 2], ['treppe', 1], ['kisten', 2.6], ['schweben', 1 + d], ['bogen', 1.8],
     ['stacheln', d > 0.05 ? 1.2 + d : 0], ['beweglich', d > 0.12 ? 1 + d : 0], ['aufzug', d > 0.25 ? 0.8 : 0], ['kanone', d > 0.2 ? 0.8 + d : 0], ['flieger', d > 0.15 ? 0.8 : 0]];
   const ende = lauflaenge;
   let checkpoint = null;

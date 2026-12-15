@@ -1,5 +1,5 @@
 // Flitz & Quaki – Physik ohne Grafik (auch in Node testbar). Einheiten: Kacheln, Sekunden; y wächst nach unten.
-import { HOEHE, schwierigkeit, BOSS_GROESSE } from './level.js?v=4';
+import { HOEHE, schwierigkeit, BOSS_GROESSE } from './level.js?v=5';
 
 export const G = 52, SPRUNG = 19.5, LAUF = 8.2, BESCHL = 60, BREMS = 48, MAX_FALL = 24, STAMPF = 13;
 const FEST = new Set(['#', 'B', 'G', 'X', 'K']);
@@ -72,14 +72,16 @@ export function spielerSchritt(w, s, e, dt) {
   s.unverwundbar = Math.max(0, s.unverwundbar - dt);
   const ziel = ((e.rechts ? 1 : 0) - (e.links ? 1 : 0)) * LAUF;
   if (ziel) s.blick = Math.sign(ziel);
-  const a = ziel ? BESCHL : BREMS;
+  // Richtungswechsel greift schneller (fühlt sich direkter an)
+  const a = !ziel ? BREMS : s.vx && Math.sign(ziel) !== Math.sign(s.vx) ? BESCHL * 1.8 : BESCHL;
   s.vx += Math.sign(ziel - s.vx) * Math.min(Math.abs(ziel - s.vx), a * dt);
   s.coyote = s.amBoden ? 0.1 : Math.max(0, s.coyote - dt);
   s.puffer = e.sprungNeu ? 0.12 : Math.max(0, s.puffer - dt);
   if (s.puffer > 0 && (s.amBoden || s.coyote > 0)) { s.vy = -SPRUNG; s.puffer = 0; s.coyote = 0; s.amBoden = false; s.doppelBereit = s.schuhe; ev.push('sprung'); }
   else if (e.sprungNeu && s.doppelBereit && !s.amBoden) { s.vy = -SPRUNG * 0.85; s.doppelBereit = false; ev.push('doppelsprung'); }
   if (!e.sprung && s.vy < -6) s.vy = -6;   // kurz tippen = kleiner Sprung
-  s.vy = Math.min(MAX_FALL, s.vy + G * dt);
+  // am höchsten Punkt kurz schweben, solange Springen gehalten wird
+  s.vy = Math.min(MAX_FALL, s.vy + G * (e.sprung && Math.abs(s.vy) < 4 ? 0.65 : 1) * dt);
   const r = bewegen(w, s, dt);
   s.amBoden = r.boden;
   if (r.plattform) { s.x += r.plattform.dx; s.y += r.plattform.dy; }

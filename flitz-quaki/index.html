@@ -45,7 +45,9 @@ input { font:600 17px Inter, sans-serif; padding:13px 14px; border-radius:14px; 
 .level button { padding:16px 0; font:22px 'Lilita One', sans-serif; letter-spacing:.5px; }
 .level button.zu { filter:grayscale(1); opacity:.45; } .level button.boss { background:linear-gradient(180deg, #ff6b6b, #c0392b); color:#fff; box-shadow:0 5px 0 #6b1212; }
 .level button.baron { background:linear-gradient(180deg, #4b4550, #1a1a22); color:var(--gelb); box-shadow:0 5px 0 #000; }
-.level button.geschafft::after { content:' ⭐'; font-size:14px; }
+.level button small { display:block; font:800 13px Inter, sans-serif; letter-spacing:1px; color:#9a4a00; margin-top:2px; }
+.level button.boss small, .level button.baron small, .level button.riese small { color:#ffe680; }
+.level button.geschafft { padding:10px 0 8px; }
 .hinweis { color:var(--gelb); min-height:22px; margin:10px 0 0; font-weight:700; }
 .leise { color:var(--leise); font-size:14px; }
 .code { font:clamp(40px, 12vw, 62px)/1 'Lilita One', sans-serif; letter-spacing:8px; text-align:center; margin:6px 0 12px; color:var(--gelb); }
@@ -62,14 +64,28 @@ input { font:600 17px Inter, sans-serif; padding:13px 14px; border-radius:14px; 
 #pause { position:absolute; left:10px; top:calc(44px + env(safe-area-inset-top)); padding:6px 10px; font-size:14px; border-radius:10px; background:rgba(0,0,0,.35); color:#fff; box-shadow:none; }
 #bossLeiste { position:absolute; left:50%; transform:translateX(-50%); bottom:calc(16px + env(safe-area-inset-bottom)); width:min(42vw, 360px); text-align:center; font:16px 'Lilita One'; color:#fff; text-shadow:0 2px 0 #000; pointer-events:none; }
 #bossLeiste .spur { height:12px; background:rgba(0,0,0,.5); border-radius:99px; overflow:hidden; margin-top:4px; border:2px solid #fff; } #bossHp { height:100%; background:linear-gradient(90deg, #ff3b3b, #ffb03b); transition:width .3s; }
-.steuer { position:absolute; bottom:calc(12px + env(safe-area-inset-bottom)); display:flex; gap:10px; }
-.steuer button { width:78px; height:78px; border-radius:50%; padding:0; font:28px 'Lilita One'; color:#fff; background:rgba(255,255,255,.16); border:2px solid rgba(255,255,255,.4); box-shadow:none; touch-action:none; }
-.steuer button.gedrueckt { background:rgba(255,210,63,.5); transform:scale(.94); }
-#t1links { left:12px; } #t1rechts { right:12px; }
-body.zuzweit #t1rechts { right:auto; left:190px; } body.zuzweit .steuer button { width:62px; height:62px; font-size:22px; }
-#t2links { right:150px; } #t2rechts { right:12px; }
+.steuer { position:absolute; bottom:calc(12px + env(safe-area-inset-bottom)); display:flex; gap:12px; align-items:flex-end; }
+.steuer button { width:70px; height:70px; border-radius:50%; padding:0; font:26px 'Lilita One'; color:#fff; background:rgba(255,255,255,.16); border:2px solid rgba(255,255,255,.45); box-shadow:0 4px 0 rgba(0,0,0,.25); touch-action:none; -webkit-user-select:none; user-select:none; transition:opacity .2s; }
+.steuer button.sprung { width:96px; height:96px; font-size:38px; background:rgba(255,210,63,.3); border-color:rgba(255,230,120,.85); }
+.steuer button.gedrueckt { background:rgba(255,210,63,.65); transform:scale(.92); }
+.steuer button.aus { opacity:.3; }
+/* Steuerfeld: Daumen drauf und nach links/rechts wischen */
+.pad { position:relative; width:200px; height:92px; border-radius:46px; background:rgba(255,255,255,.14); border:2px solid rgba(255,255,255,.45); box-shadow:0 4px 0 rgba(0,0,0,.25); display:flex; align-items:center; justify-content:space-between; padding:0 20px; box-sizing:border-box; font:30px 'Lilita One'; color:rgba(255,255,255,.8); touch-action:none; -webkit-user-select:none; user-select:none; }
+.pad b { transition:transform .08s, color .08s; }
+.pad i { position:absolute; left:50%; top:50%; width:60px; height:60px; margin:-30px 0 0 -30px; border-radius:50%; background:radial-gradient(circle at 35% 30%, rgba(255,255,255,.8), rgba(255,255,255,.25)); border:2px solid #fff; pointer-events:none; }
+.pad.links b:first-of-type, .pad.rechts b:last-of-type { color:#ffd23f; transform:scale(1.25); }
+#t1links { left:14px; } #t1rechts { right:14px; }
+body.zuzweit .pad { width:150px; height:76px; padding:0 14px; font-size:24px; } body.zuzweit .pad i { width:48px; height:48px; margin:-24px 0 0 -24px; }
+body.zuzweit .steuer button { width:56px; height:56px; font-size:20px; } body.zuzweit .steuer button.sprung { width:74px; height:74px; font-size:28px; }
+body.zuzweit #t1rechts { right:auto; left:176px; } body.zuzweit #bossLeiste { bottom:auto; top:calc(80px + env(safe-area-inset-top)); }
+#t2links { right:162px; } #t2rechts { right:14px; }
 /* Ergebnis */
 .gross-emoji { font-size:64px; text-align:center; margin:4px 0; }
+.sterne { font-size:46px; letter-spacing:6px; min-height:56px; margin:2px 0; }
+.sterne span { display:inline-block; animation:plopp .5s cubic-bezier(.2,1.6,.4,1) both; }
+.sterne span.leer { filter:grayscale(1) brightness(.7); opacity:.45; }
+@keyframes plopp { from { transform:scale(0) rotate(-40deg); } to { transform:scale(1) rotate(0); } }
+.punkte { font:28px 'Lilita One', sans-serif; color:var(--gelb); margin:2px 0 6px; }
 .banner { position:fixed; left:12px; right:12px; bottom:12px; background:#7a1f2b; padding:12px; border-radius:14px; text-align:center; font-weight:700; z-index:6; }
 #konfetti { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:7; }
 #konfetti i { position:absolute; top:-12px; width:9px; height:14px; border-radius:2px; animation:fall 3.2s linear forwards; }
@@ -105,7 +121,7 @@ footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px;
     </div>
     <div class="karte">
       <h2>So geht's</h2>
-      <p class="leise" style="margin:0">Laufen und springen, auf Gegner draufhüpfen, Münzen sammeln. Von unten gegen <b>Geschenkboxen</b> springen: 🍓 Schutz (ein Treffer frei) · 👟 Doppelsprung · ✨ Funken werfen · 💚 Extraleben. Stacheln (🦔 Igel) nicht anspringen! Alle 10 Level wartet ein Boss (🤖 Blech-Wächter oder 🦀 Panzer-Krabbe), alle 25 Level der Riesen-Boss <b>👑 König Kloß</b> – spring drauf, wenn er erschöpft dasitzt! Alle 100 Level kommt <b>Baron Blechbart</b>, in Level 1000 der Endkampf. Am PC: A/D + W (Spieler 1), Pfeiltasten (Spieler 2), F bzw. Enter = Funken.</p>
+      <p class="leise" style="margin:0">Laufen und springen, auf Gegner draufhüpfen (mehrere hintereinander ohne zu landen = <b>Combo</b> mit doppelten Punkten!), Münzen sammeln. Pro Level gibt es bis zu 3 ⭐: geschafft · 60 % der Münzen · kein Leben verloren. Am Handy: Daumen aufs linke Steuerfeld legen und wischen, rechts springen. Von unten gegen <b>Geschenkboxen</b> springen: 🍓 Schutz (ein Treffer frei) · 👟 Doppelsprung · ✨ Funken werfen · 💚 Extraleben. Stacheln (🦔 Igel) nicht anspringen! Alle 10 Level wartet ein Boss (🤖 Blech-Wächter oder 🦀 Panzer-Krabbe), alle 25 Level der Riesen-Boss <b>👑 König Kloß</b> – spring drauf, wenn er erschöpft dasitzt! Alle 100 Level kommt <b>Baron Blechbart</b>, in Level 1000 der Endkampf. Am PC: A/D + W (Spieler 1), Pfeiltasten (Spieler 2), F bzw. Enter = Funken.</p>
     </div>
   </section>
 
@@ -132,6 +148,8 @@ footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px;
     <div class="karte" style="text-align:center">
       <div id="ergebnisEmoji" class="gross-emoji">🏁</div>
       <h2 id="ergebnisTitel">Level geschafft!</h2>
+      <div id="ergebnisSterne" class="sterne"></div>
+      <div id="ergebnisPunkte" class="punkte"></div>
       <p id="ergebnisText" class="leise"></p>
       <div class="reihe" style="justify-content:center"><button id="naechstes">▶ Nächstes Level</button><button id="nochmal" class="zweit">🔁 Nochmal</button><button id="zurKarte" class="zweit">🗺️ Karte</button></div>
     </div>
@@ -147,11 +165,11 @@ footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px;
   <div id="hudPower" class="hud"></div>
   <button id="pause">✖ Menü</button>
   <div id="bossLeiste" class="versteckt"><span id="bossName">Boss</span><div class="spur"><div id="bossHp"></div></div></div>
-  <div id="t1links" class="steuer"><button id="p1Links">◀</button><button id="p1Rechts">▶</button></div>
-  <div id="t1rechts" class="steuer"><button id="p1Aktion">✨</button><button id="p1Sprung">⤒</button></div>
-  <div id="touch2" class="versteckt"><div id="t2links" class="steuer"><button id="p2Links">◀</button><button id="p2Rechts">▶</button></div><div id="t2rechts" class="steuer"><button id="p2Aktion">✨</button><button id="p2Sprung">⤒</button></div></div>
+  <div id="t1links" class="steuer"><div id="p1Pad" class="pad"><b>◀</b><i></i><b>▶</b></div></div>
+  <div id="t1rechts" class="steuer"><button id="p1Aktion">✨</button><button id="p1Sprung" class="sprung">⤒</button></div>
+  <div id="touch2" class="versteckt"><div id="t2links" class="steuer"><div id="p2Pad" class="pad"><b>◀</b><i></i><b>▶</b></div></div><div id="t2rechts" class="steuer"><button id="p2Aktion">✨</button><button id="p2Sprung" class="sprung">⤒</button></div></div>
 </section>
 <div id="banner" class="banner versteckt"></div>
-<script type="module" src="ui.js?v=4"></script>
+<script type="module" src="ui.js?v=5"></script>
 </body>
 </html>

@@ -1,12 +1,14 @@
 // Flitz & Quaki – ein Level spielen. modus: solo · lokal2 (zu zweit an einem Gerät) · host · gast (online zu zweit).
 // Spielleiter (solo/lokal2/host) rechnet Gegner, Boss und Boxen; der Gast rechnet nur seine eigene Figur.
-import { levelBauen, THEMA_NAME, HOEHE, BOSS_NAME } from './level.js?v=4';
-import * as P from './physik.js?v=4';
-import { zeichner } from './zeichnen.js?v=4';
-import { HELDEN, heldVon } from './figuren.js?v=4';
+import { levelBauen, THEMA_NAME, HOEHE, BOSS_NAME } from './level.js?v=5';
+import * as P from './physik.js?v=5';
+import { zeichner } from './zeichnen.js?v=5';
+import { HELDEN, heldVon } from './figuren.js?v=5';
 const heldEmoji = (s) => (HELDEN.find((h) => h.id === heldVon(s)) || HELDEN[0]).emoji;
 
 const $ = (id) => document.getElementById(id);
+const ruetteln = (muster) => { try { if (tonAn) navigator.vibrate?.(muster); } catch { /* kein Vibrieren */ } };
+const KNALL = ['POW!', 'BAM!', 'BOING!', 'ZACK!', 'WUMMS!'];
 const lies = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
 
 // ---------- Ton & eigene Melodie ----------
@@ -62,8 +64,10 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
   const lokal = modus === 'lokal2' ? [0, 1] : [ichNr];
   const leiter = modus !== 'gast';
   let leben = startLeben, camX = 0, camY = null, camBoden = null, zoom = null, laeuft = true, ende = false, letztes = performance.now(), takt = 0, wackeln = 0, checkpoint = false, gesamtMuenzen = 0, itemZaehler = 0;
+  let punkte = 0, tode = 0;
   musikStart(level.thema);
   $('hudLevel').textContent = `Level ${nr} · ${THEMA_NAME[level.thema]}`;
+  z.banner(nr === 1000 ? 'ENDKAMPF!' : level.boss ? `BOSS · LEVEL ${nr}` : `LEVEL ${nr}`, level.boss ? BOSS_NAME[level.boss.typ].replace(/ – .*/, '') : `${THEMA_NAME[level.thema]} · Los geht's!`);
 
   // ---------- Eingabe ----------
   const tasten = new Set(), neu = new Set();
@@ -71,11 +75,30 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
   const hoch = (e) => tasten.delete(e.code);
   window.addEventListener('keydown', runter); window.addEventListener('keyup', hoch);
   const touch = { 0: {}, 1: {} }, touchNeu = { 0: new Set(), 1: new Set() };
-  for (const p of [0, 1]) for (const f of ['links', 'rechts', 'sprung', 'aktion']) {
+  const hochkant = () => matchMedia('(orientation: portrait)').matches;   // Spielseite ist dann um 90° gedreht
+  for (const p of [0, 1]) for (const f of ['sprung', 'aktion']) {
     const el = $(`p${p + 1}${f[0].toUpperCase()}${f.slice(1)}`); if (!el) continue;
-    const an = (e) => { e.preventDefault(); if (!touch[p][f]) touchNeu[p].add(f); touch[p][f] = true; el.classList.add('gedrueckt'); };
+    const an = (e) => { e.preventDefault(); try { el.setPointerCapture(e.pointerId); } catch { /* egal */ } if (!touch[p][f]) touchNeu[p].add(f); touch[p][f] = true; el.classList.add('gedrueckt'); };
     const aus = (e) => { e.preventDefault(); touch[p][f] = false; el.classList.remove('gedrueckt'); };
-    el.onpointerdown = an; el.onpointerup = aus; el.onpointercancel = aus; el.onpointerleave = aus;
+    el.onpointerdown = an; el.onpointerup = aus; el.onpointercancel = aus;
+  }
+  // Laufen: Daumen auf das Steuerfeld legen und nach links/rechts wischen – ohne abzusetzen die Richtung wechseln
+  for (const p of [0, 1]) {
+    const pad = $(`p${p + 1}Pad`); if (!pad) continue;
+    const knopf = pad.querySelector('i'); let fingerId = null;
+    const setzen = (e) => {
+      const r = pad.getBoundingClientRect(), quer = !hochkant(), breite = quer ? r.width : r.height;
+      const dx = quer ? e.clientX - (r.left + r.width / 2) : e.clientY - (r.top + r.height / 2), tot = breite * 0.07;
+      const l = dx < -tot, re = dx > tot;
+      if (l && !touch[p].links) touchNeu[p].add('links'); if (re && !touch[p].rechts) touchNeu[p].add('rechts');
+      touch[p].links = l; touch[p].rechts = re;
+      pad.classList.toggle('links', l); pad.classList.toggle('rechts', re);
+      knopf.style.transform = `translateX(${Math.max(-1, Math.min(1, dx / (breite * 0.3))) * breite * 0.3}px)`;
+    };
+    pad.onpointerdown = (e) => { e.preventDefault(); fingerId = e.pointerId; try { pad.setPointerCapture(e.pointerId); } catch { /* egal */ } setzen(e); };
+    pad.onpointermove = (e) => { if (e.pointerId === fingerId) setzen(e); };
+    const los = (e) => { if (e.pointerId !== fingerId) return; fingerId = null; touch[p].links = touch[p].rechts = false; pad.classList.remove('links', 'rechts'); knopf.style.transform = ''; };
+    pad.onpointerup = los; pad.onpointercancel = los;
   }
   $('touch2').classList.toggle('versteckt', modus !== 'lokal2');
   function eingabe(p) {
@@ -90,7 +113,8 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
 
   // ---------- Spielregeln ----------
   function hud() {
-    $('hudLeben').textContent = `❤️ ${Math.max(0, leben)}`;
+    $('hudLeben').textContent = `❤️ ${Math.max(0, leben)}   🏅 ${punkte.toLocaleString('de-DE')}`;
+    $('p1Aktion').classList.toggle('aus', !(modus === 'lokal2' ? spieler[0] : ich).funken); $('p2Aktion').classList.toggle('aus', !spieler[1]?.funken);
     $('hudMuenzen').textContent = spieler.map((s) => `${heldEmoji(s)} ${s.muenzen}`).join('  ·  ') + '  🪙';
     $('hudPower').textContent = [ich.schild && '🍓', ich.schuhe && '👟', ich.funken && '✨'].filter(Boolean).join(' ');
     const b = w.boss;
@@ -98,7 +122,7 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
     if (b) { $('bossName').textContent = nr === 1000 ? '☠️ BARON BLECHBART – Endkampf!' : b.muede > 0 ? '😵 König Kloß ist erschöpft – spring drauf!' : BOSS_NAME[b.typ]; $('bossHp').style.width = `${(b.hp / b.maxHp) * 100}%`; }
   }
   const lebenDazu = () => { leben++; ton('leben'); z.funkeln(ich.x, ich.y, '#6dff8a', 16); if (modus === 'host') senden({ typ: 'leben', leben }); };
-  function muenzeFuer(s) { s.muenzen++; gesamtMuenzen++; ton('muenze'); if (gesamtMuenzen % 100 === 0 && leiter) lebenDazu(); }
+  function muenzeFuer(s) { s.muenzen++; gesamtMuenzen++; punkte += 10; ton('muenze'); if (gesamtMuenzen % 100 === 0 && leiter) lebenDazu(); }
   function itemAnwenden(s, art) {
     ton('power'); z.funkeln(s.x + 0.35, s.y, '#ff7ce8', 14);
     if (art === 'beere') s.schild = true; else if (art === 'schuhe') { s.schuhe = true; s.doppelBereit = true; } else if (art === 'funken') s.funken = true; else if (art === 'leben' && leiter) lebenDazu();
@@ -106,6 +130,7 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
   function kisteOeffnen(tx, ty, von, inhalt = level.inhalt[`${tx},${ty}`]) {
     if (w.kacheln[ty]?.[tx] !== 'G') return;
     w.kacheln[ty][tx] = 'X'; ton('kiste'); z.funkeln(tx + 0.5, ty, '#ffd23f', 8);
+    if (lokal.includes(von)) { punkte += 50; z.text(tx + 0.5, ty - 0.4, '+50', '#ffd23f', 0.5); }
     let item = null;
     if (inhalt === 'muenze') { if (spieler[von] && lokal.includes(von)) muenzeFuer(spieler[von]); }
     else { item = { id: `i${itemZaehler++}`, art: inhalt, x: tx + 0.1, y: ty - 0.9, vx: 2.2, vy: -6, w: 0.8, h: 0.8 }; w.items.push(item); }
@@ -113,12 +138,12 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
   }
   function schaden(s) {
     const r = P.verletzen(s);
-    if (r === 'schild') { ton('autsch'); wackeln = 0.15; }
+    if (r === 'schild') { ton('autsch'); wackeln = 0.15; ruetteln(40); }
     if (r === 'tot') sterben(s);
   }
   function sterben(s) {
     if (s.tot && s.respawn > 0 && s.gemeldet) return;
-    s.tot = true; s.respawn = 1.6; s.gemeldet = true; s.vy = -12; ton('autsch'); wackeln = 0.3;
+    s.tot = true; s.respawn = 1.6; s.gemeldet = true; s.vy = -12; ton('autsch'); wackeln = 0.3; tode++; ruetteln([40, 40, 90]);
     if (modus === 'gast') { senden({ typ: 'tod' }); return; }
     leben--; if (modus === 'host') senden({ typ: 'leben', leben });
     if (leben < 0) beenden('gameover');
@@ -130,7 +155,10 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
   }
   function beenden(status) {
     if (ende) return; ende = true; ton(status === 'geschafft' ? 'ziel' : 'autsch');
-    const daten = { status, nr, muenzen: spieler.map((s) => s.muenzen), helden: spieler.map(heldVon), leben: Math.max(0, leben) };
+    // Sterne: ⭐ geschafft · ⭐ mindestens 60 % der Münzen im Level · ⭐ kein Leben verloren
+    const anteil = level.muenzen.length ? w.muenzen.filter((m) => !m.da).length / level.muenzen.length : 1;
+    const sterne = status === 'geschafft' ? 1 + (anteil >= 0.6 ? 1 : 0) + (tode === 0 ? 1 : 0) : 0;
+    const daten = { status, nr, muenzen: spieler.map((s) => s.muenzen), helden: spieler.map(heldVon), leben: Math.max(0, leben), punkte, sterne, anteil: Math.round(anteil * 100) };
     if (modus === 'host') senden({ typ: 'ende', ...daten });
     setTimeout(() => { stoppen(); beiEnde(daten); }, status === 'geschafft' ? 1300 : 900);
   }
@@ -138,7 +166,8 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
   // ---------- Schleife ----------
   function schritt(jetzt) {
     if (!laeuft) return;
-    const dt = Math.min(1 / 30, (jetzt - letztes) / 1000); letztes = jetzt;
+    const roh = jetzt - letztes, dt = Math.min(1 / 30, roh / 1000); letztes = jetzt;
+    if (roh > 0 && roh < 250) { messZeit += roh; if (++messBilder >= 90) { if (messZeit / messBilder > 23 && pr > prMin) { pr = Math.max(prMin, pr - 0.25); groesse(); } messBilder = 0; messZeit = 0; } }
     w.zeit += dt; wackeln = Math.max(0, wackeln - dt);
     P.plattformenSchritt(w);
     for (const i of lokal) {
@@ -153,19 +182,27 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
         else if (ev.startsWith('kiste:')) { const [tx, ty] = ev.slice(6).split(',').map(Number); if (leiter) kisteOeffnen(tx, ty, i); else senden({ typ: 'kiste', x: tx, y: ty }); }
       }
       if (s.tot) continue;
+      if (s.amBoden) s.combo = 0;
       if (!checkpoint && s.x > level.checkpoint.x) { checkpoint = true; z.funkeln(s.x, s.y, '#7cf2ff', 20); }
       w.muenzen.forEach((m, mi) => { if (m.da && Math.abs(m.x - (s.x + s.w / 2)) < 0.6 && Math.abs(m.y - (s.y + s.h / 2)) < 0.8) { m.da = false; muenzeFuer(s); if (modus !== 'solo' && modus !== 'lokal2') senden({ typ: 'muenze', i: mi }); } });
       for (const it of [...w.items]) if (P.ueberlappt(s, it)) { w.items = w.items.filter((x) => x !== it); itemAnwenden(s, it.art); if (modus === 'host' || modus === 'gast') senden({ typ: 'item', id: it.id, art: it.art }); }
       for (const e of [...w.gegner, ...w.kugeln]) {
         if (!e.lebt || e.typ === 'kanone' || !P.ueberlappt(s, e)) continue;
         if (P.STAMPFBAR.has(e.typ) && s.vy > 0 && s.y + s.h - e.y < 0.6) {
-          s.vy = -P.STAMPF; ton('stampf'); z.funkeln(e.x + 0.4, e.y + 0.4, '#fff', 10);
+          s.vy = -P.STAMPF; ton('stampf'); z.funkeln(e.x + 0.4, e.y + 0.4, '#fff', 10); ruetteln(15);
+          s.combo = (s.combo || 0) + 1; const plus = Math.min(3200, 100 * 2 ** (s.combo - 1)); punkte += plus;
+          z.knall(e.x + 0.4, e.y + 0.2, KNALL[(s.combo - 1) % KNALL.length]); z.text(e.x + 0.4, e.y - 0.8, `+${plus}`, '#ffd23f', 0.55);
+          if (s.combo >= 2) z.text(s.x + s.w / 2, s.y - 1.5, `${s.combo}× COMBO!`, '#7cf2ff', 0.75);
           if (leiter) e.lebt = false; else senden({ typ: 'stampf', id: e.id, kugel: e.typ === 'kugel' });
         } else schaden(s);
       }
       const b = w.boss;
       if (b?.lebt && P.ueberlappt(s, b)) {
-        if (s.vy > 0 && s.y + s.h - b.y < 0.9) { s.vy = -P.STAMPF * 1.15; wackeln = 0.35; ton('boss'); if (leiter) P.bossTreffer(w); else senden({ typ: 'bosstreffer' }); }
+        if (s.vy > 0 && s.y + s.h - b.y < 0.9) {
+          s.vy = -P.STAMPF * 1.15; wackeln = 0.35; ton('boss'); ruetteln(30);
+          const traf = leiter ? P.bossTreffer(w) : (senden({ typ: 'bosstreffer' }), b.schutz <= 0);
+          if (traf) { punkte += 1000; z.knall(b.x + b.w / 2, b.y + 0.3, 'BUMM!'); z.text(b.x + b.w / 2, b.y - 0.8, '+1000', '#ffd23f', 0.7); }
+        }
         else schaden(s);
       }
       const zl = level.ziel;
@@ -177,11 +214,11 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
     if (leiter) {
       P.gegnerSchritt(w, spieler, dt); P.funkenSchritt(w, dt);
       for (const f of w.funken) {
-        for (const e of w.gegner) if (e.lebt && e.typ !== 'kanone' && P.ueberlappt(f, e)) { e.lebt = false; f.leben = 0; ton('stampf'); z.funkeln(e.x + 0.4, e.y + 0.4, '#ffb03b', 10); }
+        for (const e of w.gegner) if (e.lebt && e.typ !== 'kanone' && P.ueberlappt(f, e)) { e.lebt = false; f.leben = 0; ton('stampf'); z.funkeln(e.x + 0.4, e.y + 0.4, '#ffb03b', 10); if (lokal.includes(f.von)) { punkte += 100; z.knall(e.x + 0.4, e.y + 0.2, 'ZAP!'); } }
         if (w.boss?.lebt && f.leben > 0 && P.ueberlappt(f, w.boss)) { f.leben = 0; if (++w.boss.funkenTreffer % 3 === 0) { P.bossTreffer(w); ton('boss'); } }
       }
       for (const ev of w.ereignisse.splice(0)) { ton(ev); if (ev === 'bumm') wackeln = 0.12; if (ev === 'stampfwelle') wackeln = 0.6; }
-      if (w.boss && !w.boss.lebt && !w.bossGefeiert) { w.bossGefeiert = true; wackeln = 0.8; z.funkeln(w.boss.x + 1, w.boss.y + 1, '#ffd23f', 50, 12); ton('ziel'); }
+      if (w.boss && !w.boss.lebt && !w.bossGefeiert) { w.bossGefeiert = true; wackeln = 0.8; z.funkeln(w.boss.x + 1, w.boss.y + 1, '#ffd23f', 50, 12); ton('ziel'); punkte += 5000; z.text(w.boss.x + w.boss.w / 2, w.boss.y, 'BOSS BESIEGT!', '#ffd23f', 1); ruetteln([60, 40, 120]); }
       takt += dt;
       if (modus === 'host' && takt > 1 / 15) {
         takt = 0;
@@ -205,7 +242,7 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
     const zielX = Math.max(0, Math.min(level.breite - sicht, mitte - sicht * 0.42));
     // Kamera-Höhe richtet sich nach dem Boden, auf dem man zuletzt stand – bei normalen Sprüngen bleibt sie ruhig
     if (camBoden === null || lebende.some((s) => s.amBoden)) camBoden = fuesse;
-    let zielY = camBoden - hoch * 0.72;
+    let zielY = camBoden - hoch * 0.64;   // Boden etwas höher, damit das Steuerfeld die Füße nicht verdeckt
     if (lebende.length) {
       const oben = Math.min(...lebende.map((s) => s.y)), unten = Math.max(...lebende.map((s) => s.y + s.h));
       if (oben - 1.3 < zielY) zielY = oben - 1.3;
@@ -221,7 +258,10 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
     requestAnimationFrame(schritt);
   }
   const kurz = (s) => ({ held: heldVon(s), x: +s.x.toFixed(3), y: +s.y.toFixed(3), vx: +s.vx.toFixed(2), vy: +s.vy.toFixed(2), blick: s.blick, tot: s.tot, schild: s.schild, schuhe: s.schuhe, funken: s.funken, amBoden: s.amBoden, lauf: +s.lauf.toFixed(2), muenzen: s.muenzen, unverwundbar: s.unverwundbar });
-  function groesse() { const c = $('leinwand'), r = Math.min(window.devicePixelRatio || 1, 2); c.width = Math.floor(c.clientWidth * r); c.height = Math.floor(c.clientHeight * r); }
+  // Startet mit höchstens 1,5-facher Auflösung; ist das Handy zu langsam, wird sie schrittweise gesenkt
+  const prMin = Math.min(1, window.devicePixelRatio || 1);
+  let pr = Math.min(window.devicePixelRatio || 1, 1.5), messBilder = 0, messZeit = 0;
+  function groesse() { const c = $('leinwand'); c.width = Math.floor(c.clientWidth * pr); c.height = Math.floor(c.clientHeight * pr); }
   groesse(); window.addEventListener('resize', groesse);
   requestAnimationFrame((t) => { letztes = t; schritt(t); });
 
@@ -247,10 +287,10 @@ export function spielStarten({ nr, modus, senden = () => {}, beiEnde, leben: sta
       else if (d.typ === 'stampf' && leiter) { const e = d.kugel ? w.kugeln.find((k) => k.id === d.id) : w.gegner[d.id]; if (e) e.lebt = false; }
       else if (d.typ === 'bosstreffer' && leiter) { if (P.bossTreffer(w)) { ton('boss'); wackeln = 0.35; } }
       else if (d.typ === 'funke' && leiter && d.f) w.funken.push({ ...d.f });
-      else if (d.typ === 'tod' && leiter) { leben--; senden({ typ: 'leben', leben }); if (leben < 0) beenden('gameover'); }
+      else if (d.typ === 'tod' && leiter) { leben--; tode++; senden({ typ: 'leben', leben }); if (leben < 0) beenden('gameover'); }
       else if (d.typ === 'ziel' && leiter && w.zielOffen) beenden('geschafft');
       else if (d.typ === 'leben' && modus === 'gast') leben = d.leben;
-      else if (d.typ === 'ende' && modus === 'gast') { ende = true; ton(d.status === 'geschafft' ? 'ziel' : 'autsch'); setTimeout(() => { stoppen(); beiEnde(d); }, 1300); }
+      else if (d.typ === 'ende' && modus === 'gast') { ende = true; ton(d.status === 'geschafft' ? 'ziel' : 'autsch'); setTimeout(() => { stoppen(); beiEnde({ ...d, punkte }); }, 1300); }
     },
   };
 }
