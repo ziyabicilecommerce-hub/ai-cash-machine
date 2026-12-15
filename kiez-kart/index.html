@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0b1026">
+<title>Kiez-Kart</title>
+<meta name="description" content="Kiez-Kart – 3D-Kart-Rennen mit Driften, Turbo und Items. Gegen Bots oder online mit Freunden.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root { --nacht:#0b1026; --karte:#151c3d; --karte2:#1f2853; --linie:#334080; --text:#f2f5ff; --leise:#9aa6d6; --gelb:#ffd23f; --pink:#ff4f8b; --blau:#3ad0ff; }
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html { background:var(--nacht); overflow-x:hidden; }
+body { margin:0; color:var(--text); font:16px/1.45 Inter, system-ui, sans-serif; min-height:100vh; overflow-x:hidden;
+  background: radial-gradient(900px 500px at 50% -10%, rgba(58,208,255,.25), transparent 60%), linear-gradient(180deg, #0b1026, #160b2e); background-attachment:fixed; }
+body.rennt { overflow:hidden; touch-action:none; user-select:none; -webkit-user-select:none; }
+main { max-width:760px; margin:0 auto; padding:14px 16px 56px; }
+.logo { font:clamp(34px, 10vw, 56px)/1 Bungee, sans-serif; margin:6px 0 2px; background:linear-gradient(180deg, #fff, var(--gelb) 55%, #ff8a00); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 3px 0 #b14a00) drop-shadow(0 0 22px rgba(255,138,0,.4)); font-style:italic; }
+.unter { color:var(--leise); margin:2px 0 16px; font-weight:600; }
+.versteckt { display:none !important; }
+.karte { background:linear-gradient(180deg, rgba(31,40,83,.92), rgba(21,28,61,.92)); border:1px solid var(--linie); border-radius:20px; padding:18px; margin-bottom:14px; box-shadow:0 16px 36px rgba(0,0,0,.35); }
+h2 { font:20px/1.2 Bungee, sans-serif; margin:0 0 12px; }
+button { font:800 16px/1 Inter, sans-serif; border:0; border-radius:14px; padding:14px 18px; cursor:pointer; color:#231300; background:linear-gradient(180deg, #ffe680, var(--gelb) 50%, #ff9f1c); box-shadow:0 5px 0 #b06b00, 0 10px 22px rgba(255,159,28,.25); transition:transform .08s, box-shadow .08s; }
+button:active { transform:translateY(4px); box-shadow:0 1px 0 #b06b00; }
+button.zweit { background:var(--karte2); color:var(--text); box-shadow:0 5px 0 #070b1c; border:1px solid var(--linie); }
+button.gross { width:100%; padding:18px; font-size:19px; }
+input { font:600 17px Inter, sans-serif; padding:13px 14px; border-radius:14px; border:1px solid var(--linie); background:#0a0f24; color:var(--text); width:100%; }
+input:focus { outline:2px solid var(--gelb); }
+.reihe { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+.raster { display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:10px; }
+.fahrer { display:grid; grid-template-columns:repeat(4, 1fr); gap:8px; margin-top:12px; }
+.fahrer button { padding:8px 4px 10px; background:var(--karte2); color:var(--text); box-shadow:none; border:2px solid transparent; display:flex; flex-direction:column; align-items:center; gap:4px; font-size:12px; }
+.fahrer button span { font-size:30px; } .fahrer button i { width:28px; height:6px; border-radius:3px; }
+.fahrer button.an { border-color:var(--gelb); background:#2b3670; }
+.strecke { text-align:left; background:var(--karte2); color:var(--text); box-shadow:none; border:2px solid transparent; padding:14px; line-height:1.3; }
+.strecke big { display:block; font:17px Bungee; margin-bottom:4px; } .strecke span { font:500 13px Inter; color:var(--leise); }
+.strecke.an { border-color:var(--gelb); background:#2b3670; }
+.hinweis { color:var(--gelb); min-height:22px; margin:10px 0 0; font-weight:700; }
+.leise { color:var(--leise); font-size:14px; }
+.code { font:clamp(40px, 12vw, 62px)/1 Bungee, sans-serif; letter-spacing:8px; text-align:center; margin:6px 0 12px; color:var(--gelb); }
+.liste { list-style:none; padding:0; margin:0 0 14px; display:grid; gap:8px; }
+.liste li { background:var(--karte2); border-radius:14px; padding:11px 14px; font-weight:700; display:flex; gap:10px; align-items:center; }
+.liste small { color:var(--leise); font-weight:600; margin-left:auto; }
+/* Rennen */
+#rennSeite { position:fixed; inset:0; z-index:3; }
+#leinwand { position:absolute; inset:0; width:100%; height:100%; display:block; }
+.hud { position:absolute; font:22px Bungee, sans-serif; color:#fff; text-shadow:0 2px 0 rgba(0,0,0,.6), 0 0 12px rgba(0,0,0,.5); pointer-events:none; }
+#platz { top:calc(10px + env(safe-area-inset-top)); left:14px; font-size:44px; line-height:1; } #platz small { font-size:20px; opacity:.85; }
+#runde { top:calc(12px + env(safe-area-inset-top)); right:14px; text-align:right; font-size:18px; }
+#zeitAnzeige { top:calc(38px + env(safe-area-inset-top)); right:14px; font:800 16px Inter; }
+#minimap { position:absolute; top:calc(64px + env(safe-area-inset-top)); right:10px; width:110px; height:110px; background:rgba(0,0,0,.25); border-radius:14px; pointer-events:none; }
+#countdown { top:6%; left:0; right:0; text-align:center; font-size:clamp(60px, 16vw, 120px); color:var(--gelb); }
+#meldung { top:18%; left:0; right:0; text-align:center; font-size:clamp(20px, 6vw, 30px); opacity:0; transform:scale(.8); transition:opacity .2s, transform .2s; }
+#meldung.da { opacity:1; transform:scale(1); }
+.steuer { position:absolute; bottom:calc(14px + env(safe-area-inset-bottom)); display:flex; gap:12px; align-items:flex-end; }
+.steuer.l { left:14px; } .steuer.r { right:14px; }
+.steuer button { width:84px; height:84px; border-radius:50%; font:26px Bungee; padding:0; background:rgba(255,255,255,.16); color:#fff; border:2px solid rgba(255,255,255,.35); box-shadow:none; backdrop-filter:blur(4px); touch-action:none; }
+.steuer button.gedrueckt { background:rgba(255,210,63,.55); transform:scale(.94); }
+#driftKnopf { width:96px; height:96px; font-size:15px; } #driftKnopf.lade1 { border-color:#ff8a00; box-shadow:0 0 18px #ff8a00; } #driftKnopf.lade2 { border-color:#6aa8ff; box-shadow:0 0 22px #6aa8ff; }
+#itemKnopf { width:70px; height:70px; font-size:34px; margin-bottom:60px; } #itemKnopf.voll { background:rgba(255,210,63,.4); border-color:var(--gelb); animation:puls 1s infinite; }
+@keyframes puls { 50% { transform:scale(1.08); } }
+#querTipp { bottom:130px; left:0; right:0; text-align:center; font:700 14px Inter; opacity:.85; }
+@media (orientation:landscape) { #querTipp { display:none; } }
+/* Ergebnis */
+.podest { display:flex; align-items:flex-end; justify-content:center; gap:10px; margin:10px 0 16px; }
+.stufe { flex:1; max-width:150px; text-align:center; } .stufe .a { font-size:42px; } .stufe .nm { font-weight:800; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } .stufe .pk { color:var(--leise); font-size:14px; }
+.stufe .koerper { border-radius:12px 12px 4px 4px; padding:10px 6px; font:28px Bungee; color:#231300; }
+.p1 .koerper { height:120px; background:linear-gradient(180deg, #ffe680, #ff9f1c); } .p2 .koerper { height:90px; background:#c9cfe6; } .p3 .koerper { height:66px; background:#d08a4e; }
+.banner { position:fixed; left:12px; right:12px; bottom:12px; background:#7a1f2b; padding:12px; border-radius:14px; text-align:center; font-weight:700; z-index:6; }
+#konfetti { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:5; }
+#konfetti i { position:absolute; top:-12px; width:9px; height:14px; border-radius:2px; animation:fall 3.2s linear forwards; }
+@keyframes fall { to { transform:translateY(105vh) rotate(720deg); } }
+footer { text-align:center; color:var(--leise); font-size:13px; margin-top:22px; }
+</style>
+</head>
+<body>
+<div id="konfetti"></div>
+<main id="menue">
+  <h1 class="logo">KIEZ-KART</h1>
+  <p class="unter">Driften, Turbo, Items – gegen Bots oder online mit deinen Freunden.</p>
+
+  <section id="startSeite">
+    <div class="karte">
+      <h2>Dein Fahrer</h2>
+      <input id="name" maxlength="14" placeholder="Dein Name" autocomplete="nickname">
+      <div id="fahrer" class="fahrer"></div>
+    </div>
+    <div class="karte">
+      <h2>Strecke</h2>
+      <div id="strecken" class="raster"></div>
+    </div>
+    <div class="raster">
+      <button id="btnBots" class="gross">🏁 Gegen Bots fahren</button>
+      <button id="btnHost" class="gross zweit">🌐 Online-Rennen erstellen</button>
+    </div>
+    <div class="karte" style="margin-top:14px">
+      <h2>🔗 Beitreten</h2>
+      <div class="reihe"><input id="code" maxlength="5" placeholder="CODE" style="flex:1;min-width:140px;text-transform:uppercase;letter-spacing:4px"><button id="btnBeitreten">Beitreten</button></div>
+      <p id="hinweis" class="hinweis"></p>
+    </div>
+    <div class="karte">
+      <h2>So fährst du</h2>
+      <p class="leise" style="margin:0">Gas gibt das Kart von selbst. <b>◀ ▶</b> lenken. <b>DRIFT</b> in der Kurve gedrückt halten, bis die Funken orange oder blau werden, dann loslassen für einen <b>Turbo</b>. <b>Kristalle</b> bringen Items: 🚀 Turbo · 🛢️ Ölfleck nach hinten · 💧 Wasserbombe nach vorne · 🫧 Schutzblase. Am PC: Pfeiltasten, Leertaste = Drift, E = Item.</p>
+    </div>
+  </section>
+
+  <section id="lobbySeite" class="versteckt">
+    <div class="karte">
+      <h2>Raum-Code</h2>
+      <div id="lobbyCode" class="code">-----</div>
+      <p id="lobbyInfo" class="leise"></p>
+      <ul id="lobbyListe" class="liste"></ul>
+      <div class="reihe">
+        <button id="teilen" class="zweit">📤 Link teilen</button>
+        <span id="hostKnoepfe" class="reihe"><button id="botDazu" class="zweit">🤖 Bot dazu</button><button id="losGehts">🏁 Rennen starten</button></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="ergebnisSeite" class="versteckt">
+    <div class="karte">
+      <h2 id="ergebnisTitel" style="text-align:center">🏁 Ergebnis</h2>
+      <div id="podest" class="podest"></div>
+      <ul id="ergebnisListe" class="liste"></ul>
+      <div class="reihe" style="justify-content:center"><button id="nochmal">🔁 Nochmal</button><button id="zurStart" class="zweit">Startseite</button></div>
+    </div>
+  </section>
+  <footer>Eigene Fahrer, Strecken und Items · 3D mit three.js · online direkt von Handy zu Handy</footer>
+</main>
+
+<section id="rennSeite" class="versteckt">
+  <canvas id="leinwand"></canvas>
+  <div id="platz" class="hud">1.</div>
+  <div id="runde" class="hud">Runde 1/3</div>
+  <div id="zeitAnzeige" class="hud">0:00.0</div>
+  <canvas id="minimap" width="220" height="220"></canvas>
+  <div id="countdown" class="hud"></div>
+  <div id="meldung" class="hud"></div>
+  <div id="querTipp" class="hud">📱 Tipp: Handy quer halten</div>
+  <div class="steuer l"><button id="links">◀</button><button id="rechts">▶</button></div>
+  <div class="steuer r"><button id="itemKnopf">–</button><button id="driftKnopf">DRIFT</button></div>
+</section>
+<div id="banner" class="banner versteckt"></div>
+<script type="module" src="ui.js?v=1"></script>
+</body>
+</html>
