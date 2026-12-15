@@ -97,7 +97,7 @@ test('Items: Ziehen, Kristalle, Öl, Bombe, Blase', () => {
   const vorne = zaehle(0), hinten = zaehle(3);
   assert.ok(hinten.turbo > vorne.turbo * 1.8, 'Letzte bekommen öfter Turbo');
   assert.ok(vorne.oel > hinten.oel, 'Erste bekommen öfter Öl');
-  const boxen = P.boxenBauen(s); assert.equal(boxen.length, 12);
+  const boxen = P.boxenBauen(s); assert.equal(boxen.length, P.BOX_ANTEILE.length * 4);
   const a = kart('a'); a.x = boxen[0].x; a.z = boxen[0].z;
   assert.ok(P.boxenPruefen(a, boxen, 10, 0, 4, zufall(2)));
   assert.equal(P.boxenPruefen(a, boxen, 11, 0, 4), null, 'Kristall ist weg und ich habe schon ein Item');
@@ -146,7 +146,7 @@ test('Turbo-Felder und Rampen: auf jeder Strecke, nicht auf Start oder Kristalle
     const ring = (a, b) => Math.min(Math.abs(a - b), P.PROBEN - Math.abs(a - b));
     for (const f of [...rampen, ...boost]) {
       assert.ok(ring(f.i, 0) > 30, `${def.name}: Feld zu nah am Start`);
-      for (const a of [0.28, 0.62, 0.88]) assert.ok(ring(f.i, Math.floor(P.PROBEN * a)) > 10, `${def.name}: Feld auf Kristallen`);
+      for (const a of P.BOX_ANTEILE) assert.ok(ring(f.i, Math.floor(P.PROBEN * a)) > 10, `${def.name}: Feld auf Kristallen`);
     }
   }
 });
@@ -201,4 +201,17 @@ test('8 Bots kommen auch in der Klasse „Wahnsinn“ auf allen Strecken ins Zie
     while (t < 200 && !karts.every((k) => k.fertig)) { for (const k of karts) { P.kartSchritt(k, P.botEingabe(k, s, karts, rnd), 1 / 30, s, t); P.schubsen(k, karts); } t += 1 / 30; }
     assert.ok(karts.every((k) => k.fertig), `${def.name}: nicht alle im Ziel`);
   }
+});
+
+test('Münzen: Reihen auf der Fahrbahn, machen schneller, Treffer kostet 3', () => {
+  const s = P.streckeBauen(STRECKEN[3]), muenzen = P.muenzenBauen(s);
+  assert.ok(muenzen.length >= 24);
+  for (const m of muenzen) assert.ok(Math.abs(P.naechster(s, m.x, m.z).seite) < s.breite / 2, 'Münze liegt auf der Fahrbahn');
+  const a = kart('a'); a.x = muenzen[0].x; a.z = muenzen[0].z;
+  assert.equal(P.muenzenPruefen(a, muenzen, 1), 1); assert.equal(P.muenzenPruefen(a, muenzen, 2), 0, 'Münze ist erst mal weg');
+  a.muenzen = P.MUENZ_MAX; P.muenzenPruefen(a, muenzen, 20); assert.equal(a.muenzen, P.MUENZ_MAX, 'höchstens 10');
+  const schnell = kart('s'), langsam = kart('l'); P.startAufstellen([schnell, langsam], s); schnell.muenzen = 10; schnell.v = langsam.v = P.MAX;
+  for (let t = 0; t < 1.5; t += 1 / 60) { P.kartSchritt(schnell, { lenk: 0 }, 1 / 60, s, t); P.kartSchritt(langsam, { lenk: 0 }, 1 / 60, s, t); }
+  assert.ok(schnell.v > langsam.v * 1.06, `10 Münzen = schneller: ${schnell.v} vs ${langsam.v}`);
+  assert.ok(P.drehen(schnell)); assert.equal(schnell.muenzen, 7);
 });
