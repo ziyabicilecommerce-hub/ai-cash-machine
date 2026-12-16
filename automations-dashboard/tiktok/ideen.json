@@ -1,9 +1,9 @@
 {
  "kanaele": {
   "futureflowx3": {
-   "idee": "akte",
-   "seit": "2026-12-12T04:12:04.037Z",
-   "basis": 663,
+   "idee": "akte-direkt",
+   "seit": "2026-12-16T05:02:14.801Z",
+   "basis": 648,
    "status": "läuft",
    "verlauf": [
     {
@@ -65,13 +65,25 @@
      "sehdauer": 5.4,
      "basis": 645,
      "urteil": "kein Erfolg"
+    },
+    {
+     "idee": "akte",
+     "seit": "2026-12-12T04:12:04.037Z",
+     "bis": "2026-12-16T05:02:14.801Z",
+     "n": 3,
+     "aufrufe": 654,
+     "sehdauer": 5.3,
+     "basis": 663,
+     "urteil": "kein Erfolg"
     }
    ],
-   "fehler": [],
-   "letzteAuswertung": "2026-12-15T08:40:31.046Z",
+   "fehler": [
+    "Seit 24 Std. kein Video - Posten prüfen (Workflow, Buffer-Verbindung)."
+   ],
+   "letzteAuswertung": "2026-12-16T05:02:14.801Z",
    "ergebnis": {
-    "n": 2,
-    "aufrufe": 618,
+    "n": 3,
+    "aufrufe": 654,
     "sehdauer": 5.3
    }
   },
@@ -121,9 +133,9 @@
    }
   },
   "futureflowxx": {
-   "idee": "akte-direkt",
-   "seit": "2026-12-12T04:12:04.037Z",
-   "basis": 341,
+   "idee": "akte-du",
+   "seit": "2026-12-16T05:02:14.801Z",
+   "basis": 277,
    "status": "läuft",
    "verlauf": [
     {
@@ -195,21 +207,33 @@
      "sehdauer": 4.6,
      "basis": 554,
      "urteil": "kein Erfolg"
+    },
+    {
+     "idee": "akte-direkt",
+     "seit": "2026-12-12T04:12:04.037Z",
+     "bis": "2026-12-16T05:02:14.801Z",
+     "n": 3,
+     "aufrufe": 343,
+     "sehdauer": 5,
+     "basis": 341,
+     "urteil": "kein Erfolg"
     }
    ],
-   "fehler": [],
-   "letzteAuswertung": "2026-12-15T08:40:31.046Z",
+   "fehler": [
+    "Seit 24 Std. kein Video - Posten prüfen (Workflow, Buffer-Verbindung)."
+   ],
+   "letzteAuswertung": "2026-12-16T05:02:14.801Z",
    "ergebnis": {
-    "n": 2,
-    "aufrufe": 375,
-    "sehdauer": 4.8
+    "n": 3,
+    "aufrufe": 343,
+    "sehdauer": 5
    }
   },
   "desk.rebel": {
-   "idee": "akte-provokant",
-   "seit": "2026-12-10T01:30:55.024Z",
-   "basis": 98,
-   "status": "jackpot",
+   "idee": "akte",
+   "seit": "2026-12-16T05:02:14.801Z",
+   "basis": 47,
+   "status": "läuft",
    "verlauf": [
     {
      "idee": "akte",
@@ -260,16 +284,26 @@
      "sehdauer": 7.5,
      "basis": 126,
      "urteil": "kein Erfolg"
+    },
+    {
+     "idee": "akte-provokant",
+     "seit": "2026-12-10T01:30:55.024Z",
+     "bis": "2026-12-16T05:02:14.801Z",
+     "n": 9,
+     "aufrufe": 73,
+     "sehdauer": 7.9,
+     "basis": 98,
+     "urteil": "abgestürzt"
     }
    ],
    "fehler": [
     "2 Videos der letzten 3 Tage mit 0 Aufrufen - womöglich nicht veröffentlicht oder gesperrt."
    ],
-   "letzteAuswertung": "2026-12-15T08:40:31.046Z",
+   "letzteAuswertung": "2026-12-16T05:02:14.801Z",
    "ergebnis": {
-    "n": 7,
-    "aufrufe": 90,
-    "sehdauer": 9
+    "n": 9,
+    "aufrufe": 73,
+    "sehdauer": 7.9
    }
   },
   "purivelle.785": {
@@ -312,11 +346,11 @@
    "fehler": [
     "2 Videos der letzten 3 Tage mit 0 Aufrufen - womöglich nicht veröffentlicht oder gesperrt."
    ],
-   "letzteAuswertung": "2026-12-15T08:40:31.046Z",
+   "letzteAuswertung": "2026-12-16T05:02:14.801Z",
    "ergebnis": {
-    "n": 0,
-    "aufrufe": 0,
-    "sehdauer": 0
+    "n": 2,
+    "aufrufe": 55,
+    "sehdauer": 11.2
    }
   },
   "giyuuu sama": {
@@ -337,13 +371,13 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-15T08:40:31.046Z",
+   "letzteAuswertung": "2026-12-16T05:02:14.801Z",
    "ergebnis": {
-    "n": 47,
-    "aufrufe": 395,
+    "n": 49,
+    "aufrufe": 412,
     "sehdauer": 0
    }
   }
  },
- "stand": "2026-12-15T08:40:31.046Z"
+ "stand": "2026-12-16T05:02:14.801Z"
 }
