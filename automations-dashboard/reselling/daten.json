@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T11:58:57.638Z",
+ "stand": "2026-12-16T12:02:02.161Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -195,18 +195,9 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-16T11:47:09.802Z",
+  "stand": "2026-12-16T12:02:07.454Z",
   "filialen": 148,
   "produkte": [
-   {
-    "dan": "3118199",
-    "name": "Freche Freunde Adventskalender 2026 Wichtelhaus, 1 St",
-    "preis": 34.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790893225/assets/pas/images/cc74b33e-9549-4968-992a-a79f50a7aa67/freche-freunde-adventskalender-2026-wichtelhaus",
-    "link": "https://www.dm.de/p/d/3118199/freche-freunde-adventskalender-2026-wichtelhaus",
-    "begriff": "adventskalender",
-    "vorrat": []
-   },
    {
     "dan": "3118148",
     "name": "Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
@@ -224,6 +215,15 @@
       "menge": 2
      }
     ]
+   },
+   {
+    "dan": "3135923",
+    "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
+    "preis": 19.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
+    "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
+    "begriff": "adventskalender",
+    "vorrat": []
    },
    {
     "dan": "3118686",
@@ -244,22 +244,30 @@
     ]
    },
    {
-    "dan": "3135923",
-    "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
-    "preis": 19.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
-    "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
+    "dan": "3118716",
+    "name": "ebelin Adventskalender 2026 Haar-Accessoires Kids, 1 St",
+    "preis": 16.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787212152/assets/pas/images/79831d9b-bfc7-4d08-850a-96f72fa74d4e/ebelin-adventskalender-2026-haar-accessoires-kids",
+    "link": "https://www.dm.de/p/d/3118716/ebelin-adventskalender-2026-haar-accessoires-kids",
     "begriff": "adventskalender",
-    "vorrat": []
-   },
-   {
-    "dan": "3118676",
-    "name": "MAYBELLINE NEW YORK Adventskalender 2026 Happy Holidays, 1 St",
-    "preis": 52.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1795822881/assets/pas/images/bb70b2aa-3803-444c-9389-50b981a838b4/maybelline-new-york-adventskalender-2026-happy-holidays",
-    "link": "https://www.dm.de/p/d/3118676/maybelline-new-york-adventskalender-2026-happy-holidays",
-    "begriff": "adventskalender",
-    "vorrat": []
+    "vorrat": [
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Europa-Allee 6, 60327 Frankfurt am Main",
+      "km": 12.7,
+      "lat": 50.1091183,
+      "lon": 8.6538929,
+      "menge": 1
+     },
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Tituscorso 11, 60439 Frankfurt am Main",
+      "km": 14.3,
+      "lat": 50.1570945,
+      "lon": 8.6340124,
+      "menge": 1
+     }
+    ]
    },
    {
     "dan": "3118166",
@@ -280,20 +288,29 @@
     "vorrat": []
    },
    {
+    "dan": "3118199",
+    "name": "Freche Freunde Adventskalender 2026 Wichtelhaus, 1 St",
+    "preis": 34.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790893225/assets/pas/images/cc74b33e-9549-4968-992a-a79f50a7aa67/freche-freunde-adventskalender-2026-wichtelhaus",
+    "link": "https://www.dm.de/p/d/3118199/freche-freunde-adventskalender-2026-wichtelhaus",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3118676",
+    "name": "MAYBELLINE NEW YORK Adventskalender 2026 Happy Holidays, 1 St",
+    "preis": 52.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1795822881/assets/pas/images/bb70b2aa-3803-444c-9389-50b981a838b4/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "link": "https://www.dm.de/p/d/3118676/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
     "dan": "3118776",
     "name": "Seeberger Adventskalender 2026, O du fröhliche Snackzeit, 1 St",
     "preis": 26.95,
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1779259541/assets/pas/images/1f5bda4b-5767-4fd8-bf51-68e8062dc41c/seeberger-adventskalender-2026-o-du-froehliche-snackzeit",
     "link": "https://www.dm.de/p/d/3118776/seeberger-adventskalender-2026-o-du-froehliche-snackzeit",
-    "begriff": "adventskalender",
-    "vorrat": []
-   },
-   {
-    "dan": "3118150",
-    "name": "essence Adventskalender 2026 Baked With Love, 1 St",
-    "preis": 29.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1779239321/assets/pas/images/e545b6b0-1c2a-4151-bd65-cd5106e14c0e/essence-adventskalender-2026-baked-with-love",
-    "link": "https://www.dm.de/p/d/3118150/essence-adventskalender-2026-baked-with-love",
     "begriff": "adventskalender",
     "vorrat": []
    },
@@ -5531,43 +5548,43 @@
   "ware": [],
   "top": [
    {
+    "titel": "loredana wollny",
+    "menge": "500+"
+   },
+   {
+    "titel": "maria sole barbieri",
+    "menge": "200+"
+   },
+   {
+    "titel": "long covid",
+    "menge": "200+"
+   },
+   {
+    "titel": "unwetter",
+    "menge": "100+"
+   },
+   {
+    "titel": "sidney und melina bauer sucht frau",
+    "menge": "200+"
+   },
+   {
     "titel": "wednesday",
     "menge": "100+"
    },
    {
     "titel": "isabell werth",
-    "menge": "200+"
-   },
-   {
-    "titel": "vw news",
-    "menge": "200+"
+    "menge": "500+"
    },
    {
     "titel": "daryl gurney",
     "menge": "200+"
    },
    {
+    "titel": "vw news",
+    "menge": "500+"
+   },
+   {
     "titel": "alphabet inc.",
-    "menge": "200+"
-   },
-   {
-    "titel": "take 2 interactive",
-    "menge": "200+"
-   },
-   {
-    "titel": "dessau-roßlau",
-    "menge": "200+"
-   },
-   {
-    "titel": "fähre",
-    "menge": "200+"
-   },
-   {
-    "titel": "vi",
-    "menge": "100+"
-   },
-   {
-    "titel": "johannes bitter",
     "menge": "200+"
    }
   ]
@@ -5607,24 +5624,6 @@
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/khma050227-001",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHMA050227-001-Detail.jpg?v=1796157990",
-    "laden": "kith.com",
-    "begriff": "cap"
-   },
-   {
-    "titel": "Kith Script Two Tone Classic Cap - Black",
-    "preis": 60,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/khma050250-001",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHMA050250-001-Detail.jpg?v=1787695615",
-    "laden": "kith.com",
-    "begriff": "cap"
-   },
-   {
-    "titel": "Kith & '47 Canvas Long Visor Clean Up Cap - Sandrift",
-    "preis": 60,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/khma050084-104",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHMA050084-104-Detail.jpg?v=1787351526",
     "laden": "kith.com",
     "begriff": "cap"
    },
@@ -5701,6 +5700,15 @@
     "begriff": "asics"
    },
    {
+    "titel": "Ronnie Fieg & '47 for the New York Knicks Classic Cap - Nocturnal",
+    "preis": 69,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/khma050146-413",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHMA050146-413-Detail.jpg?v=1794001933",
+    "laden": "kith.com",
+    "begriff": "cap"
+   },
+   {
     "titel": "adidas Originals WMNS Samba OG",
     "preis": 71.99,
     "verfuegbar": true,
@@ -5708,6 +5716,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-wmns-samba-og-owhite-gum4-ki6956-footwear_20_3E_20sneaker.jpg?v=1767961956",
     "laden": "afew-store.com",
     "begriff": "samba"
+   },
+   {
+    "titel": "Kith & '47 for the New York Yankees Washed Suede Franchise LS Cap - Torpedo",
+    "preis": 74,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/khm051390-402",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHM051390-402-Front.jpg?v=1787167609",
+    "laden": "kith.com",
+    "begriff": "cap"
    },
    {
     "titel": "adidas Originals SAMBA OG",
@@ -6559,8 +6576,8 @@
     "titel": "Gel-Kayano 14",
     "preis": 170,
     "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/asics-sportstyle-gel-kayano-14-1201a019-006",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/1201A019-006-01.jpg?v=1776285727",
+    "url": "https://www.sneakersnstuff.com/products/asics-sportstyle-gel-kayano-14-1203a537-115",
+    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/1203A537-115_1.jpg?v=1776271709",
     "laden": "sneakersnstuff.com",
     "begriff": "asics"
    },
@@ -6568,8 +6585,8 @@
     "titel": "Gel-Kayano 14",
     "preis": 170,
     "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/asics-sportstyle-gel-kayano-14-1203a537-115",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/1203A537-115_1.jpg?v=1776271709",
+    "url": "https://www.sneakersnstuff.com/products/asics-sportstyle-gel-kayano-14-1201a019-006",
+    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/1201A019-006-01.jpg?v=1776285727",
     "laden": "sneakersnstuff.com",
     "begriff": "asics"
    },
@@ -6727,20 +6744,20 @@
     "begriff": "jordan"
    },
    {
-    "titel": "Air Jordan 3 Retro \"Not Nice\"",
-    "preis": 209,
-    "verfuegbar": true,
-    "url": "https://www.overkillshop.com/products/air-jordan-3-retro-if4396-001-black-black-challenge-red-off-noir",
-    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IF4396-001_1.jpg?v=1795080929",
-    "laden": "overkillshop.com",
-    "begriff": "jordan"
-   },
-   {
     "titel": "Air Jordan 11 Retro \"Space Jam\"",
     "preis": 209,
     "verfuegbar": true,
     "url": "https://www.overkillshop.com/products/air-jordan-11-retro-ct8012-900-multi-color-varsity-royal-white-black",
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/CT8012-900_1.jpg?v=1796802564",
+    "laden": "overkillshop.com",
+    "begriff": "jordan"
+   },
+   {
+    "titel": "Air Jordan 3 Retro \"Not Nice\"",
+    "preis": 209,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/air-jordan-3-retro-if4396-001-black-black-challenge-red-off-noir",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IF4396-001_1.jpg?v=1795080929",
     "laden": "overkillshop.com",
     "begriff": "jordan"
    },
@@ -6880,11 +6897,11 @@
     "begriff": "new balance"
    },
    {
-    "titel": "Kith & New Balance Made in USA 992 - Argon",
+    "titel": "Kith & New Balance Made in USA 993 - Asteroid",
     "preis": 220,
     "verfuegbar": true,
-    "url": "https://eu.kith.com/products/nbu992ki",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU992KI-Front.jpg?v=1777988029",
+    "url": "https://eu.kith.com/products/nbu993hk",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU993HK-Front.jpg?v=1777988030",
     "laden": "kith.com",
     "begriff": "new balance"
    },
