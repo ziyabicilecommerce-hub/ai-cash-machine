@@ -1,13 +1,6 @@
 {
  "laeufe": [
   {
-   "datum": "2026-10-19T10:43:15.890Z",
-   "geprueft": 2,
-   "ok": 0,
-   "repariert": 2,
-   "abgelehnt": []
-  },
-  {
    "datum": "2026-10-20T10:05:05.868Z",
    "geprueft": 2,
    "ok": 0,
@@ -587,16 +580,31 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-17T11:48:48.809Z",
+   "geprueft": 2,
+   "ok": 0,
+   "repariert": 1,
+   "abgelehnt": [
+    {
+     "datei": "2026-12-17-1-gaming-setup-2026-diese-trends-willst-du-nicht-ver.mp4",
+     "thema": "Trends 2026: Gaming-Setup und Schreibtisch-Zubehoer",
+     "gruende": [
+      "Bild friert ein (57–61 s)"
+     ]
+    }
+   ]
   }
  ],
  "nachbauen": [
   {
-   "thema": "So sparst du Geld bei Gaming-Setup und Schreibtisch-Zubehoer",
-   "datum": "2026-12-16",
+   "thema": "Trends 2026: Gaming-Setup und Schreibtisch-Zubehoer",
+   "datum": "2026-12-17",
    "gruende": [
-    "Anfang schwarz – Bild 1 zeigt weder Produkt noch Hook"
+    "Bild friert ein (57–61 s)"
    ]
   }
  ],
- "stand": "2026-12-16T16:11:32.518Z"
+ "stand": "2026-12-17T11:48:48.809Z"
 }
