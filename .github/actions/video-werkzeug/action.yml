@@ -27,7 +27,8 @@ runs:
         if ! dpkg -s $PAKETE >/dev/null 2>&1; then
           # man-db baut sonst bei jedem apt-install minutenlang den Handbuch-Index neu.
           sudo rm -f /var/lib/man-db/auto-update
-          sudo apt-get update -qq -o Acquire::Languages=none
+          # 17.12.: fremde Paketquellen (z. B. Microsoft auf Ubuntu 26.04) melden manchmal 403 - dann trotzdem installieren
+          sudo apt-get update -qq -o Acquire::Languages=none || echo "apt-get update teilweise fehlgeschlagen - installiere trotzdem"
           sudo apt-get install -y -qq --no-install-recommends $PAKETE >/dev/null
         fi
         if [ -n "${{ inputs.pip }}" ]; then pip install -q --prefer-binary ${{ inputs.pip }}; fi
