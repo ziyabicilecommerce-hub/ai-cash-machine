@@ -117,7 +117,8 @@ async function rufeLlm7Auf(promptBody) {
 // GitHub Models: Gratis-KI von GitHub selbst, im Actions-Lauf mit dem eingebauten GITHUB_TOKEN
 // (Workflow-Recht "models: read"). Springt ein, wenn Pollinations und LLM7 dicht sind.
 async function rufeGithubModelsAuf(promptBody) {
-  const token = process.env.GITHUB_TOKEN;
+  // 17.12.: viele Workflows setzen nur GH_TOKEN (für die gh-CLI) - dasselbe Token, also auch das nehmen
+  const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
   if (!token || !process.env.GITHUB_ACTIONS) throw new Error('kein GITHUB_TOKEN im Lauf');
   const body = JSON.stringify({ ...JSON.parse(promptBody), model: process.env.GITHUB_MODELS_MODELL || 'openai/gpt-4.1-mini' });
   let res;

@@ -26,7 +26,7 @@ jobs:
           sparse-checkout: automations/schatten
       - name: Werkzeuge
         run: |
-          sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null
+          (sudo apt-get -qq update >/dev/null || true) && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null
           pip install -q pillow edge-tts
       - name: Rendern
         env:

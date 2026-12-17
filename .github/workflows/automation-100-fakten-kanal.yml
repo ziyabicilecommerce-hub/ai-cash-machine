@@ -18,7 +18,9 @@ on:
         required: false
         default: ''
 
+# models: read = Gratis-KI von GitHub als Ersatz, wenn Pollinations/LLM7 ausfallen
 permissions:
+  models: read
   contents: write
   actions: write
 

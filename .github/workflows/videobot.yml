@@ -50,7 +50,7 @@ jobs:
           gh issue comment "$NR" -R "$REPO" --body "🎬 Skript ok - das Video wird jetzt gebaut (dauert ca. 3-6 Minuten)…"
       - name: Werkzeuge
         run: |
-          sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null
+          (sudo apt-get -qq update >/dev/null || true) && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null
           pip install -q pillow edge-tts
       - name: Rendern
         run: python3 automations/schatten/story.py out/folge.json out

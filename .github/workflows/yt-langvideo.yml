@@ -33,7 +33,7 @@ jobs:
         with:
           node-version: '22'
       - name: Werkzeug
-        run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null
+        run: (sudo apt-get -qq update >/dev/null || true) && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null
       - name: Langvideo bauen
         run: node automations/119-yt-langvideo.mjs out
       - name: Ablegen

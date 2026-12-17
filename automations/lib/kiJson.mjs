@@ -126,7 +126,7 @@ async function groq(prompt, maxTokens) {
 export async function githubModels(prompt, maxTokens) {
   const res = await fetch('https://models.github.ai/inference/chat/completions', {
     method: 'POST', signal: AbortSignal.timeout(90000),
-    headers: { 'content-type': 'application/json', accept: 'application/vnd.github+json', authorization: `Bearer ${envK('GITHUB_TOKEN')}` },
+    headers: { 'content-type': 'application/json', accept: 'application/vnd.github+json', authorization: `Bearer ${githubToken()}` },
     body: JSON.stringify({ model: envK('GITHUB_MODELS_MODELL') || 'openai/gpt-4.1-mini', messages: [{ role: 'user', content: prompt }], max_tokens: maxTokens }),
   });
   const d = await res.json().catch(() => ({}));
@@ -134,7 +134,8 @@ export async function githubModels(prompt, maxTokens) {
   if (!res.ok || !text) throw new Error(`GitHub Models ${res.status}: ${String(d?.error?.message || d?.message || '').slice(0, 120)}`);
   return text;
 }
-export const githubModelsBereit = () => !!(envK('GITHUB_TOKEN') && envK('GITHUB_ACTIONS'));
+const githubToken = () => envK('GITHUB_TOKEN') || envK('GH_TOKEN');   // viele Workflows setzen nur GH_TOKEN
+export const githubModelsBereit = () => !!(githubToken() && envK('GITHUB_ACTIONS'));
 
 // Cloudflare Workers AI: Gratis-Kontingent pro Tag (Konto + CF_ACCOUNT_ID/CF_API_TOKEN als Secret).
 async function cloudflareText(prompt, maxTokens) {
