@@ -1,10 +1,30 @@
 {
- "stand": "2026-12-17T14:17:28.109Z",
+ "stand": "2026-12-17T14:20:27.019Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3117665:1434",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: alverde NATURKOSMETIK Adventskalender 2026 Frohe Weihnachten, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787558077/assets/pas/images/260614bb-a00b-4ec8-b592-8e533005cf0e/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.13488,8.5572012",
+   "shop": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
+   "text": "19,95 € · dm Eschborn (8,8 km) · 1 Stück\nElly-Beinhorn-Straße 11, 65760 Eschborn\nIm Umkreis in 3 Filiale(n) vorrätig.",
+   "zeit": "2026-12-17T14:20:27.019Z"
+  },
+  {
+   "schluessel": "filiale:3118196:1434",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Balea Adventskalender 2026 XMAS Face Beauty Collection, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.13488,8.5572012",
+   "shop": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
+   "text": "24,95 € · dm Eschborn (8,8 km) · 1 Stück\nElly-Beinhorn-Straße 11, 65760 Eschborn\nIm Umkreis in 1 Filiale(n) vorrätig.",
+   "zeit": "2026-12-17T14:20:27.019Z"
+  },
   {
    "schluessel": "karte:me06-137",
    "art": "Karte",
@@ -168,28 +188,10 @@
    "link": "https://www.nike.com/de/launch/t/nike-tech-lil-yachty-fleece-apparel-collection-emea",
    "text": "Deep Royal Blue/University Red/Schwarz · 199,99 € · Start 09:11 Uhr",
    "zeit": "2026-12-16T08:14:22.442Z"
-  },
-  {
-   "schluessel": "drop:Nike Tech x Lil Yachty Fleece-Shorts (Herren):2026-12-16T08:11:00.000Z",
-   "art": "Drop",
-   "titel": "⏰ Drop gleich: Nike Tech x Lil Yachty Fleece-Shorts (Herren)",
-   "bild": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/3bfeef5b-71bd-463d-bc09-0e0568984de2/nike-tech%C2%A0x-lil-yachty-fleece-bekleidungskollektion%C2%A0%E2%80%93-erscheinungsdatum.jpg",
-   "link": "https://www.nike.com/de/launch/t/nike-tech-lil-yachty-fleece-apparel-collection-emea",
-   "text": "Deep Royal Blue/University Red/Schwarz · 149,99 € · Start 09:11 Uhr",
-   "zeit": "2026-12-16T08:14:22.442Z"
-  },
-  {
-   "schluessel": "drop:Nike Tech x Yachty Jacke mit durchgehendem Reißverschluss (Herren):2026-12-16T08:00:00.000Z",
-   "art": "Drop",
-   "titel": "⏰ Drop gleich: Nike Tech x Yachty Jacke mit durchgehendem Reißverschluss (Herren)",
-   "bild": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/3bfeef5b-71bd-463d-bc09-0e0568984de2/nike-tech%C2%A0x-lil-yachty-fleece-bekleidungskollektion%C2%A0%E2%80%93-erscheinungsdatum.jpg",
-   "link": "https://www.nike.com/de/launch/t/nike-tech-lil-yachty-fleece-apparel-collection-emea",
-   "text": "Deep Royal Blue/University Red/Schwarz · 199,99 € · Start 09:00 Uhr",
-   "zeit": "2026-12-16T06:31:21.299Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-17T14:05:18.052Z",
+  "stand": "2026-12-17T14:20:31.724Z",
   "filialen": 148,
   "produkte": [
    {
@@ -244,23 +246,39 @@
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787558077/assets/pas/images/260614bb-a00b-4ec8-b592-8e533005cf0e/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
     "link": "https://www.dm.de/p/d/3117665/alverde-naturkosmetik-adventskalender-2026-frohe-weihnachten",
     "begriff": "adventskalender",
-    "vorrat": []
+    "vorrat": [
+     {
+      "name": "dm Eschborn",
+      "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
+      "km": 8.8,
+      "lat": 50.13488,
+      "lon": 8.5572012,
+      "menge": 1
+     },
+     {
+      "name": "dm Rüsselsheim am Main",
+      "adresse": "Adam-Opel-Straße 59-61, 65428 Rüsselsheim am Main",
+      "km": 10.3,
+      "lat": 49.984061,
+      "lon": 8.430174,
+      "menge": 1
+     },
+     {
+      "name": "dm Eschborn",
+      "adresse": "Ginnheimer Straße 10-14, 65760 Eschborn",
+      "km": 10.4,
+      "lat": 50.1401538,
+      "lon": 8.5824016,
+      "menge": 3
+     }
+    ]
    },
    {
-    "dan": "3118716",
-    "name": "ebelin Adventskalender 2026 Haar-Accessoires Kids, 1 St",
-    "preis": 16.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787212152/assets/pas/images/79831d9b-bfc7-4d08-850a-96f72fa74d4e/ebelin-adventskalender-2026-haar-accessoires-kids",
-    "link": "https://www.dm.de/p/d/3118716/ebelin-adventskalender-2026-haar-accessoires-kids",
-    "begriff": "adventskalender",
-    "vorrat": []
-   },
-   {
-    "dan": "3162931",
-    "name": "Barebells Adventskalender 2026 Proteinriegel \"Twenty Four Days of Chocolate\", 1 St",
-    "preis": 59.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790203300/assets/pas/images/96a77283-9a84-4c15-ab1d-f40243cb72a0/barebells-adventskalender-2026-proteinriegel-twenty-four-days-of-chocolate",
-    "link": "https://www.dm.de/p/d/3162931/barebells-adventskalender-2026-proteinriegel-twenty-four-days-of-chocolate",
+    "dan": "3069876",
+    "name": "CRAZE Adventskalender 2026 Kinder Badezusätze Dinorex, 1 St",
+    "preis": 19.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790981517/assets/pas/images/5787aca2-9f6d-434c-9ef8-779fce620ecd/craze-adventskalender-2026-kinder-badezusaetze-dinorex",
+    "link": "https://www.dm.de/p/d/3069876/craze-adventskalender-2026-kinder-badezusaetze-dinorex",
     "begriff": "adventskalender",
     "vorrat": []
    },
@@ -274,6 +292,15 @@
     "vorrat": []
    },
    {
+    "dan": "3118676",
+    "name": "MAYBELLINE NEW YORK Adventskalender 2026 Happy Holidays, 1 St",
+    "preis": 52.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1795822881/assets/pas/images/bb70b2aa-3803-444c-9389-50b981a838b4/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "link": "https://www.dm.de/p/d/3118676/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
     "dan": "3118166",
     "name": "Balea Adventskalender 2026 Warm Wishes, 1 St",
     "preis": 16.95,
@@ -283,11 +310,11 @@
     "vorrat": []
    },
    {
-    "dan": "3118676",
-    "name": "MAYBELLINE NEW YORK Adventskalender 2026 Happy Holidays, 1 St",
-    "preis": 52.95,
-    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1795822881/assets/pas/images/bb70b2aa-3803-444c-9389-50b981a838b4/maybelline-new-york-adventskalender-2026-happy-holidays",
-    "link": "https://www.dm.de/p/d/3118676/maybelline-new-york-adventskalender-2026-happy-holidays",
+    "dan": "3162931",
+    "name": "Barebells Adventskalender 2026 Proteinriegel \"Twenty Four Days of Chocolate\", 1 St",
+    "preis": 59.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790203300/assets/pas/images/96a77283-9a84-4c15-ab1d-f40243cb72a0/barebells-adventskalender-2026-proteinriegel-twenty-four-days-of-chocolate",
+    "link": "https://www.dm.de/p/d/3162931/barebells-adventskalender-2026-proteinriegel-twenty-four-days-of-chocolate",
     "begriff": "adventskalender",
     "vorrat": []
    },
@@ -307,7 +334,16 @@
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1784083019/assets/pas/images/5dc5a57a-5749-4b89-80e4-d9a2bdd9f248/balea-adventskalender-2026-xmas-face-beauty-collection",
     "link": "https://www.dm.de/p/d/3118196/balea-adventskalender-2026-xmas-face-beauty-collection",
     "begriff": "beauty adventskalender",
-    "vorrat": []
+    "vorrat": [
+     {
+      "name": "dm Eschborn",
+      "adresse": "Elly-Beinhorn-Straße 11, 65760 Eschborn",
+      "km": 8.8,
+      "lat": 50.13488,
+      "lon": 8.5572012,
+      "menge": 1
+     }
+    ]
    }
   ]
  },
@@ -5681,6 +5717,15 @@
     "begriff": "new balance"
    },
    {
+    "titel": "New Balance 1906R",
+    "preis": 111.99,
+    "verfuegbar": true,
+    "url": "https://afew-store.com/products/new-balance-1906r-pink-chalk-silver-metallic",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/new-balance-1906r-pink-chalk-silver-metallic-u19063ft-footwear_20_3E_20sneaker.jpg?v=1782252527",
+    "laden": "afew-store.com",
+    "begriff": "new balance"
+   },
+   {
     "titel": "Gel-NYC 2.0",
     "preis": 112,
     "verfuegbar": true,
@@ -5762,20 +5807,20 @@
     "begriff": "samba"
    },
    {
-    "titel": "Adidas Samba OG W *Snake*",
-    "preis": 119,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/adidas-samba-og-w-snake-crew-white-earth-strata-maroon",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/cp3zilo9k2t-IH3980_Adidas_Samba-OG-W_Snake_Crew-White-Earth-Strata-Maroon_os-1.jpg?v=1765978912",
-    "laden": "asphaltgold.com",
-    "begriff": "samba"
-   },
-   {
     "titel": "Adidas Samba OG",
     "preis": 119,
     "verfuegbar": true,
     "url": "https://www.asphaltgold.com/products/adidas-samba-og-fox-brown-off-white-gum-4",
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/DuPB6FvkO9IZC9uLnZoz-JR0892-Adidas-Samba-OG-Fox-Brown-Off-White-Gum-4-os-1.jpg?v=1760624312",
+    "laden": "asphaltgold.com",
+    "begriff": "samba"
+   },
+   {
+    "titel": "Adidas Samba OG W *Snake*",
+    "preis": 119,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/adidas-samba-og-w-snake-crew-white-earth-strata-maroon",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/cp3zilo9k2t-IH3980_Adidas_Samba-OG-W_Snake_Crew-White-Earth-Strata-Maroon_os-1.jpg?v=1765978912",
     "laden": "asphaltgold.com",
     "begriff": "samba"
    },
@@ -5832,15 +5877,6 @@
     "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-tenabl-owhite-gum3-la2432-footwear_20_3E_20sneaker.jpg?v=1795475250",
     "laden": "afew-store.com",
     "begriff": "samba"
-   },
-   {
-    "titel": "New Balance 1890",
-    "preis": 119.99,
-    "verfuegbar": true,
-    "url": "https://afew-store.com/products/new-balance-1890-dark-silver-metallic",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/new-balance-1890-dark-silver-metallic-u18907ng-footwear_20_3E_20sneaker.jpg?v=1776377195",
-    "laden": "afew-store.com",
-    "begriff": "new balance"
    },
    {
     "titel": "Dunk Low Retro Premium",
