@@ -1,17 +1,11 @@
 {
- "stand": "2026-12-17T10:29:03.613Z",
+ "stand": "2026-12-17T18:01:42.503Z",
  "gesamt": {
-  "posts": 76,
-  "aufrufe": 16702,
-  "vorherAufrufe": 24285
+  "posts": 75,
+  "aufrufe": 16669,
+  "vorherAufrufe": 24374
  },
  "konten": {
-  "@zyx_7851": {
-   "n": 12,
-   "schnitt": 168,
-   "sehdauer": 2.1,
-   "vorher": 178
-  },
   "@giyuuu sama": {
    "n": 14,
    "schnitt": 356,
@@ -32,26 +26,32 @@
   },
   "@futureflowx3": {
    "n": 11,
-   "schnitt": 491,
+   "schnitt": 492,
    "sehdauer": 4.3,
    "vorher": 604
   },
   "@futureflowxx": {
    "n": 11,
-   "schnitt": 265,
-   "sehdauer": 3.8,
+   "schnitt": 268,
+   "sehdauer": 3.9,
    "vorher": 385
+  },
+  "@zyx_7851": {
+   "n": 11,
+   "schnitt": 177,
+   "sehdauer": 2.2,
+   "vorher": 185
   }
  },
  "formate": {
   "quiz": {
-   "n": 26,
-   "schnitt": 269,
+   "n": 25,
+   "schnitt": 277,
    "sehdauer": 1
   },
   "horror": {
    "n": 50,
-   "schnitt": 194,
+   "schnitt": 195,
    "sehdauer": 5.9
   }
  },
@@ -63,15 +63,15 @@
   }
  },
  "zeiten": {
-  "abends": {
-   "n": 15,
-   "schnitt": 149,
-   "sehdauer": 2.3
-  },
   "nachts": {
    "n": 61,
-   "schnitt": 237,
+   "schnitt": 238,
    "sehdauer": 4.7
+  },
+  "abends": {
+   "n": 14,
+   "schnitt": 155,
+   "sehdauer": 2.3
   }
  },
  "top": [
@@ -172,12 +172,12 @@
   }
  },
  "schritte": [
-  "@futureflowx3 läuft am besten (Ø 491) - neue Ideen dort zuerst testen.",
+  "@futureflowx3 läuft am besten (Ø 492) - neue Ideen dort zuerst testen.",
   "Stärkstes Geschichten-Muster: „akte“ (Ø 209) - der Skript-Bot nimmt es automatisch öfter.",
-  "Beste Tageszeit: nachts (Ø 237).",
+  "Beste Tageszeit: nachts (Ø 238).",
   "Ø Sehdauer nur 4.2 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
   "Trick-Radar: „Regel-Hook (Wenn …, geh nicht ran / renn)“ bremst (x0.78, 21 Videos).",
-  "Deckel: @zyx_7851 (~167), @futureflowx3 (~609) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Deckel: @futureflowx3 (~609) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
   "Ohne Aufrufe: @desk.rebel (6 von 18), @purivelle.785 (8 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
@@ -262,13 +262,6 @@
   }
  ],
  "deckel": {
-  "@zyx_7851": {
-   "posts": 16,
-   "tot": 1,
-   "median": 167,
-   "hoechst": 234,
-   "gedeckelt": true
-  },
   "@futureflowxx": {
    "posts": 15,
    "tot": 2,
@@ -280,7 +273,7 @@
    "posts": 15,
    "tot": 1,
    "median": 609,
-   "hoechst": 730,
+   "hoechst": 731,
    "gedeckelt": true
   },
   "@giyuuu sama": {
@@ -302,6 +295,13 @@
    "tot": 8,
    "median": 120,
    "hoechst": 144,
+   "gedeckelt": false
+  },
+  "@zyx_7851": {
+   "posts": 15,
+   "tot": 1,
+   "median": 168,
+   "hoechst": 239,
    "gedeckelt": false
   }
  },
