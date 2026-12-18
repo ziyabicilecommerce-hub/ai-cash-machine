@@ -1,6 +1,11 @@
 {
- "stand": "2026-12-17T09:34:22.035Z",
+ "stand": "2026-12-18T09:27:31.218Z",
  "themen": [
+  {
+   "thema": "Nebel auf der Landstraße",
+   "quelle": "welt (Indien, Tokio)",
+   "inspiration": ""
+  },
   {
    "thema": "Adventskalender mit einem Türchen zu viel",
    "inspiration": "",
@@ -10,79 +15,74 @@
    "thema": "Weihnachtsmarkt nach Mitternacht",
    "inspiration": "",
    "quelle": "saison"
-  },
-  {
-   "thema": "Silvesterrakete, die zurückkommt",
-   "inspiration": "",
-   "quelle": "saison"
   }
  ],
  "radar": {
   "wiki": [
    {
+    "name": "Spukhaus",
+    "thema": "Die neue Wohnung war zu billig",
+    "anstieg": 1.09,
+    "proTag": 175
+   },
+   {
     "name": "Analog Horror",
     "thema": "Eine alte Notfallsendung im Fernsehen",
-    "anstieg": 1.15,
-    "proTag": 864
+    "anstieg": 1.09,
+    "proTag": 820
    },
    {
     "name": "Stromausfall",
     "thema": "Stromausfall, aber ein Zimmer bleibt hell",
-    "anstieg": 1.08,
-    "proTag": 202
-   },
-   {
-    "name": "Uncanny Valley",
-    "thema": "Ein Gesicht, das fast menschlich ist",
-    "anstieg": 1.07,
-    "proTag": 1873
+    "anstieg": 1.05,
+    "proTag": 196
    },
    {
     "name": "Schattenmenschen",
     "thema": "Ein Schatten ohne Menschen dazu",
-    "anstieg": 1.06,
-    "proTag": 453
-   },
-   {
-    "name": "Spukhaus",
-    "thema": "Die neue Wohnung war zu billig",
-    "anstieg": 1.05,
-    "proTag": 168
-   },
-   {
-    "name": "Black-eyed Children",
-    "thema": "Zwei Kinder wollen nachts rein",
-    "anstieg": 1.05,
-    "proTag": 220
-   },
-   {
-    "name": "Nahtoderfahrung",
-    "thema": "Am Ende des Tunnels wartet jemand",
-    "anstieg": 1.05,
-    "proTag": 552
-   },
-   {
-    "name": "Mothman",
-    "thema": "Rote Augen auf der Brücke",
     "anstieg": 1.03,
-    "proTag": 1225
+    "proTag": 440
    },
    {
     "name": "Friedhof",
     "thema": "Ein frisches Grab mit meinem Namen",
     "anstieg": 1.03,
-    "proTag": 251
+    "proTag": 248
    },
    {
-    "name": "Schlafparalyse",
-    "thema": "Schlafparalyse: jemand sitzt nachts auf meiner Brust",
-    "anstieg": 1,
-    "proTag": 972
+    "name": "Backrooms",
+    "thema": "Endlose gelbe Flure hinter einer normalen Tür",
+    "anstieg": 1.02,
+    "proTag": 3667
+   },
+   {
+    "name": "Vollmond",
+    "thema": "Vollmondnacht, der Hund heult",
+    "anstieg": 1.02,
+    "proTag": 297
+   },
+   {
+    "name": "Uncanny Valley",
+    "thema": "Ein Gesicht, das fast menschlich ist",
+    "anstieg": 1.01,
+    "proTag": 1783
+   },
+   {
+    "name": "Mothman",
+    "thema": "Rote Augen auf der Brücke",
+    "anstieg": 0.97,
+    "proTag": 1150
+   },
+   {
+    "name": "Moderne Sagen",
+    "thema": "Die Sage aus meiner Kindheit stimmt",
+    "anstieg": 0.97,
+    "proTag": 606
    }
   ],
   "himmel": {
    "vollmond": false,
-   "kp": 1.33,
+   "kp": 1.67,
    "polarlicht": false,
    "nasa": ""
   },
@@ -92,28 +92,28 @@
    "en": []
   },
   "trendsDE": [
-   "vincent kompany",
-   "21. dezember",
-   "u-boot",
-   "energiewende",
-   "vereinte nationen",
-   "gregor deschwanden",
-   "wohngeld",
-   "boris pistorius",
-   "mieterschutz",
-   "scheuer"
+   "grand theft auto",
+   "jack doohan",
+   "ticketmaster",
+   "mikrobiom",
+   "döbeln",
+   "gaby köster",
+   "bruno mars frankfurt",
+   "krim-brücke",
+   "krieg ukraine news",
+   "mein lokal, dein lokal"
   ],
   "trendsUS": [
-   "on",
-   "clavicular",
-   "from season 5",
-   "india national cricket team vs sri lanka national cricket team",
-   "keke palmer",
-   "chipotle",
-   "荣梓杉",
-   "mexican",
-   "avengers doomsday post credit scene",
-   "tobey maguire doomsday"
+   "madeleine frank reeves",
+   "xqc",
+   "olivia munn",
+   "owen wilson",
+   "andrew garfield",
+   "cillian murphy",
+   "hugh jackman",
+   "11",
+   "florence pugh",
+   "sicario"
   ],
   "welt": [
    {
@@ -121,118 +121,113 @@
     "flagge": "🇨🇳",
     "horror": [
      {
-      "name": "Analog Horror",
-      "anstieg": 1.17,
-      "proTag": 28
-     },
-     {
-      "name": "Uncanny Valley",
-      "anstieg": 1.08,
-      "proTag": 83
-     },
-     {
-      "name": "Klartraum",
+      "name": "Nebel",
       "anstieg": 1.08,
       "proTag": 27
      },
      {
-      "name": "Schlafparalyse",
-      "anstieg": 0.93,
-      "proTag": 96
+      "name": "SCP",
+      "anstieg": 1.04,
+      "proTag": 134
      },
      {
-      "name": "Liminal Spaces",
-      "anstieg": 0.91,
-      "proTag": 32
+      "name": "Uncanny Valley",
+      "anstieg": 1,
+      "proTag": 77
+     },
+     {
+      "name": "Polarlicht",
+      "anstieg": 0.92,
+      "proTag": 93
+     },
+     {
+      "name": "Klartraum",
+      "anstieg": 0.89,
+      "proTag": 22
      }
     ],
     "trends": [
-     "2026中美元首外交的四城印记",
-     "特朗普对赖清德发出严重警告",
-     "羊年春晚官宣",
-     "体现在全球治理中的大国担当",
-     "两家人错养孩子3年半已换回"
+     "G20迈阿密峰会上的中美互动",
+     "央企高管给准女婿透内幕双双获刑",
+     "一下雪就停课 孩子真的变娇气了吗",
+     "“三农”发展新成效",
+     "林肯把豪华车卖进15万元级仍没销量"
     ],
     "quelle": [
      "wikipedia-zh",
      "baidu"
     ],
-    "gemessen": 14
+    "gemessen": 15
    },
    {
     "name": "Indien",
     "flagge": "🇮🇳",
     "horror": [
      {
-      "name": "Friedhof",
-      "anstieg": 2.03,
-      "proTag": 6
+      "name": "Nebel",
+      "anstieg": 1.97,
+      "proTag": 11
      },
      {
       "name": "Exorzismus",
-      "anstieg": 1.4,
-      "proTag": 5
+      "anstieg": 1.47,
+      "proTag": 6
      },
      {
       "name": "Geister",
-      "anstieg": 1.07,
-      "proTag": 30
-     },
-     {
-      "name": "Nebel",
-      "anstieg": 1.04,
-      "proTag": 6
+      "anstieg": 1.01,
+      "proTag": 29
      }
     ],
     "trends": [
-     "clat 2027 result date",
-     "திருட்டு",
-     "rishad hossain",
-     "पृथ्वी शॉ",
-     "gold silver outlook december 2026"
+     "সূর্য কান্ত",
+     "സൗദി അറേബ്യ",
+     "asa tribe cricketer",
+     "u19 t20 asia cup",
+     "ಜ್ಯೋತಿಷ್ಯ"
     ],
     "quelle": [
      "wikipedia-hi",
      "google-trends"
     ],
-    "gemessen": 4
+    "gemessen": 3
    },
    {
     "name": "Tokio",
     "flagge": "🇯🇵",
     "horror": [
      {
+      "name": "Nebel",
+      "anstieg": 1.91,
+      "proTag": 155
+     },
+     {
       "name": "Nahtoderfahrung",
-      "anstieg": 1.28,
+      "anstieg": 1.29,
       "proTag": 81
      },
      {
-      "name": "Uncanny Valley",
-      "anstieg": 1.15,
-      "proTag": 180
-     },
-     {
       "name": "Analog Horror",
-      "anstieg": 1.14,
-      "proTag": 44
+      "anstieg": 1.2,
+      "proTag": 47
      },
      {
-      "name": "SCP",
-      "anstieg": 1.13,
-      "proTag": 317
+      "name": "Uncanny Valley",
+      "anstieg": 1.18,
+      "proTag": 185
      },
      {
-      "name": "Schattenmenschen",
-      "anstieg": 1.11,
-      "proTag": 23
+      "name": "Backrooms",
+      "anstieg": 1.15,
+      "proTag": 337
      }
     ],
     "trends": [
-     "伊藤沙莉",
-     "冠番組",
-     "ตรวจหวย",
-     "stray kids skz-replay 2026 pt.2",
-     "じゃがりこピザポテト味"
+     "ニデック",
+     "忘年会",
+     "羽田次郎",
+     "jr東海",
+     "それスノ"
     ],
     "quelle": [
      "wikipedia-ja",
@@ -245,43 +240,43 @@
     "flagge": "🇫🇷",
     "horror": [
      {
-      "name": "Wendigo",
+      "name": "Doppelgänger",
+      "anstieg": 1.3,
+      "proTag": 109
+     },
+     {
+      "name": "Nahtoderfahrung",
       "anstieg": 1.16,
-      "proTag": 145
+      "proTag": 100
      },
      {
       "name": "Mimic",
       "anstieg": 1.15,
-      "proTag": 24
+      "proTag": 23
      },
      {
       "name": "Friedhof",
-      "anstieg": 1.13,
+      "anstieg": 1.11,
       "proTag": 34
      },
      {
-      "name": "Schlafparalyse",
-      "anstieg": 1.11,
-      "proTag": 90
-     },
-     {
-      "name": "Backrooms",
-      "anstieg": 1.04,
-      "proTag": 139
+      "name": "Nebel",
+      "anstieg": 1.1,
+      "proTag": 52
      }
     ],
     "trends": [
-     "conducteur",
-     "didier deschamps",
-     "défense antimissile",
-     "19 décembre",
-     "sylvie tellier"
+     "alsace",
+     "fuite de gaz",
+     "gianni infantino",
+     "péninsule de crimée",
+     "michael durrell"
     ],
     "quelle": [
      "wikipedia-fr",
      "google-trends"
     ],
-    "gemessen": 23
+    "gemessen": 22
    },
    {
     "name": "New York",
@@ -289,36 +284,36 @@
     "horror": [
      {
       "name": "Analog Horror",
-      "anstieg": 1.14,
-      "proTag": 844
-     },
-     {
-      "name": "Uncanny Valley",
       "anstieg": 1.09,
-      "proTag": 1671
-     },
-     {
-      "name": "Nahtoderfahrung",
-      "anstieg": 1.07,
-      "proTag": 492
+      "proTag": 803
      },
      {
       "name": "Stromausfall",
-      "anstieg": 1.07,
-      "proTag": 174
+      "anstieg": 1.05,
+      "proTag": 173
+     },
+     {
+      "name": "Spukhaus",
+      "anstieg": 1.04,
+      "proTag": 158
      },
      {
       "name": "Schattenmenschen",
-      "anstieg": 1.06,
-      "proTag": 453
+      "anstieg": 1.03,
+      "proTag": 440
+     },
+     {
+      "name": "Friedhof",
+      "anstieg": 1.03,
+      "proTag": 214
      }
     ],
     "trends": [
-     "spectrum",
-     "spectrum outage",
-     "avengers secret wars",
-     "andrew garfield",
-     "laguardia airport"
+     "tiktok",
+     "simu liu",
+     "fantastic four",
+     "viola davis",
+     "roblox replay"
     ],
     "quelle": [
      "wikipedia-en",
@@ -329,9 +324,10 @@
   ],
   "weltweit": [
    {
-    "name": "Friedhof",
+    "name": "Nebel",
     "wo": [
-     "Indien"
+     "Indien",
+     "Tokio"
     ]
    },
    {
@@ -344,6 +340,18 @@
     "name": "Nahtoderfahrung",
     "wo": [
      "Tokio"
+    ]
+   },
+   {
+    "name": "Analog Horror",
+    "wo": [
+     "Tokio"
+    ]
+   },
+   {
+    "name": "Doppelgänger",
+    "wo": [
+     "Paris"
     ]
    }
   ]
