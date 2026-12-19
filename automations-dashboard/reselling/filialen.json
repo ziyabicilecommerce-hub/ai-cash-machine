@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T14:54:56.408Z",
+ "stand": "2026-12-19T15:08:30.646Z",
  "filialen": [
   {
    "nummer": "1501",
@@ -152,16 +152,6 @@
    "km": 10.6
   },
   {
-   "nummer": "2040",
-   "id": "D3D0",
-   "name": "dm Frankfurt am Main",
-   "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
-   "ort": "Frankfurt am Main",
-   "lat": 50.1086268,
-   "lon": 8.6273783,
-   "km": 10.9
-  },
-  {
    "nummer": "1433",
    "id": "D2BH",
    "name": "dm Wiesbaden",
@@ -169,6 +159,16 @@
    "ort": "Wiesbaden",
    "lat": 50.057082,
    "lon": 8.33478,
+   "km": 10.9
+  },
+  {
+   "nummer": "2040",
+   "id": "D3D0",
+   "name": "dm Frankfurt am Main",
+   "adresse": "Europa-Allee 130, 60486 Frankfurt am Main",
+   "ort": "Frankfurt am Main",
+   "lat": 50.1086268,
+   "lon": 8.6273783,
    "km": 10.9
   },
   {
@@ -292,16 +292,6 @@
    "km": 14.7
   },
   {
-   "nummer": "1423",
-   "id": "D2B7",
-   "name": "dm Frankfurt am Main",
-   "adresse": "Hedderichstraße 47-49, 60594 Frankfurt am Main",
-   "ort": "Frankfurt am Main",
-   "lat": 50.100472,
-   "lon": 8.687001,
-   "km": 14.7
-  },
-  {
    "nummer": "1284",
    "id": "D25C",
    "name": "dm Niedernhausen",
@@ -309,6 +299,16 @@
    "ort": "Niedernhausen",
    "lat": 50.152491,
    "lon": 8.3267384,
+   "km": 14.7
+  },
+  {
+   "nummer": "1423",
+   "id": "D2B7",
+   "name": "dm Frankfurt am Main",
+   "adresse": "Hedderichstraße 47-49, 60594 Frankfurt am Main",
+   "ort": "Frankfurt am Main",
+   "lat": 50.100472,
+   "lon": 8.687001,
    "km": 14.7
   },
   {
@@ -342,6 +342,16 @@
    "km": 15
   },
   {
+   "nummer": "1274",
+   "id": "D252",
+   "name": "dm Frankfurt am Main",
+   "adresse": "Große Friedberger Straße 7-11, 60313 Frankfurt am Main",
+   "ort": "Frankfurt am Main",
+   "lat": 50.115108,
+   "lon": 8.686201,
+   "km": 15.1
+  },
+  {
    "nummer": "2491",
    "id": "D47J",
    "name": "dm Frankfurt am Main",
@@ -359,16 +369,6 @@
    "ort": "Frankfurt am Main",
    "lat": 50.1032747,
    "lon": 8.691264,
-   "km": 15.1
-  },
-  {
-   "nummer": "1274",
-   "id": "D252",
-   "name": "dm Frankfurt am Main",
-   "adresse": "Große Friedberger Straße 7-11, 60313 Frankfurt am Main",
-   "ort": "Frankfurt am Main",
-   "lat": 50.115108,
-   "lon": 8.686201,
    "km": 15.1
   },
   {
@@ -512,6 +512,16 @@
    "km": 17.6
   },
   {
+   "nummer": "667",
+   "id": "D13J",
+   "name": "dm Wiesbaden",
+   "adresse": "Langgasse 19, 65183 Wiesbaden",
+   "ort": "Wiesbaden",
+   "lat": 50.083781,
+   "lon": 8.239718,
+   "km": 17.7
+  },
+  {
    "nummer": "1430",
    "id": "D2BE",
    "name": "dm Groß-Gerau",
@@ -529,16 +539,6 @@
    "ort": "Wiesbaden",
    "lat": 50.0817484,
    "lon": 8.2398509,
-   "km": 17.7
-  },
-  {
-   "nummer": "667",
-   "id": "D13J",
-   "name": "dm Wiesbaden",
-   "adresse": "Langgasse 19, 65183 Wiesbaden",
-   "ort": "Wiesbaden",
-   "lat": 50.083781,
-   "lon": 8.239718,
    "km": 17.7
   },
   {
@@ -632,16 +632,6 @@
    "km": 19.6
   },
   {
-   "nummer": "2146",
-   "id": "D3HA",
-   "name": "dm Bad Homburg v. d. Höhe",
-   "adresse": "Louisenstraße 14-16, 61348 Bad Homburg v. d. Höhe",
-   "ort": "Bad Homburg v. d. Höhe",
-   "lat": 50.2287063,
-   "lon": 8.6128755,
-   "km": 19.8
-  },
-  {
    "nummer": "1074",
    "id": "D1KI",
    "name": "dm Bad Homburg v. d. Höhe",
@@ -649,6 +639,16 @@
    "ort": "Bad Homburg v. d. Höhe",
    "lat": 50.226678,
    "lon": 8.616663,
+   "km": 19.8
+  },
+  {
+   "nummer": "2146",
+   "id": "D3HA",
+   "name": "dm Bad Homburg v. d. Höhe",
+   "adresse": "Louisenstraße 14-16, 61348 Bad Homburg v. d. Höhe",
+   "ort": "Bad Homburg v. d. Höhe",
+   "lat": 50.2287063,
+   "lon": 8.6128755,
    "km": 19.8
   },
   {
@@ -692,16 +692,6 @@
    "km": 20.4
   },
   {
-   "nummer": "517",
-   "id": "D0LD",
-   "name": "dm Offenbach am Main",
-   "adresse": "Hartmannstraße 16, 63071 Offenbach am Main",
-   "ort": "Offenbach am Main",
-   "lat": 50.0890642,
-   "lon": 8.7725265,
-   "km": 20.5
-  },
-  {
    "nummer": "2004",
    "id": "D3BC",
    "name": "dm Frankfurt am Main",
@@ -709,6 +699,16 @@
    "ort": "Frankfurt am Main",
    "lat": 50.1445197,
    "lon": 8.748975,
+   "km": 20.5
+  },
+  {
+   "nummer": "517",
+   "id": "D0LD",
+   "name": "dm Offenbach am Main",
+   "adresse": "Hartmannstraße 16, 63071 Offenbach am Main",
+   "ort": "Offenbach am Main",
+   "lat": 50.0890642,
+   "lon": 8.7725265,
    "km": 20.5
   },
   {
@@ -952,16 +952,6 @@
    "km": 28.4
   },
   {
-   "nummer": "2586",
-   "id": "D4BI",
-   "name": "dm Hanau",
-   "adresse": "Otto-Hahn Straße 18, 63456 Hanau",
-   "ort": "Hanau",
-   "lat": 50.1126668,
-   "lon": 8.8954827,
-   "km": 29.6
-  },
-  {
    "nummer": "1809",
    "id": "D339",
    "name": "dm Rosbach v. d. Höhe",
@@ -969,6 +959,16 @@
    "ort": "Rosbach v. d. Höhe",
    "lat": 50.299585,
    "lon": 8.6951483,
+   "km": 29.6
+  },
+  {
+   "nummer": "2586",
+   "id": "D4BI",
+   "name": "dm Hanau",
+   "adresse": "Otto-Hahn Straße 18, 63456 Hanau",
+   "ort": "Hanau",
+   "lat": 50.1126668,
+   "lon": 8.8954827,
    "km": 29.6
   },
   {
@@ -1112,16 +1112,6 @@
    "km": 34.3
   },
   {
-   "nummer": "2078",
-   "id": "D3EE",
-   "name": "dm Friedberg (Hessen)",
-   "adresse": "Kaiserstraße 64-66, 61169 Friedberg (Hessen)",
-   "ort": "Friedberg (Hessen)",
-   "lat": 50.3376097,
-   "lon": 8.7542159,
-   "km": 35.4
-  },
-  {
    "nummer": "2474",
    "id": "D472",
    "name": "dm Friedberg (Hessen)",
@@ -1129,6 +1119,16 @@
    "ort": "Friedberg (Hessen)",
    "lat": 50.3359916,
    "lon": 8.7605015,
+   "km": 35.4
+  },
+  {
+   "nummer": "2078",
+   "id": "D3EE",
+   "name": "dm Friedberg (Hessen)",
+   "adresse": "Kaiserstraße 64-66, 61169 Friedberg (Hessen)",
+   "ort": "Friedberg (Hessen)",
+   "lat": 50.3376097,
+   "lon": 8.7542159,
    "km": 35.4
   },
   {
@@ -1332,16 +1332,6 @@
    "km": 45.6
   },
   {
-   "nummer": "2161",
-   "id": "D3I1",
-   "name": "dm Limburg a. d. Lahn",
-   "adresse": "Neumarkt 11, 65549 Limburg a. d. Lahn",
-   "ort": "Limburg a. d. Lahn",
-   "lat": 50.3866709,
-   "lon": 8.0634851,
-   "km": 46.4
-  },
-  {
    "nummer": "1465",
    "id": "D2D1",
    "name": "dm Limburg a. d. Lahn",
@@ -1349,6 +1339,16 @@
    "ort": "Limburg a. d. Lahn",
    "lat": 50.3838996,
    "lon": 8.0569491,
+   "km": 46.4
+  },
+  {
+   "nummer": "2161",
+   "id": "D3I1",
+   "name": "dm Limburg a. d. Lahn",
+   "adresse": "Neumarkt 11, 65549 Limburg a. d. Lahn",
+   "ort": "Limburg a. d. Lahn",
+   "lat": 50.3866709,
+   "lon": 8.0634851,
    "km": 46.4
   },
   {
