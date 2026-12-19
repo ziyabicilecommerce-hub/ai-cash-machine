@@ -120,21 +120,28 @@ async function rufeGithubModelsAuf(promptBody) {
   // 17.12.: viele Workflows setzen nur GH_TOKEN (für die gh-CLI) - dasselbe Token, also auch das nehmen
   const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
   if (!token || !process.env.GITHUB_ACTIONS) throw new Error('kein GITHUB_TOKEN im Lauf');
-  const body = JSON.stringify({ ...JSON.parse(promptBody), model: process.env.GITHUB_MODELS_MODELL || 'openai/gpt-4.1-mini' });
-  let res;
-  for (let versuch = 0; versuch < 3; versuch++) {
-    res = await fetch('https://models.github.ai/inference/chat/completions', {
-      method: 'POST', signal: AbortSignal.timeout(90000),
-      headers: { 'content-type': 'application/json', accept: 'application/vnd.github+json', authorization: `Bearer ${token}` },
-      body,
-    });
-    if (res.status !== 429) break;
-    await new Promise((resolve) => setTimeout(resolve, 5000 * (versuch + 1)));
+  // 19.12.: kennt GitHub ein Modell nicht mehr (400/404), das nächste aus der Liste probieren
+  const modelle = [...new Set([process.env.GITHUB_MODELS_MODELL, 'openai/gpt-4.1-mini', 'openai/gpt-4o-mini', 'meta/llama-3.3-70b-instruct'].filter(Boolean))];
+  let letzterFehler = '';
+  for (const model of modelle) {
+    const body = JSON.stringify({ ...JSON.parse(promptBody), model });
+    let res;
+    for (let versuch = 0; versuch < 3; versuch++) {
+      res = await fetch('https://models.github.ai/inference/chat/completions', {
+        method: 'POST', signal: AbortSignal.timeout(90000),
+        headers: { 'content-type': 'application/json', accept: 'application/vnd.github+json', authorization: `Bearer ${token}` },
+        body,
+      });
+      if (res.status !== 429) break;
+      await new Promise((resolve) => setTimeout(resolve, 5000 * (versuch + 1)));
+    }
+    const data = await res.json().catch(() => ({}));
+    const antwort = data.choices?.[0]?.message?.content || '';
+    if (res.ok && antwort) return { antwort, usage: data.usage };
+    letzterFehler = `GitHub-Models-Fehler ${res.status} (${model}): ${String(data?.error?.message || data?.message || 'leere Antwort').slice(0, 160)}`;
+    if (res.status !== 400 && res.status !== 404) break;   // nur bei unbekanntem Modell ein anderes probieren
   }
-  const data = await res.json().catch(() => ({}));
-  const antwort = data.choices?.[0]?.message?.content || '';
-  if (!res.ok || !antwort) throw new Error(`GitHub-Models-Fehler ${res.status}: ${String(data?.error?.message || data?.message || 'leere Antwort').slice(0, 160)}`);
-  return { antwort, usage: data.usage };
+  throw new Error(letzterFehler);
 }
 
 export async function askKI(prompt, { maxTokens = 1500, system } = {}) {
@@ -153,7 +160,8 @@ export async function askKI(prompt, { maxTokens = 1500, system } = {}) {
   let ergebnis;
   const fehler = [];
   for (const [name, aufruf] of [['Pollinations', rufePollinationsAuf], ['LLM7', rufeLlm7Auf], ['GitHub Models', rufeGithubModelsAuf]]) {
-    try { ergebnis = await aufruf(body); break; } catch (e) { fehler.push(`${name}: ${e.message}`); }
+    // 19.12.: jeden Ausfall einzeln und kurz protokollieren - die Sammelmeldung wurde in Skripten abgeschnitten
+    try { ergebnis = await aufruf(body); break; } catch (e) { fehler.push(`${name}: ${e.message}`); console.log(`[ki] ${name}: ${String(e.message).slice(0, 200)} - nächster Anbieter`); }
   }
   if (!ergebnis) {
     // Letztes Sicherheitsnetz: eigene KI im GitHub-Lauf (kostenlos, ohne Limit).
