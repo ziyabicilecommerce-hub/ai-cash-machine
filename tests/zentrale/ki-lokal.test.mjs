@@ -34,3 +34,30 @@ test('askKI: Pollinations 402 + LLM7-Limit -> eigene KI antwortet', async () => 
   } finally { globalThis.fetch = echt; delete process.env.OLLAMA_URL; }
   assert.equal(lokalBereit(), false);
 });
+
+// 19.12.: Podcast fiel trotz "models: read" aus - GitHub Models nimmt jetzt auch GH_TOKEN und probiert bei
+// unbekanntem Modell (400/404) das nächste aus der Liste.
+test('askKI: GitHub Models mit GH_TOKEN, unbekanntes Modell -> nächstes Modell', async () => {
+  const alt = { GITHUB_ACTIONS: process.env.GITHUB_ACTIONS, GITHUB_TOKEN: process.env.GITHUB_TOKEN, GH_TOKEN: process.env.GH_TOKEN, GITHUB_MODELS_MODELL: process.env.GITHUB_MODELS_MODELL };
+  process.env.GITHUB_ACTIONS = 'true'; delete process.env.GITHUB_TOKEN; process.env.GH_TOKEN = 'test-token'; delete process.env.GITHUB_MODELS_MODELL;
+  process.env.POLLINATIONS_MAX_TOKENS_PRO_TAG = '0';
+  const echt = globalThis.fetch, modelle = [];
+  globalThis.fetch = async (url, o = {}) => {
+    if (String(url).includes('pollinations')) return new Response('{"error":{"message":"Invalid model"}}', { status: 400 });
+    if (String(url).includes('llm7')) return new Response('{"error":"down"}', { status: 503 });
+    if (String(url).includes('models.github.ai')) {
+      const { model } = JSON.parse(o.body); modelle.push([model, o.headers.authorization]);
+      if (model === 'openai/gpt-4.1-mini') return new Response('{"error":{"message":"Unknown model"}}', { status: 400 });
+      return new Response(JSON.stringify({ choices: [{ message: { content: 'Hallo von GitHub' } }] }));
+    }
+    return echt(url, o);
+  };
+  try {
+    const { askKI } = await import('../../automations/lib/ki.mjs');
+    assert.equal(await askKI('Sag hallo'), 'Hallo von GitHub');
+    assert.deepEqual(modelle, [['openai/gpt-4.1-mini', 'Bearer test-token'], ['openai/gpt-4o-mini', 'Bearer test-token']]);
+  } finally {
+    globalThis.fetch = echt;
+    for (const [k, v] of Object.entries(alt)) { if (v === undefined) delete process.env[k]; else process.env[k] = v; }
+  }
+});
