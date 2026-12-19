@@ -1,17 +1,11 @@
 {
- "stand": "2026-12-19T15:09:16.225Z",
+ "stand": "2026-12-19T19:16:04.561Z",
  "gesamt": {
   "posts": 86,
-  "aufrufe": 25123,
-  "vorherAufrufe": 21360
+  "aufrufe": 25040,
+  "vorherAufrufe": 21367
  },
  "konten": {
-  "@zyx_7851": {
-   "n": 13,
-   "schnitt": 210,
-   "sehdauer": 2.3,
-   "vorher": 153
-  },
   "@giyuuu sama": {
    "n": 15,
    "schnitt": 364,
@@ -22,7 +16,7 @@
    "n": 15,
    "schnitt": 62,
    "sehdauer": 17.2,
-   "vorher": 68
+   "vorher": 73
   },
   "@purivelle.785": {
    "n": 15,
@@ -38,15 +32,21 @@
   },
   "@futureflowxx": {
    "n": 14,
-   "schnitt": 304,
+   "schnitt": 305,
    "sehdauer": 5.1,
    "vorher": 371
+  },
+  "@zyx_7851": {
+   "n": 13,
+   "schnitt": 203,
+   "sehdauer": 2.1,
+   "vorher": 153
   }
  },
  "formate": {
   "quiz": {
    "n": 28,
-   "schnitt": 292,
+   "schnitt": 289,
    "sehdauer": 1
   },
   "horror": {
@@ -65,8 +65,8 @@
  "zeiten": {
   "abends": {
    "n": 16,
-   "schnitt": 185,
-   "sehdauer": 2.4
+   "schnitt": 179,
+   "sehdauer": 2.3
   },
   "nachts": {
    "n": 70,
@@ -103,7 +103,7 @@
   "Stärkstes Geschichten-Muster: „akte“ (Ø 303) - der Skript-Bot nimmt es automatisch öfter.",
   "Beste Tageszeit: nachts (Ø 317).",
   "Trick-Radar: „Regel-Hook (Wenn …, geh nicht ran / renn)“ bremst (x0.78, 21 Videos).",
-  "Deckel: @futureflowx3 (~684) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Deckel: @futureflowx3 (~684), @zyx_7851 (~234) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
   "Ohne Aufrufe: @desk.rebel (7 von 18), @purivelle.785 (9 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
@@ -139,14 +139,14 @@
   },
   {
    "trick": "Uhrzeit (3 Uhr, 3:12)",
-   "n": 33,
+   "n": 31,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 33
+   "ueber": 35
   },
   {
    "trick": "Zahl im ersten Satz",
-   "n": 200,
+   "n": 194,
    "faktor": 1,
    "ohne": 0.9,
    "ueber": 45
@@ -195,13 +195,6 @@
   }
  ],
  "deckel": {
-  "@zyx_7851": {
-   "posts": 17,
-   "tot": 1,
-   "median": 218,
-   "hoechst": 243,
-   "gedeckelt": false
-  },
   "@giyuuu sama": {
    "posts": 18,
    "tot": 2,
@@ -236,6 +229,13 @@
    "median": 295,
    "hoechst": 444,
    "gedeckelt": false
+  },
+  "@zyx_7851": {
+   "posts": 17,
+   "tot": 2,
+   "median": 234,
+   "hoechst": 249,
+   "gedeckelt": true
   }
  },
  "vorrat": {
