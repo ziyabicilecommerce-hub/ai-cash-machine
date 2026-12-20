@@ -1,80 +1,87 @@
 {
- "stand": "2026-12-19T23:58:55.462Z",
+ "stand": "2026-12-20T05:35:38.385Z",
  "gesamt": {
-  "posts": 83,
-  "aufrufe": 25176,
-  "vorherAufrufe": 21628
+  "posts": 81,
+  "aufrufe": 26424,
+  "vorherAufrufe": 21317
  },
  "konten": {
-  "@futureflowx3": {
-   "n": 14,
-   "schnitt": 774,
-   "sehdauer": 4.7,
-   "vorher": 567
-  },
-  "@futureflowxx": {
-   "n": 14,
-   "schnitt": 305,
-   "sehdauer": 5.1,
-   "vorher": 371
-  },
-  "@giyuuu sama": {
-   "n": 14,
-   "schnitt": 398,
-   "sehdauer": 0,
-   "vorher": 420
-  },
-  "@desk.rebel": {
-   "n": 14,
-   "schnitt": 58,
-   "sehdauer": 19,
-   "vorher": 74
-  },
-  "@purivelle.785": {
-   "n": 14,
-   "schnitt": 76,
-   "sehdauer": 10,
-   "vorher": 26
-  },
   "@zyx_7851": {
    "n": 13,
    "schnitt": 203,
    "sehdauer": 2.1,
    "vorher": 153
+  },
+  "@giyuuu sama": {
+   "n": 14,
+   "schnitt": 436,
+   "sehdauer": 0,
+   "vorher": 438
+  },
+  "@desk.rebel": {
+   "n": 14,
+   "schnitt": 57,
+   "sehdauer": 18.7,
+   "vorher": 72
+  },
+  "@purivelle.785": {
+   "n": 14,
+   "schnitt": 75,
+   "sehdauer": 9.5,
+   "vorher": 36
+  },
+  "@futureflowxx": {
+   "n": 13,
+   "schnitt": 311,
+   "sehdauer": 5.2,
+   "vorher": 357
+  },
+  "@futureflowx3": {
+   "n": 13,
+   "schnitt": 907,
+   "sehdauer": 4.9,
+   "vorher": 530
   }
  },
  "formate": {
-  "horror": {
-   "n": 56,
-   "schnitt": 303,
-   "sehdauer": 9.7
-  },
   "quiz": {
    "n": 27,
-   "schnitt": 304,
+   "schnitt": 324,
    "sehdauer": 1
+  },
+  "horror": {
+   "n": 54,
+   "schnitt": 327,
+   "sehdauer": 9.7
   }
  },
  "muster": {
   "akte": {
-   "n": 56,
-   "schnitt": 303,
-   "sehdauer": 9.7
+   "n": 53,
+   "schnitt": 331,
+   "sehdauer": 9.8
   }
  },
  "zeiten": {
-  "nachts": {
-   "n": 70,
-   "schnitt": 322,
-   "sehdauer": 7.8
-  },
   "abends": {
    "n": 13,
    "schnitt": 203,
    "sehdauer": 2.1
+  },
+  "nachts": {
+   "n": 68,
+   "schnitt": 350,
+   "sehdauer": 7.7
   }
  },
  "top": [
+  {
+   "konto": "@futureflowx3",
+   "text": "📁 AKTE 109 · Wenn nachts ein Wichtel bei dir klingelt, nimm nie sein Geschenk. 👀 Seine A",
+   "aufrufe": 1934,
+   "sehdauer": 4,
+   "link": "https://tiktok.com/@futureflowx3/video/7720816412909948199"
+  },
   {
    "konto": "@futureflowx3",
    "text": "📁 AKTE 106 · Wenn dich nachts jemand zum Rodeln einlädt, geh nie mit. 🎧 Mit Kopfhörern s",
@@ -88,23 +95,16 @@
    "aufrufe": 1869,
    "sehdauer": 3.7,
    "link": "https://tiktok.com/@futureflowx3/video/7720443919451917601"
-  },
-  {
-   "konto": "@giyuuu sama",
-   "text": "📁 FILE 034 · If your doorbell camera shows someone at night, never zoom in. 🎧 Watch with",
-   "aufrufe": 979,
-   "sehdauer": 0,
-   "link": "https://www.youtube.com/shorts/uaXeRfRhAEk"
   }
  ],
  "ab": {},
  "schritte": [
-  "@futureflowx3 läuft am besten (Ø 774) - neue Ideen dort zuerst testen.",
-  "Stärkstes Geschichten-Muster: „akte“ (Ø 303) - der Skript-Bot nimmt es automatisch öfter.",
-  "Beste Tageszeit: nachts (Ø 322).",
+  "@futureflowx3 läuft am besten (Ø 907) - neue Ideen dort zuerst testen.",
+  "Stärkstes Geschichten-Muster: „akte“ (Ø 331) - der Skript-Bot nimmt es automatisch öfter.",
+  "Beste Tageszeit: nachts (Ø 350).",
   "Trick-Radar: „Regel-Hook (Wenn …, geh nicht ran / renn)“ bremst (x0.78, 21 Videos).",
-  "Deckel: @futureflowx3 (~684), @desk.rebel (~124), @zyx_7851 (~234) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
-  "Ohne Aufrufe: @desk.rebel (8 von 18), @purivelle.785 (8 von 18) - diese Videos wurden gar nicht ausgespielt."
+  "Deckel: @zyx_7851 (~234), @desk.rebel (~124), @purivelle.785 (~118) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Ohne Aufrufe: @desk.rebel (8 von 18), @purivelle.785 (7 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
   "de": {
@@ -113,7 +113,7 @@
   },
   "en": {
    "n": 14,
-   "schnitt": 398
+   "schnitt": 436
   }
  },
  "sprachTests": {
@@ -131,8 +131,8 @@
  "abYT": {
   "kalt": {
    "an": {
-    "n": 1,
-    "schnitt": 716
+    "n": 2,
+    "schnitt": 660
    },
    "aus": {
     "n": 0,
@@ -141,8 +141,8 @@
   },
   "raum": {
    "an": {
-    "n": 1,
-    "schnitt": 716
+    "n": 2,
+    "schnitt": 660
    },
    "aus": {
     "n": 0,
@@ -151,8 +151,8 @@
   },
   "duhook": {
    "an": {
-    "n": 1,
-    "schnitt": 716
+    "n": 2,
+    "schnitt": 660
    },
    "aus": {
     "n": 0,
@@ -165,70 +165,70 @@
     "schnitt": 0
    },
    "aus": {
-    "n": 1,
-    "schnitt": 716
+    "n": 2,
+    "schnitt": 660
    }
   },
   "gestalt": {
    "an": {
-    "n": 0,
-    "schnitt": 0
+    "n": 1,
+    "schnitt": 441
    },
    "aus": {
     "n": 1,
-    "schnitt": 716
+    "schnitt": 878
    }
   }
  },
  "tricks": [
   {
    "trick": "Technik (Handy, Kamera, App …)",
-   "n": 30,
-   "faktor": 1.06,
+   "n": 29,
+   "faktor": 1.03,
    "ohne": 1,
-   "ueber": 60
+   "ueber": 59
   },
   {
    "trick": "Uhrzeit (3 Uhr, 3:12)",
    "n": 31,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 35
+   "ueber": 42
   },
   {
    "trick": "Zahl im ersten Satz",
-   "n": 192,
+   "n": 190,
    "faktor": 1,
    "ohne": 0.9,
-   "ueber": 45
+   "ueber": 46
   },
   {
    "trick": "Zuhause (Wohnung, Bett, Tür)",
-   "n": 27,
+   "n": 25,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 37
+   "ueber": 40
   },
   {
    "trick": "Familie (Mama, Oma, Kind)",
    "n": 13,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 23
+   "ueber": 38
   },
   {
    "trick": "Aufzug",
    "n": 9,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 33
+   "ueber": 44
   },
   {
    "trick": "Wald",
-   "n": 13,
+   "n": 14,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 38
+   "ueber": 43
   },
   {
    "trick": "Du-Ansprache am Anfang (Wenn/Schau/Geh …)",
@@ -246,24 +246,31 @@
   }
  ],
  "deckel": {
-  "@futureflowx3": {
+  "@zyx_7851": {
    "posts": 17,
-   "tot": 1,
-   "median": 684,
-   "hoechst": 1871,
+   "tot": 2,
+   "median": 234,
+   "hoechst": 249,
    "gedeckelt": true
   },
   "@futureflowxx": {
-   "posts": 17,
-   "tot": 2,
-   "median": 295,
+   "posts": 16,
+   "tot": 1,
+   "median": 299,
    "hoechst": 444,
+   "gedeckelt": false
+  },
+  "@futureflowx3": {
+   "posts": 16,
+   "tot": 1,
+   "median": 695,
+   "hoechst": 1934,
    "gedeckelt": false
   },
   "@giyuuu sama": {
    "posts": 18,
    "tot": 2,
-   "median": 326,
+   "median": 365,
    "hoechst": 979,
    "gedeckelt": false
   },
@@ -276,26 +283,19 @@
   },
   "@purivelle.785": {
    "posts": 18,
-   "tot": 8,
-   "median": 119,
+   "tot": 7,
+   "median": 118,
    "hoechst": 132,
-   "gedeckelt": false
-  },
-  "@zyx_7851": {
-   "posts": 17,
-   "tot": 2,
-   "median": 234,
-   "hoechst": 249,
    "gedeckelt": true
   }
  },
  "vorrat": {
   "de": {
-   "rest": 150,
+   "rest": 148,
    "tage": 16
   },
   "en": {
-   "rest": 78,
+   "rest": 77,
    "tage": 7
   }
  }
