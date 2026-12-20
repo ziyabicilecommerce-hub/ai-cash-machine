@@ -116,6 +116,7 @@ async function rufeLlm7Auf(promptBody) {
 
 // GitHub Models: Gratis-KI von GitHub selbst, im Actions-Lauf mit dem eingebauten GITHUB_TOKEN
 // (Workflow-Recht "models: read"). Springt ein, wenn Pollinations und LLM7 dicht sind.
+const GITHUB_LEER = new Set();   // Modelle, die in diesem Lauf leer antworteten oder unbekannt waren
 async function rufeGithubModelsAuf(promptBody) {
   // 17.12.: viele Workflows setzen nur GH_TOKEN (für die gh-CLI) - dasselbe Token, also auch das nehmen
   const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
@@ -123,7 +124,8 @@ async function rufeGithubModelsAuf(promptBody) {
   // 19.12.: kennt GitHub ein Modell nicht mehr (400/404), das nächste aus der Liste probieren
   const modelle = [...new Set([process.env.GITHUB_MODELS_MODELL, 'openai/gpt-4.1-mini', 'openai/gpt-4o-mini', 'meta/llama-3.3-70b-instruct'].filter(Boolean))];
   let letzterFehler = '';
-  for (const model of modelle) {
+  const kandidaten = modelle.filter((m) => !GITHUB_LEER.has(m));
+  for (const model of kandidaten.length ? kandidaten : modelle) {   // sind alle gemerkt, doch wieder alle probieren
     const body = JSON.stringify({ ...JSON.parse(promptBody), model });
     let res;
     for (let versuch = 0; versuch < 3; versuch++) {
@@ -137,9 +139,12 @@ async function rufeGithubModelsAuf(promptBody) {
     }
     const data = await res.json().catch(() => ({}));
     const antwort = data.choices?.[0]?.message?.content || '';
-    if (res.ok && antwort) return { antwort, usage: data.usage };
-    letzterFehler = `GitHub-Models-Fehler ${res.status} (${model}): ${String(data?.error?.message || data?.message || 'leere Antwort').slice(0, 160)}`;
-    if (res.status !== 400 && res.status !== 404) break;   // nur bei unbekanntem Modell ein anderes probieren
+    if (res.ok && antwort) { GITHUB_LEER.delete(model); return { antwort, usage: data.usage }; }
+    const grund = data?.error?.message || data?.message || `leere Antwort (finish_reason: ${data.choices?.[0]?.finish_reason ?? 'keiner'})`;
+    letzterFehler = `GitHub-Models-Fehler ${res.status} (${model}): ${String(grund).slice(0, 160)}`;
+    // 20.12.: gpt-4.1-mini lieferte "200 OK" ohne Text - auch dann (und bei unbekanntem Modell) das nächste probieren
+    if (res.ok || res.status === 400 || res.status === 404) { GITHUB_LEER.add(model); continue; }   // im selben Lauf nicht nochmal fragen
+    break;
   }
   throw new Error(letzterFehler);
 }
@@ -159,9 +164,19 @@ export async function askKI(prompt, { maxTokens = 1500, system } = {}) {
   // Kette: Pollinations -> LLM7 -> GitHub Models -> eigene KI im Lauf (falls OLLAMA_URL).
   let ergebnis;
   const fehler = [];
+  let llm7Warten = 0;
   for (const [name, aufruf] of [['Pollinations', rufePollinationsAuf], ['LLM7', rufeLlm7Auf], ['GitHub Models', rufeGithubModelsAuf]]) {
     // 19.12.: jeden Ausfall einzeln und kurz protokollieren - die Sammelmeldung wurde in Skripten abgeschnitten
-    try { ergebnis = await aufruf(body); break; } catch (e) { fehler.push(`${name}: ${e.message}`); console.log(`[ki] ${name}: ${String(e.message).slice(0, 200)} - nächster Anbieter`); }
+    try { ergebnis = await aufruf(body); break; } catch (e) {
+      fehler.push(`${name}: ${e.message}`); console.log(`[ki] ${name}: ${String(e.message).slice(0, 200)} - nächster Anbieter`);
+      if (name === 'LLM7') llm7Warten = Number(String(e.message).match(/retry in (\d+) seconds/i)?.[1] || 0);
+    }
+  }
+  // 20.12.: LLM7 nennt bei aufgebrauchtem Minuten-Kontingent die Wartezeit - wenn sonst keiner antwortet, einmal abwarten
+  if (!ergebnis && llm7Warten > 0 && llm7Warten <= 65) {
+    console.log(`[ki] warte ${llm7Warten + 1} s auf das LLM7-Kontingent`);
+    await new Promise((resolve) => setTimeout(resolve, (llm7Warten + 1) * 1000 * Number(process.env.KI_WARTE_FAKTOR ?? 1)));
+    try { ergebnis = await rufeLlm7Auf(body); } catch (e) { fehler.push(`LLM7 (2. Versuch): ${e.message}`); console.log(`[ki] LLM7 (2. Versuch): ${String(e.message).slice(0, 200)}`); }
   }
   if (!ergebnis) {
     // Letztes Sicherheitsnetz: eigene KI im GitHub-Lauf (kostenlos, ohne Limit).
