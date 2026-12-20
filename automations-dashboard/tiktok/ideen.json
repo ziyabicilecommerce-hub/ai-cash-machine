@@ -3,8 +3,8 @@
   "futureflowx3": {
    "idee": "akte-direkt",
    "seit": "2026-12-16T05:02:14.801Z",
-   "basis": 648,
-   "status": "läuft",
+   "basis": 1506,
+   "status": "jackpot",
    "verlauf": [
     {
      "idee": "akte",
@@ -78,11 +78,11 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-19T15:54:45.927Z",
+   "letzteAuswertung": "2026-12-20T16:09:26.310Z",
    "ergebnis": {
-    "n": 2,
-    "aufrufe": 1290,
-    "sehdauer": 5
+    "n": 3,
+    "aufrufe": 1506,
+    "sehdauer": 4.7
    }
   },
   "zyx_7851": {
@@ -131,9 +131,9 @@
    }
   },
   "futureflowxx": {
-   "idee": "akte-du",
-   "seit": "2026-12-16T05:02:14.801Z",
-   "basis": 277,
+   "idee": "akte-ruhig",
+   "seit": "2026-12-20T16:09:26.310Z",
+   "basis": 299,
    "status": "läuft",
    "verlauf": [
     {
@@ -215,14 +215,24 @@
      "sehdauer": 5,
      "basis": 341,
      "urteil": "kein Erfolg"
+    },
+    {
+     "idee": "akte-du",
+     "seit": "2026-12-16T05:02:14.801Z",
+     "bis": "2026-12-20T16:09:26.310Z",
+     "n": 3,
+     "aufrufe": 294,
+     "sehdauer": 6.2,
+     "basis": 277,
+     "urteil": "kein Erfolg"
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-19T15:54:45.927Z",
+   "letzteAuswertung": "2026-12-20T16:09:26.310Z",
    "ergebnis": {
-    "n": 2,
-    "aufrufe": 291,
-    "sehdauer": 7.2
+    "n": 3,
+    "aufrufe": 294,
+    "sehdauer": 6.2
    }
   },
   "desk.rebel": {
@@ -293,17 +303,17 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-19T15:54:45.927Z",
+   "letzteAuswertung": "2026-12-20T16:09:26.310Z",
    "ergebnis": {
-    "n": 4,
-    "aufrufe": 101,
-    "sehdauer": 44.2
+    "n": 6,
+    "aufrufe": 89,
+    "sehdauer": 33.8
    }
   },
   "purivelle.785": {
    "idee": "akte-ruhig",
    "seit": "2026-12-14T02:29:27.696Z",
-   "basis": 90,
+   "basis": 92,
    "status": "jackpot",
    "verlauf": [
     {
@@ -338,11 +348,11 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-19T15:54:45.927Z",
+   "letzteAuswertung": "2026-12-20T16:09:26.310Z",
    "ergebnis": {
-    "n": 8,
-    "aufrufe": 82,
-    "sehdauer": 12.8
+    "n": 10,
+    "aufrufe": 92,
+    "sehdauer": 11.9
    }
   },
   "giyuuu sama": {
@@ -363,13 +373,13 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-19T15:54:45.927Z",
+   "letzteAuswertung": "2026-12-20T16:09:26.310Z",
    "ergebnis": {
-    "n": 56,
-    "aufrufe": 398,
+    "n": 57,
+    "aufrufe": 401,
     "sehdauer": 0
    }
   }
  },
- "stand": "2026-12-19T15:54:45.927Z"
+ "stand": "2026-12-20T16:09:26.310Z"
 }
