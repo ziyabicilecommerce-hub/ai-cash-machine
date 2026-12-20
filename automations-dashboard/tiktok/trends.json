@@ -1,15 +1,16 @@
 {
- "stand": "2026-12-19T09:06:32.088Z",
+ "stand": "2026-12-20T09:18:05.900Z",
  "themen": [
+  {
+   "thema": "Eine Gruselgeschichte aus dem Internet wird wahr",
+   "quelle": "wikipedia",
+   "anstieg": 1.22,
+   "inspiration": ""
+  },
   {
    "thema": "Nebel auf der Landstraße",
    "quelle": "welt (China, Indien, Tokio)",
    "inspiration": ""
-  },
-  {
-   "thema": "snow storm weather forecast",
-   "inspiration": "",
-   "quelle": "google-trends"
   },
   {
    "thema": "Adventskalender mit einem Türchen zu viel",
@@ -20,69 +21,69 @@
  "radar": {
   "wiki": [
    {
-    "name": "Stromausfall",
-    "thema": "Stromausfall, aber ein Zimmer bleibt hell",
-    "anstieg": 1.12,
-    "proTag": 208
-   },
-   {
     "name": "Creepypasta",
     "thema": "Eine Gruselgeschichte aus dem Internet wird wahr",
-    "anstieg": 1.05,
-    "proTag": 1623
+    "anstieg": 1.22,
+    "proTag": 1861
    },
    {
-    "name": "Analog Horror",
-    "thema": "Eine alte Notfallsendung im Fernsehen",
-    "anstieg": 1.03,
-    "proTag": 776
+    "name": "Poltergeist",
+    "thema": "Möbel stehen morgens anders",
+    "anstieg": 1.16,
+    "proTag": 505
    },
    {
-    "name": "Vollmond",
-    "thema": "Vollmondnacht, der Hund heult",
-    "anstieg": 1.03,
-    "proTag": 301
-   },
-   {
-    "name": "Spukhaus",
-    "thema": "Die neue Wohnung war zu billig",
-    "anstieg": 1.02,
-    "proTag": 165
-   },
-   {
-    "name": "Backrooms",
-    "thema": "Endlose gelbe Flure hinter einer normalen Tür",
-    "anstieg": 1.01,
-    "proTag": 3627
+    "name": "Stromausfall",
+    "thema": "Stromausfall, aber ein Zimmer bleibt hell",
+    "anstieg": 1.08,
+    "proTag": 201
    },
    {
     "name": "Skinwalker",
     "thema": "Etwas imitiert die Stimme meiner Mutter im Wald",
-    "anstieg": 0.99,
-    "proTag": 1213
+    "anstieg": 1.07,
+    "proTag": 1294
+   },
+   {
+    "name": "Backrooms",
+    "thema": "Endlose gelbe Flure hinter einer normalen Tür",
+    "anstieg": 1.05,
+    "proTag": 3784
+   },
+   {
+    "name": "Liminal Spaces",
+    "thema": "Leeres Einkaufszentrum um 3 Uhr nachts",
+    "anstieg": 1.04,
+    "proTag": 325
    },
    {
     "name": "Friedhof",
     "thema": "Ein frisches Grab mit meinem Namen",
-    "anstieg": 0.99,
-    "proTag": 239
+    "anstieg": 1.04,
+    "proTag": 252
    },
    {
-    "name": "Exorzismus",
-    "thema": "Eine Stimme, die nicht zu meinem Mund passt",
-    "anstieg": 0.96,
-    "proTag": 423
+    "name": "Vollmond",
+    "thema": "Vollmondnacht, der Hund heult",
+    "anstieg": 1.01,
+    "proTag": 294
    },
    {
-    "name": "Klartraum",
-    "thema": "Ich wache auf - im Traum",
-    "anstieg": 0.96,
-    "proTag": 597
+    "name": "Spukhaus",
+    "thema": "Die neue Wohnung war zu billig",
+    "anstieg": 0.95,
+    "proTag": 155
+   },
+   {
+    "name": "Ouija",
+    "thema": "Das Brett bewegt sich ohne Finger",
+    "anstieg": 0.95,
+    "proTag": 655
    }
   ],
   "himmel": {
    "vollmond": false,
-   "kp": 1,
+   "kp": 1.33,
    "polarlicht": false,
    "nasa": ""
   },
@@ -92,28 +93,28 @@
    "en": []
   },
   "trendsDE": [
-   "fußball-regionalliga nordost",
-   "хоккей с шайбой",
-   "mathieu van der poel",
-   "ski alpin",
-   "sri lanka national cricket team vs india national cricket team match scorecard",
-   "neue tv sender satellit",
-   "wilco kelderman",
-   "auto charlottenplatz stuttgart",
-   "michael kretschmer",
-   "robben livestream"
+   "schweinfurt",
+   "sam altman",
+   "hochzeit auf den ersten blick",
+   "robert farken",
+   "tff 1. lig",
+   "riesa",
+   "iphone",
+   "florian huettl",
+   "cajetan lenz",
+   "riesenslalom damen heute"
   ],
   "trendsUS": [
-   "spacex",
-   "scarlett johansson",
-   "sri lanka national cricket team vs india national cricket team match scorecard",
-   "invincible",
-   "ind vs sl",
-   "snow storm weather forecast",
-   "pedro pascal",
-   "moon phase today",
-   "snowfall",
-   "hila klein"
+   "marvel",
+   "harrison ford",
+   "ted bundy",
+   "cillian murphy",
+   "bengals vs panthers",
+   "loki",
+   "kathryn newton",
+   "did sentry die in doomsday",
+   "kindergarten",
+   "daycare"
   ],
   "welt": [
    {
@@ -122,36 +123,36 @@
     "horror": [
      {
       "name": "Nebel",
-      "anstieg": 1.45,
-      "proTag": 36
+      "anstieg": 1.39,
+      "proTag": 35
+     },
+     {
+      "name": "Skinwalker",
+      "anstieg": 1.31,
+      "proTag": 21
      },
      {
       "name": "SCP",
+      "anstieg": 1.17,
+      "proTag": 147
+     },
+     {
+      "name": "Nahtoderfahrung",
       "anstieg": 1.11,
-      "proTag": 142
-     },
-     {
-      "name": "Klartraum",
-      "anstieg": 0.99,
-      "proTag": 25
-     },
-     {
-      "name": "Uncanny Valley",
-      "anstieg": 0.98,
-      "proTag": 75
+      "proTag": 28
      },
      {
       "name": "Polarlicht",
-      "anstieg": 0.97,
-      "proTag": 99
+      "anstieg": 1.05,
+      "proTag": 105
      }
     ],
     "trends": [
-     "习近平主席出席G20峰会纪实",
-     "中央出手！整治外包用工乱象",
-     "28分钟 他拦下20多辆车救下近百人",
-     "首艘首次首台！多领域硬核成果上新",
-     "刘德华结婚日期公开"
+     "大国元首外交 跨山越海再谱新篇",
+     "濒死病猪事件60人被采取刑事强制措施",
+     "“10万元善款 患者仅能留下1.5万”",
+     "全球农产品出口商青睐中国大市场",
+     "地方政府隐性债务于2028年底前清零"
     ],
     "quelle": [
      "wikipedia-zh",
@@ -164,43 +165,38 @@
     "flagge": "🇮🇳",
     "horror": [
      {
-      "name": "Bloody Mary",
-      "anstieg": 3.11,
-      "proTag": 5
+      "name": "Nebel",
+      "anstieg": 3.18,
+      "proTag": 16
      },
      {
-      "name": "Nebel",
-      "anstieg": 2.42,
-      "proTag": 14
+      "name": "Bloody Mary",
+      "anstieg": 2.69,
+      "proTag": 5
      },
      {
       "name": "Exorzismus",
-      "anstieg": 1.5,
+      "anstieg": 1.67,
       "proTag": 6
      },
      {
-      "name": "Polarlicht",
-      "anstieg": 1.19,
-      "proTag": 5
-     },
-     {
       "name": "Geister",
-      "anstieg": 1.15,
-      "proTag": 32
+      "anstieg": 1.01,
+      "proTag": 29
      }
     ],
     "trends": [
-     "sports",
-     "live score cricket",
-     "india national cricket team",
-     "sri lanka national cricket team vs india national cricket team stats",
-     "బ్యాంక్ నోట్"
+     "దిగుమతి",
+     "রাহুল গান্ধী",
+     "బౌలర్",
+     "south africa national cricket team vs england cricket team match scorecard",
+     "adam zampa"
     ],
     "quelle": [
      "wikipedia-hi",
      "google-trends"
     ],
-    "gemessen": 5
+    "gemessen": 4
    },
    {
     "name": "Tokio",
@@ -208,36 +204,36 @@
     "horror": [
      {
       "name": "Nebel",
-      "anstieg": 2.36,
+      "anstieg": 2.61,
       "proTag": 184
      },
      {
       "name": "Backrooms",
-      "anstieg": 1.19,
-      "proTag": 354
+      "anstieg": 1.25,
+      "proTag": 377
      },
      {
-      "name": "Analog Horror",
+      "name": "Slender Man",
       "anstieg": 1.15,
-      "proTag": 45
+      "proTag": 50
      },
      {
       "name": "Stromausfall",
-      "anstieg": 1.1,
-      "proTag": 23
+      "anstieg": 1.14,
+      "proTag": 24
      },
      {
-      "name": "Schlafparalyse",
-      "anstieg": 1.07,
-      "proTag": 69
+      "name": "Mothman",
+      "anstieg": 1.09,
+      "proTag": 52
      }
     ],
     "trends": [
-     "伊達 みきお",
-     "本田 真凜",
-     "福島民友",
-     "ナルト",
-     "パン・パシフィック・インターナショナルホールディングス"
+     "連続ドラマ",
+     "小田急線 人身事故",
+     "土屋太鳳",
+     "テレビ番組",
+     "エドポロキング"
     ],
     "quelle": [
      "wikipedia-ja",
@@ -251,79 +247,79 @@
     "horror": [
      {
       "name": "Doppelgänger",
-      "anstieg": 1.76,
-      "proTag": 144
-     },
-     {
-      "name": "Mimic",
-      "anstieg": 1.21,
-      "proTag": 24
+      "anstieg": 2,
+      "proTag": 158
      },
      {
       "name": "Vollmond",
-      "anstieg": 1.14,
-      "proTag": 28
-     },
-     {
-      "name": "Nahtoderfahrung",
-      "anstieg": 1.13,
-      "proTag": 99
+      "anstieg": 1.48,
+      "proTag": 35
      },
      {
       "name": "Backrooms",
       "anstieg": 1.08,
-      "proTag": 144
+      "proTag": 146
+     },
+     {
+      "name": "Nahtoderfahrung",
+      "anstieg": 1.07,
+      "proTag": 95
+     },
+     {
+      "name": "Mimic",
+      "anstieg": 1.02,
+      "proTag": 21
      }
     ],
     "trends": [
-     "déviation",
-     "sri lanka national cricket team vs india national cricket team match scorecard",
-     "sri lanka vs india",
-     "fécamp",
-     "soldes hiver 2027"
+     "remerciements",
+     "astrologie",
+     "submersion marine",
+     "le journal des flandres",
+     "el nino equateur"
     ],
     "quelle": [
      "wikipedia-fr",
      "google-trends"
     ],
-    "gemessen": 24
+    "gemessen": 23
    },
    {
     "name": "New York",
     "flagge": "🇺🇸",
     "horror": [
      {
-      "name": "Stromausfall",
-      "anstieg": 1.15,
-      "proTag": 188
-     },
-     {
       "name": "Creepypasta",
-      "anstieg": 1.05,
-      "proTag": 1573
+      "anstieg": 1.23,
+      "proTag": 1801
      },
      {
-      "name": "Analog Horror",
-      "anstieg": 1.02,
-      "proTag": 763
+      "name": "Poltergeist",
+      "anstieg": 1.15,
+      "proTag": 457
+     },
+     {
+      "name": "Stromausfall",
+      "anstieg": 1.13,
+      "proTag": 184
+     },
+     {
+      "name": "Skinwalker",
+      "anstieg": 1.08,
+      "proTag": 1233
      },
      {
       "name": "Friedhof",
-      "anstieg": 1.02,
-      "proTag": 212
-     },
-     {
-      "name": "Backrooms",
-      "anstieg": 1.01,
-      "proTag": 3619
+      "anstieg": 1.07,
+      "proTag": 223
      }
     ],
     "trends": [
-     "gas prices",
-     "snow storm weather forecast",
-     "ind vs sl",
-     "denis villeneuve",
-     "is there end credits for doomsday"
+     "news today",
+     "dune part 3",
+     "sentry marvel",
+     "mike phillips baseball",
+     "vanessa kirby"
     ],
     "quelle": [
      "wikipedia-en",
@@ -342,6 +338,12 @@
     ]
    },
    {
+    "name": "Skinwalker",
+    "wo": [
+     "China"
+    ]
+   },
+   {
     "name": "Bloody Mary",
     "wo": [
      "Indien"
@@ -354,15 +356,27 @@
     ]
    },
    {
+    "name": "Backrooms",
+    "wo": [
+     "Tokio"
+    ]
+   },
+   {
     "name": "Doppelgänger",
     "wo": [
      "Paris"
     ]
    },
    {
-    "name": "Mimic",
+    "name": "Vollmond",
     "wo": [
      "Paris"
+    ]
+   },
+   {
+    "name": "Creepypasta",
+    "wo": [
+     "New York"
     ]
    }
   ]
