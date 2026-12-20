@@ -1,17 +1,11 @@
 {
- "stand": "2026-12-20T12:49:08.892Z",
+ "stand": "2026-12-20T19:33:12.962Z",
  "gesamt": {
-  "posts": 81,
-  "aufrufe": 26424,
-  "vorherAufrufe": 21317
+  "posts": 80,
+  "aufrufe": 26397,
+  "vorherAufrufe": 21305
  },
  "konten": {
-  "@zyx_7851": {
-   "n": 13,
-   "schnitt": 203,
-   "sehdauer": 2.1,
-   "vorher": 153
-  },
   "@giyuuu sama": {
    "n": 14,
    "schnitt": 436,
@@ -20,8 +14,8 @@
   },
   "@desk.rebel": {
    "n": 14,
-   "schnitt": 57,
-   "sehdauer": 18.7,
+   "schnitt": 58,
+   "sehdauer": 17.9,
    "vorher": 72
   },
   "@purivelle.785": {
@@ -41,51 +35,57 @@
    "schnitt": 907,
    "sehdauer": 4.9,
    "vorher": 530
+  },
+  "@zyx_7851": {
+   "n": 12,
+   "schnitt": 217,
+   "sehdauer": 2.2,
+   "vorher": 153
   }
  },
  "formate": {
   "quiz": {
-   "n": 27,
-   "schnitt": 324,
+   "n": 26,
+   "schnitt": 335,
    "sehdauer": 1
   },
   "horror": {
    "n": 54,
-   "schnitt": 327,
-   "sehdauer": 9.7
+   "schnitt": 328,
+   "sehdauer": 9.5
   }
  },
  "muster": {
   "akte": {
    "n": 53,
    "schnitt": 331,
-   "sehdauer": 9.8
+   "sehdauer": 9.6
   }
  },
  "zeiten": {
-  "abends": {
-   "n": 13,
-   "schnitt": 203,
-   "sehdauer": 2.1
-  },
   "nachts": {
    "n": 68,
    "schnitt": 350,
-   "sehdauer": 7.7
+   "sehdauer": 7.6
+  },
+  "abends": {
+   "n": 12,
+   "schnitt": 217,
+   "sehdauer": 2.2
   }
  },
  "top": [
   {
    "konto": "@futureflowx3",
    "text": "📁 AKTE 109 · Wenn nachts ein Wichtel bei dir klingelt, nimm nie sein Geschenk. 👀 Seine A",
-   "aufrufe": 1934,
+   "aufrufe": 1937,
    "sehdauer": 4,
    "link": "https://tiktok.com/@futureflowx3/video/7720816412909948199"
   },
   {
    "konto": "@futureflowx3",
    "text": "📁 AKTE 106 · Wenn dich nachts jemand zum Rodeln einlädt, geh nie mit. 🎧 Mit Kopfhörern s",
-   "aufrufe": 1871,
+   "aufrufe": 1873,
    "sehdauer": 3.7,
    "link": "https://www.tiktok.com/@futureflowx3/video/7720443919451917601?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
   },
@@ -103,8 +103,8 @@
   "Stärkstes Geschichten-Muster: „akte“ (Ø 331) - der Skript-Bot nimmt es automatisch öfter.",
   "Beste Tageszeit: nachts (Ø 350).",
   "Trick-Radar: „Regel-Hook (Wenn …, geh nicht ran / renn)“ bremst (x0.78, 21 Videos).",
-  "Deckel: @zyx_7851 (~234), @desk.rebel (~124), @purivelle.785 (~118) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
-  "Ohne Aufrufe: @desk.rebel (8 von 18), @purivelle.785 (7 von 18) - diese Videos wurden gar nicht ausgespielt."
+  "Deckel: @desk.rebel (~122), @purivelle.785 (~118), @zyx_7851 (~235) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Ohne Aufrufe: @desk.rebel (7 von 18), @purivelle.785 (7 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
   "de": {
@@ -184,9 +184,9 @@
   {
    "trick": "Technik (Handy, Kamera, App …)",
    "n": 29,
-   "faktor": 1.03,
+   "faktor": 1.04,
    "ohne": 1,
-   "ueber": 59
+   "ueber": 62
   },
   {
    "trick": "Uhrzeit (3 Uhr, 3:12)",
@@ -197,7 +197,7 @@
   },
   {
    "trick": "Zahl im ersten Satz",
-   "n": 190,
+   "n": 186,
    "faktor": 1,
    "ohne": 0.9,
    "ueber": 46
@@ -208,13 +208,6 @@
    "faktor": 1,
    "ohne": 1,
    "ueber": 40
-  },
-  {
-   "trick": "Familie (Mama, Oma, Kind)",
-   "n": 13,
-   "faktor": 1,
-   "ohne": 1,
-   "ueber": 38
   },
   {
    "trick": "Aufzug",
@@ -229,6 +222,13 @@
    "faktor": 1,
    "ohne": 1,
    "ueber": 43
+  },
+  {
+   "trick": "Familie (Mama, Oma, Kind)",
+   "n": 11,
+   "faktor": 0.96,
+   "ohne": 1,
+   "ueber": 27
   },
   {
    "trick": "Du-Ansprache am Anfang (Wenn/Schau/Geh …)",
@@ -246,13 +246,6 @@
   }
  ],
  "deckel": {
-  "@zyx_7851": {
-   "posts": 17,
-   "tot": 2,
-   "median": 234,
-   "hoechst": 249,
-   "gedeckelt": true
-  },
   "@futureflowxx": {
    "posts": 16,
    "tot": 1,
@@ -264,7 +257,7 @@
    "posts": 16,
    "tot": 1,
    "median": 695,
-   "hoechst": 1934,
+   "hoechst": 1937,
    "gedeckelt": false
   },
   "@giyuuu sama": {
@@ -276,8 +269,8 @@
   },
   "@desk.rebel": {
    "posts": 18,
-   "tot": 8,
-   "median": 124,
+   "tot": 7,
+   "median": 122,
    "hoechst": 153,
    "gedeckelt": true
   },
@@ -286,6 +279,13 @@
    "tot": 7,
    "median": 118,
    "hoechst": 132,
+   "gedeckelt": true
+  },
+  "@zyx_7851": {
+   "posts": 16,
+   "tot": 1,
+   "median": 235,
+   "hoechst": 251,
    "gedeckelt": true
   }
  },
