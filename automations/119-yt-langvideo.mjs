@@ -4,7 +4,7 @@
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { auswahl, infoZu, beitragLang } from './lib/ytLangvideo.mjs';
+import { auswahl, infoZu, beitragLang, naechsteFolge } from './lib/ytLangvideo.mjs';
 
 const ORDNER = resolve(process.argv[2] || 'out');
 const REPO = process.env.GITHUB_REPOSITORY || 'ziyabicilecommerce-hub/ai-cash-machine';
@@ -30,7 +30,9 @@ async function main() {
     if (!Array.isArray(l) || !l.length) break;
     releases.push(...l);
   }
-  const folge = releases.filter((r) => /^yt-lang-\d+$/.test(r.tag_name)).length + 1;
+  // 21.12.: die alten yt-lang-Releases liegen hinter den ersten 300 Releases -> Nummer aus den Tags selbst (höchste + 1)
+  const refs = await (await fetch(`https://api.github.com/repos/${REPO}/git/matching-refs/tags/yt-lang-`, { headers: kopf })).json().catch(() => []);
+  const folge = naechsteFolge([...(Array.isArray(refs) ? refs.map((r) => String(r.ref).replace('refs/tags/', '')) : []), ...releases.map((r) => r.tag_name)]);
   const shorts = auswahl(releases);
   if (shorts.length < 4) { console.log(`[119] nur ${shorts.length} Shorts - zu wenig für ein Langvideo.`); process.exit(0); }
   const teile = [], dateien = [];

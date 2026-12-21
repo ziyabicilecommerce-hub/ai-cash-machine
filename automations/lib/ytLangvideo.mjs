@@ -43,3 +43,9 @@ export function beitragLang(folge, teile, intro = 4) {
     '(AI-generated: images, voice and text. Fictional stories.)'].join('\n').slice(0, 4900);
   return { titel, text, metadata: { youtube: { title: titel, categoryId: '24', madeForKids: false, isAiGenerated: true, privacy: 'public' } } };
 }
+
+// Nächste Folgennummer aus vorhandenen Tags (yt-lang-1, yt-lang-2 …): höchste + 1, Lücken und Doppelte egal
+export function naechsteFolge(tags = []) {
+  const nummern = tags.map((t) => Number(String(t).match(/^yt-lang-(\d+)$/)?.[1])).filter((n) => Number.isInteger(n) && n > 0);
+  return Math.max(0, ...nummern) + 1;
+}

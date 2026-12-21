@@ -28,3 +28,11 @@ test('Kapitel beginnen bei 0:00 und laufen mit den Längen mit; Beitrag ohne #sh
   assert.equal(b.metadata.youtube.isAiGenerated, true);
   assert.match(b.text, /AI-generated/);
 });
+
+// 21.12.: Folge 3 wurde doppelt gebaut, weil die alten yt-lang-Releases nicht mehr unter den ersten 300 Releases lagen
+test('naechsteFolge: höchste yt-lang-Nummer + 1, andere Tags egal', async () => {
+  const { naechsteFolge } = await import('../../automations/lib/ytLangvideo.mjs');
+  assert.equal(naechsteFolge([]), 1);
+  assert.equal(naechsteFolge(['yt-lang-1', 'yt-lang-3', 'yt-lang-2', 'vorschau-yt-lang-1214', 'yt-lang-x']), 4);
+  assert.equal(naechsteFolge(['yt-lang-3', 'yt-lang-3', 'horror-1']), 4);
+});
