@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="de" data-theme="hell">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f6f54">
+<title>Koran</title>
+<meta name="description" content="Koran lesen und hören: alle 114 Suren auf Arabisch mit deutscher, türkischer oder englischer Übersetzung, Rezitation, Lesezeichen und Suche.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root { --hg:#f6f1e6; --karte:#fffdf8; --karte2:#f0e8d6; --linie:#e2d6bd; --text:#1d2a24; --leise:#6c7a72; --gruen:#1f6f54; --gruen2:#2b8a69; --gold:#b8892c; --aktiv:rgba(184,137,44,.16); --schatten:0 8px 24px rgba(60,45,15,.08); --kopf:#1f6f54; --ar:30px; --tr:17px; }
+:root[data-theme="dunkel"] { --hg:#0e1512; --karte:#151f1a; --karte2:#1c2922; --linie:#2a3a31; --text:#e8efe9; --leise:#93a39a; --gruen:#3fae84; --gruen2:#4cc596; --gold:#d9b45a; --aktiv:rgba(217,180,90,.14); --schatten:0 8px 24px rgba(0,0,0,.35); --kopf:#143a2c; }
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html { background:var(--hg); }
+body { margin:0; color:var(--text); font:16px/1.5 Inter, system-ui, sans-serif; background:var(--hg); min-height:100vh; overflow-x:hidden; }
+a { color:inherit; text-decoration:none; }
+.versteckt { display:none !important; }
+/* Kopfzeile */
+.kopf { position:sticky; top:0; z-index:5; display:flex; align-items:center; gap:8px; padding:calc(10px + env(safe-area-inset-top)) 14px 10px; background:var(--kopf); color:#fff; box-shadow:0 2px 14px rgba(0,0,0,.18); }
+.kopf .titel { flex:1; min-width:0; display:flex; flex-direction:column; }
+.kopf b { font-size:19px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.kopf span { font-size:12.5px; opacity:.85; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.icon { background:rgba(255,255,255,.14); color:#fff; border:0; border-radius:12px; width:42px; height:42px; font-size:19px; cursor:pointer; flex:none; }
+.icon:active { transform:scale(.94); }
+.muster { height:6px; background:repeating-linear-gradient(90deg, var(--gold) 0 12px, transparent 12px 18px); opacity:.55; }
+main { max-width:760px; margin:0 auto; padding:14px 14px 140px; }
+.karte { background:var(--karte); border:1px solid var(--linie); border-radius:18px; padding:16px; box-shadow:var(--schatten); margin-bottom:12px; }
+.leise { color:var(--leise); }
+button.knopf { font:700 15px/1 Inter, sans-serif; border:0; border-radius:12px; padding:12px 16px; cursor:pointer; background:var(--kopf); color:#fff; }
+button.knopf.zweit { background:var(--karte2); color:var(--text); border:1px solid var(--linie); }
+input, select { font:16px Inter, sans-serif; color:var(--text); background:var(--karte); border:1px solid var(--linie); border-radius:12px; padding:12px 14px; width:100%; outline:none; }
+input:focus, select:focus { border-color:var(--gruen); }
+/* Start */
+.weiter { display:flex; align-items:center; gap:12px; background:linear-gradient(135deg, var(--gruen), var(--gruen2)); color:#fff; border:0; }
+.weiter .gross { font-size:30px; }
+.weiter small { display:block; opacity:.85; }
+.tabs { display:flex; gap:6px; margin:12px 0; background:var(--karte2); padding:4px; border-radius:14px; }
+.tabs button { flex:1; border:0; background:none; padding:10px; border-radius:11px; font:700 14px Inter, sans-serif; color:var(--leise); cursor:pointer; }
+.tabs button.an { background:var(--karte); color:var(--gruen); box-shadow:var(--schatten); }
+.liste { display:grid; gap:8px; }
+.zeile { display:flex; align-items:center; gap:12px; background:var(--karte); border:1px solid var(--linie); border-radius:14px; padding:11px 14px; cursor:pointer; }
+.zeile:active { background:var(--karte2); }
+.zeile .nr { flex:none; width:40px; height:40px; display:grid; place-items:center; font:800 14px Inter; color:var(--gruen); border:2px solid var(--gold); border-radius:12px; transform:rotate(45deg); }
+.zeile .nr > i { transform:rotate(-45deg); font-style:normal; }
+.zeile .mitte { flex:1; min-width:0; }
+.zeile .mitte b { display:block; }
+.zeile .mitte small { color:var(--leise); display:block; overflow:hidden; text-overflow:ellipsis; }
+.zeile .arname { font:22px 'Amiri', serif; color:var(--gold); flex:none; }
+.zeile .weg { border:0; background:none; color:var(--leise); font-size:20px; cursor:pointer; padding:6px; }
+mark { background:var(--aktiv); color:inherit; border-bottom:2px solid var(--gold); padding:0 1px; }
+.juz { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:8px; }
+.juz button { padding:14px 0; border:1px solid var(--linie); background:var(--karte); color:var(--text); border-radius:12px; font:700 16px Inter; cursor:pointer; }
+.juz button small { display:block; font-size:11px; color:var(--leise); font-weight:600; }
+/* Lesen */
+.surekopf { text-align:center; padding:22px 16px; background:linear-gradient(180deg, var(--karte), var(--karte2)); }
+.surekopf .arname { font:44px/1.3 'Amiri', serif; color:var(--gold); margin:0; }
+.surekopf h1 { margin:4px 0 2px; font-size:22px; }
+.surekopf p { margin:0; color:var(--leise); }
+.vers { background:var(--karte); border:1px solid var(--linie); border-radius:16px; padding:12px 14px 14px; margin-bottom:10px; transition:background .3s, border-color .3s; scroll-margin-top:90px; }
+.vers.aktiv { background:var(--aktiv); border-color:var(--gold); }
+.vkopf { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.vnr { font:800 13px Inter; color:var(--gruen); background:var(--karte2); border-radius:9px; padding:5px 9px; }
+.aktionen { display:flex; gap:4px; }
+.aktionen button { border:0; background:none; font-size:18px; width:38px; height:38px; border-radius:10px; cursor:pointer; color:var(--leise); }
+.aktionen button:active, .aktionen button.an { background:var(--karte2); color:var(--gold); }
+.aktionen button[data-a=merken] { font-size:21px; }
+.ar { font-family:'Amiri Quran', 'Amiri', 'Scheherazade New', serif; font-size:var(--ar); line-height:2.15; direction:rtl; text-align:right; margin:6px 0 4px; word-spacing:2px; }
+.ende { color:var(--gold); font-family:'Amiri', serif; white-space:nowrap; }
+.laut { font-style:italic; color:var(--leise); margin:4px 0; font-size:calc(var(--tr) - 1px); }
+.tr { font-size:var(--tr); margin:6px 0 0; line-height:1.6; }
+.trenner { text-align:center; color:var(--gold); font:700 13px Inter; letter-spacing:1px; margin:16px 0 10px; }
+.sajda { display:inline-block; margin-top:6px; font-size:12.5px; color:var(--gold); font-weight:700; }
+.naechste { display:flex; gap:10px; margin-top:16px; }
+.naechste button { flex:1; }
+/* Spieler */
+.spieler { position:fixed; left:0; right:0; bottom:0; z-index:6; background:var(--karte); border-top:1px solid var(--linie); box-shadow:0 -8px 24px rgba(0,0,0,.12); padding:10px 12px calc(10px + env(safe-area-inset-bottom)); }
+.spieler .reihe { max-width:760px; margin:0 auto; display:flex; align-items:center; gap:8px; }
+.spieler .info { flex:1; min-width:0; }
+.spieler .info b { display:block; font-size:14px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.spieler .info small { color:var(--leise); font-size:12px; }
+.spieler button { border:0; background:var(--karte2); color:var(--text); width:44px; height:44px; border-radius:50%; font-size:17px; cursor:pointer; flex:none; }
+.spieler button.haupt { width:54px; height:54px; background:var(--gruen); color:#fff; font-size:21px; }
+.spieler button.an { background:var(--gold); color:#fff; }
+.spieler .balken { height:3px; background:var(--karte2); border-radius:2px; margin:0 auto 8px; max-width:760px; overflow:hidden; }
+.spieler .balken i { display:block; height:100%; width:0; background:var(--gold); }
+/* Einstellungen */
+dialog { border:0; border-radius:20px; padding:0; width:min(520px, calc(100% - 24px)); background:var(--karte); color:var(--text); box-shadow:0 20px 60px rgba(0,0,0,.35); }
+dialog::backdrop { background:rgba(0,0,0,.45); }
+.einst { padding:18px; display:grid; gap:14px; }
+.einst h2 { margin:0; font-size:20px; }
+.einst label { display:grid; gap:6px; font-weight:700; font-size:14px; }
+.einst .zeile2 { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.einst input[type=checkbox] { width:24px; height:24px; accent-color:var(--gruen); }
+.einst input[type=range] { padding:0; accent-color:var(--gruen); }
+.probe { font-family:'Amiri Quran','Amiri',serif; direction:rtl; text-align:center; font-size:var(--ar); color:var(--gold); margin:0; }
+.laden { position:fixed; top:84px; left:50%; transform:translateX(-50%); z-index:7; background:var(--gruen); color:#fff; padding:8px 16px; border-radius:99px; font-weight:700; font-size:14px; box-shadow:var(--schatten); }
+.hinweis { position:fixed; left:50%; bottom:110px; transform:translateX(-50%); z-index:8; background:#2b2b2b; color:#fff; padding:10px 16px; border-radius:12px; font-size:14px; max-width:calc(100% - 32px); text-align:center; }
+.fehler { border-color:#c0392b; }
+footer { color:var(--leise); font-size:12.5px; text-align:center; margin-top:26px; line-height:1.6; }
+</style>
+</head>
+<body>
+<header class="kopf">
+  <button id="zurueck" class="icon versteckt" aria-label="Zurück">‹</button>
+  <div class="titel"><b id="kopfTitel">Koran</b><span id="kopfUnter">Lesen · Hören · Lernen</span></div>
+  <button id="sucheKnopf" class="icon" aria-label="Suche">🔍</button>
+  <button id="einstKnopf" class="icon" aria-label="Einstellungen">⚙️</button>
+</header>
+<div class="muster"></div>
+<main>
+  <section id="startSeite">
+    <a id="weiter" class="karte weiter versteckt" href="#/"><span class="gross">📖</span><span><b>Weiterlesen</b><small id="weiterText"></small></span></a>
+    <input id="filter" placeholder="Sure suchen: Name oder Nummer" autocomplete="off">
+    <nav class="tabs"><button data-tab="suren" class="an">Suren</button><button data-tab="juz">Juz</button><button data-tab="lesezeichen">Lesezeichen</button></nav>
+    <div id="surenListe" class="liste"></div>
+    <div id="juzListe" class="juz versteckt"></div>
+    <div id="lzListe" class="liste versteckt"></div>
+  </section>
+  <section id="leseSeite" class="versteckt">
+    <div id="sureKopf" class="karte surekopf"></div>
+    <div id="verse"></div>
+    <div class="naechste"><button id="vorigeSure" class="knopf zweit">‹ Vorige Sure</button><button id="naechsteSure" class="knopf zweit">Nächste Sure ›</button></div>
+  </section>
+  <section id="suchSeite" class="versteckt">
+    <form id="suchForm" class="karte" style="display:flex;gap:8px"><input id="suchFeld" placeholder="Wort suchen, z. B. Geduld" autocomplete="off" enterkeyhint="search"><button class="knopf">Suchen</button></form>
+    <p id="suchInfo" class="leise"></p>
+    <div id="suchListe" class="liste"></div>
+  </section>
+  <footer>Arabischer Text (Uthmani), Übersetzungen und Rezitationen: alquran.cloud / Islamic Network.<br>Übersetzungen geben die Bedeutung wieder und ersetzen nicht den arabischen Text.<br>Keine Werbung, keine Anmeldung – Lesezeichen bleiben auf deinem Gerät.</footer>
+</main>
+
+<div id="spieler" class="spieler versteckt">
+  <div class="balken"><i id="fortschritt"></i></div>
+  <div class="reihe">
+    <button id="spZurueck" aria-label="Voriger Vers">⏮</button>
+    <button id="spPlay" class="haupt" aria-label="Abspielen">▶</button>
+    <button id="spVor" aria-label="Nächster Vers">⏭</button>
+    <div class="info"><b id="spTitel">–</b><small id="spRezitator"></small></div>
+    <button id="spWdh" aria-label="Wiederholen" title="Wiederholen">🔁</button>
+    <button id="spZu" aria-label="Schließen">✕</button>
+  </div>
+</div>
+
+<dialog id="einst">
+  <form method="dialog" class="einst">
+    <div class="zeile2"><h2>Einstellungen</h2><button class="knopf zweit" value="zu">Fertig</button></div>
+    <label>Übersetzung<select id="eUebersetzung"></select></label>
+    <div class="zeile2"><b>Lautschrift anzeigen</b><input id="eLaut" type="checkbox"></div>
+    <label>Rezitator<select id="eRezitator"></select></label>
+    <div class="zeile2"><b>Beim Hören mitscrollen</b><input id="eFolgen" type="checkbox"></div>
+    <label>Arabische Schrift: <span id="eArWert"></span><input id="eAr" type="range" min="22" max="52" step="2"></label>
+    <p class="probe">القرآن الكريم</p>
+    <label>Übersetzung: <span id="eTrWert"></span><input id="eTr" type="range" min="13" max="26" step="1"></label>
+    <label>Design<select id="eNacht"><option value="auto">Automatisch (wie das Handy)</option><option value="hell">Hell</option><option value="an">Dunkel</option></select></label>
+  </form>
+</dialog>
+<div id="laden" class="laden versteckt">Lädt …</div>
+<div id="hinweis" class="hinweis versteckt"></div>
+<script type="module" src="app.js?v=1"></script>
+</body>
+</html>
