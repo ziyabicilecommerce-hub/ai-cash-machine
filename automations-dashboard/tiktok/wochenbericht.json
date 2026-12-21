@@ -1,77 +1,77 @@
 {
- "stand": "2026-12-21T00:41:22.832Z",
+ "stand": "2026-12-21T11:08:43.541Z",
  "gesamt": {
-  "posts": 80,
-  "aufrufe": 26849,
-  "vorherAufrufe": 20964
+  "posts": 78,
+  "aufrufe": 27080,
+  "vorherAufrufe": 20663
  },
  "konten": {
-  "@futureflowxx": {
-   "n": 13,
-   "schnitt": 311,
-   "sehdauer": 5.2,
-   "vorher": 357
-  },
-  "@futureflowx3": {
-   "n": 13,
-   "schnitt": 907,
-   "sehdauer": 4.9,
-   "vorher": 530
-  },
-  "@giyuuu sama": {
-   "n": 14,
-   "schnitt": 469,
-   "sehdauer": 0,
-   "vorher": 398
-  },
-  "@desk.rebel": {
-   "n": 14,
-   "schnitt": 57,
-   "sehdauer": 17.6,
-   "vorher": 80
-  },
-  "@purivelle.785": {
-   "n": 14,
-   "schnitt": 74,
-   "sehdauer": 9.4,
-   "vorher": 44
-  },
   "@zyx_7851": {
    "n": 12,
    "schnitt": 217,
    "sehdauer": 2.2,
    "vorher": 153
+  },
+  "@giyuuu sama": {
+   "n": 14,
+   "schnitt": 532,
+   "sehdauer": 0,
+   "vorher": 360
+  },
+  "@desk.rebel": {
+   "n": 14,
+   "schnitt": 49,
+   "sehdauer": 16.7,
+   "vorher": 88
+  },
+  "@purivelle.785": {
+   "n": 14,
+   "schnitt": 75,
+   "sehdauer": 9.8,
+   "vorher": 44
+  },
+  "@futureflowxx": {
+   "n": 12,
+   "schnitt": 297,
+   "sehdauer": 5.2,
+   "vorher": 373
+  },
+  "@futureflowx3": {
+   "n": 12,
+   "schnitt": 978,
+   "sehdauer": 4.7,
+   "vorher": 523
   }
  },
  "formate": {
-  "horror": {
-   "n": 54,
-   "schnitt": 327,
-   "sehdauer": 9.4
-  },
   "quiz": {
    "n": 26,
-   "schnitt": 353,
+   "schnitt": 387,
    "sehdauer": 1
+  },
+  "horror": {
+   "n": 52,
+   "schnitt": 328,
+   "sehdauer": 9.4
   }
  },
  "muster": {
   "akte": {
-   "n": 52,
-   "schnitt": 335,
+   "n": 50,
+   "schnitt": 336,
    "sehdauer": 9.6
   }
  },
  "zeiten": {
-  "nachts": {
-   "n": 68,
-   "schnitt": 357,
-   "sehdauer": 7.5
-  },
   "abends": {
    "n": 12,
    "schnitt": 217,
    "sehdauer": 2.2
+  },
+  "nachts": {
+   "n": 66,
+   "schnitt": 371,
+   "sehdauer": 7.4
   }
  },
  "top": [
@@ -99,12 +99,12 @@
  ],
  "ab": {},
  "schritte": [
-  "@futureflowx3 läuft am besten (Ø 907) - neue Ideen dort zuerst testen.",
-  "Stärkstes Geschichten-Muster: „akte“ (Ø 335) - der Skript-Bot nimmt es automatisch öfter.",
-  "Beste Tageszeit: nachts (Ø 357).",
+  "@futureflowx3 läuft am besten (Ø 978) - neue Ideen dort zuerst testen.",
+  "Stärkstes Geschichten-Muster: „akte“ (Ø 336) - der Skript-Bot nimmt es automatisch öfter.",
+  "Beste Tageszeit: nachts (Ø 371).",
   "Trick-Radar: „Regel-Hook (Wenn …, geh nicht ran / renn)“ bremst (x0.78, 21 Videos).",
-  "Deckel: @desk.rebel (~121), @purivelle.785 (~117), @zyx_7851 (~235) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
-  "Ohne Aufrufe: @desk.rebel (7 von 19), @purivelle.785 (7 von 19) - diese Videos wurden gar nicht ausgespielt."
+  "Deckel: @zyx_7851 (~235), @desk.rebel (~121), @futureflowxx (~295) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Ohne Aufrufe: @desk.rebel (7 von 19), @purivelle.785 (6 von 19) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
   "de": {
@@ -113,14 +113,14 @@
   },
   "en": {
    "n": 14,
-   "schnitt": 469
+   "schnitt": 532
   }
  },
  "sprachTests": {
   "desk.rebel": {
    "de": {
-    "n": 12,
-    "schnitt": 67
+    "n": 11,
+    "schnitt": 62
    },
    "en": {
     "n": 0,
@@ -131,28 +131,28 @@
  "abYT": {
   "kalt": {
    "an": {
-    "n": 2,
-    "schnitt": 660
+    "n": 3,
+    "schnitt": 737
    },
    "aus": {
     "n": 1,
-    "schnitt": 653
+    "schnitt": 796
    }
   },
   "raum": {
    "an": {
     "n": 3,
-    "schnitt": 657
+    "schnitt": 804
    },
    "aus": {
-    "n": 0,
-    "schnitt": 0
+    "n": 1,
+    "schnitt": 596
    }
   },
   "duhook": {
    "an": {
-    "n": 3,
-    "schnitt": 657
+    "n": 4,
+    "schnitt": 752
    },
    "aus": {
     "n": 0,
@@ -165,39 +165,49 @@
     "schnitt": 0
    },
    "aus": {
-    "n": 3,
-    "schnitt": 657
+    "n": 4,
+    "schnitt": 752
    }
   },
   "gestalt": {
    "an": {
     "n": 1,
-    "schnitt": 441
+    "schnitt": 545
    },
    "aus": {
-    "n": 2,
-    "schnitt": 766
+    "n": 3,
+    "schnitt": 821
+   }
+  },
+  "suchbild": {
+   "an": {
+    "n": 0,
+    "schnitt": 0
+   },
+   "aus": {
+    "n": 1,
+    "schnitt": 596
    }
   }
  },
  "tricks": [
   {
    "trick": "Technik (Handy, Kamera, App …)",
-   "n": 31,
-   "faktor": 1.04,
+   "n": 32,
+   "faktor": 1.03,
    "ohne": 1,
-   "ueber": 61
+   "ueber": 59
   },
   {
    "trick": "Uhrzeit (3 Uhr, 3:12)",
-   "n": 32,
+   "n": 31,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 44
+   "ueber": 45
   },
   {
    "trick": "Zahl im ersten Satz",
-   "n": 189,
+   "n": 186,
    "faktor": 1,
    "ohne": 0.9,
    "ueber": 47
@@ -208,13 +218,6 @@
    "faktor": 1,
    "ohne": 1,
    "ueber": 40
-  },
-  {
-   "trick": "Aufzug",
-   "n": 9,
-   "faktor": 1,
-   "ohne": 1,
-   "ueber": 44
   },
   {
    "trick": "Wald",
@@ -246,25 +249,18 @@
   }
  ],
  "deckel": {
-  "@futureflowxx": {
+  "@zyx_7851": {
    "posts": 16,
    "tot": 1,
-   "median": 299,
-   "hoechst": 444,
-   "gedeckelt": false
-  },
-  "@futureflowx3": {
-   "posts": 16,
-   "tot": 1,
-   "median": 695,
-   "hoechst": 1937,
-   "gedeckelt": false
+   "median": 235,
+   "hoechst": 251,
+   "gedeckelt": true
   },
   "@giyuuu sama": {
    "posts": 19,
-   "tot": 2,
-   "median": 391,
-   "hoechst": 979,
+   "tot": 0,
+   "median": 402,
+   "hoechst": 1071,
    "gedeckelt": false
   },
   "@desk.rebel": {
@@ -276,26 +272,33 @@
   },
   "@purivelle.785": {
    "posts": 19,
-   "tot": 7,
-   "median": 117,
+   "tot": 6,
+   "median": 116,
    "hoechst": 132,
-   "gedeckelt": true
+   "gedeckelt": false
   },
-  "@zyx_7851": {
+  "@futureflowx3": {
    "posts": 16,
    "tot": 1,
-   "median": 235,
-   "hoechst": 251,
+   "median": 709,
+   "hoechst": 1937,
+   "gedeckelt": false
+  },
+  "@futureflowxx": {
+   "posts": 16,
+   "tot": 1,
+   "median": 295,
+   "hoechst": 444,
    "gedeckelt": true
   }
  },
  "vorrat": {
   "de": {
-   "rest": 146,
+   "rest": 144,
    "tage": 16
   },
   "en": {
-   "rest": 77,
+   "rest": 76,
    "tage": 7
   }
  }
