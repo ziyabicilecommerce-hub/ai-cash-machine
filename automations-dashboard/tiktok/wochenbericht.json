@@ -1,17 +1,11 @@
 {
- "stand": "2026-12-21T11:08:43.541Z",
+ "stand": "2026-12-21T21:16:09.255Z",
  "gesamt": {
-  "posts": 78,
-  "aufrufe": 27080,
-  "vorherAufrufe": 20663
+  "posts": 77,
+  "aufrufe": 27614,
+  "vorherAufrufe": 20733
  },
  "konten": {
-  "@zyx_7851": {
-   "n": 12,
-   "schnitt": 217,
-   "sehdauer": 2.2,
-   "vorher": 153
-  },
   "@giyuuu sama": {
    "n": 14,
    "schnitt": 532,
@@ -26,7 +20,7 @@
   },
   "@purivelle.785": {
    "n": 14,
-   "schnitt": 75,
+   "schnitt": 76,
    "sehdauer": 9.8,
    "vorher": 44
   },
@@ -38,54 +32,60 @@
   },
   "@futureflowx3": {
    "n": 12,
-   "schnitt": 978,
-   "sehdauer": 4.7,
+   "schnitt": 1035,
+   "sehdauer": 4.8,
    "vorher": 523
+  },
+  "@zyx_7851": {
+   "n": 11,
+   "schnitt": 221,
+   "sehdauer": 2,
+   "vorher": 158
   }
  },
  "formate": {
   "quiz": {
-   "n": 26,
-   "schnitt": 387,
-   "sehdauer": 1
+   "n": 25,
+   "schnitt": 395,
+   "sehdauer": 0.9
   },
   "horror": {
    "n": 52,
-   "schnitt": 328,
+   "schnitt": 341,
    "sehdauer": 9.4
   }
  },
  "muster": {
   "akte": {
    "n": 50,
-   "schnitt": 336,
+   "schnitt": 350,
    "sehdauer": 9.6
   }
  },
  "zeiten": {
-  "abends": {
-   "n": 12,
-   "schnitt": 217,
-   "sehdauer": 2.2
-  },
   "nachts": {
    "n": 66,
-   "schnitt": 371,
+   "schnitt": 381,
    "sehdauer": 7.4
+  },
+  "abends": {
+   "n": 11,
+   "schnitt": 221,
+   "sehdauer": 2
   }
  },
  "top": [
   {
    "konto": "@futureflowx3",
    "text": "📁 AKTE 109 · Wenn nachts ein Wichtel bei dir klingelt, nimm nie sein Geschenk. 👀 Seine A",
-   "aufrufe": 1937,
+   "aufrufe": 1942,
    "sehdauer": 4,
    "link": "https://tiktok.com/@futureflowx3/video/7720816412909948199"
   },
   {
    "konto": "@futureflowx3",
    "text": "📁 AKTE 106 · Wenn dich nachts jemand zum Rodeln einlädt, geh nie mit. 🎧 Mit Kopfhörern s",
-   "aufrufe": 1873,
+   "aufrufe": 1874,
    "sehdauer": 3.7,
    "link": "https://www.tiktok.com/@futureflowx3/video/7720443919451917601?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
   },
@@ -99,12 +99,12 @@
  ],
  "ab": {},
  "schritte": [
-  "@futureflowx3 läuft am besten (Ø 978) - neue Ideen dort zuerst testen.",
-  "Stärkstes Geschichten-Muster: „akte“ (Ø 336) - der Skript-Bot nimmt es automatisch öfter.",
-  "Beste Tageszeit: nachts (Ø 371).",
+  "@futureflowx3 läuft am besten (Ø 1035) - neue Ideen dort zuerst testen.",
+  "Stärkstes Geschichten-Muster: „akte“ (Ø 350) - der Skript-Bot nimmt es automatisch öfter.",
+  "Beste Tageszeit: nachts (Ø 381).",
   "Trick-Radar: „Regel-Hook (Wenn …, geh nicht ran / renn)“ bremst (x0.78, 21 Videos).",
-  "Deckel: @zyx_7851 (~235), @desk.rebel (~121), @futureflowxx (~295) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
-  "Ohne Aufrufe: @desk.rebel (7 von 19), @purivelle.785 (6 von 19) - diese Videos wurden gar nicht ausgespielt."
+  "Deckel: @desk.rebel (~120), @futureflowxx (~295), @zyx_7851 (~238) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Ohne Aufrufe: @desk.rebel (7 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
   "de": {
@@ -207,7 +207,7 @@
   },
   {
    "trick": "Zahl im ersten Satz",
-   "n": 186,
+   "n": 182,
    "faktor": 1,
    "ohne": 0.9,
    "ueber": 47
@@ -220,18 +220,18 @@
    "ueber": 40
   },
   {
+   "trick": "Familie (Mama, Oma, Kind)",
+   "n": 11,
+   "faktor": 1,
+   "ohne": 1,
+   "ueber": 36
+  },
+  {
    "trick": "Wald",
    "n": 14,
    "faktor": 1,
    "ohne": 1,
    "ueber": 43
-  },
-  {
-   "trick": "Familie (Mama, Oma, Kind)",
-   "n": 11,
-   "faktor": 0.96,
-   "ohne": 1,
-   "ueber": 27
   },
   {
    "trick": "Du-Ansprache am Anfang (Wenn/Schau/Geh …)",
@@ -249,39 +249,32 @@
   }
  ],
  "deckel": {
-  "@zyx_7851": {
-   "posts": 16,
-   "tot": 1,
-   "median": 235,
-   "hoechst": 251,
-   "gedeckelt": true
-  },
   "@giyuuu sama": {
-   "posts": 19,
+   "posts": 18,
    "tot": 0,
-   "median": 402,
+   "median": 430,
    "hoechst": 1071,
    "gedeckelt": false
   },
-  "@desk.rebel": {
-   "posts": 19,
-   "tot": 7,
-   "median": 121,
-   "hoechst": 153,
-   "gedeckelt": true
-  },
   "@purivelle.785": {
-   "posts": 19,
-   "tot": 6,
+   "posts": 18,
+   "tot": 5,
    "median": 116,
    "hoechst": 132,
    "gedeckelt": false
+  },
+  "@desk.rebel": {
+   "posts": 18,
+   "tot": 7,
+   "median": 120,
+   "hoechst": 153,
+   "gedeckelt": true
   },
   "@futureflowx3": {
    "posts": 16,
    "tot": 1,
    "median": 709,
-   "hoechst": 1937,
+   "hoechst": 1942,
    "gedeckelt": false
   },
   "@futureflowxx": {
@@ -289,6 +282,13 @@
    "tot": 1,
    "median": 295,
    "hoechst": 444,
+   "gedeckelt": true
+  },
+  "@zyx_7851": {
+   "posts": 15,
+   "tot": 1,
+   "median": 238,
+   "hoechst": 261,
    "gedeckelt": true
   }
  },
