@@ -1,13 +1,6 @@
 {
  "laeufe": [
   {
-   "datum": "2026-10-23T10:01:32.482Z",
-   "geprueft": 2,
-   "ok": 0,
-   "repariert": 2,
-   "abgelehnt": []
-  },
-  {
    "datum": "2026-10-24T09:28:03.643Z",
    "geprueft": 2,
    "ok": 0,
@@ -587,16 +580,31 @@
      ]
     }
    ]
+  },
+  {
+   "datum": "2026-12-21T13:01:49.835Z",
+   "geprueft": 2,
+   "ok": 0,
+   "repariert": 1,
+   "abgelehnt": [
+    {
+     "datei": "2026-12-21-1-7-fehler-bei-deinem-gaming-setup.mp4",
+     "thema": "Fehler, die jeder bei Gaming-Setup und Schreibtisch-Zubehoer macht",
+     "gruende": [
+      "Anfang schwarz – Bild 1 zeigt weder Produkt noch Hook"
+     ]
+    }
+   ]
   }
  ],
  "nachbauen": [
   {
-   "thema": "Top-Tipps rund um Gaming-Setup und Schreibtisch-Zubehoer",
-   "datum": "2026-12-20",
+   "thema": "Fehler, die jeder bei Gaming-Setup und Schreibtisch-Zubehoer macht",
+   "datum": "2026-12-21",
    "gruende": [
     "Anfang schwarz – Bild 1 zeigt weder Produkt noch Hook"
    ]
   }
  ],
- "stand": "2026-12-20T10:59:31.025Z"
+ "stand": "2026-12-21T13:01:49.835Z"
 }
