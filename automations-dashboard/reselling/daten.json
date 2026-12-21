@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-21T14:16:02.600Z",
+ "stand": "2026-12-21T14:19:06.382Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118148:1608",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.122246,8.6463548",
+   "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
+   "text": "24,95 € · dm Frankfurt am Main (12,8 km) · 1 Stück\nLeipziger Straße 41-43, 60487 Frankfurt am Main\nIm Umkreis in 1 Filiale(n) vorrätig.",
+   "zeit": "2026-12-21T14:19:06.382Z"
+  },
   {
    "schluessel": "deal:https://www.overkillshop.com/products/air-jordan-5-retro-iv5678-102-white-sunset-fire-red",
    "art": "Deal",
@@ -177,19 +187,10 @@
    "link": "https://www.nike.com/de/launch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green",
    "text": "Schwarz/Stadium Green/Light Lemon Twist/Varsity Maize · 199,99 € · Start 09:15 Uhr",
    "zeit": "2026-12-19T08:17:31.955Z"
-  },
-  {
-   "schluessel": "drop:Nike SB Air Max 95 Skateboardschuh:2026-12-19T08:00:00.000Z",
-   "art": "Drop",
-   "titel": "⏰ Drop gleich: Nike SB Air Max 95 Skateboardschuh",
-   "bild": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/1582a6c3-66ea-43f9-8df0-74115c060bc1/nike-sb-air-max%C2%A095-kyle-wilson-black-and-dutch-green-hf7545-003-%C2%A0%E2%80%93-erscheinungsdatum.jpg",
-   "link": "https://www.nike.com/de/launch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green",
-   "text": "Schwarz/Stadium Green/Light Lemon Twist/Varsity Maize · 199,99 € · Start 09:00 Uhr",
-   "zeit": "2026-12-19T06:31:51.529Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-21T14:03:57.528Z",
+  "stand": "2026-12-21T14:19:14.953Z",
   "filialen": 148,
   "produkte": [
    {
@@ -199,7 +200,16 @@
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
     "link": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
     "begriff": "adventskalender",
-    "vorrat": []
+    "vorrat": [
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Leipziger Straße 41-43, 60487 Frankfurt am Main",
+      "km": 12.8,
+      "lat": 50.122246,
+      "lon": 8.6463548,
+      "menge": 1
+     }
+    ]
    },
    {
     "dan": "3118686",
@@ -4673,11 +4683,11 @@
  "live": {
   "treffer": [
    {
-    "titel": "Afew Goods AG Initials Cap",
-    "preis": 33.99,
+    "titel": "Puma x REPRESENT BB Cap",
+    "preis": 35.99,
     "verfuegbar": true,
-    "url": "https://afew-store.com/products/afew-goods-ag-initials-cap-varsity-green",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/afew-goods-ag-initials-cap-varsity-green-ag024bc02-accessoires_20_3E_20caps_20_26_20beanies.jpg?v=1725620266",
+    "url": "https://afew-store.com/products/puma-x-represent-bb-cap-night-pine",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/puma-x-represent-bb-cap-night-pine-026600-02-accessoires_20_3E_20caps_20_26_20beanies.jpg?v=1763381063",
     "laden": "afew-store.com",
     "begriff": "cap"
    },
@@ -4718,20 +4728,20 @@
     "begriff": "cap"
    },
    {
-    "titel": "Kith & '47 Canvas Long Visor Clean Up Cap - Sandrift",
-    "preis": 60,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/khma050084-104",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHMA050084-104-Detail.jpg?v=1787351526",
-    "laden": "kith.com",
-    "begriff": "cap"
-   },
-   {
     "titel": "Kith Vancouver Classic Cap - Nocturnal",
     "preis": 60,
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/khma050248-413",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHMA050248-413-Detail.jpg?v=1792086944",
+    "laden": "kith.com",
+    "begriff": "cap"
+   },
+   {
+    "titel": "Kith & '47 Canvas Long Visor Clean Up Cap - Sandrift",
+    "preis": 60,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/khma050084-104",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHMA050084-104-Detail.jpg?v=1787351526",
     "laden": "kith.com",
     "begriff": "cap"
    },
@@ -4880,11 +4890,11 @@
     "begriff": "dunk"
    },
    {
-    "titel": "adidas Originals SAMBA OG",
-    "preis": 95.99,
+    "titel": "adidas Originals WMNS SAMBA OG",
+    "preis": 91.99,
     "verfuegbar": true,
-    "url": "https://afew-store.com/products/adidas-originals-samba-og-clowhi-cblack-gum3",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-clowhi-cblack-gum3-ih6820-footwear_20_3E_20sneaker.jpg?v=1772781572",
+    "url": "https://afew-store.com/products/adidas-originals-samba-og-w-brndes-warvan-wonmau",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-w-brndes-warvan-wonmau-kj7447-footwear_20_3E_20sneaker.jpg?v=1781616631",
     "laden": "afew-store.com",
     "begriff": "samba"
    },
@@ -5339,13 +5349,13 @@
     "begriff": "dunk"
    },
    {
-    "titel": "New Balance 9060",
-    "preis": 132.99,
+    "titel": "Air Jordan 1 Retro High OG 'Love Letter'",
+    "preis": 134.99,
     "verfuegbar": true,
-    "url": "https://afew-store.com/products/new-balance-9060-nb-navy-linen",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/new-balance-9060-nb-navy-linen-u906089j-footwear_20_3E_20sneaker.jpg?v=1789373723",
+    "url": "https://afew-store.com/products/air-jordan-1-retro-high-og-shadow-brown-team-red-lt-british-tan",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-1-retro-high-og-shadow-brown-team-red-lt-british-tan-dz5485-201-footwear_20_3E_20sneaker.jpg?v=1784792422",
     "laden": "afew-store.com",
-    "begriff": "new balance"
+    "begriff": "jordan"
    },
    {
     "titel": "Dunk Low",
@@ -5389,15 +5399,6 @@
     "verfuegbar": true,
     "url": "https://www.overkillshop.com/products/overkill-x-adidas-consortium-zx-8000-the-missing-link-kh7166-footwear-white-onix-equipment-green",
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/KH7166_1_b98c614c-c6e7-4102-89a9-359ad2190a53.jpg?v=1790088202",
-    "laden": "overkillshop.com",
-    "begriff": "dunk"
-   },
-   {
-    "titel": "ZX 8000",
-    "preis": 140,
-    "verfuegbar": true,
-    "url": "https://www.overkillshop.com/products/adidas-zx-8000-france-la0820-footwear-white-core-black-bliss-blue",
-    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/LA0820_1_bfdf1e48-f2ef-4fb8-bd79-9960abe6bb90.jpg?v=1784966768",
     "laden": "overkillshop.com",
     "begriff": "dunk"
    },
@@ -5499,6 +5500,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/r6od0km1n2f-1203A383-750_Asics_GEL-NYC-Ivory-Forest-Night_os-1.jpg?v=1773155076",
     "laden": "asphaltgold.com",
     "begriff": "asics"
+   },
+   {
+    "titel": "New Balance 9060",
+    "preis": 149.99,
+    "verfuegbar": true,
+    "url": "https://afew-store.com/products/new-balance-9060-driftwood-timberwolf",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/new-balance-9060-driftwood-timberwolf-u90608ap-footwear_20_3E_20sneaker.jpg?v=1784931022",
+    "laden": "afew-store.com",
+    "begriff": "new balance"
    },
    {
     "titel": "Air Jordan 4 Retro \"Tour Yellow\"",
@@ -5670,6 +5680,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/U991GL2_2__04065.1725457431.1280.1280.jpg?v=1742985463",
     "laden": "sneakersnstuff.com",
     "begriff": "new balance"
+   },
+   {
+    "titel": "Ovlo A5",
+    "preis": 179,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/nike-ovolo-iq7315-001-black-stealth",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/IQ7315-001_1.jpg?v=1796821151",
+    "laden": "overkillshop.com",
+    "begriff": "dunk"
    },
    {
     "titel": "U13008BH",
@@ -5879,20 +5898,20 @@
     "begriff": "jordan"
    },
    {
-    "titel": "Ronnie Fieg & New Balance 2011 - Chocolate Truffle / Sepia Rose",
-    "preis": 210,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/nbu20119uf",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU20119UF-Front.jpg?v=1782226127",
-    "laden": "kith.com",
-    "begriff": "new balance"
-   },
-   {
     "titel": "Ronnie Fieg & New Balance 2011 - Juniper / Bronze Green",
     "preis": 210,
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/nbu20117zt",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU20117ZT-Front.jpg?v=1782226127",
+    "laden": "kith.com",
+    "begriff": "new balance"
+   },
+   {
+    "titel": "Ronnie Fieg & New Balance 2011 - Chocolate Truffle / Sepia Rose",
+    "preis": 210,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/nbu20119uf",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU20119UF-Front.jpg?v=1782226127",
     "laden": "kith.com",
     "begriff": "new balance"
    },
