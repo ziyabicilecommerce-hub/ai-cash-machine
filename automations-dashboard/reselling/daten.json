@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T08:01:52.956Z",
+ "stand": "2026-12-22T08:04:53.619Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -191,9 +191,64 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-22T07:49:15.900Z",
+  "stand": "2026-12-22T08:04:57.237Z",
   "filialen": 148,
-  "produkte": []
+  "produkte": [
+   {
+    "dan": "3118148",
+    "name": "Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
+    "preis": 24.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
+    "link": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3118686",
+    "name": "ebelin Adventskalender Beauty & Hair 2026, 1 St",
+    "preis": 19.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
+    "link": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
+      "km": 9.3,
+      "lat": 50.1237366,
+      "lon": 8.5865988,
+      "menge": 1
+     }
+    ]
+   },
+   {
+    "dan": "3135923",
+    "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
+    "preis": 19.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
+    "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3143417",
+    "name": "Vito & Joe Adventskalender Stoff zum Hängen, weiß-rot-grün-gold (100x60 cm), 1 St",
+    "preis": 14.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790633218/assets/pas/images/09f57098-3fc1-4cde-ae28-1073a01907b1/vito-und-joe-adventskalender-stoff-zum-haengen-weiss-rot-gruen-gold-100x60-cm",
+    "link": "https://www.dm.de/p/d/3143417/vito-und-joe-adventskalender-stoff-zum-haengen-weiss-rot-gruen-gold-100x60-cm",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Tituscorso 11, 60439 Frankfurt am Main",
+      "km": 14.3,
+      "lat": 50.1570945,
+      "lon": 8.6340124,
+      "menge": 1
+     }
+    ]
+   }
+  ]
  },
  "kalender": [
   {
@@ -4431,6 +4486,10 @@
     "menge": "200+"
    },
    {
+    "titel": "marie-louise eta",
+    "menge": "100+"
+   },
+   {
     "titel": "kofi amoako",
     "menge": "200+"
    },
@@ -4444,7 +4503,7 @@
    },
    {
     "titel": "fcb",
-    "menge": "500+"
+    "menge": "1000+"
    },
    {
     "titel": "gesetzliche rentenversicherung",
@@ -4457,10 +4516,6 @@
    {
     "titel": "ali al salem air base",
     "menge": "200+"
-   },
-   {
-    "titel": "ρωσία",
-    "menge": "100+"
    }
   ]
  },
@@ -4692,15 +4747,6 @@
     "begriff": "dunk"
    },
    {
-    "titel": "Women's Air Max SNDR",
-    "preis": 90,
-    "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/nike-womens-air-max-sndr-fz2068-001",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/FZ2068-001_01__45821.1725284481.1280.1280.jpg?v=1742985364",
-    "laden": "sneakersnstuff.com",
-    "begriff": "dunk"
-   },
-   {
     "titel": "adidas Originals WMNS SAMBA OG",
     "preis": 91.99,
     "verfuegbar": true,
@@ -4852,6 +4898,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/U740WM2_1.jpg?v=1735819605",
     "laden": "overkillshop.com",
     "begriff": "new balance"
+   },
+   {
+    "titel": "MR530SG",
+    "preis": 119,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/new-balance-mr530sg-mr530sg-white",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/mr530sg_1.jpg?v=1719153684",
+    "laden": "overkillshop.com",
+    "begriff": "new era"
    },
    {
     "titel": "Nike Dunk Low Retro",
@@ -5012,15 +5067,6 @@
     "verfuegbar": true,
     "url": "https://www.overkillshop.com/products/new-balance-m20024j7-m20024j7-cortado-raincloud",
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/M20024J7_1.jpg?v=1784617413",
-    "laden": "overkillshop.com",
-    "begriff": "new balance"
-   },
-   {
-    "titel": "M1906RER",
-    "preis": 120,
-    "verfuegbar": true,
-    "url": "https://www.overkillshop.com/products/new-balance-m1906rer-silver-metallic",
-    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/M1906RER_1.jpg?v=1739539439",
     "laden": "overkillshop.com",
     "begriff": "new balance"
    },
@@ -5212,6 +5258,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/DB9953-001-1.jpg?v=1796428813",
     "laden": "sneakersnstuff.com",
     "begriff": "dunk"
+   },
+   {
+    "titel": "Abzorb 1890A \"Cowprint\"",
+    "preis": 140,
+    "verfuegbar": true,
+    "url": "https://www.sneakersnstuff.com/products/new-balance-abzorb-1890a-cowprint-u18906m2",
+    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/U18906M2_01.jpg?v=1788180358",
+    "laden": "sneakersnstuff.com",
+    "begriff": "new balance"
    },
    {
     "titel": "New Balance 9060",
@@ -5457,15 +5512,6 @@
     "begriff": "asics"
    },
    {
-    "titel": "ASICS GEL-KAYANO 14 - Cream / Cocoa Powder",
-    "preis": 170,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/asi1203a537-118",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/ASI1203A537-118AsicsGel-Kayano14CreamCocoaPowder_21.jpg?v=1789458095",
-    "laden": "kith.com",
-    "begriff": "asics"
-   },
-   {
     "titel": "Made in UK 991v2",
     "preis": 175,
     "verfuegbar": true,
@@ -5489,6 +5535,15 @@
     "verfuegbar": true,
     "url": "https://www.overkillshop.com/products/new-balance-u13008bh-u13008bh-drift-red-hay-afterglow",
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/U13008BH_1.jpg?v=1778671801",
+    "laden": "overkillshop.com",
+    "begriff": "new balance"
+   },
+   {
+    "titel": "M1500OKL City Of Values",
+    "preis": 180,
+    "verfuegbar": true,
+    "url": "https://www.overkillshop.com/products/overkill-x-new-balance-m1500okl-city-of-values-multicolor",
+    "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/M1500OKL_1.jpg?v=1760089937",
     "laden": "overkillshop.com",
     "begriff": "new balance"
    },
@@ -5772,15 +5827,6 @@
     "begriff": "new balance"
    },
    {
-    "titel": "Made in USA 992",
-    "preis": 230,
-    "verfuegbar": true,
-    "url": "https://www.sneakersnstuff.com/products/new-balance-992-u992lb",
-    "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/U992LB_01.jpg?v=1794311507",
-    "laden": "sneakersnstuff.com",
-    "begriff": "new balance"
-   },
-   {
     "titel": "Made In USA 993",
     "preis": 240,
     "verfuegbar": true,
@@ -5788,6 +5834,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/U993BL_1.jpg?v=1784724360",
     "laden": "sneakersnstuff.com",
     "begriff": "new balance"
+   },
+   {
+    "titel": "ASICS GEL-KINETIC 2.0 - Cocoa Powder / Oatmeal",
+    "preis": 240,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/asi1203a678-201",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/1203A678_201_SR_RT_GLB.jpg?v=1787239238",
+    "laden": "kith.com",
+    "begriff": "asics"
    },
    {
     "titel": "ASICS GEL-KINETIC 2.0 - Black",
