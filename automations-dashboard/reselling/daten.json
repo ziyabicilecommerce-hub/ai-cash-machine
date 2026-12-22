@@ -1,10 +1,19 @@
 {
- "stand": "2026-12-22T20:24:10.162Z",
+ "stand": "2026-12-22T20:27:16.160Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "deal:https://eu.kith.com/products/asi1203a609-023",
+   "art": "Deal",
+   "titel": "💰 Deal: Asics Gel-1130 / Gel-Kayano 14 für 99,00 €",
+   "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/ASI1203A609-023AsicsGel-1130GlacierGreyPureSilver_178.jpg?v=1787154184",
+   "link": "https://eu.kith.com/products/asi1203a609-023",
+   "text": "kith.com · ASICS GEL-1130 - Glacier Grey / Pure Silver\nVerkauf ca. 110–180 € → Gewinn ca. +26,50 € (ROI 27 %)\nGröße prüfen, vorher verkaufte Preise checken.",
+   "zeit": "2026-12-22T20:27:16.160Z"
+  },
   {
    "schluessel": "deal:https://afew-store.com/products/air-jordan-11-retro-multi-color-gym-green-lucky-green",
    "art": "Deal",
@@ -179,15 +188,6 @@
    "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
    "text": "24,95 € · dm Frankfurt am Main (12,8 km) · 1 Stück\nLeipziger Straße 41-43, 60487 Frankfurt am Main\nIm Umkreis in 1 Filiale(n) vorrätig.",
    "zeit": "2026-12-21T08:18:51.007Z"
-  },
-  {
-   "schluessel": "drop:Nike Air Force 1 x Street Souk \"Slime Greens\" Schuh (Herren):2026-12-21T08:00:00.000Z",
-   "art": "Drop",
-   "titel": "⏰ Drop gleich: Nike Air Force 1 x Street Souk \"Slime Greens\" Schuh (Herren)",
-   "bild": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/272fe6c6-67f6-4c79-baa3-758493f5f61a/air-force%C2%A01%C2%A0x-street-souk-slime-greens-rage-green-and-white-io4366-300-%C2%A0%E2%80%93-erscheinungsdatum.jpg",
-   "link": "https://www.nike.com/de/launch/t/air-force-1-street-souk-slime-greens-rage-green-and-white",
-   "text": "Rage Green/Weiß/Rage Green · 149,99 € · Start 09:00 Uhr",
-   "zeit": "2026-12-21T06:31:45.301Z"
   }
  ],
  "filial": {
@@ -4330,15 +4330,6 @@
     "begriff": "cap"
    },
    {
-    "titel": "Kith Twill Two Tone New York Script Aaron Classic Cap - Nocturnal",
-    "preis": 60,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/khm051153-413",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHM051153-413-Front.jpg?v=1755618413",
-    "laden": "kith.com",
-    "begriff": "cap"
-   },
-   {
     "titel": "Kith Script Two Tone Classic Cap - Black",
     "preis": 60,
     "verfuegbar": true,
@@ -4353,6 +4344,15 @@
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/khma050248-413",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHMA050248-413-Detail.jpg?v=1792086944",
+    "laden": "kith.com",
+    "begriff": "cap"
+   },
+   {
+    "titel": "Kith Twill Two Tone New York Script Aaron Classic Cap - Nocturnal",
+    "preis": 60,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/khm051153-413",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/KHM051153-413-Front.jpg?v=1755618413",
     "laden": "kith.com",
     "begriff": "cap"
    },
@@ -4605,6 +4605,15 @@
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/ai1201a906-001",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/AI1201A906-001AsicsGel1130BlackPureSilver_5029_f67d8690-a94e-490b-9b90-f18b2e59cae1.jpg?v=1785226746",
+    "laden": "kith.com",
+    "begriff": "asics"
+   },
+   {
+    "titel": "ASICS GEL-1130 - Glacier Grey / Pure Silver",
+    "preis": 99,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/asi1203a609-023",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/ASI1203A609-023AsicsGel-1130GlacierGreyPureSilver_178.jpg?v=1787154184",
     "laden": "kith.com",
     "begriff": "asics"
    },
@@ -5203,15 +5212,6 @@
     "begriff": "asics"
    },
    {
-    "titel": "ASICS GEL-KAYANO 14 - Birch / Pure Silver",
-    "preis": 160,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/ai1203a537-200",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/AI1203A537-200AsicsGel-Kayano14BirchPureSilver_188.jpg?v=1792447753",
-    "laden": "kith.com",
-    "begriff": "asics"
-   },
-   {
     "titel": "Made in USA 990v4",
     "preis": 168,
     "verfuegbar": true,
@@ -5272,6 +5272,15 @@
     "url": "https://www.sneakersnstuff.com/products/asics-sportstyle-gel-kayano-14-1203a537-115",
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/1203A537-115_1.jpg?v=1776271709",
     "laden": "sneakersnstuff.com",
+    "begriff": "asics"
+   },
+   {
+    "titel": "ASICS GEL-KAYANO 14 - Black / Pure Silver",
+    "preis": 170,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/ai1201a019-006",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/AI1201A019-006-Front_07347804-8657-42bc-9b79-ced826addd60.jpg?v=1785226746",
+    "laden": "kith.com",
     "begriff": "asics"
    },
    {
@@ -5509,20 +5518,20 @@
     "begriff": "new balance"
    },
    {
-    "titel": "Kith & New Balance Made in USA 990v3 - Hallow",
-    "preis": 220,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/nbu990kt3",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU990KT3-Front.jpg?v=1777988031",
-    "laden": "kith.com",
-    "begriff": "new balance"
-   },
-   {
     "titel": "Kith & New Balance Made in USA 990v4 - Dusty Mauve",
     "preis": 220,
     "verfuegbar": true,
     "url": "https://eu.kith.com/products/nbu990tk4",
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU990TK4-Front.jpg?v=1777988030",
+    "laden": "kith.com",
+    "begriff": "new balance"
+   },
+   {
+    "titel": "Kith & New Balance Made in USA 990v3 - Hallow",
+    "preis": 220,
+    "verfuegbar": true,
+    "url": "https://eu.kith.com/products/nbu990kt3",
+    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/NBU990KT3-Front.jpg?v=1777988031",
     "laden": "kith.com",
     "begriff": "new balance"
    },
@@ -5588,15 +5597,6 @@
     "bild": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/U993BL_1.jpg?v=1784724360",
     "laden": "sneakersnstuff.com",
     "begriff": "new balance"
-   },
-   {
-    "titel": "ASICS GEL-KINETIC 2.0 - Obsidian Grey / Olive Canvas",
-    "preis": 240,
-    "verfuegbar": true,
-    "url": "https://eu.kith.com/products/asi1203a678-025",
-    "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/1203A678_025_SR_RT_GLB.jpg?v=1789458095",
-    "laden": "kith.com",
-    "begriff": "asics"
    },
    {
     "titel": "Giorgio Armani & Ronnie Fieg for '47 Soft Leather SL Hitch Cap - Black",
