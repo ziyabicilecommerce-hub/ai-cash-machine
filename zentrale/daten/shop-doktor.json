@@ -1,55 +1,115 @@
 {
- "stand": "2026-12-22T12:03:29.635Z",
+ "stand": "2026-12-23T11:47:57.274Z",
  "shops": [
   {
    "name": "DeskRebel",
    "url": "https://www.deskrebel.store",
-   "ladezeitMs": 837,
+   "ladezeitMs": 61,
    "produkte": [],
    "befunde": [
     {
      "stufe": "kritisch",
-     "was": "Shop hinter Passwort",
-     "tipp": "Niemand kann kaufen - Passwortschutz in Shopify entfernen."
+     "was": "Startseite nicht erreichbar (HTTP Fehler)",
+     "tipp": "Shop offline oder Passwortschutz aktiv?"
     },
     {
      "stufe": "wichtig",
      "was": "Keine sitemap.xml",
      "tipp": "Google findet neue Produkte langsamer."
+    },
+    {
+     "stufe": "tipp",
+     "was": "Keine robots.txt",
+     "tipp": ""
+    },
+    {
+     "stufe": "kritisch",
+     "was": "Impressum fehlt",
+     "tipp": "Pflichtseite für Shops in Deutschland - Abmahnrisiko. In Shopify unter Einstellungen > Richtlinien anlegen."
+    },
+    {
+     "stufe": "kritisch",
+     "was": "Widerrufsbelehrung fehlt",
+     "tipp": "Pflichtseite für Shops in Deutschland - Abmahnrisiko. In Shopify unter Einstellungen > Richtlinien anlegen."
+    },
+    {
+     "stufe": "kritisch",
+     "was": "Datenschutzerklärung fehlt",
+     "tipp": "Pflichtseite für Shops in Deutschland - Abmahnrisiko. In Shopify unter Einstellungen > Richtlinien anlegen."
+    },
+    {
+     "stufe": "kritisch",
+     "was": "AGB fehlt",
+     "tipp": "Pflichtseite für Shops in Deutschland - Abmahnrisiko. In Shopify unter Einstellungen > Richtlinien anlegen."
+    },
+    {
+     "stufe": "kritisch",
+     "was": "Versand & Zahlung fehlt",
+     "tipp": "Pflichtseite für Shops in Deutschland - Abmahnrisiko. In Shopify unter Einstellungen > Richtlinien anlegen."
     }
    ],
    "pflicht": {
-    "Impressum": true,
-    "Widerrufsbelehrung": true,
-    "Datenschutzerklärung": true,
-    "AGB": true,
-    "Versand & Zahlung": true
+    "Impressum": false,
+    "Widerrufsbelehrung": false,
+    "Datenschutzerklärung": false,
+    "AGB": false,
+    "Versand & Zahlung": false
    },
    "punkte": 0
   },
   {
    "name": "Purivelle",
    "url": "https://purivelle.store",
-   "ladezeitMs": 870,
+   "ladezeitMs": 35,
    "produkte": [],
    "befunde": [
     {
      "stufe": "kritisch",
-     "was": "Shop hinter Passwort",
-     "tipp": "Niemand kann kaufen - Passwortschutz in Shopify entfernen."
+     "was": "Startseite nicht erreichbar (HTTP Fehler)",
+     "tipp": "Shop offline oder Passwortschutz aktiv?"
     },
     {
      "stufe": "wichtig",
      "was": "Keine sitemap.xml",
      "tipp": "Google findet neue Produkte langsamer."
+    },
+    {
+     "stufe": "tipp",
+     "was": "Keine robots.txt",
+     "tipp": ""
+    },
+    {
+     "stufe": "kritisch",
+     "was": "Impressum fehlt",
+     "tipp": "Pflichtseite für Shops in Deutschland - Abmahnrisiko. In Shopify unter Einstellungen > Richtlinien anlegen."
+    },
+    {
+     "stufe": "kritisch",
+     "was": "Widerrufsbelehrung fehlt",
+     "tipp": "Pflichtseite für Shops in Deutschland - Abmahnrisiko. In Shopify unter Einstellungen > Richtlinien anlegen."
+    },
+    {
+     "stufe": "kritisch",
+     "was": "Datenschutzerklärung fehlt",
+     "tipp": "Pflichtseite für Shops in Deutschland - Abmahnrisiko. In Shopify unter Einstellungen > Richtlinien anlegen."
+    },
+    {
+     "stufe": "kritisch",
+     "was": "AGB fehlt",
+     "tipp": "Pflichtseite für Shops in Deutschland - Abmahnrisiko. In Shopify unter Einstellungen > Richtlinien anlegen."
+    },
+    {
+     "stufe": "kritisch",
+     "was": "Versand & Zahlung fehlt",
+     "tipp": "Pflichtseite für Shops in Deutschland - Abmahnrisiko. In Shopify unter Einstellungen > Richtlinien anlegen."
     }
    ],
    "pflicht": {
-    "Impressum": true,
-    "Widerrufsbelehrung": true,
-    "Datenschutzerklärung": true,
-    "AGB": true,
-    "Versand & Zahlung": true
+    "Impressum": false,
+    "Widerrufsbelehrung": false,
+    "Datenschutzerklärung": false,
+    "AGB": false,
+    "Versand & Zahlung": false
    },
    "punkte": 0
   }
@@ -69,11 +129,6 @@
   }
  },
  "verlauf": [
-  {
-   "datum": "2026-10-23",
-   "DeskRebel": 0,
-   "Purivelle": 0
-  },
   {
    "datum": "2026-10-24",
    "DeskRebel": 0,
@@ -366,6 +421,11 @@
   },
   {
    "datum": "2026-12-22",
+   "DeskRebel": 0,
+   "Purivelle": 0
+  },
+  {
+   "datum": "2026-12-23",
    "DeskRebel": 0,
    "Purivelle": 0
   }
