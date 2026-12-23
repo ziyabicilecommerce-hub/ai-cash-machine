@@ -1,33 +1,27 @@
 {
- "stand": "2026-12-23T10:49:33.676Z",
+ "stand": "2026-12-23T19:16:41.982Z",
  "gesamt": {
   "posts": 85,
-  "aufrufe": 38329,
-  "vorherAufrufe": 19319
+  "aufrufe": 38165,
+  "vorherAufrufe": 19258
  },
  "konten": {
-  "@zyx_7851": {
-   "n": 14,
-   "schnitt": 227,
-   "sehdauer": 2.2,
-   "vorher": 163
-  },
   "@giyuuu sama": {
    "n": 15,
-   "schnitt": 533,
+   "schnitt": 537,
    "sehdauer": 0,
-   "vorher": 393
+   "vorher": 410
   },
   "@desk.rebel": {
    "n": 14,
    "schnitt": 47,
-   "sehdauer": 16.2,
-   "vorher": 58
+   "sehdauer": 16.1,
+   "vorher": 61
   },
   "@purivelle.785": {
    "n": 14,
-   "schnitt": 87,
-   "sehdauer": 11,
+   "schnitt": 88,
+   "sehdauer": 10.9,
    "vorher": 38
   },
   "@futureflowxx": {
@@ -38,21 +32,27 @@
   },
   "@futureflowx3": {
    "n": 14,
-   "schnitt": 1522,
+   "schnitt": 1523,
    "sehdauer": 5.1,
    "vorher": 509
+  },
+  "@zyx_7851": {
+   "n": 14,
+   "schnitt": 210,
+   "sehdauer": 2,
+   "vorher": 173
   }
  },
  "formate": {
   "quiz": {
    "n": 29,
-   "schnitt": 385,
-   "sehdauer": 1.1
+   "schnitt": 379,
+   "sehdauer": 1
   },
   "horror": {
    "n": 56,
    "schnitt": 485,
-   "sehdauer": 9.5
+   "sehdauer": 9.4
   }
  },
  "muster": {
@@ -63,15 +63,15 @@
   }
  },
  "zeiten": {
-  "abends": {
-   "n": 14,
-   "schnitt": 227,
-   "sehdauer": 2.2
-  },
   "nachts": {
    "n": 71,
-   "schnitt": 495,
-   "sehdauer": 7.5
+   "schnitt": 496,
+   "sehdauer": 7.4
+  },
+  "abends": {
+   "n": 14,
+   "schnitt": 210,
+   "sehdauer": 2
   }
  },
  "top": [
@@ -99,12 +99,12 @@
  ],
  "ab": {},
  "schritte": [
-  "@futureflowx3 läuft am besten (Ø 1522) - neue Ideen dort zuerst testen.",
+  "@futureflowx3 läuft am besten (Ø 1523) - neue Ideen dort zuerst testen.",
   "Stärkstes Geschichten-Muster: „akte“ (Ø 499) - der Skript-Bot nimmt es automatisch öfter.",
-  "Beste Tageszeit: nachts (Ø 495).",
-  "A/B-Test YouTube gestalt: mit Ø 514, ohne Ø 892 Aufrufe - bremst, dort meist aus.",
+  "Beste Tageszeit: nachts (Ø 496).",
+  "A/B-Test YouTube gestalt: mit Ø 530, ohne Ø 891 Aufrufe - bremst, dort meist aus.",
   "Trick-Radar: „Regel-Hook (Wenn …, geh nicht ran / renn)“ bremst (x0.78, 21 Videos).",
-  "Deckel: @zyx_7851 (~241), @futureflowxx (~288) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Deckel: @futureflowxx (~288), @zyx_7851 (~241) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
   "Ohne Aufrufe: @desk.rebel (10 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
@@ -114,7 +114,7 @@
   },
   "en": {
    "n": 14,
-   "schnitt": 571
+   "schnitt": 575
   }
  },
  "sprachTests": {
@@ -133,27 +133,27 @@
   "kalt": {
    "an": {
     "n": 6,
-    "schnitt": 626
+    "schnitt": 637
    },
    "aus": {
     "n": 1,
-    "schnitt": 976
+    "schnitt": 973
    }
   },
   "raum": {
    "an": {
     "n": 6,
-    "schnitt": 684
+    "schnitt": 694
    },
    "aus": {
     "n": 1,
-    "schnitt": 627
+    "schnitt": 626
    }
   },
   "duhook": {
    "an": {
     "n": 7,
-    "schnitt": 676
+    "schnitt": 685
    },
    "aus": {
     "n": 0,
@@ -163,21 +163,21 @@
   "schlag": {
    "an": {
     "n": 1,
-    "schnitt": 175
+    "schnitt": 224
    },
    "aus": {
     "n": 6,
-    "schnitt": 759
+    "schnitt": 761
    }
   },
   "gestalt": {
    "an": {
     "n": 4,
-    "schnitt": 514
+    "schnitt": 530
    },
    "aus": {
     "n": 3,
-    "schnitt": 892
+    "schnitt": 891
    }
   },
   "suchbild": {
@@ -187,7 +187,7 @@
    },
    "aus": {
     "n": 1,
-    "schnitt": 627
+    "schnitt": 626
    }
   }
  },
@@ -197,7 +197,7 @@
    "n": 31,
    "faktor": 1.02,
    "ohne": 1,
-   "ueber": 58
+   "ueber": 55
   },
   {
    "trick": "Uhrzeit (3 Uhr, 3:12)",
@@ -208,7 +208,7 @@
   },
   {
    "trick": "Zahl im ersten Satz",
-   "n": 169,
+   "n": 167,
    "faktor": 1,
    "ohne": 0.9,
    "ueber": 48
@@ -243,18 +243,11 @@
   }
  ],
  "deckel": {
-  "@zyx_7851": {
-   "posts": 17,
-   "tot": 1,
-   "median": 241,
-   "hoechst": 261,
-   "gedeckelt": true
-  },
   "@giyuuu sama": {
    "posts": 19,
    "tot": 1,
-   "median": 552,
-   "hoechst": 1097,
+   "median": 565,
+   "hoechst": 1098,
    "gedeckelt": false
   },
   "@desk.rebel": {
@@ -281,9 +274,16 @@
   "@futureflowx3": {
    "posts": 18,
    "tot": 1,
-   "median": 1763,
+   "median": 1764,
    "hoechst": 1942,
    "gedeckelt": false
+  },
+  "@zyx_7851": {
+   "posts": 17,
+   "tot": 2,
+   "median": 241,
+   "hoechst": 261,
+   "gedeckelt": true
   }
  },
  "vorrat": {
