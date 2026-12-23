@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-23T18:22:11.616Z",
+ "stand": "2026-12-23T18:25:18.889Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118686:1865",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: ebelin Adventskalender Beauty & Hair 2026, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1237366,8.5865988",
+   "shop": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
+   "text": "19,95 € · dm Frankfurt am Main (9,3 km) · 1 Stück\nWesterbachstraße 152, 65936 Frankfurt am Main\nIm Umkreis in 1 Filiale(n) vorrätig.",
+   "zeit": "2026-12-23T18:25:18.889Z"
+  },
   {
    "schluessel": "filiale:3118686:1865",
    "art": "Filiale",
@@ -179,19 +189,10 @@
    "shop": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
    "text": "24,95 € · dm Frankfurt am Main (12,8 km) · 1 Stück\nLeipziger Straße 41-43, 60487 Frankfurt am Main\nIm Umkreis in 1 Filiale(n) vorrätig.",
    "zeit": "2026-12-21T22:41:15.138Z"
-  },
-  {
-   "schluessel": "deal:https://afew-store.com/products/nike-kobe-dunk-low-protro-anthracite-anthracite-sundial",
-   "art": "Deal",
-   "titel": "💰 Deal: Kobe Protro (Nike) für 129,99 €",
-   "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/nike-kobe-dunk-low-protro-anthracite-anthracite-sundial-iq3922-001-footwear_20_3E_20sneaker.jpg?v=1795439005",
-   "link": "https://afew-store.com/products/nike-kobe-dunk-low-protro-anthracite-anthracite-sundial",
-   "text": "afew-store.com · Nike Kobe Dunk Low Protro\nVerkauf ca. 200–320 € → Gewinn ca. +99,01 € (ROI 76 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-21T18:01:59.633Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-23T18:09:59.173Z",
+  "stand": "2026-12-23T18:25:26.120Z",
   "filialen": 148,
   "produkte": [
    {
@@ -210,7 +211,16 @@
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
     "link": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
     "begriff": "adventskalender",
-    "vorrat": []
+    "vorrat": [
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
+      "km": 9.3,
+      "lat": 50.1237366,
+      "lon": 8.5865988,
+      "menge": 1
+     }
+    ]
    },
    {
     "dan": "3135923",
@@ -4447,15 +4457,31 @@
   "ware": [],
   "top": [
    {
+    "titel": "holger fach",
+    "menge": "1000+"
+   },
+   {
+    "titel": "weihnachtsgeschäft",
+    "menge": "200+"
+   },
+   {
+    "titel": "slalom herren heute",
+    "menge": "200+"
+   },
+   {
+    "titel": "weihnachtslieder",
+    "menge": "200+"
+   },
+   {
     "titel": "kevin feige",
     "menge": "1000+"
    },
    {
-    "titel": "atv canlı izle",
+    "titel": "bahnhof",
     "menge": "200+"
    },
    {
-    "titel": "bahnhof",
+    "titel": "atv canlı izle",
     "menge": "200+"
    },
    {
@@ -4467,24 +4493,8 @@
     "menge": "100+"
    },
    {
-    "titel": "die küchenschlacht rezepte",
-    "menge": "2000+"
-   },
-   {
     "titel": "musspor",
     "menge": "200+"
-   },
-   {
-    "titel": "harry potter serie start",
-    "menge": "1000+"
-   },
-   {
-    "titel": "das neinhorn",
-    "menge": "100+"
-   },
-   {
-    "titel": "max eberl",
-    "menge": "2000+"
    }
   ]
  },
