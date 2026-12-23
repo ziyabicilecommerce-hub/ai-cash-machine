@@ -1,10 +1,20 @@
 {
- "stand": "2026-12-23T15:14:36.023Z",
+ "stand": "2026-12-23T15:17:45.162Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "filiale:3118686:1865",
+   "art": "Filiale",
+   "titel": "🟢 NEU im Bestand: ebelin Adventskalender Beauty & Hair 2026, 1 St",
+   "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
+   "link": "https://www.google.com/maps/dir/?api=1&destination=50.1237366,8.5865988",
+   "shop": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
+   "text": "19,95 € · dm Frankfurt am Main (9,3 km) · 1 Stück\nWesterbachstraße 152, 65936 Frankfurt am Main\nIm Umkreis in 1 Filiale(n) vorrätig.",
+   "zeit": "2026-12-23T15:17:45.162Z"
+  },
   {
    "schluessel": "filiale:3118686:1865",
    "art": "Filiale",
@@ -178,19 +188,10 @@
    "link": "https://afew-store.com/products/nike-kobe-dunk-low-protro-anthracite-anthracite-sundial",
    "text": "afew-store.com · Nike Kobe Dunk Low Protro\nVerkauf ca. 200–320 € → Gewinn ca. +99,01 € (ROI 76 %)\nGröße prüfen, vorher verkaufte Preise checken.",
    "zeit": "2026-12-21T18:01:59.633Z"
-  },
-  {
-   "schluessel": "karte:me06-135",
-   "art": "Karte",
-   "titel": "🚨 STRONG BUY: Mega-Tectass-ex",
-   "bild": "https://assets.tcgdex.net/de/me/me06/135/low.webp",
-   "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Mega-Tectass-ex",
-   "text": "Kaufen ab 8,50 € · Ziel 19,36 € · +8,39 € nach Gebühren (ROI 99 %)",
-   "zeit": "2026-12-21T14:47:23.409Z"
   }
  ],
  "filial": {
-  "stand": "2026-12-23T15:01:47.951Z",
+  "stand": "2026-12-23T15:17:54.548Z",
   "filialen": 148,
   "produkte": [
    {
@@ -209,7 +210,16 @@
     "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
     "link": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
     "begriff": "adventskalender",
-    "vorrat": []
+    "vorrat": [
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Westerbachstraße 152, 65936 Frankfurt am Main",
+      "km": 9.3,
+      "lat": 50.1237366,
+      "lon": 8.5865988,
+      "menge": 1
+     }
+    ]
    },
    {
     "dan": "3135923",
@@ -4768,6 +4778,15 @@
     "begriff": "jordan"
    },
    {
+    "titel": "adidas Originals WMNS SAMBA OG",
+    "preis": 91.99,
+    "verfuegbar": true,
+    "url": "https://afew-store.com/products/adidas-originals-samba-og-w-brndes-warvan-wonmau",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-w-brndes-warvan-wonmau-kj7447-footwear_20_3E_20sneaker.jpg?v=1781616631",
+    "laden": "afew-store.com",
+    "begriff": "samba"
+   },
+   {
     "titel": "Adidas Samba OG W",
     "preis": 95,
     "verfuegbar": true,
@@ -4784,15 +4803,6 @@
     "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-wmns-3-retro-white-multi-color-ck9246-101-footwear_20_3E_20sneaker.jpg?v=1777033177",
     "laden": "afew-store.com",
     "begriff": "jordan"
-   },
-   {
-    "titel": "adidas Originals SAMBA OG",
-    "preis": 96.99,
-    "verfuegbar": true,
-    "url": "https://afew-store.com/products/adidas-originals-samba-og-blabro-khathr-silpeb",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-blabro-khathr-silpeb-kk2371-footwear_20_3E_20sneaker.jpg?v=1789370364",
-    "laden": "afew-store.com",
-    "begriff": "samba"
    },
    {
     "titel": "Adidas Samba OG",
@@ -4856,15 +4866,6 @@
     "bild": "https://cdn.shopify.com/s/files/1/0274/7469/0125/files/ASI1203A609-023AsicsGel-1130GlacierGreyPureSilver_178.jpg?v=1787154184",
     "laden": "kith.com",
     "begriff": "asics"
-   },
-   {
-    "titel": "adidas Originals SAMBA OG",
-    "preis": 103.99,
-    "verfuegbar": true,
-    "url": "https://afew-store.com/products/adidas-originals-samba-og-focoli-owhite-gum4",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-focoli-owhite-gum4-kk3275-footwear_20_3E_20sneaker.jpg?v=1782287002",
-    "laden": "afew-store.com",
-    "begriff": "samba"
    },
    {
     "titel": "New Balance 1954R",
@@ -5405,6 +5406,15 @@
     "bild": "https://cdn.shopify.com/s/files/1/0631/5514/2847/files/u9060gry_1.jpg?v=1715976291",
     "laden": "overkillshop.com",
     "begriff": "new balance"
+   },
+   {
+    "titel": "adidas Originals SAMBA LX FREIZEIT",
+    "preis": 151.99,
+    "verfuegbar": true,
+    "url": "https://afew-store.com/products/adidas-originals-samba-lx-freizeit-brown-brown-gum5",
+    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-lx-freizeit-brown-brown-gum5-hq9251-footwear_20_3E_20sneaker.jpg?v=1795681887",
+    "laden": "afew-store.com",
+    "begriff": "samba"
    },
    {
     "titel": "New Balance M1906AD",
