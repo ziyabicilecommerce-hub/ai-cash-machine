@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T09:50:52.488Z",
+ "stand": "2026-12-24T10:06:15.707Z",
  "themen": [
   {
    "thema": "Vollmondnacht, der Hund heult",
@@ -7,13 +7,12 @@
    "inspiration": ""
   },
   {
-   "thema": "Polarlicht über Deutschland - und etwas darin",
-   "quelle": "wikipedia",
-   "anstieg": 1.2,
+   "thema": "Eine Gruselgeschichte aus dem Internet wird wahr",
+   "quelle": "welt (Tokio, Paris)",
    "inspiration": ""
   },
   {
-   "thema": "power outage",
+   "thema": "power outage near me",
    "inspiration": "",
    "quelle": "google-trends"
   }
@@ -23,67 +22,67 @@
    {
     "name": "Vollmond",
     "thema": "Vollmondnacht, der Hund heult",
-    "anstieg": 1.61,
-    "proTag": 474
-   },
-   {
-    "name": "Polarlicht",
-    "thema": "Polarlicht über Deutschland - und etwas darin",
-    "anstieg": 1.2,
-    "proTag": 2964
-   },
-   {
-    "name": "Creepypasta",
-    "thema": "Eine Gruselgeschichte aus dem Internet wird wahr",
-    "anstieg": 1.08,
-    "proTag": 1701
-   },
-   {
-    "name": "Black-eyed Children",
-    "thema": "Zwei Kinder wollen nachts rein",
-    "anstieg": 1.05,
-    "proTag": 210
-   },
-   {
-    "name": "Liminal Spaces",
-    "thema": "Leeres Einkaufszentrum um 3 Uhr nachts",
-    "anstieg": 1.04,
-    "proTag": 326
+    "anstieg": 2.45,
+    "proTag": 729
    },
    {
     "name": "Backrooms",
     "thema": "Endlose gelbe Flure hinter einer normalen Tür",
-    "anstieg": 1.03,
-    "proTag": 3763
+    "anstieg": 1.19,
+    "proTag": 4288
    },
    {
-    "name": "Nahtoderfahrung",
-    "thema": "Am Ende des Tunnels wartet jemand",
-    "anstieg": 1.02,
-    "proTag": 535
-   },
-   {
-    "name": "Friedhof",
-    "thema": "Ein frisches Grab mit meinem Namen",
-    "anstieg": 1.01,
-    "proTag": 249
+    "name": "Liminal Spaces",
+    "thema": "Leeres Einkaufszentrum um 3 Uhr nachts",
+    "anstieg": 1.13,
+    "proTag": 349
    },
    {
     "name": "SCP",
     "thema": "Ein Gegenstand, den man nicht ansehen darf",
-    "anstieg": 1,
-    "proTag": 1648
+    "anstieg": 1.11,
+    "proTag": 1816
+   },
+   {
+    "name": "Stromausfall",
+    "thema": "Stromausfall, aber ein Zimmer bleibt hell",
+    "anstieg": 1.09,
+    "proTag": 211
+   },
+   {
+    "name": "Polarlicht",
+    "thema": "Polarlicht über Deutschland - und etwas darin",
+    "anstieg": 1.08,
+    "proTag": 2768
    },
    {
     "name": "Moderne Sagen",
     "thema": "Die Sage aus meiner Kindheit stimmt",
-    "anstieg": 1,
-    "proTag": 600
+    "anstieg": 1.05,
+    "proTag": 623
+   },
+   {
+    "name": "Creepypasta",
+    "thema": "Eine Gruselgeschichte aus dem Internet wird wahr",
+    "anstieg": 1.04,
+    "proTag": 1653
+   },
+   {
+    "name": "Nebel",
+    "thema": "Nebel auf der Landstraße",
+    "anstieg": 1.04,
+    "proTag": 414
+   },
+   {
+    "name": "Friedhof",
+    "thema": "Ein frisches Grab mit meinem Namen",
+    "anstieg": 1.04,
+    "proTag": 253
    }
   ],
   "himmel": {
    "vollmond": true,
-   "kp": 1.33,
+   "kp": 4.67,
    "polarlicht": false,
    "nasa": ""
   },
@@ -93,28 +92,28 @@
    "en": []
   },
   "trendsDE": [
-   "lara markthaler",
-   "rmf24",
-   "avrupa birliği",
-   "hannover indians",
-   "andre agassi",
-   "natale",
-   "volkswagen ag",
-   "demonstration",
-   "kraken",
-   "star wars"
+   "kai havertz",
+   "finale bauer sucht frau",
+   "julfest",
+   "jerry moran",
+   "steffi graf",
+   "sam altman",
+   "eddie irvine",
+   "yahoo.de",
+   "marcel sabitzer",
+   "müllwagen"
   ],
   "trendsUS": [
-   "power outage",
-   "grease",
-   "earthquake today",
-   "invincible",
-   "weather tornado warning",
-   "weather near me",
-   "centerpoint outage",
-   "adria arjona",
-   "kim kardashian",
-   "ibuprofen"
+   "history",
+   "jennifer aniston",
+   "twilight",
+   "power outage near me",
+   "am",
+   "consumers energy",
+   "blade",
+   "perth wildcats",
+   "las vegas weather",
+   "san diego"
   ],
   "welt": [
    {
@@ -122,114 +121,119 @@
     "flagge": "🇨🇳",
     "horror": [
      {
-      "name": "Analog Horror",
-      "anstieg": 1.08,
-      "proTag": 25
-     },
-     {
-      "name": "Liminal Spaces",
-      "anstieg": 1.01,
-      "proTag": 31
+      "name": "Vollmond",
+      "anstieg": 1.72,
+      "proTag": 23
      },
      {
       "name": "Uncanny Valley",
-      "anstieg": 0.99,
-      "proTag": 72
+      "anstieg": 1.17,
+      "proTag": 83
      },
      {
-      "name": "Nahtoderfahrung",
-      "anstieg": 0.97,
-      "proTag": 23
+      "name": "Analog Horror",
+      "anstieg": 1.11,
+      "proTag": 26
      },
      {
       "name": "Mothman",
-      "anstieg": 0.95,
+      "anstieg": 0.99,
       "proTag": 23
+     },
+     {
+      "name": "Liminal Spaces",
+      "anstieg": 0.97,
+      "proTag": 30
      }
     ],
     "trends": [
-     "习近平对全国老干部工作作出重要指示",
-     "潘石屹妻子潘张欣等5人被提醒报税",
-     "再不努力就只能开保时捷了",
-     "追寻天空",
-     "税务部门为何公开点名潘张欣"
+     "中国经济无惧风浪挺立潮头",
+     "外交部：对日方判决强烈不满",
+     "人民日报评“心疼打工人”",
+     "中国经济向新而行的“园区”答卷",
+     "今晚油价下调"
     ],
     "quelle": [
      "wikipedia-zh",
      "baidu"
     ],
-    "gemessen": 12
+    "gemessen": 13
    },
    {
     "name": "Indien",
     "flagge": "🇮🇳",
     "horror": [
      {
+      "name": "Polarlicht",
+      "anstieg": 2.53,
+      "proTag": 11
+     },
+     {
       "name": "Geister",
-      "anstieg": 1.2,
-      "proTag": 35
+      "anstieg": 1.31,
+      "proTag": 38
      },
      {
       "name": "Nebel",
-      "anstieg": 0.81,
-      "proTag": 6
+      "anstieg": 1.17,
+      "proTag": 9
      }
     ],
     "trends": [
-     "cat 2026",
-     "oicl ao recruitment notification",
-     "राशन कार्ड",
-     "ഗൗതം ഗംഭീര്",
-     "ఆంధ్రప్రదేశ్ వార్తలు"
+     "बांगलादेश",
+     "जनगणना",
+     "কলকাতা হাইকোর্ট",
+     "divya agarwal",
+     "oracle co-ceo on job cuts"
     ],
     "quelle": [
      "wikipedia-hi",
      "google-trends"
     ],
-    "gemessen": 2
+    "gemessen": 3
    },
    {
     "name": "Tokio",
     "flagge": "🇯🇵",
     "horror": [
      {
+      "name": "Vollmond",
+      "anstieg": 2.31,
+      "proTag": 78
+     },
+     {
       "name": "Stromausfall",
-      "anstieg": 1.51,
+      "anstieg": 1.55,
       "proTag": 34
      },
      {
-      "name": "Friedhof",
-      "anstieg": 1.48,
-      "proTag": 24
+      "name": "Schlafparalyse",
+      "anstieg": 1.24,
+      "proTag": 78
      },
      {
-      "name": "Vollmond",
-      "anstieg": 1.47,
-      "proTag": 50
+      "name": "Creepypasta",
+      "anstieg": 1.22,
+      "proTag": 94
      },
      {
-      "name": "Wendigo",
-      "anstieg": 1.37,
-      "proTag": 64
-     },
-     {
-      "name": "Doppelgänger",
-      "anstieg": 1.18,
-      "proTag": 230
+      "name": "Backrooms",
+      "anstieg": 1.2,
+      "proTag": 381
      }
     ],
     "trends": [
-     "松井珠理奈",
-     "sasuke 出場者",
-     "失踪者",
-     "金曜ロードショー",
-     "トヨタ プリウス"
+     "パルクール",
+     "海上保安庁",
+     "全日本 フィギュア 2026",
+     "テレビ番組表",
+     "テレビ番組"
     ],
     "quelle": [
      "wikipedia-ja",
      "google-trends"
     ],
-    "gemessen": 25
+    "gemessen": 24
    },
    {
     "name": "Paris",
@@ -237,36 +241,36 @@
     "horror": [
      {
       "name": "Vollmond",
-      "anstieg": 2.26,
-      "proTag": 58
+      "anstieg": 3.82,
+      "proTag": 106
      },
      {
       "name": "Ouija",
-      "anstieg": 1.37,
-      "proTag": 67
-     },
-     {
-      "name": "Nahtoderfahrung",
-      "anstieg": 1.17,
-      "proTag": 105
-     },
-     {
-      "name": "Exorzismus",
-      "anstieg": 1.12,
-      "proTag": 38
+      "anstieg": 1.4,
+      "proTag": 69
      },
      {
       "name": "Creepypasta",
-      "anstieg": 1.09,
-      "proTag": 47
+      "anstieg": 1.37,
+      "proTag": 57
+     },
+     {
+      "name": "Bloody Mary",
+      "anstieg": 1.12,
+      "proTag": 24
+     },
+     {
+      "name": "Nahtoderfahrung",
+      "anstieg": 1.12,
+      "proTag": 102
      }
     ],
     "trends": [
-     "chine",
-     "florian thauvin",
-     "lionel messi",
-     "paddy pimblett",
-     "adèle exarchopoulos"
+     "écurie de formule 1",
+     "tesla cybercab",
+     "yahoo.fr",
+     "david mokwa",
+     "denis villeneuve"
     ],
     "quelle": [
      "wikipedia-fr",
@@ -280,36 +284,36 @@
     "horror": [
      {
       "name": "Vollmond",
-      "anstieg": 1.57,
-      "proTag": 402
+      "anstieg": 2.44,
+      "proTag": 627
      },
      {
-      "name": "Polarlicht",
+      "name": "Backrooms",
       "anstieg": 1.19,
-      "proTag": 2597
-     },
-     {
-      "name": "Creepypasta",
-      "anstieg": 1.06,
-      "proTag": 1611
+      "proTag": 4275
      },
      {
       "name": "Liminal Spaces",
-      "anstieg": 1.06,
-      "proTag": 294
+      "anstieg": 1.16,
+      "proTag": 318
      },
      {
-      "name": "Black-eyed Children",
-      "anstieg": 1.05,
-      "proTag": 210
+      "name": "Stromausfall",
+      "anstieg": 1.11,
+      "proTag": 192
+     },
+     {
+      "name": "SCP",
+      "anstieg": 1.1,
+      "proTag": 1704
      }
     ],
     "trends": [
-     "earthquake today",
-     "earthquake",
-     "coach",
-     "brooklyn mirage",
-     "navidad"
+     "gas prices",
+     "movie times",
+     "finnish air force shot down drone",
+     "bre tiesi",
+     "luka doncic"
     ],
     "quelle": [
      "wikipedia-en",
@@ -322,9 +326,23 @@
    {
     "name": "Vollmond",
     "wo": [
+     "China",
      "Tokio",
      "Paris",
      "New York"
+    ]
+   },
+   {
+    "name": "Creepypasta",
+    "wo": [
+     "Tokio",
+     "Paris"
+    ]
+   },
+   {
+    "name": "Polarlicht",
+    "wo": [
+     "Indien"
     ]
    },
    {
@@ -340,13 +358,13 @@
     ]
    },
    {
-    "name": "Friedhof",
+    "name": "Schlafparalyse",
     "wo": [
      "Tokio"
     ]
    },
    {
-    "name": "Wendigo",
+    "name": "Backrooms",
     "wo": [
      "Tokio"
     ]
