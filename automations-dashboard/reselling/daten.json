@@ -1,10 +1,28 @@
 {
- "stand": "2026-12-25T08:19:59.486Z",
+ "stand": "2026-12-25T08:23:01.628Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "drop:Kobe 6 Protro Basketballschuh:2026-12-25T08:22:00.000Z",
+   "art": "Drop",
+   "titel": "⏰ Drop gleich: Kobe 6 Protro Basketballschuh",
+   "bild": "https://static.nike.com/a/images/w_1536,c_limit/3af038f3-f3e4-4173-9d93-dab613080540/kobe%C2%A06-protro-black-and-venom-green-io6261-001-%C2%A0%E2%80%93-erscheinungsdatum.png",
+   "link": "https://www.nike.com/de/launch/t/kobe-6-protro-black-and-venom-green-snkrs",
+   "text": "Schwarz/Purple Venom/Venom Green · 189,99 € · Start 09:22 Uhr",
+   "zeit": "2026-12-25T08:23:01.628Z"
+  },
+  {
+   "schluessel": "drop:Kobe 6 Basketballschuh für ältere Kinder:2026-12-25T08:22:00.000Z",
+   "art": "Drop",
+   "titel": "⏰ Drop gleich: Kobe 6 Basketballschuh für ältere Kinder",
+   "bild": "https://static.nike.com/a/images/w_1536,c_limit/3af038f3-f3e4-4173-9d93-dab613080540/kobe%C2%A06-protro-black-and-venom-green-io6261-001-%C2%A0%E2%80%93-erscheinungsdatum.png",
+   "link": "https://www.nike.com/de/launch/t/kobe-6-protro-black-and-venom-green-snkrs",
+   "text": "Schwarz/Purple Venom/Venom Green · 119,99 € · Start 09:22 Uhr",
+   "zeit": "2026-12-25T08:23:01.628Z"
+  },
   {
    "schluessel": "deal:https://www.overkillshop.com/products/jordan-air-jordan-4-retro-tour-yellow-io2463-102-white-tour-yellow-dark-blue-grey-black",
    "art": "Deal",
@@ -169,24 +187,6 @@
    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Johnson",
    "text": "Kaufen ab 7,50 € · Ziel 15,41 € · +5,64 € nach Gebühren (ROI 75 %)",
    "zeit": "2026-12-23T10:00:51.987Z"
-  },
-  {
-   "schluessel": "karte:me06-106",
-   "art": "Karte",
-   "titel": "🚨 STRONG BUY: Fukano",
-   "bild": "https://assets.tcgdex.net/de/me/me06/106/low.webp",
-   "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Fukano",
-   "text": "Kaufen ab 4,90 € · Ziel 10,30 € · +3,39 € nach Gebühren (ROI 69 %)",
-   "zeit": "2026-12-23T10:00:51.987Z"
-  },
-  {
-   "schluessel": "deal:https://afew-store.com/products/air-jordan-1-retro-high-og-shadow-brown-team-red-lt-british-tan",
-   "art": "Deal",
-   "titel": "💰 Deal: Air Jordan 1 High OG für 134,99 €",
-   "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-1-retro-high-og-shadow-brown-team-red-lt-british-tan-dz5485-201-footwear_20_3E_20sneaker.jpg?v=1784792422",
-   "link": "https://afew-store.com/products/air-jordan-1-retro-high-og-shadow-brown-team-red-lt-british-tan",
-   "text": "afew-store.com · Air Jordan 1 Retro High OG 'Love Letter'\nVerkauf ca. 180–260 € → Gewinn ca. +58,01 € (ROI 43 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-23T09:57:27.871Z"
   }
  ],
  "filial": {
@@ -246,8 +246,8 @@
    "farbe": "Schwarz/Purple Venom/Venom Green",
    "preis": 189.99,
    "bild": "https://static.nike.com/a/images/w_1536,c_limit/3af038f3-f3e4-4173-9d93-dab613080540/kobe%C2%A06-protro-black-and-venom-green-io6261-001-%C2%A0%E2%80%93-erscheinungsdatum.png",
-   "zeit": "2026-12-25T08:00:00.000Z",
-   "art": "LEO",
+   "zeit": "2026-12-25T08:22:00.000Z",
+   "art": "",
    "link": "https://www.nike.com/de/launch/t/kobe-6-protro-black-and-venom-green-snkrs",
    "marke": "Nike",
    "kat": "Sneaker"
@@ -257,8 +257,8 @@
    "farbe": "Schwarz/Purple Venom/Venom Green",
    "preis": 119.99,
    "bild": "https://static.nike.com/a/images/w_1536,c_limit/3af038f3-f3e4-4173-9d93-dab613080540/kobe%C2%A06-protro-black-and-venom-green-io6261-001-%C2%A0%E2%80%93-erscheinungsdatum.png",
-   "zeit": "2026-12-25T08:00:00.000Z",
-   "art": "LEO",
+   "zeit": "2026-12-25T08:22:00.000Z",
+   "art": "",
    "link": "https://www.nike.com/de/launch/t/kobe-6-protro-black-and-venom-green-snkrs",
    "marke": "Nike",
    "kat": "Sneaker"
@@ -4990,6 +4990,14 @@
   "ware": [],
   "top": [
    {
+    "titel": "harry potter",
+    "menge": "500+"
+   },
+   {
+    "titel": "jutta leerdam",
+    "menge": "100+"
+   },
+   {
     "titel": "zins",
     "menge": "500+"
    },
@@ -4999,6 +5007,10 @@
    },
    {
     "titel": "upadłość",
+    "menge": "100+"
+   },
+   {
+    "titel": "boxing day",
     "menge": "100+"
    },
    {
@@ -5016,18 +5028,6 @@
    {
     "titel": "die welt",
     "menge": "100+"
-   },
-   {
-    "titel": "frankfurter allgemeine zeitung",
-    "menge": "500+"
-   },
-   {
-    "titel": "raunacht",
-    "menge": "500+"
-   },
-   {
-    "titel": "vinícius júnior",
-    "menge": "200+"
    }
   ]
  },
