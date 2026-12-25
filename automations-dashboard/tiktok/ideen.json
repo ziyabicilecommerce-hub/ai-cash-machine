@@ -78,11 +78,11 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-24T17:45:15.574Z",
+   "letzteAuswertung": "2026-12-25T17:45:54.338Z",
    "ergebnis": {
-    "n": 7,
-    "aufrufe": 1528,
-    "sehdauer": 5.1
+    "n": 8,
+    "aufrufe": 1427,
+    "sehdauer": 5
    }
   },
   "zyx_7851": {
@@ -238,18 +238,18 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-24T17:45:15.574Z",
+   "letzteAuswertung": "2026-12-25T17:45:54.338Z",
    "ergebnis": {
-    "n": 3,
-    "aufrufe": 235,
-    "sehdauer": 5.2
+    "n": 0,
+    "aufrufe": 0,
+    "sehdauer": 0
    }
   },
   "desk.rebel": {
-   "idee": "akte",
-   "seit": "2026-12-16T05:02:14.801Z",
-   "basis": 101,
-   "status": "jackpot",
+   "idee": "akte-direkt",
+   "seit": "2026-12-25T17:45:54.338Z",
+   "basis": 3,
+   "status": "läuft",
    "verlauf": [
     {
      "idee": "akte",
@@ -310,16 +310,26 @@
      "sehdauer": 7.9,
      "basis": 98,
      "urteil": "abgestürzt"
+    },
+    {
+     "idee": "akte",
+     "seit": "2026-12-16T05:02:14.801Z",
+     "bis": "2026-12-25T17:45:54.338Z",
+     "n": 9,
+     "aufrufe": 72,
+     "sehdauer": 22.2,
+     "basis": 101,
+     "urteil": "abgestürzt"
     }
    ],
    "fehler": [
     "4 Videos der letzten 3 Tage mit 0 Aufrufen - womöglich nicht veröffentlicht oder gesperrt."
    ],
-   "letzteAuswertung": "2026-12-24T17:45:15.574Z",
+   "letzteAuswertung": "2026-12-25T17:45:54.338Z",
    "ergebnis": {
-    "n": 8,
-    "aufrufe": 81,
-    "sehdauer": 24.2
+    "n": 9,
+    "aufrufe": 72,
+    "sehdauer": 22.2
    }
   },
   "purivelle.785": {
@@ -360,17 +370,17 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-24T17:45:15.574Z",
+   "letzteAuswertung": "2026-12-25T17:45:54.338Z",
    "ergebnis": {
-    "n": 18,
-    "aufrufe": 84,
-    "sehdauer": 10.8
+    "n": 20,
+    "aufrufe": 87,
+    "sehdauer": 10.7
    }
   },
   "giyuuu sama": {
    "idee": "akte-direkt",
    "seit": "2026-11-20T01:08:25.606Z",
-   "basis": 438,
+   "basis": 444,
    "status": "jackpot",
    "verlauf": [
     {
@@ -385,13 +395,13 @@
     }
    ],
    "fehler": [],
-   "letzteAuswertung": "2026-12-24T17:45:15.574Z",
+   "letzteAuswertung": "2026-12-25T17:45:54.338Z",
    "ergebnis": {
-    "n": 57,
-    "aufrufe": 438,
+    "n": 58,
+    "aufrufe": 444,
     "sehdauer": 0
    }
   }
  },
- "stand": "2026-12-24T17:45:15.574Z"
+ "stand": "2026-12-25T17:45:54.338Z"
 }
