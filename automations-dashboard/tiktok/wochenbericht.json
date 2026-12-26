@@ -1,72 +1,72 @@
 {
- "stand": "2026-12-25T18:57:53.440Z",
+ "stand": "2026-12-26T01:42:18.222Z",
  "gesamt": {
-  "posts": 79,
-  "aufrufe": 35805,
-  "vorherAufrufe": 20174
+  "posts": 77,
+  "aufrufe": 32032,
+  "vorherAufrufe": 25553
  },
  "konten": {
   "@giyuuu sama": {
    "n": 15,
-   "schnitt": 577,
+   "schnitt": 532,
    "sehdauer": 0,
-   "vorher": 308
+   "vorher": 351
   },
   "@desk.rebel": {
    "n": 14,
    "schnitt": 27,
-   "sehdauer": 7.2,
-   "vorher": 57
+   "sehdauer": 3,
+   "vorher": 54
   },
   "@purivelle.785": {
    "n": 14,
-   "schnitt": 89,
-   "sehdauer": 9.4,
-   "vorher": 53
-  },
-  "@futureflowx3": {
-   "n": 12,
-   "schnitt": 1663,
-   "sehdauer": 4.7,
-   "vorher": 582
-  },
-  "@futureflowxx": {
-   "n": 12,
-   "schnitt": 260,
-   "sehdauer": 5.4,
-   "vorher": 308
+   "schnitt": 92,
+   "sehdauer": 10.2,
+   "vorher": 56
   },
   "@zyx_7851": {
    "n": 12,
    "schnitt": 204,
    "sehdauer": 2.1,
    "vorher": 210
+  },
+  "@futureflowxx": {
+   "n": 11,
+   "schnitt": 242,
+   "sehdauer": 5,
+   "vorher": 307
+  },
+  "@futureflowx3": {
+   "n": 11,
+   "schnitt": 1570,
+   "sehdauer": 5,
+   "vorher": 754
   }
  },
  "formate": {
   "quiz": {
    "n": 27,
-   "schnitt": 411,
+   "schnitt": 387,
    "sehdauer": 0.9
   },
   "horror": {
-   "n": 52,
-   "schnitt": 475,
-   "sehdauer": 6.8
+   "n": 50,
+   "schnitt": 432,
+   "sehdauer": 5.9
   }
  },
  "muster": {
   "akte": {
-   "n": 50,
-   "schnitt": 489,
-   "sehdauer": 6.8
+   "n": 48,
+   "schnitt": 445,
+   "sehdauer": 5.9
   }
  },
  "zeiten": {
   "nachts": {
-   "n": 67,
-   "schnitt": 498,
-   "sehdauer": 5.3
+   "n": 65,
+   "schnitt": 455,
+   "sehdauer": 4.5
   },
   "abends": {
    "n": 12,
@@ -91,21 +91,94 @@
   },
   {
    "konto": "@futureflowx3",
-   "text": "📁 AKTE 106 · Wenn dich nachts jemand zum Rodeln einlädt, geh nie mit. 🎧 Mit Kopfhörern s",
-   "aufrufe": 1874,
-   "sehdauer": 3.7,
-   "link": "https://www.tiktok.com/@futureflowx3/video/7720443919451917601?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   "text": "📁 AKTE 115 · Wenn dein Zug nachts an einem fremden Bahnhof hält, steig nie aus. 👀 Seine ",
+   "aufrufe": 1848,
+   "sehdauer": 6.1,
+   "link": "https://www.tiktok.com/@futureflowx3/video/7721557463731948839?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
   }
  ],
- "ab": {},
+ "ab": {
+  "kalt": {
+   "an": {
+    "n": 1,
+    "schnitt": 138,
+    "sehdauer": 3.2
+   },
+   "aus": {
+    "n": 0,
+    "schnitt": 0,
+    "sehdauer": 0
+   }
+  },
+  "raum": {
+   "an": {
+    "n": 1,
+    "schnitt": 138,
+    "sehdauer": 3.2
+   },
+   "aus": {
+    "n": 0,
+    "schnitt": 0,
+    "sehdauer": 0
+   }
+  },
+  "suchbild": {
+   "an": {
+    "n": 1,
+    "schnitt": 138,
+    "sehdauer": 3.2
+   },
+   "aus": {
+    "n": 0,
+    "schnitt": 0,
+    "sehdauer": 0
+   }
+  },
+  "duhook": {
+   "an": {
+    "n": 1,
+    "schnitt": 138,
+    "sehdauer": 3.2
+   },
+   "aus": {
+    "n": 0,
+    "schnitt": 0,
+    "sehdauer": 0
+   }
+  },
+  "schlag": {
+   "an": {
+    "n": 0,
+    "schnitt": 0,
+    "sehdauer": 0
+   },
+   "aus": {
+    "n": 1,
+    "schnitt": 138,
+    "sehdauer": 3.2
+   }
+  },
+  "gestalt": {
+   "an": {
+    "n": 1,
+    "schnitt": 138,
+    "sehdauer": 3.2
+   },
+   "aus": {
+    "n": 0,
+    "schnitt": 0,
+    "sehdauer": 0
+   }
+  }
+ },
  "schritte": [
-  "@futureflowx3 läuft am besten (Ø 1663) - neue Ideen dort zuerst testen.",
-  "Stärkstes Geschichten-Muster: „akte“ (Ø 489) - der Skript-Bot nimmt es automatisch öfter.",
-  "Beste Tageszeit: nachts (Ø 498).",
-  "Ø Sehdauer nur 4.8 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
-  "A/B-Test YouTube schlag: mit Ø 294, ohne Ø 685 Aufrufe - bremst, dort meist aus.",
+  "@futureflowx3 läuft am besten (Ø 1570) - neue Ideen dort zuerst testen.",
+  "Stärkstes Geschichten-Muster: „akte“ (Ø 445) - der Skript-Bot nimmt es automatisch öfter.",
+  "Beste Tageszeit: nachts (Ø 455).",
+  "Ø Sehdauer nur 4.1 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
+  "A/B-Test YouTube schlag: mit Ø 279, ohne Ø 689 Aufrufe - bremst, dort meist aus.",
   "Trick-Radar: „Regel-Hook (Wenn …, geh nicht ran / renn)“ bremst (x0.78, 21 Videos).",
-  "Deckel: @desk.rebel (~125), @futureflowxx (~288), @futureflowx3 (~1801), @zyx_7851 (~243) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Deckel: @desk.rebel (~125), @zyx_7851 (~243), @futureflowx3 (~1836), @futureflowxx (~284) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
   "Ohne Aufrufe: @desk.rebel (12 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
@@ -115,14 +188,14 @@
   },
   "en": {
    "n": 14,
-   "schnitt": 618
+   "schnitt": 571
   }
  },
  "sprachTests": {
   "desk.rebel": {
    "de": {
-    "n": 5,
-    "schnitt": 75
+    "n": 4,
+    "schnitt": 93
    },
    "en": {
     "n": 0,
@@ -133,42 +206,42 @@
  "abYT": {
   "kalt": {
    "an": {
-    "n": 7,
-    "schnitt": 582
+    "n": 8,
+    "schnitt": 536
    },
    "aus": {
     "n": 3,
-    "schnitt": 535
+    "schnitt": 551
    }
   },
   "raum": {
    "an": {
-    "n": 8,
-    "schnitt": 604
+    "n": 9,
+    "schnitt": 565
    },
    "aus": {
     "n": 2,
-    "schnitt": 423
+    "schnitt": 429
    }
   },
   "duhook": {
    "an": {
     "n": 9,
-    "schnitt": 606
+    "schnitt": 610
    },
    "aus": {
-    "n": 1,
-    "schnitt": 222
+    "n": 2,
+    "schnitt": 227
    }
   },
   "schlag": {
    "an": {
-    "n": 3,
-    "schnitt": 294
+    "n": 4,
+    "schnitt": 279
    },
    "aus": {
     "n": 7,
-    "schnitt": 685
+    "schnitt": 689
    }
   },
   "gestalt": {
@@ -177,8 +250,8 @@
     "schnitt": 539
    },
    "aus": {
-    "n": 6,
-    "schnitt": 587
+    "n": 7,
+    "schnitt": 541
    }
   },
   "suchbild": {
@@ -188,28 +261,28 @@
    },
    "aus": {
     "n": 2,
-    "schnitt": 518
+    "schnitt": 527
    }
   }
  },
  "tricks": [
   {
    "trick": "Technik (Handy, Kamera, App …)",
-   "n": 31,
-   "faktor": 1.04,
+   "n": 30,
+   "faktor": 1.02,
    "ohne": 1,
-   "ueber": 55
+   "ueber": 53
   },
   {
    "trick": "Uhrzeit (3 Uhr, 3:12)",
-   "n": 29,
+   "n": 27,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 41
+   "ueber": 44
   },
   {
    "trick": "Zahl im ersten Satz",
-   "n": 157,
+   "n": 152,
    "faktor": 1,
    "ohne": 0.9,
    "ueber": 47
@@ -247,7 +320,7 @@
   "@giyuuu sama": {
    "posts": 19,
    "tot": 1,
-   "median": 494,
+   "median": 502,
    "hoechst": 1098,
    "gedeckelt": false
   },
@@ -265,35 +338,35 @@
    "hoechst": 131,
    "gedeckelt": false
   },
-  "@futureflowxx": {
-   "posts": 16,
-   "tot": 0,
-   "median": 288,
-   "hoechst": 444,
-   "gedeckelt": true
-  },
-  "@futureflowx3": {
-   "posts": 16,
-   "tot": 0,
-   "median": 1801,
-   "hoechst": 1945,
-   "gedeckelt": true
-  },
   "@zyx_7851": {
    "posts": 16,
    "tot": 2,
    "median": 243,
    "hoechst": 261,
    "gedeckelt": true
+  },
+  "@futureflowx3": {
+   "posts": 15,
+   "tot": 0,
+   "median": 1836,
+   "hoechst": 1945,
+   "gedeckelt": true
+  },
+  "@futureflowxx": {
+   "posts": 15,
+   "tot": 0,
+   "median": 284,
+   "hoechst": 310,
+   "gedeckelt": true
   }
  },
  "vorrat": {
   "de": {
-   "rest": 140,
+   "rest": 138,
    "tage": 15
   },
   "en": {
-   "rest": 71,
+   "rest": 70,
    "tage": 7
   }
  }
