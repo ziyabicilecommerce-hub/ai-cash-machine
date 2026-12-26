@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T15:01:03.476Z",
+ "stand": "2026-12-26T15:04:07.119Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
@@ -188,9 +188,55 @@
   }
  ],
  "filial": {
-  "stand": "2026-12-26T14:48:32.552Z",
+  "stand": "2026-12-26T15:04:17.253Z",
   "filialen": 148,
-  "produkte": []
+  "produkte": [
+   {
+    "dan": "3118148",
+    "name": "Tinti Adventskalender 2026 Kinder Badeüberraschungen, 1 St",
+    "preis": 24.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1793920561/assets/pas/images/826a9d99-6ccc-47b3-a8a6-7a95a8e564de/tinti-adventskalender-2026-kinder-badeueberraschungen",
+    "link": "https://www.dm.de/p/d/3118148/tinti-adventskalender-2026-kinder-badeueberraschungen",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3118686",
+    "name": "ebelin Adventskalender Beauty & Hair 2026, 1 St",
+    "preis": 19.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787437413/assets/pas/images/af75788d-1716-4786-a254-08b0dc46ca08/ebelin-adventskalender-beauty-und-hair-2026",
+    "link": "https://www.dm.de/p/d/3118686/ebelin-adventskalender-beauty-und-hair-2026",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3135923",
+    "name": "CRAZE Adventskalender 2026 Kinder Top Fashion, 1 St",
+    "preis": 19.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1781050754/assets/pas/images/96bd62c0-4697-4739-90cd-a12f3d0e1a53/craze-adventskalender-2026-kinder-top-fashion",
+    "link": "https://www.dm.de/p/d/3135923/craze-adventskalender-2026-kinder-top-fashion",
+    "begriff": "adventskalender",
+    "vorrat": []
+   },
+   {
+    "dan": "3143417",
+    "name": "Vito & Joe Adventskalender Stoff zum Hängen, weiß-rot-grün-gold (100x60 cm), 1 St",
+    "preis": 14.95,
+    "bild": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790633218/assets/pas/images/09f57098-3fc1-4cde-ae28-1073a01907b1/vito-und-joe-adventskalender-stoff-zum-haengen-weiss-rot-gruen-gold-100x60-cm",
+    "link": "https://www.dm.de/p/d/3143417/vito-und-joe-adventskalender-stoff-zum-haengen-weiss-rot-gruen-gold-100x60-cm",
+    "begriff": "adventskalender",
+    "vorrat": [
+     {
+      "name": "dm Frankfurt am Main",
+      "adresse": "Tituscorso 11, 60439 Frankfurt am Main",
+      "km": 14.3,
+      "lat": 50.1570945,
+      "lon": 8.6340124,
+      "menge": 1
+     }
+    ]
+   }
+  ]
  },
  "kalender": [
   {
@@ -4922,12 +4968,24 @@
   "ware": [],
   "top": [
    {
+    "titel": "liga",
+    "menge": "500+"
+   },
+   {
+    "titel": "claudia schiffer",
+    "menge": "200+"
+   },
+   {
     "titel": "dennis schröder",
     "menge": "200+"
    },
    {
     "titel": "spengler cup 2026",
     "menge": "100+"
+   },
+   {
+    "titel": "frederic vasseur",
+    "menge": "200+"
    },
    {
     "titel": "fernsehsender",
@@ -4948,18 +5006,6 @@
    {
     "titel": "matvey kislyak",
     "menge": "500+"
-   },
-   {
-    "titel": "everton – sunderland",
-    "menge": "200+"
-   },
-   {
-    "titel": "thomas häßler",
-    "menge": "200+"
-   },
-   {
-    "titel": "focus",
-    "menge": "2000+"
    }
   ]
  },
@@ -5117,15 +5163,6 @@
     "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/adidas-originals-samba-og-ftwwht-cblack-cgrani-b75806-footwear_20_3E_20sneaker_d1eeee06-9854-42ed-93ac-a66a2d01fd20.jpg?v=1798289354",
     "laden": "afew-store.com",
     "begriff": "samba"
-   },
-   {
-    "titel": "New Balance 204L",
-    "preis": 86,
-    "verfuegbar": true,
-    "url": "https://www.asphaltgold.com/products/new-balance-u204lv1-mushroom-arid-stone",
-    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/afiftP1wBv0VJ50PgcWD_U204LMMA-New-Balance-U204LV1-Mushroom-Arid-Stone-OS-1.jpg?v=1752147410",
-    "laden": "asphaltgold.com",
-    "begriff": "new balance"
    },
    {
     "titel": "Air Force 1 '07 LX \"Icon\"",
@@ -5605,6 +5642,15 @@
     "begriff": "asics"
    },
    {
+    "titel": "New Balance 2002R *Protection Pack*",
+    "preis": 136,
+    "verfuegbar": true,
+    "url": "https://www.asphaltgold.com/products/new-balance-m2002rdc-protectionpack-sea-salt",
+    "bild": "https://cdn.shopify.com/s/files/1/0473/6965/0340/files/pt3JwHRFti7ovWGefm5V_M2002RDC-New-Balance-M2002RDC--Protection-Pack-Sea-Salt-os-1_NEU.jpg?v=1750148497",
+    "laden": "asphaltgold.com",
+    "begriff": "new balance"
+   },
+   {
     "titel": "Dunk Low",
     "preis": 139,
     "verfuegbar": true,
@@ -6078,15 +6124,6 @@
     "verfuegbar": true,
     "url": "https://afew-store.com/products/air-jordan-11-retro-multi-color-varsity-royal-white-black",
     "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-11-retro-multi-color-varsity-royal-white-black-ct8012-900-footwear_20_3E_20sneaker.jpg?v=1798291867",
-    "laden": "afew-store.com",
-    "begriff": "jordan"
-   },
-   {
-    "titel": "Air Jordan  WMNS 4 Retro",
-    "preis": 209.99,
-    "verfuegbar": true,
-    "url": "https://afew-store.com/products/air-jordan-4-retro-black-white-rust-pink-white",
-    "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-4-retro-black-white-rust-pink-white-hv0823-001-footwear_20_3E_20sneaker.jpg?v=1798211833",
     "laden": "afew-store.com",
     "begriff": "jordan"
    },
