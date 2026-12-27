@@ -11,6 +11,7 @@ import { AKTEN8 } from './skriptAkte8.mjs';
 import { AKTEN9 } from './skriptAkte9.mjs';
 import { AKTEN10 } from './skriptAkte10.mjs';
 import { AKTEN11 } from './skriptAkte11.mjs';
+import { AKTEN12 } from './skriptAkte12.mjs';
 export const MUSTER_A = {};
 export const TEIL2_A = {};
 export const DU_HOOKS_A = {};
@@ -147,6 +148,7 @@ AKTEN.push(...AKTEN8);  // 11.12.: 12 weitere (@futureflowx3 und @futureflowxx n
 AKTEN.push(...AKTEN9);  // 15.12.: 12 weitere (@futureflowx3 und @futureflowxx nur noch je 3)
 AKTEN.push(...AKTEN10);  // 19.12.: 12 weitere (@futureflowx3 und @futureflowxx nur noch je 3)
 AKTEN.push(...AKTEN11);  // 23.12.: 12 weitere (@futureflowx3 und @futureflowxx nur noch je 3)
+AKTEN.push(...AKTEN12);  // 27.12.: 12 weitere (@futureflowx3 und @futureflowxx nur noch je 3)
 AKTEN.forEach((v, i) => { v.fall_nr = i + 1; });  // Akte-Universum: feste Fallnummern, neue Geschichten hinten anhängen
 MUSTER_A.akte = [bau, AKTEN];
 for (const v of AKTEN) DU_HOOKS_A[v.titel] = v.du;
