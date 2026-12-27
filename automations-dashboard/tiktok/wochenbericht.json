@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-27T06:27:39.064Z",
+ "stand": "2026-12-27T13:55:03.462Z",
  "gesamt": {
   "posts": 85,
-  "aufrufe": 35600,
+  "aufrufe": 35662,
   "vorherAufrufe": 29019
  },
  "konten": {
@@ -26,13 +26,13 @@
   },
   "@purivelle.785": {
    "n": 14,
-   "schnitt": 81,
-   "sehdauer": 9.7,
+   "schnitt": 85,
+   "sehdauer": 10.1,
    "vorher": 75
   },
   "@futureflowx3": {
    "n": 14,
-   "schnitt": 1394,
+   "schnitt": 1395,
    "sehdauer": 5.1,
    "vorher": 982
   },
@@ -51,15 +51,15 @@
   },
   "horror": {
    "n": 56,
-   "schnitt": 468,
-   "sehdauer": 5.4
+   "schnitt": 469,
+   "sehdauer": 5.5
   }
  },
  "muster": {
   "akte": {
    "n": 55,
-   "schnitt": 474,
-   "sehdauer": 5.4
+   "schnitt": 475,
+   "sehdauer": 5.5
   }
  },
  "zeiten": {
@@ -70,8 +70,8 @@
   },
   "nachts": {
    "n": 71,
-   "schnitt": 458,
-   "sehdauer": 4.2
+   "schnitt": 459,
+   "sehdauer": 4.3
   }
  },
  "top": [
@@ -172,16 +172,16 @@
   }
  },
  "schritte": [
-  "@futureflowx3 läuft am besten (Ø 1394) - neue Ideen dort zuerst testen.",
-  "Stärkstes Geschichten-Muster: „akte“ (Ø 474) - der Skript-Bot nimmt es automatisch öfter.",
-  "Beste Tageszeit: nachts (Ø 458).",
-  "Ø Sehdauer nur 3.9 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
+  "@futureflowx3 läuft am besten (Ø 1395) - neue Ideen dort zuerst testen.",
+  "Stärkstes Geschichten-Muster: „akte“ (Ø 475) - der Skript-Bot nimmt es automatisch öfter.",
+  "Beste Tageszeit: nachts (Ø 459).",
+  "Ø Sehdauer nur 4.0 s - die ersten 2 Sekunden entscheiden: Hook kürzer, Schock früher.",
   "A/B-Test YouTube raum: mit Ø 510, ohne Ø 301 Aufrufe - wirkt, dort meist an.",
   "A/B-Test YouTube duhook: mit Ø 549, ohne Ø 202 Aufrufe - wirkt, dort meist an.",
   "A/B-Test YouTube schlag: mit Ø 269, ohne Ø 551 Aufrufe - bremst, dort meist aus.",
   "A/B-Test YouTube gestalt: mit Ø 539, ohne Ø 414 Aufrufe - wirkt, dort meist an.",
   "Trick-Radar: „Regel-Hook (Wenn …, geh nicht ran / renn)“ bremst (x0.8, 23 Videos).",
-  "Deckel: @zyx_7851 (~243), @desk.rebel (~112), @futureflowx3 (~1796), @futureflowxx (~293) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
+  "Deckel: @zyx_7851 (~243), @desk.rebel (~112), @futureflowx3 (~1799), @futureflowxx (~293) - fast jedes Video bekommt dort gleich viele Aufrufe. Der Inhalt entscheidet nicht; die Videos kommen nicht über die erste Testrunde hinaus (zu kurz angesehen).",
   "Ohne Aufrufe: @desk.rebel (12 von 18) - diese Videos wurden gar nicht ausgespielt."
  ],
  "sprachTest": {
@@ -295,7 +295,7 @@
    "n": 153,
    "faktor": 1,
    "ohne": 1,
-   "ueber": 46
+   "ueber": 45
   },
   {
    "trick": "Zuhause (Wohnung, Bett, Tür)",
@@ -351,14 +351,14 @@
   "@purivelle.785": {
    "posts": 18,
    "tot": 1,
-   "median": 110,
-   "hoechst": 131,
+   "median": 111,
+   "hoechst": 132,
    "gedeckelt": false
   },
   "@futureflowx3": {
    "posts": 18,
    "tot": 0,
-   "median": 1796,
+   "median": 1799,
    "hoechst": 1945,
    "gedeckelt": true
   },
@@ -372,8 +372,8 @@
  },
  "vorrat": {
   "de": {
-   "rest": 132,
-   "tage": 14
+   "rest": 144,
+   "tage": 16
   },
   "en": {
    "rest": 69,
