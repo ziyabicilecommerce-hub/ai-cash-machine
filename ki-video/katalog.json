@@ -1,26 +1,26 @@
 {
- "stand": "2026-12-21",
- "anzahl": 306,
+ "stand": "2026-12-28",
+ "anzahl": 305,
  "spaces": [
   {
    "space": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
    "titel": "Wan2.2 14B Fast generate a video from an image with a text prompt",
    "gpu": "zero-a10g",
-   "likes": 4041,
+   "likes": 4095,
    "geaendert": "2026-08-25"
   },
   {
    "space": "r3gm/wan2-2-fp8da-aoti-preview",
    "titel": "Wan2.2 14B Preview generate a video from an image with a text prompt",
    "gpu": "zero-a10g",
-   "likes": 3369,
+   "likes": 3384,
    "geaendert": "2026-08-21"
   },
   {
    "space": "r3gm/wan2-2-fp8da-aoti-preview2",
    "titel": "Wan2.2 14B Slow Preview generate a video from an image with a text prompt",
    "gpu": "zero-a10g",
-   "likes": 2116,
+   "likes": 2121,
    "geaendert": "2026-09-04"
   },
   {
@@ -34,28 +34,28 @@
    "space": "FrameAI4687/Omni-Video-Factory",
    "titel": "Omni Video Factory text to video, image to video, video extend",
    "gpu": "zero-a10g",
-   "likes": 1781,
+   "likes": 1800,
    "geaendert": "2026-03-06"
   },
   {
    "space": "Lightricks/ltx-video-distilled",
    "titel": "LTX Video Fast ultra-fast video model, LTX 0.9.8 13B distilled",
    "gpu": "zero-a10g",
-   "likes": 1657,
+   "likes": 1661,
    "geaendert": "2026-06-15"
   },
   {
    "space": "multimodalart/wan2-1-fast",
    "titel": "Wan2.1 Fast",
    "gpu": "zero-a10g",
-   "likes": 1641,
+   "likes": 1643,
    "geaendert": "2025-07-07"
   },
   {
    "space": "innova-ai/video-background-removal",
    "titel": "Video Background Removal Remove/Change background of video.",
    "gpu": "zero-a10g",
-   "likes": 665,
+   "likes": 666,
    "geaendert": "2025-04-25"
   },
   {
@@ -67,30 +67,30 @@
   },
   {
    "space": "alexnasa/ltx-2-TURBO",
-   "titel": "LTX-2 Video [Turbo] Fast high quality video with audio generation",
+   "titel": "LTX-2.5 Video [Turbo] Fast high quality video with audio generation",
    "gpu": "zero-a10g",
-   "likes": 561,
-   "geaendert": "2026-08-31"
+   "likes": 562,
+   "geaendert": "2026-12-27"
   },
   {
    "space": "Lightricks/LTX-2-3",
    "titel": "LTX 2.3 Distilled",
    "gpu": "zero-a10g",
-   "likes": 535,
+   "likes": 544,
    "geaendert": "2026-11-02"
   },
   {
    "space": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
    "titel": "Kandinsky ImageSR 2.0 One-step upscaling with Flash 2B and Original 4B",
    "gpu": "zero-a10g",
-   "likes": 466,
-   "geaendert": "2026-12-18"
+   "likes": 482,
+   "geaendert": "2026-12-28"
   },
   {
    "space": "Saravutw/WAN2.2_I2V_LIGHTNING_4-8step_custom",
    "titel": "WAN2.2 I2V LIGHTNING-Video-4-8step",
    "gpu": "zero-a10g",
-   "likes": 462,
+   "likes": 463,
    "geaendert": "2026-08-13"
   },
   {
@@ -101,25 +101,25 @@
    "geaendert": "2025-06-27"
   },
   {
-   "space": "ByteDance/AnimateDiff-Lightning",
-   "titel": "AnimateDiff-Lightning",
-   "gpu": "zero-a10g",
-   "likes": 408,
-   "geaendert": "2024-06-07"
-  },
-  {
    "space": "vamo455/Omni-videos-custom-auto_prompt_high-quality",
    "titel": "Omni Video Factory text to video, image to video, video extend",
    "gpu": "zero-a10g",
-   "likes": 405,
+   "likes": 421,
    "geaendert": "2026-08-30"
   },
   {
    "space": "alexnasa/Wan2.2-Animate-ZEROGPU",
    "titel": "Wan2.2 Animate [Local] Edit Videos with Wan 2.2",
    "gpu": "zero-a10g",
-   "likes": 399,
-   "geaendert": "2026-08-24"
+   "likes": 410,
+   "geaendert": "2026-12-26"
+  },
+  {
+   "space": "ByteDance/AnimateDiff-Lightning",
+   "titel": "AnimateDiff-Lightning",
+   "gpu": "zero-a10g",
+   "likes": 408,
+   "geaendert": "2024-06-07"
   },
   {
    "space": "artificialguybr/Video-Transcription-Smart-Summary",
@@ -146,22 +146,22 @@
    "space": "techfreakworm/LTX2.3-Studio",
    "titel": "LTX 2.3 Studio",
    "gpu": "zero-a10g",
-   "likes": 357,
+   "likes": 352,
    "geaendert": "2026-11-15"
   },
   {
    "space": "linoyts/FramePack-F1",
    "titel": "FramePack F1 fast video generation from images & text",
    "gpu": "zero-a10g",
-   "likes": 336,
+   "likes": 335,
    "geaendert": "2025-09-17"
   },
   {
-   "space": "victor/LongCat-Video-Avatar-1.5",
-   "titel": "LongCat-Video-Avatar 1.5 Audio-driven talking-head video generation (Meituan LongCat)",
+   "space": "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+   "titel": "Wan2.2 14B Custom Lora,Fast Options, ZeroGPU cost, settings profiles",
    "gpu": "zero-a10g",
    "likes": 333,
-   "geaendert": "2026-05-26"
+   "geaendert": "2026-12-09"
   },
   {
    "space": "artificialguybr/video-dubbing",
@@ -171,18 +171,18 @@
    "geaendert": "2026-07-14"
   },
   {
+   "space": "victor/LongCat-Video-Avatar-1.5",
+   "titel": "LongCat-Video-Avatar 1.5 Audio-driven talking-head video generation (Meituan LongCat)",
+   "gpu": "zero-a10g",
+   "likes": 331,
+   "geaendert": "2026-05-26"
+  },
+  {
    "space": "tencent/HY-Motion-1.0",
    "titel": "HY-Motion-1.0 Text-to-3D and Image-to-3D Generation",
    "gpu": "zero-a10g",
-   "likes": 319,
+   "likes": 322,
    "geaendert": "2026-05-22"
-  },
-  {
-   "space": "kulkas2pintu/wan222",
-   "titel": "Wan2.2 14B Preview generate a video from an image with a text prompt",
-   "gpu": "zero-a10g",
-   "likes": 285,
-   "geaendert": "2026-12-20"
   },
   {
    "space": "dream2589632147/Dream-wan2-2-fp8da-aoti-preview-2",
@@ -202,7 +202,7 @@
    "space": "cbensimon/wan2-2-fp8da-aoti-preview2",
    "titel": "Wan2.2 14B Fast Preview generate a video from an image with a text prompt",
    "gpu": "zero-a10g",
-   "likes": 245,
+   "likes": 244,
    "geaendert": "2026-05-14"
   },
   {
@@ -220,25 +220,18 @@
    "geaendert": "2025-06-10"
   },
   {
-   "space": "TIGER-Lab/T2V-Turbo-V2",
-   "titel": "T2V Turbo V2 Efficient T2V generation",
-   "gpu": "zero-a10g",
-   "likes": 189,
-   "geaendert": "2026-05-26"
-  },
-  {
-   "space": "kulkas2pintu/kv-i2v",
-   "titel": "KV Image to Clip Wan 2.2 image-to-clip with KV adapters",
-   "gpu": "zero-a10g",
-   "likes": 180,
-   "geaendert": "2026-12-20"
-  },
-  {
    "space": "prashant-AI-ML/Wan-2.2-pro-Superb",
    "titel": "Wan2.2 14B Pro Superb generate a video from an image with a text prompt",
    "gpu": "zero-a10g",
-   "likes": 176,
+   "likes": 191,
    "geaendert": "2026-09-25"
+  },
+  {
+   "space": "TIGER-Lab/T2V-Turbo-V2",
+   "titel": "T2V Turbo V2 Efficient T2V generation",
+   "gpu": "zero-a10g",
+   "likes": 188,
+   "geaendert": "2026-05-26"
   },
   {
    "space": "tencent/HunyuanVideo-Foley",
@@ -251,14 +244,14 @@
    "space": "linoyts/LTX-2-3-sync",
    "titel": "LTX 2.3 Sync Portrait animation & lipsync with LTX 2.3",
    "gpu": "zero-a10g",
-   "likes": 174,
+   "likes": 173,
    "geaendert": "2026-05-13"
   },
   {
    "space": "linoyts/LTX-2-3-First-Last-Frame",
    "titel": "LTX 2.3 First-Last Frame",
    "gpu": "zero-a10g",
-   "likes": 166,
+   "likes": 168,
    "geaendert": "2026-05-14"
   },
   {
@@ -276,24 +269,17 @@
    "geaendert": "2026-07-14"
   },
   {
-   "space": "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
-   "titel": "Wan2.2 14B Custom Lora,Fast Options, ZeroGPU cost, settings profiles",
-   "gpu": "zero-a10g",
-   "likes": 128,
-   "geaendert": "2026-12-09"
-  },
-  {
    "space": "Upsampler/wan-2-2-14b-image-to-video",
    "titel": "Wan 2.2 14B - Image to Video Animate an image into a video with Wan 2.2 14B.",
    "gpu": "zero-a10g",
-   "likes": 126,
+   "likes": 131,
    "geaendert": "2026-08-15"
   },
   {
    "space": "Lightricks/LTX-2.5",
    "titel": "LTX-2.5 LTX-2.5 distilled two-stage",
    "gpu": "zero-a10g",
-   "likes": 124,
+   "likes": 123,
    "geaendert": "2026-10-11"
   },
   {
@@ -307,43 +293,36 @@
    "space": "multimodalart/Hunyuan-Video-1-5",
    "titel": "HunyuanVideo 1.5 I2V 480p",
    "gpu": "zero-a10g",
-   "likes": 118,
+   "likes": 120,
    "geaendert": "2026-07-14"
   },
   {
    "space": "CumaSystem/Omni-videos-custom",
    "titel": "Omni Video Custom-fast-motion text to video, image to video, video extend",
    "gpu": "zero-a10g",
-   "likes": 115,
+   "likes": 116,
    "geaendert": "2026-08-14"
-  },
-  {
-   "space": "AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
-   "titel": "Wan 2.2 14B Image To Video Lightning Image to Video with Auto Trigger LoRA",
-   "gpu": "zero-a10g",
-   "likes": 115,
-   "geaendert": "2026-11-26"
   },
   {
    "space": "linoyts/wan2-2-i2v-rCM",
    "titel": "Wan2.2 14B rCM Fast fast video generation with Wan 2.2 using rCM",
    "gpu": "zero-a10g",
-   "likes": 101,
+   "likes": 103,
    "geaendert": "2025-12-11"
-  },
-  {
-   "space": "multimodalart/ltx2-audio-to-video",
-   "titel": "Ltx2 Audio To Video",
-   "gpu": "zero-a10g",
-   "likes": 99,
-   "geaendert": "2026-01-30"
   },
   {
    "space": "linoyts/wan2-1-VACE-fast",
    "titel": "Wan2.1 VACE Fast",
    "gpu": "zero-a10g",
-   "likes": 98,
+   "likes": 99,
    "geaendert": "2025-09-17"
+  },
+  {
+   "space": "multimodalart/ltx2-audio-to-video",
+   "titel": "Ltx2 Audio To Video",
+   "gpu": "zero-a10g",
+   "likes": 96,
+   "geaendert": "2026-01-30"
   },
   {
    "space": "artificialguybr/VIDEO-TRANSLATION-TRANSCRIPTION",
@@ -351,6 +330,20 @@
    "gpu": "zero-a10g",
    "likes": 95,
    "geaendert": "2026-04-07"
+  },
+  {
+   "space": "Sarvesh213/video-face-swap",
+   "titel": "Video Face Swap",
+   "gpu": "zero-a10g",
+   "likes": 90,
+   "geaendert": "2026-09-14"
+  },
+  {
+   "space": "Viggle/viggle-animate",
+   "titel": "Viggle-Animate Put the person from a still into a driving video, in 4 steps",
+   "gpu": "zero-a10g",
+   "likes": 85,
+   "geaendert": "2026-09-09"
   },
   {
    "space": "lixin4ever/VideoLLaMA3",
@@ -377,8 +370,15 @@
    "space": "wxDai/joyai-video-edit",
    "titel": "JoyAI Video Edit (Live) Real-time webcam video editing (ZeroGPU)",
    "gpu": "zero-a10g",
-   "likes": 62,
+   "likes": 64,
    "geaendert": "2026-11-09"
+  },
+  {
+   "space": "Tbill7787/wan2-2-i2v-v3jm",
+   "titel": "Wan2.2 14B Fast Preview [NEW]",
+   "gpu": "zero-a10g",
+   "likes": 61,
+   "geaendert": "2026-07-19"
   },
   {
    "space": "prithivMLmods/LTX-2-LoRAs-Camera-Control-Dolly",
@@ -388,25 +388,18 @@
    "geaendert": "2026-10-14"
   },
   {
-   "space": "hugging-apps/wan2-2-animate-2-14b",
-   "titel": "Wan2.2 Animate 2 14B Animate a character image with a driving video",
-   "gpu": "zero-a10g",
-   "likes": 58,
-   "geaendert": "2026-12-16"
-  },
-  {
-   "space": "Sarvesh213/video-face-swap",
-   "titel": "Video Face Swap",
-   "gpu": "zero-a10g",
-   "likes": 57,
-   "geaendert": "2026-09-14"
-  },
-  {
    "space": "kandinskylab/Kandinsky-6.0-VSR-Demo",
    "titel": "Kandinsky 6.0 Video Super-Resolution Tiled ×2 / ×4 video super-resolution for 5-second clips",
    "gpu": "zero-a10g",
-   "likes": 55,
+   "likes": 59,
    "geaendert": "2026-12-03"
+  },
+  {
+   "space": "prithivMLmods/Wan2.2-Fast",
+   "titel": "Wan2.2 Fast wan2.2 fast video generation with high-res stop frames",
+   "gpu": "zero-a10g",
+   "likes": 58,
+   "geaendert": "2026-10-14"
   },
   {
    "space": "ysharma/wan2-1-fast",
@@ -416,11 +409,11 @@
    "geaendert": "2025-08-04"
   },
   {
-   "space": "prithivMLmods/Wan2.2-Fast",
-   "titel": "Wan2.2 Fast wan2.2 fast video generation with high-res stop frames",
+   "space": "hugging-apps/wan2-2-animate-2-14b",
+   "titel": "Wan2.2 Animate 2 14B Animate a character image with a driving video",
    "gpu": "zero-a10g",
-   "likes": 51,
-   "geaendert": "2026-10-14"
+   "likes": 53,
+   "geaendert": "2026-12-16"
   },
   {
    "space": "KingNish/wan2-2-fast",
@@ -433,8 +426,15 @@
    "space": "victor/LongCat-Video-Avatar-1.6",
    "titel": "LongCat-Video-Avatar 1.6 Audio-driven talking-head video generation (Meituan LongCat)",
    "gpu": "zero-a10g",
-   "likes": 45,
+   "likes": 44,
    "geaendert": "2026-11-17"
+  },
+  {
+   "space": "oguzakif/video-object-remover",
+   "titel": "Video Object Remover",
+   "gpu": "t4-small",
+   "likes": 42,
+   "geaendert": "2023-06-26"
   },
   {
    "space": "sky24h/Free-View_Expressive_Talking_Head_Video_Editing",
@@ -454,21 +454,14 @@
    "space": "HappyPablo/marlin-2b-video-understanding",
    "titel": "Marlin 2B Video Understanding Dense video captions and timestamp search",
    "gpu": "zero-a10g",
-   "likes": 42,
-   "geaendert": "2026-05-26"
-  },
-  {
-   "space": "oguzakif/video-object-remover",
-   "titel": "Video Object Remover",
-   "gpu": "t4-small",
    "likes": 41,
-   "geaendert": "2023-06-26"
+   "geaendert": "2026-05-26"
   },
   {
    "space": "RioShiina/LTX-2.5",
    "titel": "LTX-2.5 Multi-task image generator with dynamic, chainable workflows",
    "gpu": "zero-a10g",
-   "likes": 39,
+   "likes": 40,
    "geaendert": "2026-12-16"
   },
   {
@@ -486,18 +479,25 @@
    "geaendert": "2026-06-23"
   },
   {
-   "space": "Poij134/wan2-2-fp8da-aoti-preview-2",
-   "titel": "Wan2.2 14B Fast Preview generate a video from an image with a text prompt",
+   "space": "mediasynthesismuseum/modelscope-text-to-video",
+   "titel": "ModelScope Text To Video Synthesis og Will Smith eating spaghetti generator",
    "gpu": "zero-a10g",
-   "likes": 35,
-   "geaendert": "2026-05-15"
+   "likes": 34,
+   "geaendert": "2026-07-15"
   },
   {
    "space": "linoyts/LTX-2-3-outpaint",
    "titel": "LTX 2.3 Outpaint expand videos to any aspect ratio with LTX 2.3",
    "gpu": "zero-a10g",
-   "likes": 35,
+   "likes": 34,
    "geaendert": "2026-04-17"
+  },
+  {
+   "space": "Upsampler/ltx-2-5",
+   "titel": "LTX 2.5 LTX-2.5 distilled two-stage video generation with audio",
+   "gpu": "zero-a10g",
+   "likes": 34,
+   "geaendert": "2026-10-13"
   },
   {
    "space": "hugging-apps/ltx-2-5-alpha-matte",
@@ -507,11 +507,25 @@
    "geaendert": "2026-10-04"
   },
   {
+   "space": "Poij134/wan2-2-fp8da-aoti-preview-2",
+   "titel": "Wan2.2 14B Fast Preview generate a video from an image with a text prompt",
+   "gpu": "zero-a10g",
+   "likes": 33,
+   "geaendert": "2026-05-15"
+  },
+  {
    "space": "ltx-community/ltx-2.3-ingredients-distilled",
    "titel": "LTX-2.3 Ingredients LoRA (Fast) Fast reference-sheet to video with LTX-2.3 IC-LoRA",
    "gpu": "zero-a10g",
    "likes": 32,
    "geaendert": "2026-06-26"
+  },
+  {
+   "space": "hugging-apps/vidu-s3-avatar",
+   "titel": "Vidu S3 Avatar Portrait + speech to lip-synced talking video",
+   "gpu": "zero-a10g",
+   "likes": 31,
+   "geaendert": "2026-12-16"
   },
   {
    "space": "yonigozlan/Segment-Anything-2-video-tracking",
@@ -521,53 +535,32 @@
    "geaendert": "2025-09-26"
   },
   {
-   "space": "iamspams/wan2-2-fp8da-aoti-preview-2c-finishing",
-   "titel": "Wan2.2 14B Cum explosion lora generate a video from an image with a text prompt with text",
+   "space": "ChopperBlu/ltx-2-5-demo",
+   "titel": "LTX-2.5 Video + Audio Cinema-resolution LTX-2.5 video with synchronized audio",
    "gpu": "zero-a10g",
-   "likes": 29,
-   "geaendert": "2026-12-06"
+   "likes": 28,
+   "geaendert": "2026-09-12"
   },
   {
    "space": "hugging-apps/qwen-video-edit",
    "titel": "Qwen-Video-Edit Instruction-based video editing with Qwen-Image-Edit",
    "gpu": "zero-a10g",
-   "likes": 28,
+   "likes": 27,
    "geaendert": "2026-12-16"
   },
   {
-   "space": "hugging-apps/vidu-s3-avatar",
-   "titel": "Vidu S3 Avatar Portrait + speech to lip-synced talking video",
-   "gpu": "zero-a10g",
-   "likes": 28,
-   "geaendert": "2026-12-16"
-  },
-  {
-   "space": "Upsampler/ltx-2-5",
-   "titel": "LTX 2.5 LTX-2.5 distilled two-stage video generation with audio",
-   "gpu": "zero-a10g",
-   "likes": 28,
-   "geaendert": "2026-10-13"
-  },
-  {
-   "space": "Mnichal/wan2-2-i2v-v3",
-   "titel": "Wan2.2 14B Fast Preview [NEW]",
+   "space": "X-HighVoltage-X/Minimax-H3-Pruned-Motion-Enhancer",
+   "titel": "MiniMax H3 Pruned + Motion Enhancer Animate a still image with MiniMax-H3 motion",
    "gpu": "zero-a10g",
    "likes": 27,
-   "geaendert": "2026-08-07"
+   "geaendert": "2026-12-26"
   },
   {
-   "space": "ChopperBlu/ltx-2-5-demo",
-   "titel": "LTX-2.5 Video + Audio Cinema-resolution LTX-2.5 video with synchronized audio",
+   "space": "hacacimi/video-swap-studio",
+   "titel": "Video Swap Studio ert",
    "gpu": "zero-a10g",
-   "likes": 27,
-   "geaendert": "2026-09-12"
-  },
-  {
-   "space": "kulkas2pintu/Video_to_video_WAN",
-   "titel": "Change Clothes in a Video (by prompt) Change a person's clothing in a video from a text prompt",
-   "gpu": "zero-a10g",
-   "likes": 25,
-   "geaendert": "2026-12-20"
+   "likes": 26,
+   "geaendert": "2026-10-28"
   },
   {
    "space": "EvanTHU/MotionCLR",
@@ -584,11 +577,11 @@
    "geaendert": "2026-09-09"
   },
   {
-   "space": "hacacimi/video-swap-studio",
-   "titel": "Video Swap Studio ert",
+   "space": "naicoi/ltx25-image-audio-to-video",
+   "titel": "LTX-2.5 Image + Audio to Video Animate one image to a video driven by your audio",
    "gpu": "zero-a10g",
    "likes": 24,
-   "geaendert": "2026-10-28"
+   "geaendert": "2026-12-28"
   },
   {
    "space": "TencentARC/scope-camera-video-generation",
@@ -596,13 +589,6 @@
    "gpu": "zero-a10g",
    "likes": 23,
    "geaendert": "2026-08-15"
-  },
-  {
-   "space": "naicoi/ltx25-image-audio-to-video",
-   "titel": "LTX-2.5 Image + Audio to Video Animate one image to a video driven by your audio",
-   "gpu": "zero-a10g",
-   "likes": 23,
-   "geaendert": "2026-12-08"
   },
   {
    "space": "kandinskylab/Kandinsky-6.0-Pro-distill-5s",
@@ -619,13 +605,6 @@
    "geaendert": "2026-09-02"
   },
   {
-   "space": "X-HighVoltage-X/Minimax-H3-Pruned-Motion-Enhancer",
-   "titel": "MiniMax H3 Pruned + Motion Enhancer Animate a still image with MiniMax-H3 motion",
-   "gpu": "zero-a10g",
-   "likes": 20,
-   "geaendert": "2026-12-16"
-  },
-  {
    "space": "prithivMLmods/Qwen3-VL-Video-Grounding",
    "titel": "Qwen3 VL Video Grounding Text-guided object tracking, point tracking, reasoning.",
    "gpu": "zero-a10g",
@@ -640,25 +619,18 @@
    "geaendert": "2026-10-06"
   },
   {
-   "space": "Upsampler/wan-2-2-5b-video",
-   "titel": "Wan 2.2 5B - Text or Image to Video Fast text-to-video and image-to-video with Wan 2.2 5B.",
-   "gpu": "zero-a10g",
-   "likes": 17,
-   "geaendert": "2026-08-15"
-  },
-  {
-   "space": "numanajmal0/wan-video-api",
-   "titel": "Wan Video API Wan 2.1 T2V 1.3B video API — ZeroGPU, multi-checkpoint",
-   "gpu": "zero-a10g",
-   "likes": 17,
-   "geaendert": "2026-09-28"
-  },
-  {
    "space": "KumaPower/AvatarArtist",
    "titel": "AvatarArtist Open-Domain 4D Avatarization",
    "gpu": "zero-a10g",
    "likes": 17,
    "geaendert": "2026-05-21"
+  },
+  {
+   "space": "Upsampler/wan-2-2-5b-video",
+   "titel": "Wan 2.2 5B - Text or Image to Video Fast text-to-video and image-to-video with Wan 2.2 5B.",
+   "gpu": "zero-a10g",
+   "likes": 17,
+   "geaendert": "2026-08-15"
   },
   {
    "space": "Lightricks/ltx-2-3-spatial-upscaler",
@@ -668,10 +640,24 @@
    "geaendert": "2026-07-21"
   },
   {
+   "space": "Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3",
+   "titel": "MINIMAX FAST IMAGE TO VIDEO 🔥 (pi-H3) MiniMax H3 video in 2–4 steps without a VAE decoder",
+   "gpu": "zero-a10g",
+   "likes": 16,
+   "geaendert": "2026-12-21"
+  },
+  {
+   "space": "fffiloni/kandinsky-imagesr",
+   "titel": "Kandinsky ImageSR A quiet workspace for image enhancement and upscaling",
+   "gpu": "zero-a10g",
+   "likes": 16,
+   "geaendert": "2026-12-01"
+  },
+  {
    "space": "zsaxcdssdf/wan2.2_wip",
    "titel": "Wan2.2 14B Fast Preview generate a video from an image with a text prompt",
    "gpu": "zero-a10g",
-   "likes": 16,
+   "likes": 15,
    "geaendert": "2026-05-15"
   },
   {
@@ -689,18 +675,18 @@
    "geaendert": "2026-07-20"
   },
   {
-   "space": "fffiloni/kandinsky-imagesr",
-   "titel": "Kandinsky ImageSR A quiet workspace for image enhancement and upscaling",
-   "gpu": "zero-a10g",
-   "likes": 15,
-   "geaendert": "2026-12-01"
-  },
-  {
    "space": "hugging-apps/jdopensource-joyai-video-edit",
    "titel": "JoyAI Video Edit Streaming instruction-guided video editing",
    "gpu": "zero-a10g",
    "likes": 14,
    "geaendert": "2026-12-16"
+  },
+  {
+   "space": "amisima1/Wan_2.2_I2V_Studio",
+   "titel": "Wan 2.2 Studio · AI Scene Planner Wan 2.2 image-to-video with LoRAs, scene planner & audio",
+   "gpu": "zero-a10g",
+   "likes": 14,
+   "geaendert": "2026-12-27"
   },
   {
    "space": "ltx-community/ltx-2-3-preproduction-playground",
@@ -715,20 +701,6 @@
    "gpu": "zero-a10g",
    "likes": 12,
    "geaendert": "2026-07-13"
-  },
-  {
-   "space": "Tbill7787/wan2-2-i2v-v3jm",
-   "titel": "Wan2.2 14B Fast Preview [NEW]",
-   "gpu": "zero-a10g",
-   "likes": 12,
-   "geaendert": "2026-07-19"
-  },
-  {
-   "space": "Quantumbraid/wan2-2-fp8da-aoti-preview-2c-finishing",
-   "titel": "Wan2.2 14B Cum explosion lora generate a video from an image with a text prompt with text",
-   "gpu": "zero-a10g",
-   "likes": 12,
-   "geaendert": "2026-12-06"
   },
   {
    "space": "prithivMLmods/NAVA-Text-to-Video",
@@ -752,13 +724,6 @@
    "geaendert": "2026-06-19"
   },
   {
-   "space": "kulkas2pintu/Video_to_video_WAN2",
-   "titel": "Change Clothes in a Video (by prompt) Change a person's clothing in a video from a text prompt",
-   "gpu": "zero-a10g",
-   "likes": 10,
-   "geaendert": "2026-12-20"
-  },
-  {
    "space": "Upsampler/wan-2-2-14b-text-to-video",
    "titel": "Wan 2.2 14B - Text to Video Generate a video from a text prompt with Wan 2.2 14B.",
    "gpu": "zero-a10g",
@@ -771,13 +736,6 @@
    "gpu": "zero-a10g",
    "likes": 10,
    "geaendert": "2026-10-14"
-  },
-  {
-   "space": "ivannm/WAN2.2_I2V_LIGHTNING_4-8step_custom_copy",
-   "titel": "WAN2.2 I2V LIGHTNING-Video-4-8step",
-   "gpu": "zero-a10g",
-   "likes": 9,
-   "geaendert": "2026-09-15"
   },
   {
    "space": "mcp-tools/wan-2-2-first-last-frame",
@@ -801,18 +759,39 @@
    "geaendert": "2026-12-16"
   },
   {
-   "space": "kandinskylab/Kandinsky-S2V-1.0-Demo",
-   "titel": "Kandinsky S2V 1.0 Speech-driven avatar video from a reference frame",
-   "gpu": "zero-a10g",
-   "likes": 9,
-   "geaendert": "2026-11-03"
-  },
-  {
-   "space": "Armanarmy/Wan_2.2_I2V_14B_Custom_Lora",
-   "titel": "Wan 2.2 I2V 14B · Custom lora + CivitAI Image to video, your lora + CivitAI, stitching, cost readout",
+   "space": "hugging-apps/wan2-2-animate",
+   "titel": "Wan2.2 Animate 2 14B Animate a character image with a driving video",
    "gpu": "zero-a10g",
    "likes": 8,
-   "geaendert": "2026-08-18"
+   "geaendert": "2026-12-16"
+  },
+  {
+   "space": "ivannm/WAN2.2_I2V_LIGHTNING_4-8step_custom_copy",
+   "titel": "WAN2.2 I2V LIGHTNING-Video-4-8step",
+   "gpu": "zero-a10g",
+   "likes": 8,
+   "geaendert": "2026-09-15"
+  },
+  {
+   "space": "ltx-community/ltx-2.3-colorize",
+   "titel": "LTX-2.3 Video Colorize Colorize B&W video with an LTX-2.3 IC-LoRA",
+   "gpu": "zero-a10g",
+   "likes": 8,
+   "geaendert": "2026-06-19"
+  },
+  {
+   "space": "ltx-community/ltx-2.3-decompress",
+   "titel": "LTX-2.3 Video Decompress Remove compression artifacts with an LTX-2.3 IC-LoRA",
+   "gpu": "zero-a10g",
+   "likes": 8,
+   "geaendert": "2026-06-19"
+  },
+  {
+   "space": "ltx-community/ltx-2.3-outpaint",
+   "titel": "LTX-2.3 Video Outpaint Outpaint videos with LTX 2.3 IC LoRA",
+   "gpu": "zero-a10g",
+   "likes": 8,
+   "geaendert": "2026-06-17"
   },
   {
    "space": "yuvraj108c/ltx25-bbox-control-demo",
@@ -820,6 +799,20 @@
    "gpu": "zero-a10g",
    "likes": 8,
    "geaendert": "2026-08-26"
+  },
+  {
+   "space": "amisima1/LTX-2.3-Studio",
+   "titel": "LTX 2.3 Studio · AI Scene Planner LTX-2.3 image-to-video with LoRAs, pose/depth & audio",
+   "gpu": "zero-a10g",
+   "likes": 8,
+   "geaendert": "2026-12-27"
+  },
+  {
+   "space": "kandinskylab/Kandinsky-S2V-1.0-Demo",
+   "titel": "Kandinsky S2V 1.0 Speech-driven avatar video from a reference frame",
+   "gpu": "zero-a10g",
+   "likes": 8,
+   "geaendert": "2026-11-03"
   },
   {
    "space": "Iceyy4400/wan22-animate-character-replace",
@@ -834,20 +827,6 @@
    "gpu": "zero-a10g",
    "likes": 7,
    "geaendert": "2026-08-21"
-  },
-  {
-   "space": "biglybigbuddy/wan2-2-fp8da-aoti-preview-2c-finishing",
-   "titel": "Wan2.2 14B Cum explosion lora generate a video from an image with a text prompt with text",
-   "gpu": "zero-a10g",
-   "likes": 7,
-   "geaendert": "2026-12-04"
-  },
-  {
-   "space": "ltx-community/ltx-2.3-colorize",
-   "titel": "LTX-2.3 Video Colorize Colorize B&W video with an LTX-2.3 IC-LoRA",
-   "gpu": "zero-a10g",
-   "likes": 7,
-   "geaendert": "2026-06-19"
   },
   {
    "space": "ltx-community/ltx-2.3-deblur",
@@ -878,18 +857,18 @@
    "geaendert": "2026-12-16"
   },
   {
-   "space": "hugging-apps/wan2-2-animate",
-   "titel": "Wan2.2 Animate 2 14B Animate a character image with a driving video",
-   "gpu": "zero-a10g",
-   "likes": 6,
-   "geaendert": "2026-12-16"
-  },
-  {
    "space": "cs686/ardy-motion-api",
    "titel": "ARDY Motion Playground Text-to-motion with an interactive 3D skeleton playground",
    "gpu": "zero-a10g",
    "likes": 6,
    "geaendert": "2026-07-23"
+  },
+  {
+   "space": "RizenLLC/minimax-h3-motion-enhancer-demo",
+   "titel": "MiniMax-H3 Motion Enhancer Animate a still image with MiniMax-H3 motion",
+   "gpu": "zero-a10g",
+   "likes": 6,
+   "geaendert": "2026-09-07"
   },
   {
    "space": "cosmichackerx/ai-talking-avatar-generator",
@@ -924,7 +903,7 @@
    "titel": "LTX-2.5-Multi-Pipe LoRA, Logs, Prompt Enhance, Low vram offload capable",
    "gpu": "zero-a10g",
    "likes": 6,
-   "geaendert": "2026-12-21"
+   "geaendert": "2026-12-27"
   },
   {
    "space": "AlexCdDg/ltx-2-5-opti",
@@ -934,18 +913,11 @@
    "geaendert": "2026-09-16"
   },
   {
-   "space": "Simzy/wan22-i2v-v3-extend-guest",
-   "titel": "Wan2.2 14B Fast Preview + Extend",
+   "space": "Metadavid/musetalk-lipsync",
+   "titel": "MuseTalk 1.5 Minimal",
    "gpu": "zero-a10g",
    "likes": 5,
-   "geaendert": "2026-12-15"
-  },
-  {
-   "space": "amisima1/Wan_2.2_I2V_Studio",
-   "titel": "Wan 2.2 Studio · AI Scene Planner Wan 2.2 image-to-video with LoRAs, scene planner & audio",
-   "gpu": "zero-a10g",
-   "likes": 5,
-   "geaendert": "2026-12-20"
+   "geaendert": "2026-12-26"
   },
   {
    "space": "Fradeck619/wan2-2-fp8da-aoti-faster",
@@ -955,11 +927,11 @@
    "geaendert": "2025-11-26"
   },
   {
-   "space": "Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3",
-   "titel": "MINIMAX FAST IMAGE TO VIDEO 🔥 (pi-H3) MiniMax H3 video in 2–4 steps without a VAE decoder",
+   "space": "xzio79888/wan222",
+   "titel": "Wan2.2 14B Preview generate a video from an image with a text prompt",
    "gpu": "zero-a10g",
-   "likes": 4,
-   "geaendert": "2026-12-21"
+   "likes": 5,
+   "geaendert": "2026-12-04"
   },
   {
    "space": "Viggle/viggle-animate-workflow",
@@ -976,6 +948,13 @@
    "geaendert": "2026-11-28"
   },
   {
+   "space": "vvmarchuk/LongCat-Video-Avatar",
+   "titel": "LongCat Video Avatar LongCat-Video-Avatar",
+   "gpu": "zero-a10g",
+   "likes": 4,
+   "geaendert": "2025-12-17"
+  },
+  {
    "space": "anshgoyalevil/wan2-2-i2v-v3-WOW",
    "titel": "Wan2.2 14B Fast Preview [NEW]",
    "gpu": "zero-a10g",
@@ -990,18 +969,18 @@
    "geaendert": "2026-03-21"
   },
   {
-   "space": "xzio79888/wan222",
-   "titel": "Wan2.2 14B Preview generate a video from an image with a text prompt",
-   "gpu": "zero-a10g",
-   "likes": 4,
-   "geaendert": "2026-12-04"
-  },
-  {
    "space": "munavirkk/ltx-2-5-video-studio",
    "titel": "LTX-2.5 Video Studio Text & image to video with audio — LTX-2.5 distilled",
    "gpu": "zero-a10g",
    "likes": 4,
    "geaendert": "2026-09-25"
+  },
+  {
+   "space": "Cup7/Wan-2.2-14B-Image-to-Video-Lightning-Duplicate",
+   "titel": "Wan 2.2 14B Image To Video Lightning Image to Video",
+   "gpu": "zero-a10g",
+   "likes": 3,
+   "geaendert": "2026-12-27"
   },
   {
    "space": "ez1232/motion-transfer",
@@ -1032,27 +1011,6 @@
    "geaendert": "2026-09-13"
   },
   {
-   "space": "hugging-apps/ksyjawan-realistic-i2v",
-   "titel": "KSYJAwan-realistic I2V Animate an image into a video with a Wan 2.2 I2V finetune",
-   "gpu": "zero-a10g",
-   "likes": 3,
-   "geaendert": "2026-12-16"
-  },
-  {
-   "space": "Simzy/wan22-i2v-v3-extend",
-   "titel": "Wan2.2 14B Fast Preview + Extend",
-   "gpu": "zero-a10g",
-   "likes": 3,
-   "geaendert": "2026-12-13"
-  },
-  {
-   "space": "sanaka87/I2VT-CoF",
-   "titel": "I2VT-CoF Human motion editing and video relighting with I2VT-CoF",
-   "gpu": "zero-a10g",
-   "likes": 3,
-   "geaendert": "2026-12-19"
-  },
-  {
    "space": "Menyudadas/wan2-2-fp8da-aoti-preview2",
    "titel": "Wan2.2 14B Fast Preview generate a video from an image with a text prompt",
    "gpu": "zero-a10g",
@@ -1074,11 +1032,25 @@
    "geaendert": "2026-07-10"
   },
   {
-   "space": "STFUCharles/wan2-2-fp8da-aoti-preview-2c-finishing",
-   "titel": "Wan2.2 14B Cum explosion lora generate a video from an image with a text prompt with text",
+   "space": "Poij3012/wan2-2-fp8da-aoti-preview-2-latest",
+   "titel": "Wan2.2 14B Fast Preview generate a video from an image with a text prompt",
    "gpu": "zero-a10g",
    "likes": 3,
-   "geaendert": "2026-07-28"
+   "geaendert": "2026-10-30"
+  },
+  {
+   "space": "Karaikalv/ltx-2-5-demo",
+   "titel": "LTX-2.5 DEMO  Cinema-resolution LTX-2.5 video with synchronized audio",
+   "gpu": "zero-a10g",
+   "likes": 3,
+   "geaendert": "2026-10-01"
+  },
+  {
+   "space": "Saurhb353/ltx25-multi-subject-reference",
+   "titel": "LTX-2.5 MSR + RIFE",
+   "gpu": "zero-a10g",
+   "likes": 3,
+   "geaendert": "2026-12-21"
   },
   {
    "space": "hugging-apps/kandinsky-5-time-adapter",
@@ -1088,11 +1060,11 @@
    "geaendert": "2026-12-16"
   },
   {
-   "space": "hugging-apps/videogym-ltx-2-3",
-   "titel": "VideoGym-LTX-2.3 · Puzzle to Solving Video Animate visual puzzle solving as step-by-step video",
+   "space": "akhaliq/Kandinsky-ImageSR-2.0-Studio",
+   "titel": "Kandinsky ImageSR 2.0 Studio Kandinsky image enhancement Studio + Workflow",
    "gpu": "zero-a10g",
-   "likes": 2,
-   "geaendert": "2026-12-16"
+   "likes": 3,
+   "geaendert": "2026-11-30"
   },
   {
    "space": "xlmt/wan2-2-animate-2-14b",
@@ -1100,6 +1072,13 @@
    "gpu": "zero-a10g",
    "likes": 2,
    "geaendert": "2026-08-08"
+  },
+  {
+   "space": "fffiloni/Pulse-of-Motion",
+   "titel": "Pulse Of Motion Measure physical FPS from visual motion",
+   "gpu": "zero-a10g",
+   "likes": 2,
+   "geaendert": "2026-07-01"
   },
   {
    "space": "cs686/gem-x-motion-capture",
@@ -1116,6 +1095,13 @@
    "geaendert": "2026-12-04"
   },
   {
+   "space": "dima0987654321/2NET-MotionEnhancetonggggue",
+   "titel": "MiniMax-H3 · FlashGen 4-step / Larry 6-step MiniMax-H3 video + audio with optional 6-step Turbo profile",
+   "gpu": "zero-a10g",
+   "likes": 2,
+   "geaendert": "2026-12-25"
+  },
+  {
    "space": "fffiloni/krea-realtime-video-t2v-zerogpu-optimized",
    "titel": "Krea Realtime Video • T2V ZeroGPU",
    "gpu": "zero-a10g",
@@ -1128,13 +1114,6 @@
    "gpu": "zero-a10g",
    "likes": 2,
    "geaendert": "2026-07-21"
-  },
-  {
-   "space": "IdlecloudX/wan-i2v-1",
-   "titel": "Wan2.2 14B Fast Preview [NEW]",
-   "gpu": "zero-a10g",
-   "likes": 2,
-   "geaendert": "2026-10-18"
   },
   {
    "space": "hugging-apps/cmd-i2v-demo",
@@ -1165,11 +1144,11 @@
    "geaendert": "2026-12-04"
   },
   {
-   "space": "kulkas2pintu/Wan_2.2_I2V_14B_Custom_Lora",
-   "titel": "Wan2.2 14B Custom Lora,Fast Options, ZeroGPU cost, settings profiles",
+   "space": "alexnixxflex/wan2-2-fp8da-aoti",
+   "titel": "Wan2.2 14B Fast Nixx generate a video from an image with a text prompt",
    "gpu": "zero-a10g",
    "likes": 2,
-   "geaendert": "2026-12-20"
+   "geaendert": "2026-06-26"
   },
   {
    "space": "Demiurge12/wan2-2-fp8da-aoti-preview-2c",
@@ -1177,13 +1156,6 @@
    "gpu": "zero-a10g",
    "likes": 2,
    "geaendert": "2026-05-15"
-  },
-  {
-   "space": "erz-official/wan222",
-   "titel": "Wan2.2 14B Preview generate a video from an image with a text prompt",
-   "gpu": "zero-a10g",
-   "likes": 2,
-   "geaendert": "2026-07-15"
   },
   {
    "space": "filestreamer/Dream-wan2-2-fp8da-aoti-preview-2",
@@ -1200,20 +1172,6 @@
    "geaendert": "2026-11-28"
   },
   {
-   "space": "Poij3012/wan2-2-fp8da-aoti-preview-2-latest",
-   "titel": "Wan2.2 14B Fast Preview generate a video from an image with a text prompt",
-   "gpu": "zero-a10g",
-   "likes": 2,
-   "geaendert": "2026-10-30"
-  },
-  {
-   "space": "crimbibly/wan2-2-fp8da-aoti-preview-2c-finishing",
-   "titel": "Wan2.2 14B Cum explosion lora generate a video from an image with a text prompt with text",
-   "gpu": "zero-a10g",
-   "likes": 2,
-   "geaendert": "2026-12-03"
-  },
-  {
    "space": "linoyts/LTX-2-3",
    "titel": "LTX 2.3 Distilled",
    "gpu": "zero-a10g",
@@ -1228,13 +1186,6 @@
    "geaendert": "2026-05-06"
   },
   {
-   "space": "JYTeam2025/ltx2.3",
-   "titel": "XENOSLIT LTX2.3 Video Lab",
-   "gpu": "zero-a10g",
-   "likes": 2,
-   "geaendert": "2026-05-07"
-  },
-  {
    "space": "iis007/ltx-2-5-video-studio",
    "titel": "LTX-2.5 Video Studio Generate video and audio from text or an image",
    "gpu": "zero-a10g",
@@ -1242,11 +1193,11 @@
    "geaendert": "2026-11-15"
   },
   {
-   "space": "Saurhb353/ltx25-multi-subject-reference",
-   "titel": "LTX-2.5 MSR + RIFE",
+   "space": "mrfakename/kandinsky-6-pro",
+   "titel": "Kandinsky 6.0 Pro Text/image to 5 s video with synchronized audio",
    "gpu": "zero-a10g",
    "likes": 2,
-   "geaendert": "2026-12-21"
+   "geaendert": "2026-10-15"
   },
   {
    "space": "hugging-apps/kandinsky-imagesr-2-prune-0",
@@ -1256,24 +1207,10 @@
    "geaendert": "2026-11-30"
   },
   {
-   "space": "akhaliq/Kandinsky-ImageSR-2.0-Studio",
-   "titel": "Kandinsky ImageSR 2.0 Studio Kandinsky image enhancement Studio + Workflow",
+   "space": "hugging-apps/kandinsky-wm-1-5-av",
+   "titel": "Kandinsky WM 1.5 Base AV Driving-scene image-to-video with Kandinsky WM 1.5",
    "gpu": "zero-a10g",
    "likes": 2,
-   "geaendert": "2026-11-30"
-  },
-  {
-   "space": "isMrWeirdo/Videoeditor",
-   "titel": "Omni OCR Recognition Studio",
-   "gpu": "zero-a10g",
-   "likes": 1,
-   "geaendert": "2026-12-19"
-  },
-  {
-   "space": "hugging-apps/toolmerge-video-retrieval",
-   "titel": "ToolMerge Video Keyframe Retrieval Decompose queries into tool calls for keyframe retrieval",
-   "gpu": "zero-a10g",
-   "likes": 1,
    "geaendert": "2026-12-16"
   },
   {
@@ -1281,7 +1218,42 @@
    "titel": "SVG to Video — Live MCP Playground & Integration Hub Convert SVGs & Lottie (.json/.lottie/.tgs) to Video via MCP",
    "gpu": "zero-a10g",
    "likes": 1,
-   "geaendert": "2026-12-13"
+   "geaendert": "2026-12-28"
+  },
+  {
+   "space": "naicoi/relayvsr-x2-video-upscaler",
+   "titel": "RelayVSR X2 Video Upscaler Upscale videos 2x with RelayVSR X2",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-12-27"
+  },
+  {
+   "space": "isMrWeirdo/Videoeditor",
+   "titel": "Kei AGI-4 Dedicated Computer Node",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-12-27"
+  },
+  {
+   "space": "N00bAndBot/wan-video-studio",
+   "titel": "Wan Video Studio Text and image to video with Wan2.2 5B",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-12-26"
+  },
+  {
+   "space": "nidhisahare/VideoMoment-CPU",
+   "titel": "VideoMoment CPU",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-12-25"
+  },
+  {
+   "space": "rithy1331/aether-video",
+   "titel": "AETHER Video AETHER Video — 5–20s text- and image-to-video on ZeroGPU.",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-12-25"
   },
   {
    "space": "infosave/cmf-animate",
@@ -1298,18 +1270,18 @@
    "geaendert": "2026-10-20"
   },
   {
-   "space": "hugging-apps/irg-motionllm",
-   "titel": "IRG-MotionLLM Text-to-Motion Text-to-3D human motion generation",
-   "gpu": "zero-a10g",
-   "likes": 1,
-   "geaendert": "2026-11-25"
-  },
-  {
    "space": "KanameYOkoYAMA/2d-motion-interface",
    "titel": "2D Motion Interface",
    "gpu": "zero-a10g",
    "likes": 1,
-   "geaendert": "2026-08-18"
+   "geaendert": "2026-12-25"
+  },
+  {
+   "space": "Frankie32/socialinfinix-motion",
+   "titel": "SocialInfinix Motion",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-09-06"
   },
   {
    "space": "hugging-apps/better-human-motion-h3-lora-demo",
@@ -1326,25 +1298,11 @@
    "geaendert": "2026-10-14"
   },
   {
-   "space": "hugging-apps/exmr-motion-refinement",
-   "titel": "ExMR - Extremity Motion Refinement 3D body, hand and foot motion from monocular video",
+   "space": "smartbrosaiapi/motioneer-worker",
+   "titel": "Motioneer Worker",
    "gpu": "zero-a10g",
    "likes": 1,
-   "geaendert": "2026-10-21"
-  },
-  {
-   "space": "aliyaasif/Audio-Video-To-Text",
-   "titel": "Audio Video To Text",
-   "gpu": "zero-a10g",
-   "likes": 1,
-   "geaendert": "2026-07-22"
-  },
-  {
-   "space": "bukajaburto/modelscope-text-to-video-zerogpu",
-   "titel": "ModelScope Text-to-Video 1.7B",
-   "gpu": "zero-a10g",
-   "likes": 1,
-   "geaendert": "2026-10-24"
+   "geaendert": "2026-11-02"
   },
   {
    "space": "mghafoor/mobilewan-t2v",
@@ -1354,20 +1312,6 @@
    "geaendert": "2026-08-01"
   },
   {
-   "space": "DedeProGames/sulphur-3-t2v",
-   "titel": "Sulphur-3 T2V Texto para vídeo com áudio (Sulphur-3 / MiniMax H3)",
-   "gpu": "zero-a10g",
-   "likes": 1,
-   "geaendert": "2026-12-14"
-  },
-  {
-   "space": "multimodalart/skyreels-a1-talking-head",
-   "titel": "Skyreels A1 Talking Head Audio to Talking Face",
-   "gpu": "zero-a10g",
-   "likes": 1,
-   "geaendert": "2026-05-25"
-  },
-  {
    "space": "Acuna-personal/ditto-talkinghead",
    "titel": "TalkingAvater Bgk",
    "gpu": "zero-a10g",
@@ -1375,8 +1319,22 @@
    "geaendert": "2026-12-13"
   },
   {
+   "space": "anandintouch/anand-ai-avatar",
+   "titel": "My AI Avatar to interact Ask about Anand's IT, AI/GenAI & Leadership Experience",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-09-30"
+  },
+  {
    "space": "fffiloni/longcat-video-avatar",
    "titel": "LongCat Avatar 1.6 Give a portrait a voice.",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-11-17"
+  },
+  {
+   "space": "usmanghani996/LongCat-Video-Avatar-1.6",
+   "titel": "LongCat-Video-Avatar 1.6 Audio-driven talking-head video generation (Meituan LongCat)",
    "gpu": "zero-a10g",
    "likes": 1,
    "geaendert": "2026-11-17"
@@ -1396,6 +1354,13 @@
    "geaendert": "2026-12-19"
   },
   {
+   "space": "abrahimbd/ai-video-editor",
+   "titel": "Ai Video Editor",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-07-22"
+  },
+  {
    "space": "Faheemkabeer/AI-Video-Editor",
    "titel": "AI Video Editor",
    "gpu": "zero-a10g",
@@ -1403,11 +1368,32 @@
    "geaendert": "2026-09-30"
   },
   {
+   "space": "abdeljalilELmajjodi/video_transcriber_editor",
+   "titel": "Video Transcriber Editor",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-10-12"
+  },
+  {
    "space": "EngelSanz07/wan-2-2-14b-image-to-video",
    "titel": "Wan 2.2 14B - Image to Video Animate an image into a video with Wan 2.2 14B.",
    "gpu": "zero-a10g",
    "likes": 1,
    "geaendert": "2026-08-15"
+  },
+  {
+   "space": "carlosmemorandum/ltx25-image-audio-to-video",
+   "titel": "LTX-2.5 Image + Audio to Video Animate one image to a video driven by your audio",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-12-08"
+  },
+  {
+   "space": "techprotrade/Wan-AI-Wan2.2-I2V-A14B",
+   "titel": "Wan AI Wan2.2 I2V A14B Wan",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-05-23"
   },
   {
    "space": "Tim22222/WAN2.2_I2V_LIGHTNING_4-8step_custom",
@@ -1424,13 +1410,6 @@
    "geaendert": "2026-08-09"
   },
   {
-   "space": "elbobo/wan2-2-i2v-v3",
-   "titel": "Wan2.2 14B Fast Preview [NEW]",
-   "gpu": "zero-a10g",
-   "likes": 1,
-   "geaendert": "2026-08-07"
-  },
-  {
    "space": "gum798/WAN2.2_I2V_LIGHTNING_4-8step_custom",
    "titel": "WAN2.2 I2V LIGHTNING-Video-4-8step",
    "gpu": "zero-a10g",
@@ -1438,11 +1417,11 @@
    "geaendert": "2026-08-13"
   },
   {
-   "space": "Ben2390/Wan_2.2_I2V_Studio-2",
-   "titel": "Wan 2.2 Studio · AI Scene Planner NEW: LoRA size guard, CPU downloads & AI scene planning",
+   "space": "crydamour/Wan_2.2_I2V_14B_Custom_Lora",
+   "titel": "Wan 2.2 I2V 14B · Custom lora + CivitAI Image to video, your lora + CivitAI, stitching, cost readout",
    "gpu": "zero-a10g",
    "likes": 1,
-   "geaendert": "2026-09-25"
+   "geaendert": "2026-09-15"
   },
   {
    "space": "Kirkuku/kv-i2v",
@@ -1452,11 +1431,11 @@
    "geaendert": "2026-09-30"
   },
   {
-   "space": "ziqroyal/wan2-2-i2v-v3",
-   "titel": "Wan2.2 14B Fast Preview [NEW]",
+   "space": "rp100147/Wan_2.2_I2V_Studio",
+   "titel": "Wan 2.2 Studio · AI Scene Planner NEW: LoRA size guard, CPU downloads & AI scene planning",
    "gpu": "zero-a10g",
    "likes": 1,
-   "geaendert": "2026-08-28"
+   "geaendert": "2026-11-11"
   },
   {
    "space": "Ndubg10795/kv-i2v-copycat",
@@ -1466,13 +1445,6 @@
    "geaendert": "2026-10-05"
   },
   {
-   "space": "Jamesmiltonp/Wan_2.2_I2V_14B_Custom_Lora",
-   "titel": "Wan2.2 14B Custom Lora,Fast Options, ZeroGPU cost, settings profiles",
-   "gpu": "zero-a10g",
-   "likes": 1,
-   "geaendert": "2026-08-17"
-  },
-  {
    "space": "Demiurge12/wan2-2-i2v-v3",
    "titel": "Wan2.2 14B Fast Preview [NEW]",
    "gpu": "zero-a10g",
@@ -1480,7 +1452,14 @@
    "geaendert": "2026-08-28"
   },
   {
-   "space": "e211e1/wan2-2-fp8da-aoti-preview-2c-finishing",
+   "space": "Simzy/wan22-v3-personal-studio",
+   "titel": "Wan 2.2 Personal Studio Personal Wan 2.2 I2V, Extend, Face Swap & Audio Studio",
+   "gpu": "zero-a10g",
+   "likes": 1,
+   "geaendert": "2026-12-28"
+  },
+  {
+   "space": "glebmang/wan2-2-fp8da-aoti-preview-2c-finishing",
    "titel": "Wan2.2 14B Cum explosion lora generate a video from an image with a text prompt with text",
    "gpu": "zero-a10g",
    "likes": 1,
@@ -1501,11 +1480,11 @@
    "geaendert": "2026-12-04"
   },
   {
-   "space": "DauktaVikta/wan2-2-fp8da-aoti-preview-2c-finishing",
+   "space": "makO67/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
    "titel": "Wan2.2 14B Cum explosion lora generate a video from an image with a text prompt with text",
    "gpu": "zero-a10g",
    "likes": 1,
-   "geaendert": "2026-11-09"
+   "geaendert": "2026-12-04"
   },
   {
    "space": "beowcow/ltx-2-5-pixel-video-upscaler",
@@ -1513,13 +1492,6 @@
    "gpu": "zero-a10g",
    "likes": 1,
    "geaendert": "2026-08-27"
-  },
-  {
-   "space": "Karaikalv/ltx-2-5-demo",
-   "titel": "LTX-2.5 DEMO  Cinema-resolution LTX-2.5 video with synchronized audio",
-   "gpu": "zero-a10g",
-   "likes": 1,
-   "geaendert": "2026-10-01"
   },
   {
    "space": "Bluechopper/LTX_2.5_Turbo_Studio",
@@ -1533,14 +1505,7 @@
    "titel": "LTX 2.5 LTX-2.5 distilled two-stage video generation with audio",
    "gpu": "zero-a10g",
    "likes": 1,
-   "geaendert": "2026-12-15"
-  },
-  {
-   "space": "amisima1/LTX-2.3-Studio",
-   "titel": "LTX 2.3 Studio · AI Scene Planner LTX-2.3 image-to-video with LoRAs, pose/depth & audio",
-   "gpu": "zero-a10g",
-   "likes": 1,
-   "geaendert": "2026-12-20"
+   "geaendert": "2026-12-23"
   },
   {
    "space": "iccth/Kandinsky-ImageSR-2.0-Demo",
@@ -1550,242 +1515,228 @@
    "geaendert": "2026-11-29"
   },
   {
-   "space": "hugging-apps/kandinsky-wm-1-5-av",
-   "titel": "Kandinsky WM 1.5 Base AV Driving-scene image-to-video with Kandinsky WM 1.5",
-   "gpu": "zero-a10g",
-   "likes": 1,
-   "geaendert": "2026-12-16"
-  },
-  {
-   "space": "moneyaquired/explainer-video-studio-zerogpu",
-   "titel": "Explainer Video Studio Story to video studio with Wan 2.1 and HyperFlow-Infinity",
+   "space": "suchyue/AI-Video-Object-Remover",
+   "titel": "AI Video Object Remover, No Mask Needed Remove people, objects or smoke from video, no mask needed",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-21"
-  },
-  {
-   "space": "fghfdjfhf/wan22-video-character-replacer",
-   "titel": "Wan 2.2 Animate Character Replace Replace a video's character with Wan 2.2 Animate",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-21"
+   "geaendert": "2026-12-28"
   },
   {
    "space": "duyhihihi/book-video-ai",
    "titel": "Book Video AI",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-21"
+   "geaendert": "2026-12-28"
   },
   {
-   "space": "Kbskids/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3",
-   "titel": "MINIMAX FAST IMAGE TO VIDEO 🔥 (pi-H3) MiniMax H3 video in 2–4 steps without a VAE decoder",
+   "space": "naicoi/fastvr-video-upscaler",
+   "titel": "FastVR Video Upscaler Restore and upscale videos with FastVR",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-21"
+   "geaendert": "2026-12-28"
   },
   {
-   "space": "hiteshwagle/wan22-video-studio",
-   "titel": "Wan 2.2 Video Studio Text and image to video with Wan2.2 TI2V 5B",
+   "space": "Assaaaasza4ssx/wan-2-2-14b-text-to-video",
+   "titel": "Wan 2.2 14B - Text to Video Generate a video from a text prompt with Wan 2.2 14B.",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-21"
+   "geaendert": "2026-12-28"
   },
   {
-   "space": "Cyberkazmi/kandinsky-6-lite-video-demo",
-   "titel": "Kandinsky 6.0 Lite Video + Audio Text or image to 5-second video with audio",
+   "space": "neru24/colibri-video",
+   "titel": "Colibri Video",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-20"
+   "geaendert": "2026-12-28"
+  },
+  {
+   "space": "naicoi/rife-video-interpolation",
+   "titel": "RIFE Video Interpolation Raise video frame rate with RIFE",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-28"
+  },
+  {
+   "space": "naicoi/relayvsr-x4-video-upscaler",
+   "titel": "RelayVSR X4 Video Upscaler Upscale videos 4x with RelayVSR",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-28"
+  },
+  {
+   "space": "sentimatebeam/ltx-2.3-video-studio",
+   "titel": "LTX-2.3 Video Studio Official LTX-2.3 video & audio generation studio",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-27"
+  },
+  {
+   "space": "ansh321/video-transcriber",
+   "titel": "Video Transcriber",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-27"
+  },
+  {
+   "space": "harshyash/longcat-video-avatar-demo",
+   "titel": "LongCat Video Avatar Demo Audio + image to lip-synced video (LongCat Avatar 1.6)",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-27"
+  },
+  {
+   "space": "cetha/short-video-provenance-auditor",
+   "titel": "Short Video Provenance Auditor",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-27"
+  },
+  {
+   "space": "dsfsdf2090/video",
+   "titel": "Test Model",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-27"
+  },
+  {
+   "space": "Akansha2025/LongCat-Video-Avatar-1.6-Demo",
+   "titel": "LongCat-Video-Avatar 1.6 Demo Audio-driven talking-head video demo (LongCat)",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-27"
+  },
+  {
+   "space": "samaust/video-to-4d-gaussians",
+   "titel": "Video to 4D Gaussians ActionMeshV2 vs. Idol splats moved by its motion",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-26"
+  },
+  {
+   "space": "viru1800/video_swapper",
+   "titel": "DreamID-V Face Swap",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-25"
+  },
+  {
+   "space": "mgnon776/telegram-video-downloader-bot",
+   "titel": "Telegram Video Downloader Bot",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-25"
+  },
+  {
+   "space": "raspy8766/video-face-swap",
+   "titel": "Video Face Swap",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-25"
+  },
+  {
+   "space": "codeisjay/directorai-wan-video",
+   "titel": "Wan2.2 TI2V-5B ZeroGPU",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-25"
+  },
+  {
+   "space": "Huiqiong0124/hrc-video-evaluation-api",
+   "titel": "Hrc Video Evaluation Api",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-25"
+  },
+  {
+   "space": "Rizzonyou/open-video-studio-worker",
+   "titel": "Open Video Studio Worker",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-24"
+  },
+  {
+   "space": "Patrisius/wan22-video-toolbox",
+   "titel": "FrameWave Own-Space Wan 2.2",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-24"
+  },
+  {
+   "space": "Avidiwan/wan22-video-toolbox",
+   "titel": "FrameWave Own-Space Wan 2.2",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-24"
+  },
+  {
+   "space": "hy3dlab/video-i2v",
+   "titel": "Wan2.2 14B Fast generate a video from an image with a text prompt",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-24"
+  },
+  {
+   "space": "BoobeshKumar30/Cup_video_editing.l",
+   "titel": "Cup Video Editing.l",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-23"
   },
   {
    "space": "1echo2025/sesden-video",
    "titel": "🎵 Sesten Video Üret",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-20"
+   "geaendert": "2026-12-23"
   },
   {
-   "space": "saimyanmar/saimyanmar-wan-video",
-   "titel": "SAIMYANMAR Wan Video Wan 2.2 image-to-video on free ZeroGPU",
+   "space": "HenryBaquero/sana-video-demo",
+   "titel": "Sana Video Demo Sana video generation demo",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-20"
+   "geaendert": "2026-12-23"
   },
   {
    "space": "Nancyllm/video-survey",
    "titel": "Video Survey",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-20"
+   "geaendert": "2026-12-23"
   },
   {
-   "space": "joseph152/user_video_studio",
-   "titel": "User Video Studio",
+   "space": "anuragsathe100/wan-video-clips",
+   "titel": "Wan 2.2 Video Clips",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-20"
+   "geaendert": "2026-12-22"
   },
   {
-   "space": "SUPERCAI0/taty-video",
-   "titel": "Tati AI Video Avatar Service",
+   "space": "ainge1100/bz-voice-video",
+   "titel": "Bz Voice Video",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-19"
+   "geaendert": "2026-12-22"
   },
   {
-   "space": "Abdelalim211/ltx-video-distilled-vertical",
-   "titel": "LTX Video Distilled Vertical LTX-Video 13B distilled, vertical b-roll on ZeroGPU",
+   "space": "costa1211/Video-Hybrid-Engine",
+   "titel": "Video Hybrid Engine Free ZeroGPU Wan2.2 TI2V-5B endpoint for the studio",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-19"
+   "geaendert": "2026-12-21"
   },
   {
-   "space": "ezu30/ai-video-editor-bot",
-   "titel": "Ai Video Editor Bot",
+   "space": "costa1211/Video-Hybrid-Enhancer",
+   "titel": "Video Hybrid Enhancer Free CPU upscaler for local AI Video Studio renders",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-19"
+   "geaendert": "2026-12-21"
   },
   {
-   "space": "jamesjmiller/LongCat-Video-Avatar-1.6",
-   "titel": "LongCat-Video-Avatar 1.6 Audio-driven talking-head video generation (Meituan LongCat)",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-18"
-  },
-  {
-   "space": "JINRO1/video-downloader-pro-max",
-   "titel": "Video Downloader Pro Max",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-18"
-  },
-  {
-   "space": "WACATW/lada-video-restore",
-   "titel": "视频马赛克修复 Demo 上传短视频，自动重建打码区域并导出",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-18"
-  },
-  {
-   "space": "varshanlogu/videoai",
-   "titel": "Videoai test  model",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-17"
-  },
-  {
-   "space": "Awais4212/videoai-backend",
-   "titel": "Videoai Backend AI-powered video object detection using YOLOv8 Nano and Smal",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-17"
-  },
-  {
-   "space": "upsizo/upsizo-video",
-   "titel": "Upsizo Video Image-to-video engine (Wan 2.2) for upsizo.com",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-17"
-  },
-  {
-   "space": "zimm1/video-promosi-otomatis",
-   "titel": "Video Promosi Otomatis",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-17"
-  },
-  {
-   "space": "hugging-apps/multics-multiplayer-video",
-   "titel": "Multics Multiplayer Video 4-player interactive video world model",
+   "space": "addlabsviral/wan2-2-animate",
+   "titel": "Wan2.2 Animate 2 14B Animate a character image with a driving video",
    "gpu": "zero-a10g",
    "likes": 0,
    "geaendert": "2026-12-16"
-  },
-  {
-   "space": "hugging-apps/lingbot-video-dense",
-   "titel": "LingBot-Video Dense 1.3B Dense 1.3B embodied video generation — T2V, I2V, T2I",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-16"
-  },
-  {
-   "space": "hugging-apps/agnes-video-h3-moe",
-   "titel": "Agnes-Video-H3-MoE MiniMax-H3 sparse-MoE text-to-video with audio",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-16"
-  },
-  {
-   "space": "alexnasa/pixel3dmm-video",
-   "titel": "Pixel3dmm [Video Mode] 3D Face Tracking from Video with Pixel3DMM",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-16"
-  },
-  {
-   "space": "Shshshsjsjjsia8/custom-video-studio",
-   "titel": "custom-video-studio",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-16"
-  },
-  {
-   "space": "SatyamJain/videodown-api",
-   "titel": "Videodown Api",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-15"
-  },
-  {
-   "space": "nichox0x0/video-information",
-   "titel": "Video Information A video analyzer information",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-15"
-  },
-  {
-   "space": "srijaydeshpande/motion_video_generator",
-   "titel": "Motion Video Generator LTX-2.5 and Wan2.1 VACE image references to video",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-14"
-  },
-  {
-   "space": "nidhisahare/VideoMoment",
-   "titel": "VideoMoment",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-14"
-  },
-  {
-   "space": "MishaTonn/VideoIntelligence_EN",
-   "titel": "VideoIntelligence",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-14"
-  },
-  {
-   "space": "PrinceCreateAI/prince-story-video-ai",
-   "titel": "Prince Story Video AI",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-13"
-  },
-  {
-   "space": "zankhana46/AI-Video-Investigator",
-   "titel": "AI Video Investigator",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-12"
-  },
-  {
-   "space": "gebruhadra/ai-video-studio-ltx",
-   "titel": "LTX 2.3 - Text or Image to Video Fast video with audio from text or an image with LTX 2.3",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-11"
   },
   {
    "space": "vandanabajajkhera/wan-animate-studio",
@@ -1802,20 +1753,6 @@
    "geaendert": "2026-12-09"
   },
   {
-   "space": "iAkashPaul/animate-distilled",
-   "titel": "Zara Animate Motion transfer for zara-agent reels (Wan-Animate-2)",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-10-28"
-  },
-  {
-   "space": "yogeshs029/wan-animate-2-demo",
-   "titel": "Wan2.1 Fashion & Clothing I2V Wan2.1 Clothing & Fashion Image-to-Video",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-10-25"
-  },
-  {
    "space": "Aravindhan11/calluni-wan-animate-web",
    "titel": "Calluni ConsistentID Studio",
    "gpu": "zero-a10g",
@@ -1830,6 +1767,13 @@
    "geaendert": "2026-09-26"
   },
   {
+   "space": "PopsNevermore/wan-animate-demo",
+   "titel": "Wan2.2 Character Animate Animate a character with motion from a driving video.",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-09-26"
+  },
+  {
    "space": "UBandant/Wan_Animate_2_motion_transfer_V2V",
    "titel": "Wan Animate 2 Motion Transfer FAST V2V FAST Video Edit Thru Motion Transfer on ZeroGPU",
    "gpu": "zero-a10g",
@@ -1837,14 +1781,14 @@
    "geaendert": "2026-09-03"
   },
   {
-   "space": "cagaggrosso/wan22-animate-character-replace",
+   "space": "madhuriaa/wan22-animate-character-replace",
    "titel": "Wan 2.2 Animate Character Replace Replace a video's character with Wan 2.2 Animate",
    "gpu": "zero-a10g",
    "likes": 0,
    "geaendert": "2026-09-02"
   },
   {
-   "space": "madhuriaa/wan22-animate-character-replace",
+   "space": "Mahomy/wan22-animate-character-replace",
    "titel": "Wan 2.2 Animate Character Replace Replace a video's character with Wan 2.2 Animate",
    "gpu": "zero-a10g",
    "likes": 0,
@@ -1865,6 +1809,13 @@
    "geaendert": "2026-08-24"
   },
   {
+   "space": "Pritam631/Wan2.2-Animate-ZEROGPU",
+   "titel": "Wan2.2 Animate [Local] Edit Videos with Wan 2.2",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-08-24"
+  },
+  {
    "space": "DVD122334/Wan2.2-Animate",
    "titel": "Wan2.2 Animate Wan2.2 Animate",
    "gpu": "zero-a10g",
@@ -1879,25 +1830,53 @@
    "geaendert": "2026-05-26"
   },
   {
+   "space": "naykaitoon88/Wan2.2-Animate-ZEROGPU",
+   "titel": "Wan2.2 Animate [Local] Edit Videos with Wan 2.2",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-02-04"
+  },
+  {
+   "space": "ion1125kr/motionlab-qwen",
+   "titel": "MotionLab Qwen",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-28"
+  },
+  {
+   "space": "zahidraju/motionforge-tts",
+   "titel": "Motionforge Tts motionforge-tts",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-27"
+  },
+  {
+   "space": "dima0987654321/2NET-MotionEnhancerLoRA",
+   "titel": "MiniMax-H3 Motion Enhancer Animate a still image with MiniMax-H3 motion",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-25"
+  },
+  {
+   "space": "Yona2/motioncontrol-free",
+   "titel": "MotionControl Free",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-24"
+  },
+  {
    "space": "dima0987654321/2NET-MotionRealgunBoooom",
    "titel": "MiniMax-H3 Motion Enhancer Animate a still image with MiniMax-H3 motion",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-21"
+   "geaendert": "2026-12-23"
   },
   {
-   "space": "dima0987654321/2NET-MotionEnhancetonggggue",
-   "titel": "MiniMax-H3 Motion Enhancer Animate a still image with MiniMax-H3 motion",
+   "space": "hugging-apps/minimax-h3-comfyui-face-motion",
+   "titel": "MiniMax-H3 Face Motion LoRA Drive faces in 1-2 pictures with a video's facial motion",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-21"
-  },
-  {
-   "space": "dima0987654321/2NET-MotionEnhancerLorasRealismplus",
-   "titel": "MiniMax-H3 Motion Enhancer Animate a still image with MiniMax-H3 motion",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-12-20"
+   "geaendert": "2026-12-22"
   },
   {
    "space": "aartzz/motion-psf",
@@ -1907,14 +1886,14 @@
    "geaendert": "2026-12-20"
   },
   {
-   "space": "Sujok59/myapp-ai-studio-motion",
-   "titel": "Myapp Ai Studio Motion Motor IA para animar imágenes de MYAPP AI STUDIO",
+   "space": "MediumSauce/Minimax-H3-Pruned-Motion-Enhancer",
+   "titel": "MiniMax H3 Pruned + Motion Enhancer Animate a still image with MiniMax-H3 motion",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-12-19"
+   "geaendert": "2026-12-16"
   },
   {
-   "space": "MediumSauce/Minimax-H3-Pruned-Motion-Enhancer",
+   "space": "kera-nano/Minimax-H3-Pruned-Motion-Enhancer",
    "titel": "MiniMax H3 Pruned + Motion Enhancer Animate a still image with MiniMax-H3 motion",
    "gpu": "zero-a10g",
    "likes": 0,
@@ -1926,6 +1905,20 @@
    "gpu": "zero-a10g",
    "likes": 0,
    "geaendert": "2026-12-15"
+  },
+  {
+   "space": "srijaydeshpande/motion_video_generator",
+   "titel": "Motion Video Generator LTX-2.5 and Wan2.1 VACE image references to video",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-14"
+  },
+  {
+   "space": "vclmax2/aether-motion",
+   "titel": "aether-motion aether-motion",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-12-14"
   },
   {
    "space": "vclmax/aether-motion-2",
@@ -1984,32 +1977,11 @@
    "geaendert": "2026-11-23"
   },
   {
-   "space": "kavindra1st/hindi-motion-ai",
-   "titel": "Hindi Motion Ai",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-11-22"
-  },
-  {
    "space": "songvedem/wan-motion-studio",
    "titel": "Wan Motion Control Studio Wan2.1 VACE Motion Control Studio (ZeroGPU H200 + 16 vCPU)",
    "gpu": "zero-a10g",
    "likes": 0,
    "geaendert": "2026-11-21"
-  },
-  {
-   "space": "Dlsv/editai-motion",
-   "titel": "EditAI Motion",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-11-19"
-  },
-  {
-   "space": "dima0987654321/2NET-MotionEnhancerLoRA",
-   "titel": "MiniMax-H3 Motion Enhancer Animate a still image with MiniMax-H3 motion",
-   "gpu": "zero-a10g",
-   "likes": 0,
-   "geaendert": "2026-11-01"
   },
   {
    "space": "ohinic/cepheid-motion-completion",
@@ -2068,11 +2040,18 @@
    "geaendert": "2026-12-19"
   },
   {
-   "space": "WillemVH/modelscope-text-to-video",
-   "titel": "ModelScope Text To Video Synthesis og Will Smith eating spaghetti generator",
+   "space": "soulmarkinternationalai/text-to-video-ms-demo",
+   "titel": "Text To Video MS Demo Generate short videos from text prompts",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-07-15"
+   "geaendert": "2026-08-19"
+  },
+  {
+   "space": "eshitanarang07/text-to-video-studio",
+   "titel": "Text-to-Video Studio",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-08-19"
   },
   {
    "space": "Mikaelson36/T2V",
@@ -2103,6 +2082,13 @@
    "geaendert": "2026-11-20"
   },
   {
+   "space": "salnara/Wan2.2-T2V-A14B-Lightning",
+   "titel": "Wan2.2 T2V A14B Lightning Text-to-video with Wan2.2 14B Lightning (4 steps)",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-11-11"
+  },
+  {
    "space": "hugging-apps/sparkwan2-2-t2v-14b",
    "titel": "SparkWan2.2 T2V A14B 4-step sparse-attention Wan2.2 text-to-video",
    "gpu": "zero-a10g",
@@ -2124,6 +2110,13 @@
    "geaendert": "2026-09-10"
   },
   {
+   "space": "RicasMaravilla/wan-video-studio-t2v",
+   "titel": "Wan Video Studio T2V",
+   "gpu": "zero-a10g",
+   "likes": 0,
+   "geaendert": "2026-08-28"
+  },
+  {
    "space": "mastaP/wan22-remix-sfw-t2v",
    "titel": "Wan2.2 Remix SFW - Text to Video Text-to-video demo of the Wan2.2-Remix SFW branch",
    "gpu": "zero-a10g",
@@ -2138,11 +2131,11 @@
    "geaendert": "2026-07-29"
   },
   {
-   "space": "hy3dlab/video-t2v",
-   "titel": "LTX Video Fast ultra-fast video model, LTX 0.9.8 13B distilled",
+   "space": "multimodalart/T2V-Turbo-V2-zerogpu",
+   "titel": "T2V Turbo V2 Efficient T2V generation",
    "gpu": "zero-a10g",
    "likes": 0,
-   "geaendert": "2026-07-26"
+   "geaendert": "2026-05-26"
   }
  ]
 }

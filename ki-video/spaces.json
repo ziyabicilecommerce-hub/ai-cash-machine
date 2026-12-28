@@ -1,54 +1,54 @@
 {
- "stand": "2026-12-21",
- "anzahl": 71,
+ "stand": "2026-12-28",
+ "anzahl": 56,
  "spaces": [
   {
    "space": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 4041,
+   "likes": 4095,
    "gpu": "zero-a10g"
   },
   {
    "space": "r3gm/wan2-2-fp8da-aoti-preview",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 3369,
+   "likes": 3384,
    "gpu": "zero-a10g"
   },
   {
    "space": "r3gm/wan2-2-fp8da-aoti-preview2",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 2116,
+   "likes": 2121,
    "gpu": "zero-a10g"
   },
   {
    "space": "multimodalart/wan2-1-fast",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 1641,
+   "likes": 1643,
    "gpu": "zero-a10g"
   },
   {
    "space": "Saravutw/WAN2.2_I2V_LIGHTNING_4-8step_custom",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 462,
+   "likes": 463,
    "gpu": "zero-a10g"
   },
   {
-   "space": "kulkas2pintu/wan222",
+   "space": "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 285,
+   "likes": 333,
    "gpu": "zero-a10g"
   },
   {
    "space": "cbensimon/wan2-2-fp8da-aoti-preview2",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 245,
+   "likes": 244,
    "gpu": "zero-a10g"
   },
   {
@@ -59,52 +59,38 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "kulkas2pintu/kv-i2v",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 180,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "prashant-AI-ML/Wan-2.2-pro-Superb",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 176,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 128,
+   "likes": 191,
    "gpu": "zero-a10g"
   },
   {
    "space": "Upsampler/wan-2-2-14b-image-to-video",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 126,
+   "likes": 131,
    "gpu": "zero-a10g"
   },
   {
    "space": "Lightricks/LTX-2.5",
    "typ": "ltx25",
    "endpoint": "/run",
-   "likes": 124,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 115,
+   "likes": 123,
    "gpu": "zero-a10g"
   },
   {
    "space": "linoyts/wan2-2-i2v-rCM",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 101,
+   "likes": 103,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "Tbill7787/wan2-2-i2v-v3jm",
+   "typ": "wan",
+   "endpoint": "/generate_video",
+   "likes": 61,
    "gpu": "zero-a10g"
   },
   {
@@ -115,38 +101,17 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "Poij134/wan2-2-fp8da-aoti-preview-2",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 35,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "iamspams/wan2-2-fp8da-aoti-preview-2c-finishing",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 29,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "Upsampler/ltx-2-5",
    "typ": "ltx25",
    "endpoint": "/generate_video",
-   "likes": 28,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "Mnichal/wan2-2-i2v-v3",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 27,
+   "likes": 34,
    "gpu": "zero-a10g"
   },
   {
    "space": "ChopperBlu/ltx-2-5-demo",
    "typ": "ltx25",
    "endpoint": "/generate_video",
-   "likes": 27,
+   "likes": 28,
    "gpu": "zero-a10g"
   },
   {
@@ -160,7 +125,14 @@
    "space": "zsaxcdssdf/wan2.2_wip",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 16,
+   "likes": 15,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "amisima1/Wan_2.2_I2V_Studio",
+   "typ": "wan",
+   "endpoint": "/generate_video",
+   "likes": 14,
    "gpu": "zero-a10g"
   },
   {
@@ -171,38 +143,10 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "Tbill7787/wan2-2-i2v-v3jm",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 12,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "Quantumbraid/wan2-2-fp8da-aoti-preview-2c-finishing",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 12,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "ivannm/WAN2.2_I2V_LIGHTNING_4-8step_custom_copy",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 9,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "Armanarmy/Wan_2.2_I2V_14B_Custom_Lora",
-   "typ": "wan",
-   "endpoint": "/generate_video",
    "likes": 8,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "biglybigbuddy/wan2-2-fp8da-aoti-preview-2c-finishing",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 7,
    "gpu": "zero-a10g"
   },
   {
@@ -227,24 +171,10 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "Simzy/wan22-i2v-v3-extend-guest",
+   "space": "xzio79888/wan222",
    "typ": "wan",
    "endpoint": "/generate_video",
    "likes": 5,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "amisima1/Wan_2.2_I2V_Studio",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 5,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "anshgoyalevil/wan2-2-i2v-v3-WOW",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 4,
    "gpu": "zero-a10g"
   },
   {
@@ -255,28 +185,14 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "xzio79888/wan222",
+   "space": "Cup7/Wan-2.2-14B-Image-to-Video-Lightning-Duplicate",
    "typ": "wan",
    "endpoint": "/generate_video",
-   "likes": 4,
+   "likes": 3,
    "gpu": "zero-a10g"
   },
   {
    "space": "ChopperBlu/wan22-i2v",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 3,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "hugging-apps/ksyjawan-realistic-i2v",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 3,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "Simzy/wan22-i2v-v3-extend",
    "typ": "wan",
    "endpoint": "/generate_video",
    "likes": 3,
@@ -297,21 +213,14 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "STFUCharles/wan2-2-fp8da-aoti-preview-2c-finishing",
-   "typ": "wan",
+   "space": "Karaikalv/ltx-2-5-demo",
+   "typ": "ltx25",
    "endpoint": "/generate_video",
    "likes": 3,
    "gpu": "zero-a10g"
   },
   {
    "space": "Tinchote/wan-2-2-14b-image-to-video",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 2,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "IdlecloudX/wan-i2v-1",
    "typ": "wan",
    "endpoint": "/generate_video",
    "likes": 2,
@@ -339,7 +248,7 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "kulkas2pintu/Wan_2.2_I2V_14B_Custom_Lora",
+   "space": "alexnixxflex/wan2-2-fp8da-aoti",
    "typ": "wan",
    "endpoint": "/generate_video",
    "likes": 2,
@@ -347,20 +256,6 @@
   },
   {
    "space": "Demiurge12/wan2-2-fp8da-aoti-preview-2c",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 2,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "erz-official/wan222",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 2,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "crimbibly/wan2-2-fp8da-aoti-preview-2c-finishing",
    "typ": "wan",
    "endpoint": "/generate_video",
    "likes": 2,
@@ -388,13 +283,6 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "elbobo/wan2-2-i2v-v3",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 1,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "gum798/WAN2.2_I2V_LIGHTNING_4-8step_custom",
    "typ": "wan",
    "endpoint": "/generate_video",
@@ -402,7 +290,7 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "Ben2390/Wan_2.2_I2V_Studio-2",
+   "space": "crydamour/Wan_2.2_I2V_14B_Custom_Lora",
    "typ": "wan",
    "endpoint": "/generate_video",
    "likes": 1,
@@ -416,7 +304,7 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "ziqroyal/wan2-2-i2v-v3",
+   "space": "rp100147/Wan_2.2_I2V_Studio",
    "typ": "wan",
    "endpoint": "/generate_video",
    "likes": 1,
@@ -430,13 +318,6 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "Jamesmiltonp/Wan_2.2_I2V_14B_Custom_Lora",
-   "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 1,
-   "gpu": "zero-a10g"
-  },
-  {
    "space": "Demiurge12/wan2-2-i2v-v3",
    "typ": "wan",
    "endpoint": "/generate_video",
@@ -444,7 +325,7 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "e211e1/wan2-2-fp8da-aoti-preview-2c-finishing",
+   "space": "glebmang/wan2-2-fp8da-aoti-preview-2c-finishing",
    "typ": "wan",
    "endpoint": "/generate_video",
    "likes": 1,
@@ -465,15 +346,8 @@
    "gpu": "zero-a10g"
   },
   {
-   "space": "DauktaVikta/wan2-2-fp8da-aoti-preview-2c-finishing",
+   "space": "makO67/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
    "typ": "wan",
-   "endpoint": "/generate_video",
-   "likes": 1,
-   "gpu": "zero-a10g"
-  },
-  {
-   "space": "Karaikalv/ltx-2-5-demo",
-   "typ": "ltx25",
    "endpoint": "/generate_video",
    "likes": 1,
    "gpu": "zero-a10g"
@@ -483,6 +357,27 @@
    "typ": "ltx25",
    "endpoint": "/generate_video",
    "likes": 1,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "Patrisius/wan22-video-toolbox",
+   "typ": "wan",
+   "endpoint": "/generate_video",
+   "likes": 0,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "Avidiwan/wan22-video-toolbox",
+   "typ": "wan",
+   "endpoint": "/generate_video",
+   "likes": 0,
+   "gpu": "zero-a10g"
+  },
+  {
+   "space": "hy3dlab/video-i2v",
+   "typ": "wan",
+   "endpoint": "/generate_video",
+   "likes": 0,
    "gpu": "zero-a10g"
   },
   {
