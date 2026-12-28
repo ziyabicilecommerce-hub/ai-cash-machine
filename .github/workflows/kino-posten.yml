@@ -1,12 +1,12 @@
 name: "📲 Kino-Film posten (ein Film, ein Konto)"
 
-# Postet einen fertigen Film aus einem Vorab-Release "ki-test-kino-..." auf genau ein TikTok-Konto (Buffer, mit KI-Hinweis).
+# Postet einen fertigen Film aus einem Vorab-Release "ki-test-kino-..." auf genau ein Konto: TikTok, Instagram oder YouTube (Buffer, mit KI-Hinweis).
 # Nur von Hand. Das Release "videobot-auto-<film>-<konto>" merkt sich den Post: derselbe Film kommt nie zweimal aufs selbe Konto.
 on:
   workflow_dispatch:
     inputs:
       release:
-        description: 'Release mit dem Film, z. B. ki-test-kino-20261228-0317'
+        description: 'Release mit dem Film, z. B. ki-test-kino-20261228-0317-linie-0'
         type: string
         required: true
       film:
@@ -14,9 +14,9 @@ on:
         type: string
         default: 'das-letzte-fenster'
       konto:
-        description: 'TikTok-Konto'
+        description: 'Konto (TikTok: futureflow…, zyx - Instagram: desk, purivelle - YouTube: giyuuu)'
         type: choice
-        options: [futureflowx3, futureflowxx]
+        options: [futureflowx3, futureflowxx, zyx_7851, desk.rebel, purivelle.785, giyuuu-sama]
 
 permissions:
   contents: write
@@ -42,11 +42,16 @@ jobs:
         with: { node-version: '22' }
       - name: Prüfen und posten
         run: |
-          [[ "$RELEASE" =~ ^ki-test-kino-[0-9]{8}-[0-9]{4}$ ]] || { echo "Ungültiges Release"; exit 1; }
+          [[ "$RELEASE" =~ ^ki-test-kino-[0-9]{8}-[0-9]{4}(-[a-z0-9-]+)?$ ]] || { echo "Ungültiges Release"; exit 1; }
           [[ "$FILM" =~ ^[a-z0-9-]+$ ]] || { echo "Ungültiger Filmname"; exit 1; }
+          [[ "$RELEASE" == *"-$FILM" || "$RELEASE" =~ -[0-9]{4}$ ]] || { echo "Release gehört nicht zu diesem Film"; exit 1; }
           case "$KONTO" in
             futureflowx3) KANAL=6ac7cb606a5c39ccb6535fab ;;
             futureflowxx) KANAL=6ac7ca226a5c39ccb65356a5 ;;
+            zyx_7851) KANAL=6ac7cae66a5c39ccb6535c40 ;;
+            desk.rebel) KANAL=6ae8f441e29c69a1713e44f3 ;;
+            purivelle.785) KANAL=6ae8f3dbe29c69a1713e416a ;;
+            giyuuu-sama) KANAL=6ae8f39ae29c69a1713e3f33 ;;
             *) echo "Unbekanntes Konto"; exit 1 ;;
           esac
           TAG="videobot-auto-$FILM-$KONTO"

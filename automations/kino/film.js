@@ -29,7 +29,7 @@ export function filmBauen(renderer, b, h, worte) {
     haus.lichter.forEach((l, i) => {
       l.spuk(0); if (t < schnitt.zaehlen) { const f = m.aus.an + 0.05; l.an(i !== 3 ? 1 : t > f ? 0.3 * Math.exp(-(t - f) * 16) : t > f - 0.5 ? flacker(t, 3, 0.45) : 1); return; }
       const f = misch(m.zwoelf.aus + 0.1, m.gez.aus - 0.1, ((i * 4) % 11) / 10); if (t < f) an++; l.an(t < f ? 1 : 0.4 * Math.exp(-(t - f) * 14));
-    }); text.zahl = an;
+    }); const zahl = t > schnitt.zaehlen + 0.1 && t < schnitt.flur ? an : 0;
     const blitz = (z) => (t < z ? 0 : Math.max(Math.exp(-(t - z) * 9), t > z + 0.13 ? 0.8 * Math.exp(-(t - z - 0.13) * 5) : 0));
     const bl = Math.max(blitz(0.18) * 0.7, blitz(m.nie.an - 0.1) * 0.8, blitz(m.jemand.an - 0.05)); haus.himmel.material.uniforms.blitz.value = bl; const innen = t >= schnitt.gesicht; haus.mond.intensity = innen ? 0.10 : 1.7 + bl * 2.6; haus.himmelslicht.intensity = innen ? 0.22 : t >= schnitt.schulter ? 0.8 : 1.7; o.blitz = bl * 0.2;
 
@@ -70,6 +70,6 @@ export function filmBauen(renderer, b, h, worte) {
       haus.er.schein.intensity *= t < aus ? 1 : 2.2; steh(V(hx + 0.08, hy + 0.05, misch(3.2, 4.6, traege(q))), V(hx + 0.10, hy + 0.10, -0.9), 31, 0); o.fokus = misch(4.2, 5.6, traege(q)); o.blende = 0.35; o.regen = 0.45; o.dunkel = weich(m.uhr.aus + 0.25, m.uhr.aus + 0.6, t);
     }
     for (const z of Object.values(schnitt)) if (t >= z && t < z + 0.1) o.blitz += 0.18 * (1 - (t - z) / 0.1);
-    o.dunkel = Math.max(o.dunkel, 1 - weich(0, 0.12, t)); text.zeichnen(t, m, schnitt, ende); linse.bild(szene, kam, o);
+    o.dunkel = Math.max(o.dunkel, 1 - weich(0, 0.12, t)); text.zeichnen(t, { zahl, schluss: t > m.uhr.aus + 0.6 ? '03:00' : '' }); linse.bild(szene, kam, o);
   } };
 }

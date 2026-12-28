@@ -30,7 +30,7 @@ void main(){
 const HELL = 'varying vec2 u; uniform sampler2D bild; uniform vec2 px; uniform float schwelle; void main(){ vec3 s=vec3(0); for(int x=-1;x<=1;x++) for(int y=-1;y<=1;y++) s+=texture2D(bild,u+vec2(x,y)/px).rgb; s/=9.; float l=max(s.r,max(s.g,s.b)); gl_FragColor=vec4(s*smoothstep(schwelle,schwelle+.9,l),1.); }';
 const WEICH = 'varying vec2 u; uniform sampler2D bild; uniform vec2 px, r; void main(){ vec3 s=texture2D(bild,u).rgb*.19; float g[5]; g[0]=.17;g[1]=.12;g[2]=.07;g[3]=.03;g[4]=.015; for(int i=0;i<5;i++){ vec2 o=r*float(i+1)/px; s+=(texture2D(bild,u+o).rgb+texture2D(bild,u-o).rgb)*g[i]; } gl_FragColor=vec4(s,1.); }';
 const ENDE = /* glsl */`
-varying vec2 u; uniform sampler2D bild, g1, g2, g3, strahl, schrift; uniform vec2 px; uniform float t, schein, korn, dunkel, blitz, kalt;
+varying vec2 u; uniform sampler2D bild, g1, g2, g3, strahl, schrift; uniform vec2 px; uniform float t, schein, korn, dunkel, blitz, kalt; uniform vec3 schatten, lichter;
 ${RAUSCHEN}
 vec3 film(vec3 x){ return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.); }
 void main(){
@@ -39,8 +39,8 @@ void main(){
   c+=schein*(texture2D(g1,u).rgb*.55+texture2D(g2,u).rgb*.60+texture2D(g3,u).rgb*vec3(.80,.62,.55)) + texture2D(strahl,u).rgb*vec3(.30,.52,1.)*.5*schein;
   c*=mix(1.,smoothstep(.62,.06,e),.72); c+=blitz*vec3(.55,.68,.9)*.35;
   c=film(c*1.28); float l=dot(c,vec3(.25,.65,.10));
-  c=mix(c,c*vec3(.80,1.0,1.16)+vec3(.0,.004,.012),(1.-smoothstep(.0,.42,l))*kalt);          // Schatten kalt
-  c=mix(vec3(l),c,1.12); c+=vec3(.030,.013,.0)*smoothstep(.35,.9,l);                             // Lichter warm
+  c=mix(c,c*schatten+(schatten-1.)*.03+vec3(.004,.004,.006),(1.-smoothstep(.0,.42,l))*kalt);          // Schatten kalt
+  c=mix(vec3(l),c,1.12); c+=lichter*smoothstep(.35,.9,l);                             // Lichter warm
   c=pow(clamp(c,0.,1.),vec3(1./2.2)); c=mix(c,c*c*(3.-2.*c),.35);
   float n=hash21(u*px+fract(t*7.13)*917.)+hash21(u*px*.5+fract(t*3.7)*311.)-1.; c+=n*korn*(1.-.6*l);
   c*=1.-dunkel; vec4 s=texture2D(schrift,u); c=mix(c,s.rgb,s.a);
@@ -58,7 +58,7 @@ export class Linse {
     this.mS = stoff(SCHAERFE, { bild: W(null), tiefe: W(null), px, nah: W(0.05), fern: W(200), fokus: W(10), blende: W(0), regen: W(0), t: W(0) });
     this.mH = stoff(HELL, { bild: W(null), px: W(new THREE.Vector2()), schwelle: W(0.9) });
     this.mW = stoff(WEICH, { bild: W(null), px: W(new THREE.Vector2()), r: W(new THREE.Vector2()) });
-    this.mE = stoff(ENDE, { bild: W(null), g1: W(null), g2: W(null), g3: W(null), strahl: W(null), schrift: W(schrift), px, t: W(0), schein: W(1), korn: W(0.05), dunkel: W(0), blitz: W(0), kalt: W(1) });
+    this.mE = stoff(ENDE, { bild: W(null), g1: W(null), g2: W(null), g3: W(null), strahl: W(null), schrift: W(schrift), px, t: W(0), schein: W(1), korn: W(0.05), dunkel: W(0), blitz: W(0), kalt: W(1), schatten: W(new THREE.Vector3(0.80, 1.0, 1.16)), lichter: W(new THREE.Vector3(0.030, 0.013, 0)) });
     this.flaeche = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)); this.flaeche.frustumCulled = false; this.buehne = new THREE.Scene(); this.buehne.add(this.flaeche); this.auge = new THREE.Camera();
   }
   lauf(stoff, ziel) { this.flaeche.material = stoff; this.r.setRenderTarget(ziel); this.r.render(this.buehne, this.auge); }
@@ -75,7 +75,7 @@ export class Linse {
     this.lauf(this.mH, a[0]); this.weich(a[0], a[0], a[1], 1.2); this.weich(a[0], b[0], b[1], 1.4); this.weich(b[0], c[0], c[1], 1.6); this.weich(c[0], d[0], d[1], 2.2);
     const w = this.mW.uniforms, q = this.strahl; w.px.value.set(q[0].width, q[0].height); w.bild.value = b[0].texture; w.r.value.set(6, 0); this.lauf(this.mW, q[0]); w.bild.value = q[0].texture; w.r.value.set(11, 0); this.lauf(this.mW, q[1]);
     e.bild.value = this.scharf.texture; e.g1.value = b[0].texture; e.g2.value = c[0].texture; e.g3.value = d[0].texture; e.strahl.value = q[1].texture;
-    e.t.value = o.t; e.schein.value = o.schein ?? 1; e.korn.value = o.korn ?? 0.05; e.dunkel.value = o.dunkel ?? 0; e.blitz.value = o.blitz ?? 0; e.kalt.value = o.kalt ?? 1;
+    e.t.value = o.t; e.schein.value = o.schein ?? 1; e.korn.value = o.korn ?? 0.05; e.dunkel.value = o.dunkel ?? 0; e.blitz.value = o.blitz ?? 0; e.kalt.value = o.kalt ?? 1; if (o.schatten) e.schatten.value.fromArray(o.schatten); if (o.lichter) e.lichter.value.fromArray(o.lichter);
     this.lauf(this.mE, null);
   }
 }

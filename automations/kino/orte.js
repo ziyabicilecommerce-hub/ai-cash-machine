@@ -119,4 +119,4 @@ export function zimmerDavor(haus, z = 23) {
   const rand = new THREE.PointLight(0x9fc0f0, 9, 5, 1.6); rand.position.set(0.55, 2.2, -0.5); g.add(rand); const warm = new THREE.PointLight(0xffa766, 2.6, 4, 1.6); warm.position.set(-0.5, 1.75, -0.6); g.add(warm);
   return { gruppe: g, ich, rand, warm };
 }
-export { misch, klemme };
+export { misch, klemme, Q, stoff, kachel, viele, teil, rund };
