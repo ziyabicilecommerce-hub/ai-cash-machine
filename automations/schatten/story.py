@@ -14,6 +14,7 @@ import effekte
 from aktion import scheibe, decke_schatten, masken, fernseher, taschenlampe, zaehlen, turbulenz, fluegel, live, klinke, rufen, zelt
 from fahrgaeste import fahrgaeste_malen, zeitung_nah
 from orte import ORT, HIMMEL, NEBEL, AUGE, AUGE_LEISE, HANDYLICHT, AUGE_GROSS, sterne, innenraum, draussen, rahmen, SPIEGELBOX
+from sprecher import stimme
 
 FPS = int(os.environ.get('FPS', '60'))  # 60 Bilder/s = flüssig; Effekte rechnen in Sekunden
 B = 1 / 30  # Dauer eines "Bildes" der alten 30-fps-Effekte (Blitze, Störungen) - bleibt gleich lang
@@ -311,11 +312,6 @@ def bild(s, t, lt):
     im.paste(glow, (0, 0), glow)
     im.paste(lage, (0, 0), lage)
     return im
-
-
-async def stimme(text, datei, sprecher, tempo, tonhoehe='-12Hz'):
-    import edge_tts
-    await edge_tts.Communicate(text, sprecher, rate=tempo, pitch=tonhoehe).save(datei)
 
 
 def dauer_von(datei):
