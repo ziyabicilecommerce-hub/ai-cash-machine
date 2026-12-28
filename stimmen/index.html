@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Stimmen-Probe</title>
+<style>
+:root{--bg:#0d0f14;--karte:#171b24;--rand:#2a3040;--text:#eef0f5;--leise:#a3abbd;--akzent:#f5c542}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:620px;margin:0 auto;padding:28px 16px 60px}
+h1{font-size:28px;line-height:1.2;margin:0 0 6px}
+p{margin:0 0 12px}
+.leise{color:var(--leise);font-size:15px}
+ol{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+li{background:var(--karte);border:1px solid var(--rand);border-radius:14px;padding:14px 16px}
+li.spielt{border-color:var(--akzent)}
+.kopf{display:flex;gap:12px;align-items:center;margin-bottom:4px}
+.nr{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--akzent);color:#1a1400;font-weight:700}
+.alt .nr{background:#3a4154;color:var(--text)}
+h2{font-size:19px;margin:0}
+audio{width:100%;margin-top:8px;height:44px}
+</style>
+</head>
+<body>
+<main>
+<h1>Welche Stimme nehmen wir?</h1>
+<p>Alle sprechen denselben Text. Am besten mit Kopfhörern anhören und mir dann die Nummer schreiben.</p>
+<ol id="liste"></ol>
+</main>
+<script>
+const STIMMEN = [
+  ['1-heute-conrad', 'Conrad', 'So klingen deine Videos heute. Nur zum Vergleich.', true],
+  ['2-florian', 'Florian', 'Neuere Microsoft-Stimme, Deutsch.'],
+  ['3-andrew', 'Andrew', 'Neuere Microsoft-Stimme, eigentlich Englisch. Kann etwas nach Akzent klingen.'],
+  ['4-brian', 'Brian', 'Neuere Microsoft-Stimme, eigentlich Englisch. Kann etwas nach Akzent klingen.'],
+  ['5-pocket-juergen', 'Jürgen', 'Freies Sprachmodell (Pocket TTS von Kyutai, CC BY 4.0).'],
+  ['6-thorsten', 'Thorsten', 'Nach Aufnahmen eines echten Sprechers, der seine Stimme zur freien Nutzung gespendet hat.'],
+  ['7-thorsten-fluestern', 'Thorsten flüstert', 'Derselbe Sprecher, geflüstert.'],
+];
+const liste = document.getElementById('liste');
+STIMMEN.forEach(([datei, name, info, alt], i) => {
+  const li = document.createElement('li');
+  if (alt) li.className = 'alt';
+  li.innerHTML = `<div class="kopf"><span class="nr">${i + 1}</span><h2>${name}</h2></div><p class="leise">${info}</p><audio controls preload="metadata" src="${datei}.mp3" aria-label="Stimme ${i + 1}, ${name}"></audio>`;
+  const ton = li.querySelector('audio');
+  ton.addEventListener('play', () => { document.querySelectorAll('audio').forEach((a) => { if (a !== ton) a.pause(); }); li.classList.add('spielt'); });
+  ton.addEventListener('pause', () => li.classList.remove('spielt'));
+  ton.addEventListener('error', () => li.remove());
+  liste.append(li);
+});
+</script>
+</body>
+</html>

@@ -14,6 +14,7 @@ permissions:
 
 jobs:
   probe:
+    if: inputs.motoren != '[]'  # '[]' = nur die Anhör-Seite neu füllen
     runs-on: ubuntu-latest
     timeout-minutes: 50
     strategy:
@@ -54,14 +55,29 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: stimmen
       - uses: actions/download-artifact@v4
+        if: inputs.motoren != '[]'
         with:
           path: out
           merge-multiple: true
       - name: Als Vorab-Release ablegen
         run: |
+          ls out/*.mp3 >/dev/null 2>&1 || { echo "Keine neuen Tonproben."; exit 0; }
           TAG="stimmen-probe-$(date -u +%Y%m%d-%H%M)"
           cat out/*.json | tee -a "$GITHUB_STEP_SUMMARY"
           gh release create "$TAG" out/*.mp3 out/*.json -R "$GITHUB_REPOSITORY" --prerelease --title "Stimmen-Probe" \
             --notes "Gleicher Text, verschiedene Stimmen. Nichts gepostet. Vorlage 6 und 7: Thorsten-Voice (CC0), gespendete Aufnahmen eines echten Sprechers. Stimme 5: Pocket TTS von Kyutai (CC BY 4.0)."
-          echo "https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Auf die Anhör-Seite legen (stimmen/)
+        run: |
+          mkdir -p stimmen
+          # älteste Probe zuerst, damit bei gleichem Namen die neueste gewinnt
+          for T in $(gh release list -R "$GITHUB_REPOSITORY" --limit 200 --json tagName --jq '[.[].tagName | select(startswith("stimmen-probe-"))] | sort | .[]'); do
+            gh release download "$T" -R "$GITHUB_REPOSITORY" -D stimmen -p '*.mp3' --clobber || true
+          done
+          ls -la stimmen
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stimmen/*.mp3 && git commit -q -m "chore: Stimmen-Proben zum Anhören [skip ci]" || { echo "Nichts Neues."; exit 0; }
+          for i in 1 2 3 4 5; do git push -q && break; git pull -q --rebase; sleep 3; done

@@ -13,6 +13,7 @@ on:
       - 'deutsch-arena/**'
       - 'luegen-detektor/**'
       - 'koran/**'
+      - 'stimmen/**'
       - 'kiez-kart/**'
       - 'flitz-quaki/**'
       - 'brand-assassin/**'
@@ -135,6 +136,7 @@ jobs:
           cp -r deutsch-arena _site/deutsch-arena
           cp -r luegen-detektor _site/luegen-detektor
           cp -r koran _site/koran
+          cp -r stimmen _site/stimmen
           cp -r kiez-kart _site/kiez-kart
           cp -r flitz-quaki _site/flitz-quaki
           mkdir -p _site/trading-bot-worker
