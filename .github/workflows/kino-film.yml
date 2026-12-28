@@ -38,7 +38,14 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_STIMME: ${{ vars.ELEVENLABS_STIMME }}
-        run: python3 automations/kino/stimme.py "automations/kino/$(basename "$FILM").txt" stimme
+        run: |
+          # ElevenLabs erlaubt nur wenige Stimmen gleichzeitig: bei mehreren Filmen kurz warten und nochmal fragen
+          for i in 1 2 3 4; do
+            python3 automations/kino/stimme.py "automations/kino/$FILM.txt" stimme 2>fehler.txt && exit 0
+            cat fehler.txt; grep -q "HTTP 429" fehler.txt || exit 1
+            sleep $((i * 15))
+          done
+          exit 1
       - name: Wort-Zeiten anzeigen
         run: cat stimme/worte.json
       - uses: actions/upload-artifact@v4
