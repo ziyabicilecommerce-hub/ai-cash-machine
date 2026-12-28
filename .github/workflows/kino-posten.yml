@@ -1,0 +1,63 @@
+name: "📲 Kino-Film posten (ein Film, ein Konto)"
+
+# Postet einen fertigen Film aus einem Vorab-Release "ki-test-kino-..." auf genau ein TikTok-Konto (Buffer, mit KI-Hinweis).
+# Nur von Hand. Das Release "videobot-auto-<film>-<konto>" merkt sich den Post: derselbe Film kommt nie zweimal aufs selbe Konto.
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: 'Release mit dem Film, z. B. ki-test-kino-20261228-0317'
+        type: string
+        required: true
+      film:
+        description: 'Name der Beschreibung in automations/kino (ohne .json)'
+        type: string
+        default: 'das-letzte-fenster'
+      konto:
+        description: 'TikTok-Konto'
+        type: choice
+        options: [futureflowx3, futureflowxx]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kino-posten
+  cancel-in-progress: false
+
+jobs:
+  posten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      RELEASE: ${{ inputs.release }}
+      FILM: ${{ inputs.film }}
+      KONTO: ${{ inputs.konto }}
+      BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Prüfen und posten
+        run: |
+          [[ "$RELEASE" =~ ^ki-test-kino-[0-9]{8}-[0-9]{4}$ ]] || { echo "Ungültiges Release"; exit 1; }
+          [[ "$FILM" =~ ^[a-z0-9-]+$ ]] || { echo "Ungültiger Filmname"; exit 1; }
+          case "$KONTO" in
+            futureflowx3) KANAL=6ac7cb606a5c39ccb6535fab ;;
+            futureflowxx) KANAL=6ac7ca226a5c39ccb65356a5 ;;
+            *) echo "Unbekanntes Konto"; exit 1 ;;
+          esac
+          TAG="videobot-auto-$FILM-$KONTO"
+          if gh release view "$TAG" -R "$REPO" >/dev/null 2>&1; then echo "Schon auf @$KONTO gepostet: $TAG"; exit 1; fi
+          mkdir -p out && gh release download "$RELEASE" -R "$REPO" -D out
+          cp out/video.mp4 "out/$FILM.mp4"
+          gh release create "$TAG" "out/$FILM.mp4" out/cover.jpg -R "$REPO" --prerelease --title "Kino: $FILM (@$KONTO)" --notes "KI-generiertes Horror-Video (frei erfundene Geschichte)."
+          URL="https://github.com/$REPO/releases/download/$TAG/$FILM.mp4"
+          if node automations/schatten/posten.mjs "automations/kino/$FILM.json" "$URL" "$KANAL"; then
+            echo "✅ $FILM auf @$KONTO gepostet: $URL" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            gh release delete "$TAG" -R "$REPO" --yes --cleanup-tag
+            echo "❌ $FILM nicht gepostet." | tee -a "$GITHUB_STEP_SUMMARY"; exit 1
+          fi
