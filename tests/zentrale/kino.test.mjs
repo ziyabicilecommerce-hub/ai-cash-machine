@@ -77,3 +77,14 @@ test('Kino: Posten geht nur von Hand, einmal pro Konto und mit KI-Hinweis', asyn
   assert.match(serienText(folge), /KI-generiert, frei erfundene Geschichte/);
   assert.match(serienText(folge), /#dasletztefenster/);
 });
+
+test('Kino: Posten geht nur von Hand, einmal pro Konto und mit KI-Hinweis', async () => {
+  const y = lies('.github/workflows/kino-posten.yml');
+  assert.ok(!/schedule:|push:/.test(y));
+  assert.ok(y.indexOf('gh release view "$TAG"') < y.indexOf('posten.mjs'), 'Sperre steht vor dem Posten');
+  const { serienText, serienTitel } = await import('../../automations/schatten/posten.mjs');
+  const folge = JSON.parse(lies('automations/kino/das-letzte-fenster.json'));
+  assert.equal(serienTitel(folge), 'Das letzte Fenster');
+  assert.match(serienText(folge), /KI-generiert, frei erfundene Geschichte/);
+  assert.match(serienText(folge), /#dasletztefenster/);
+});
