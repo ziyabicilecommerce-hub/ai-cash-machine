@@ -1,0 +1,92 @@
+name: "🎬 Kino-Film (3D, postet nichts)"
+
+# Rendert einen eigenen 3D-Kurzfilm mit Antons Stimme (ElevenLabs) und legt ihn als Vorab-Release "ki-test-kino-..." ab.
+# Es wird nichts gepostet. Die Stimme wird zwischengespeichert: gleicher Text = keine neuen Credits.
+on:
+  workflow_dispatch:
+    inputs:
+      film:
+        description: 'Name der Textdatei in automations/kino (ohne .txt)'
+        type: string
+        default: 'das-letzte-fenster'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kino-film
+  cancel-in-progress: true
+
+jobs:
+  stimme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      FILM: ${{ inputs.film }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        id: lager
+        with:
+          path: stimme
+          key: kino-stimme-${{ vars.ELEVENLABS_STIMME || 'anton' }}-${{ hashFiles(format('automations/kino/{0}.txt', inputs.film), 'automations/kino/stimme.py') }}
+      - name: Anton spricht
+        if: steps.lager.outputs.cache-hit != 'true'
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_STIMME: ${{ vars.ELEVENLABS_STIMME }}
+        run: python3 automations/kino/stimme.py "automations/kino/$(basename "$FILM").txt" stimme
+      - uses: actions/upload-artifact@v4
+        with: { name: stimme, path: stimme, retention-days: 3 }
+
+  bilder:
+    needs: stimme
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        teil: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/download-artifact@v4
+        with: { name: stimme, path: stimme }
+      - name: Werkzeuge
+        run: |
+          (sudo apt-get -qq update >/dev/null || true) && sudo apt-get -qq install -y ffmpeg >/dev/null
+          npm install --no-save --no-audit --no-fund playwright@1.63.0 >/dev/null
+          npx playwright install --with-deps chromium >/dev/null
+      - name: Rendern
+        run: node automations/kino/rendern.mjs stimme/worte.json teile ${{ matrix.teil }} ${{ strategy.job-total }}
+      - uses: actions/upload-artifact@v4
+        with: { name: 'teil-${{ matrix.teil }}', path: teile, retention-days: 3 }
+
+  schnitt:
+    needs: bilder
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: roh, merge-multiple: true }
+      - name: Ton mischen und zusammenschneiden
+        run: |
+          (sudo apt-get -qq update >/dev/null || true) && sudo apt-get -qq install -y ffmpeg >/dev/null
+          python3 -m venv .v && .v/bin/pip install -q numpy scipy
+          .v/bin/python automations/kino/ton.py roh/stimme.mp3 roh/plan.json ton.wav
+          for f in roh/teil-*.mp4; do echo "file '$f'"; done | sort > liste.txt
+          mkdir -p out
+          ffmpeg -v error -y -f concat -safe 0 -i liste.txt -i ton.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 18 -maxrate 18M -bufsize 30M -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart out/video.mp4
+          ffmpeg -v error -y -ss 25.6 -i out/video.mp4 -frames:v 1 -q:v 2 out/cover.jpg
+          echo "Länge: $(ffprobe -v error -show_entries format=duration -of csv=p=0 out/video.mp4) s, $(du -h out/video.mp4 | cut -f1)" | tee -a "$GITHUB_STEP_SUMMARY"
+          ffmpeg -hide_banner -i out/video.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E "^ +(I|Peak|LRA):" | tail -3
+      - name: Vorab-Release
+        run: |
+          TAG="ki-test-kino-$(date -u +%Y%m%d-%H%M)"
+          gh release create "$TAG" out/video.mp4 out/cover.jpg -R "$GITHUB_REPOSITORY" --prerelease --title "Kino-Test" --notes "Eigener 3D-Kurzfilm, KI-Stimme (ElevenLabs). Nicht gepostet."
+          echo "https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG" | tee -a "$GITHUB_STEP_SUMMARY"

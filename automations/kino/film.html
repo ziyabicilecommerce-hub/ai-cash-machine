@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>Kino</title>
+<style>@font-face{font-family:KinoSchrift;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%}html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"../../kiez-kart/three.module.min.js"}}</script>
+<script type="module">
+import * as THREE from 'three'; import { filmBauen } from './film.js';
+window.starten = async (b, h, worte) => {
+  await Promise.all(['640 190px KinoSchrift', '850 92px KinoSchrift'].map((f) => document.fonts.load(f, '03:00 ÄÖÜ')));
+  const r = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' }); r.setPixelRatio(1); r.setSize(b, h); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap; r.toneMapping = THREE.NoToneMapping; document.body.append(r.domElement);
+  const f = filmBauen(r, b, h, worte); window.film = f;
+  window.bildJpeg = (t) => { f.bild(t); return r.domElement.toDataURL('image/jpeg', 0.94).slice(23); };
+  return { dauer: f.dauer, schnitt: f.schnitt, marken: f.marken };
+};
+window.bereit = true;
+</script>
