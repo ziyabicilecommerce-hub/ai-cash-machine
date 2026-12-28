@@ -129,7 +129,8 @@ export function netz(abstand, q, zelle, kasten, farbe) {
   return geo;
 }
 
-const ARTEN = {
+export { v, minus, glatt, kapsel, ei };
+export const ARTEN = {
   erzaehler: { form: erzaehler, farbe: farbeErzaehler, kasten: [[-0.60, -0.02, -0.26], [0.60, 1.90, 0.32]], stoff: { roughness: 0.82, vertexColors: true } },
   sammler: { form: sammler, kasten: [[-0.52, -0.02, -0.48], [0.52, 2.38, 0.50]], stoff: { roughness: 0.62, color: 0x0b0c10 } },
   griff: { form: griff, kasten: [[-0.10, -0.16, -0.19], [0.10, 0.07, 0.13]], stoff: { roughness: 0.45, color: 0x8b8f88 } },

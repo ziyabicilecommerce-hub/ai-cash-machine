@@ -14,16 +14,19 @@ permissions:
   contents: read
 
 concurrency:
-  group: kino-film
+  group: kino-film-${{ inputs.film }}
   cancel-in-progress: true
+
+env:
+  FILM: ${{ inputs.film }}
 
 jobs:
   stimme:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    env:
-      FILM: ${{ inputs.film }}
     steps:
+      - name: Filmname prüfen
+        run: '[[ "$FILM" =~ ^[a-z0-9-]+$ ]]'
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
         id: lager
@@ -36,6 +39,8 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_STIMME: ${{ vars.ELEVENLABS_STIMME }}
         run: python3 automations/kino/stimme.py "automations/kino/$(basename "$FILM").txt" stimme
+      - name: Wort-Zeiten anzeigen
+        run: cat stimme/worte.json
       - uses: actions/upload-artifact@v4
         with: { name: stimme, path: stimme, retention-days: 3 }
 
@@ -82,11 +87,12 @@ jobs:
           for f in roh/teil-*.mp4; do echo "file '$f'"; done | sort > liste.txt
           mkdir -p out
           ffmpeg -v error -y -f concat -safe 0 -i liste.txt -i ton.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 18 -maxrate 18M -bufsize 30M -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart out/video.mp4
-          ffmpeg -v error -y -ss 25.6 -i out/video.mp4 -frames:v 1 -q:v 2 out/cover.jpg
+          COVER=$(python3 -c "import json; print(json.load(open('roh/plan.json')).get('cover') or 25.6)")
+          ffmpeg -v error -y -ss "$COVER" -i out/video.mp4 -frames:v 1 -q:v 2 out/cover.jpg
           echo "Länge: $(ffprobe -v error -show_entries format=duration -of csv=p=0 out/video.mp4) s, $(du -h out/video.mp4 | cut -f1)" | tee -a "$GITHUB_STEP_SUMMARY"
           ffmpeg -hide_banner -i out/video.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E "^ +(I|Peak|LRA):" | tail -3
       - name: Vorab-Release
         run: |
-          TAG="ki-test-kino-$(date -u +%Y%m%d-%H%M)"
-          gh release create "$TAG" out/video.mp4 out/cover.jpg -R "$GITHUB_REPOSITORY" --prerelease --title "Kino-Test" --notes "Eigener 3D-Kurzfilm, KI-Stimme (ElevenLabs). Nicht gepostet."
+          TAG="ki-test-kino-$(date -u +%Y%m%d-%H%M)-$FILM"
+          gh release create "$TAG" out/video.mp4 out/cover.jpg -R "$GITHUB_REPOSITORY" --prerelease --title "Kino-Test: $FILM" --notes "Eigener 3D-Kurzfilm, KI-Stimme (ElevenLabs). Nicht gepostet."
           echo "https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG" | tee -a "$GITHUB_STEP_SUMMARY"

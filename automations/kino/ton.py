@@ -130,6 +130,12 @@ def tonspur(stimme, plan):
     b.rein(m['uhr']['an'] + .05, schalter(), .75)
     b.rein(m['uhr']['an'] + .08, einschlag(33, 3), .62)
     b.rein(m['uhr']['aus'] + .55, glocke(), .34)
+    return abmischen(b, stimme, d, c['hinter'])
+
+
+def abmischen(b, stimme, d, nah):
+    """Hall, Pegel, Stimme: ab `nah` steht die Stimme in einem groesseren Raum."""
+    n, t = b.n, np.arange(b.n) / R
     # Hall aus Rauschen: ein Raum fuer alles
     h = np.stack([filt(rausch(2.4), 'band', [150, 4500]) * np.exp(-np.arange(int(2.4 * R)) / R * 2.6) for _ in (0, 1)], 1)
     h /= np.sqrt((h ** 2).sum(0))
@@ -143,13 +149,17 @@ def tonspur(stimme, plan):
     pegel = np.sqrt(np.maximum(0, filt(v ** 2, 'low', 6, 1)))
     b.x *= (1 - .52 * np.clip(pegel / .10, 0, 1))[:, None]
     raum = np.stack([fftconvolve(v, h[:, k])[:n] for k in (0, 1)], 1)
-    fluester = np.interp(t, [c['hinter'] - .05, c['hinter'] + .05], [.05, .22])
+    fluester = np.interp(t, [nah - .05, nah + .05], [.05, .22])
     aus = b.x + v[:, None] + raum * fluester[:, None]
     return np.tanh(aus * np.interp(t, [0, .03, d - .8, d], [0, 1, 1, 0])[:, None] * 1.15)
 
 
 if __name__ == '__main__':
     roh = subprocess.run(['ffmpeg', '-v', 'error', '-i', sys.argv[1], '-ac', '1', '-ar', str(R), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
-    aus = tonspur(np.frombuffer(roh, np.float32).astype(float), json.load(open(sys.argv[2], encoding='utf8')))
+    film = json.load(open(sys.argv[2], encoding='utf8'))
+    if film.get('klang'):                         # neue Filme bringen ihre Geraeusch-Liste selbst mit
+        import klang
+        tonspur = klang.tonspur
+    aus = tonspur(np.frombuffer(roh, np.float32).astype(float), film)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(R), '-ac', '2', '-i', '-', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', str(R), sys.argv[3]], input=aus.astype(np.float32).tobytes(), check=True)
     print(f'Ton: {len(aus) / R:.1f} s')
