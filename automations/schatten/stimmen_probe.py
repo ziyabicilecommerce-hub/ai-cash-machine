@@ -38,7 +38,14 @@ def edge(ordner):
             start, teile = time.time(), []
             for i, s in enumerate(SAETZE):
                 t = os.path.join(ordner, f'_{name}-{i}.mp3')
-                asyncio.run(edge_tts.Communicate(s, stimme, rate=tempo).save(t))
+                for versuch in range(4):  # der Dienst bricht manchmal ab - dann kurz warten und nochmal
+                    try:
+                        asyncio.run(edge_tts.Communicate(s, stimme, rate=tempo).save(t))
+                        break
+                    except Exception:
+                        if versuch == 3:
+                            raise
+                        time.sleep(5 * (versuch + 1))
                 teile.append(t)
             fertig(name, teile, ordner, time.time() - start)
         except Exception as e:
