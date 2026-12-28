@@ -14,7 +14,7 @@ import effekte
 from aktion import scheibe, decke_schatten, masken, fernseher, taschenlampe, zaehlen, turbulenz, fluegel, live, klinke, rufen, zelt
 from fahrgaeste import fahrgaeste_malen, zeitung_nah
 from orte import ORT, HIMMEL, NEBEL, AUGE, AUGE_LEISE, HANDYLICHT, AUGE_GROSS, sterne, innenraum, draussen, rahmen, SPIEGELBOX
-from sprecher import stimme
+from sprecher import stimme, vorsprechen
 
 FPS = int(os.environ.get('FPS', '60'))  # 60 Bilder/s = flüssig; Effekte rechnen in Sekunden
 B = 1 / 30  # Dauer eines "Bildes" der alten 30-fps-Effekte (Blitze, Störungen) - bleibt gleich lang
@@ -346,14 +346,15 @@ def main():
     ki_bilder_laden(story, ordner)
     fratze_ki = next((x['_kibild'] for x in story['szenen'] if x['art'] == 'fratze' and x.get('_kibild') is not None), None)
     stumm = os.environ.get('STUMM') == '1'
-    plan, start = [], 0.0
+    plan, start, fertig = [], 0.0, set() if stumm else vorsprechen(story, ordner)
     for i, s in enumerate(story['szenen']):
         datei, sprech = os.path.join(ordner, f'sprich-{i:02d}.mp3'), 0.0
         if s.get('sprich') and not stumm:
             try:
                 tempo, hoehe = s.get('tempo', story.get('tempo', '+0%')), story.get('tonhoehe', '-12Hz')
                 try:
-                    asyncio.run(stimme(s['sprich'], datei, story.get('stimme', 'de-DE-ConradNeural'), tempo, hoehe))
+                    if datei not in fertig:
+                        asyncio.run(stimme(s['sprich'], datei, story.get('stimme', 'de-DE-ConradNeural'), tempo, hoehe))
                 except Exception as e:  # Ersatzstimme, falls die gewünschte nicht verfügbar ist
                     print('Stimme nicht verfügbar, nehme Conrad:', e)
                     story['stimme'] = 'de-DE-ConradNeural'

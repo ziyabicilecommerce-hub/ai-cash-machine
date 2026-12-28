@@ -4,6 +4,11 @@ name: "🧪 Videobot KI-Bilder-Test (postet nichts)"
 # Vorab-Release "ki-test-..." ab - nur zum Anschauen, es wird nichts gepostet.
 on:
   workflow_dispatch:
+    inputs:
+      akte:
+        description: 'Titel einer Akte-Geschichte, z. B. "Der Scherenschleifer" - testet Video und ElevenLabs-Stimme wie nachts'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -24,11 +29,26 @@ jobs:
           (sudo apt-get -qq update >/dev/null || true) && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null
           pip install -q pillow edge-tts
       - name: Geschichte mit KI-Bildern rendern
+        if: inputs.akte == ''
         run: |
           mkdir -p out
           node -e "Promise.all([import('./automations/schatten/skriptBot.mjs'),import('./automations/schatten/videobot.mjs')]).then(([b,v])=>{const s=b.alleSkripte()[2];require('fs').writeFileSync('out/folge.json',JSON.stringify(v.baueFolge({...s,kurz:true,ki:true})))})"
           python3 automations/schatten/story.py out/folge.json out
           ls out/ki-*.jpg 2>/dev/null | wc -l | xargs -I{} echo "KI-Bilder geladen: {}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Akte-Geschichte wie im Autopilot rendern
+        if: inputs.akte != ''
+        env:
+          TITEL: ${{ inputs.akte }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_STIMME: ${{ vars.ELEVENLABS_STIMME }}
+        run: |
+          mkdir -p out
+          node -e "import('./automations/schatten/skriptBot.mjs').then((m) => { const s = m.alleSkripte().filter((x) => x.muster === 'akte' && x.titel === process.env.TITEL); if (s.length !== 1) throw new Error('Geschichte nicht gefunden'); require('fs').writeFileSync('out/akte.json', JSON.stringify({ skripte: s })); })"
+          SLUG=$(node automations/schatten/videobot.mjs --auto out/akte.json 0 | head -1)
+          node automations/schatten/videobot.mjs --auto out/akte.json 0 "$SLUG" out/folge.json
+          python3 automations/schatten/story.py out/folge.json out 2>&1 | tee out/log.txt
+          grep -E "ElevenLabs" out/log.txt >> "$GITHUB_STEP_SUMMARY" || echo "Kein ElevenLabs-Schlüssel gefunden - Ersatzstimme." | tee -a "$GITHUB_STEP_SUMMARY"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 out/video.mp4 | xargs -I{} echo "Länge: {} s" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Als Vorab-Release ablegen
         run: |
           TAG="ki-test-$(date -u +%Y%m%d-%H%M)"
