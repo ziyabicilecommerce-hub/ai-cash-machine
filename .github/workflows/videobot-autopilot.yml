@@ -143,6 +143,10 @@ jobs:
         if: steps.wahl.outputs.slug != ''
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}  # optional: Einstieg als echter KI-Clip mit mehr Gratis-Kontingent
+          # 28.12. (Nutzer: "die Stimme muss anders sein"): ElevenLabs-Stimme Anton. Nur hier, nicht im Buffer-Verteiler - für
+          # dessen 6 Videos am Tag reicht das Guthaben (40.000 Credits im Monat) nicht. Andere Stimme: Variable ELEVENLABS_STIMME.
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_STIMME: ${{ vars.ELEVENLABS_STIMME }}
         run: |
           python3 automations/schatten/story.py out/folge.json out
           # Eigener Clip des Nutzers vorne dran, falls docs/intro/<konto>.mp4 existiert (sonst unverändert)
