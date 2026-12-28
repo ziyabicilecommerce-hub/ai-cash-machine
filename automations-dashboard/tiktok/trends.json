@@ -1,21 +1,22 @@
 {
- "stand": "2026-12-27T10:02:57.064Z",
+ "stand": "2026-12-28T11:09:13.778Z",
  "themen": [
   {
    "thema": "Vollmondnacht, der Hund heult",
    "quelle": "wikipedia",
-   "anstieg": 2.22,
+   "anstieg": 1.57,
+   "inspiration": ""
+  },
+  {
+   "thema": "Hunger im verschneiten Wald",
+   "quelle": "wikipedia",
+   "anstieg": 1.25,
    "inspiration": ""
   },
   {
    "thema": "Etwas imitiert die Stimme meiner Mutter im Wald",
    "quelle": "welt (China, Paris)",
    "inspiration": ""
-  },
-  {
-   "thema": "Adventskalender mit einem Türchen zu viel",
-   "inspiration": "",
-   "quelle": "saison"
   }
  ],
  "radar": {
@@ -23,67 +24,67 @@
    {
     "name": "Vollmond",
     "thema": "Vollmondnacht, der Hund heult",
-    "anstieg": 2.22,
-    "proTag": 878
-   },
-   {
-    "name": "Uncanny Valley",
-    "thema": "Ein Gesicht, das fast menschlich ist",
-    "anstieg": 1.14,
-    "proTag": 2004
+    "anstieg": 1.57,
+    "proTag": 705
    },
    {
     "name": "Wendigo",
     "thema": "Hunger im verschneiten Wald",
-    "anstieg": 1.11,
-    "proTag": 1842
-   },
-   {
-    "name": "Geister",
-    "thema": "Jemand steht am Fußende des Bettes",
-    "anstieg": 1.11,
-    "proTag": 998
-   },
-   {
-    "name": "SCP",
-    "thema": "Ein Gegenstand, den man nicht ansehen darf",
-    "anstieg": 1.1,
-    "proTag": 1809
-   },
-   {
-    "name": "Polarlicht",
-    "thema": "Polarlicht über Deutschland - und etwas darin",
-    "anstieg": 1.1,
-    "proTag": 2671
-   },
-   {
-    "name": "Exorzismus",
-    "thema": "Eine Stimme, die nicht zu meinem Mund passt",
-    "anstieg": 1.08,
-    "proTag": 449
-   },
-   {
-    "name": "Spukhaus",
-    "thema": "Die neue Wohnung war zu billig",
-    "anstieg": 1.06,
-    "proTag": 173
+    "anstieg": 1.25,
+    "proTag": 2067
    },
    {
     "name": "Ouija",
     "thema": "Das Brett bewegt sich ohne Finger",
-    "anstieg": 1.06,
-    "proTag": 698
+    "anstieg": 1.18,
+    "proTag": 777
+   },
+   {
+    "name": "SCP",
+    "thema": "Ein Gegenstand, den man nicht ansehen darf",
+    "anstieg": 1.16,
+    "proTag": 1913
+   },
+   {
+    "name": "Zeitschleife",
+    "thema": "Derselbe Anruf jede Nacht um 3:12 Uhr",
+    "anstieg": 1.16,
+    "proTag": 227
    },
    {
     "name": "Backrooms",
     "thema": "Endlose gelbe Flure hinter einer normalen Tür",
-    "anstieg": 1.04,
-    "proTag": 3946
+    "anstieg": 1.12,
+    "proTag": 4279
+   },
+   {
+    "name": "Mothman",
+    "thema": "Rote Augen auf der Brücke",
+    "anstieg": 1.12,
+    "proTag": 1176
+   },
+   {
+    "name": "Geister",
+    "thema": "Jemand steht am Fußende des Bettes",
+    "anstieg": 1.1,
+    "proTag": 993
+   },
+   {
+    "name": "Nebel",
+    "thema": "Nebel auf der Landstraße",
+    "anstieg": 1.1,
+    "proTag": 421
+   },
+   {
+    "name": "Liminal Spaces",
+    "thema": "Leeres Einkaufszentrum um 3 Uhr nachts",
+    "anstieg": 1.09,
+    "proTag": 349
    }
   ],
   "himmel": {
    "vollmond": false,
-   "kp": 1.33,
+   "kp": 0.67,
    "polarlicht": false,
    "nasa": ""
   },
@@ -93,28 +94,28 @@
    "en": []
   },
   "trendsDE": [
-   "fcb news",
-   "anne kelleter",
-   "russland news",
-   "wladimir putin",
-   "are morde staffel 2",
-   "oliver pocher",
-   "alica schmidt",
-   "kirche",
-   "sacha boey",
-   "musiala"
+   "bad teinach",
+   "bormio abfahrt",
+   "oktagon",
+   "hansa rostock",
+   "mick schumacher",
+   "könig",
+   "біженці",
+   "emerytura",
+   "rothwesten",
+   "ingolf winter prowin"
   ],
   "trendsUS": [
-   "prison break",
-   "khloe kardashian new kittens",
-   "nicki minaj",
-   "pluto tv",
-   "the rookie",
-   "kanye west",
-   "zac efron",
-   "ai mathematics",
-   "noah jupe",
-   "countries"
+   "state of emergency nj",
+   "japan",
+   "notam",
+   "prison",
+   "washington post",
+   "covid symptoms",
+   "石油",
+   "cobalt in cuba",
+   "bahamas",
+   "sydney fc"
   ],
   "welt": [
    {
@@ -122,43 +123,43 @@
     "flagge": "🇨🇳",
     "horror": [
      {
-      "name": "Vollmond",
-      "anstieg": 2,
-      "proTag": 30
+      "name": "Liminal Spaces",
+      "anstieg": 4.4,
+      "proTag": 130
      },
      {
       "name": "Analog Horror",
-      "anstieg": 1.95,
-      "proTag": 45
+      "anstieg": 1.4,
+      "proTag": 34
      },
      {
       "name": "Skinwalker",
-      "anstieg": 1.66,
-      "proTag": 26
+      "anstieg": 1.28,
+      "proTag": 21
+     },
+     {
+      "name": "Klartraum",
+      "anstieg": 1.17,
+      "proTag": 27
      },
      {
       "name": "Nahtoderfahrung",
-      "anstieg": 1.3,
-      "proTag": 29
-     },
-     {
-      "name": "Wendigo",
-      "anstieg": 1.25,
-      "proTag": 28
+      "anstieg": 1.16,
+      "proTag": 27
      }
     ],
     "trends": [
-     "促进中外人民友好事业谱新篇",
-     "央视曝光“一元购”背后灰色链条",
-     "2届仅150名学生 王树国：太低估年轻人",
-     "明年国家“钱袋子”这样为你花",
-     "36岁网红小李教练心梗去世"
+     "总书记的2026 一瞬一帧的印记",
+     "美国打击古巴",
+     "中方回应特朗普称台湾为中国一部分",
+     "多部门研究部署 2027年要做这些事",
+     "美国打击古巴“时机耐人寻味”"
     ],
     "quelle": [
      "wikipedia-zh",
      "baidu"
     ],
-    "gemessen": 15
+    "gemessen": 13
    },
    {
     "name": "Indien",
@@ -166,26 +167,26 @@
     "horror": [
      {
       "name": "Polarlicht",
-      "anstieg": 2.2,
-      "proTag": 11
-     },
-     {
-      "name": "Nebel",
-      "anstieg": 1.4,
-      "proTag": 12
+      "anstieg": 1.71,
+      "proTag": 10
      },
      {
       "name": "Geister",
-      "anstieg": 0.92,
-      "proTag": 29
+      "anstieg": 1.04,
+      "proTag": 33
+     },
+     {
+      "name": "Nebel",
+      "anstieg": 1.04,
+      "proTag": 10
      }
     ],
     "trends": [
-     "ഷഫാലി വര്മ്മ",
-     "उदय सहारन",
-     "kerala jackpot result",
-     "adelaide united vs central coast mariners",
-     "বেতন"
+     "विधेयक",
+     "irctc dividend payout news",
+     "ஜி. ஆர். சுவாமிநாதன்",
+     "न्यायाधीश",
+     "हताहत"
     ],
     "quelle": [
      "wikipedia-hi",
@@ -198,86 +199,86 @@
     "flagge": "🇯🇵",
     "horror": [
      {
-      "name": "Vollmond",
-      "anstieg": 2.89,
-      "proTag": 118
-     },
-     {
       "name": "Creepypasta",
-      "anstieg": 1.43,
-      "proTag": 112
+      "anstieg": 1.48,
+      "proTag": 114
      },
      {
       "name": "Mothman",
-      "anstieg": 1.38,
-      "proTag": 59
+      "anstieg": 1.37,
+      "proTag": 57
+     },
+     {
+      "name": "Zeitschleife",
+      "anstieg": 1.33,
+      "proTag": 42
      },
      {
       "name": "Backrooms",
-      "anstieg": 1.2,
-      "proTag": 398
+      "anstieg": 1.3,
+      "proTag": 436
      },
      {
-      "name": "SCP",
-      "anstieg": 1.11,
-      "proTag": 309
+      "name": "Polarlicht",
+      "anstieg": 1.29,
+      "proTag": 264
      }
     ],
     "trends": [
-     "つぶれない店",
-     "三山 ひろし",
-     "大島光翔",
-     "豊昇龍",
-     "コミケ 2026"
+     "石橋 貴明",
+     "加藤シゲアキ",
+     "cancam",
+     "クイズ正解は1年後",
+     "本田 真凜"
     ],
     "quelle": [
      "wikipedia-ja",
      "google-trends"
     ],
-    "gemessen": 22
+    "gemessen": 21
    },
    {
     "name": "Paris",
     "flagge": "🇫🇷",
     "horror": [
      {
-      "name": "Vollmond",
-      "anstieg": 2.84,
-      "proTag": 127
-     },
-     {
       "name": "Creepypasta",
-      "anstieg": 1.72,
-      "proTag": 78
-     },
-     {
-      "name": "Slender Man",
-      "anstieg": 1.51,
-      "proTag": 41
+      "anstieg": 1.74,
+      "proTag": 81
      },
      {
       "name": "Nebel",
-      "anstieg": 1.32,
-      "proTag": 48
+      "anstieg": 1.51,
+      "proTag": 53
+     },
+     {
+      "name": "Friedhof",
+      "anstieg": 1.36,
+      "proTag": 39
+     },
+     {
+      "name": "Moderne Sagen",
+      "anstieg": 1.34,
+      "proTag": 32
      },
      {
       "name": "Skinwalker",
-      "anstieg": 1.23,
-      "proTag": 54
+      "anstieg": 1.3,
+      "proTag": 58
      }
     ],
     "trends": [
-     "star ac",
-     "rassemblement national",
-     "algarve",
-     "entraîneur de football",
-     "yan diomandé"
+     "darrois villey maillot brochier",
+     "nayef aguerd",
+     "isak jensen",
+     "assurance vie",
+     "jody scheckter"
     ],
     "quelle": [
      "wikipedia-fr",
      "google-trends"
     ],
-    "gemessen": 23
+    "gemessen": 22
    },
    {
     "name": "New York",
@@ -285,36 +286,36 @@
     "horror": [
      {
       "name": "Vollmond",
-      "anstieg": 2.29,
-      "proTag": 774
+      "anstieg": 1.62,
+      "proTag": 630
      },
      {
       "name": "Wendigo",
-      "anstieg": 1.11,
-      "proTag": 1738
+      "anstieg": 1.26,
+      "proTag": 1964
      },
      {
-      "name": "Geister",
-      "anstieg": 1.1,
-      "proTag": 956
+      "name": "Ouija",
+      "anstieg": 1.18,
+      "proTag": 776
      },
      {
       "name": "SCP",
-      "anstieg": 1.09,
-      "proTag": 1703
+      "anstieg": 1.15,
+      "proTag": 1803
      },
      {
-      "name": "Spukhaus",
-      "anstieg": 1.08,
-      "proTag": 164
+      "name": "Backrooms",
+      "anstieg": 1.12,
+      "proTag": 4267
      }
     ],
     "trends": [
-     "nosferatu",
-     "michael jai white",
-     "daniel radcliffe",
-     "clippers",
-     "new york giants"
+     "weather new york",
+     "날씨",
+     "sikh temple shooting san joaquin county",
+     "погода",
+     "yellowstone cast member boots southerland"
     ],
     "quelle": [
      "wikipedia-en",
@@ -325,15 +326,6 @@
   ],
   "weltweit": [
    {
-    "name": "Vollmond",
-    "wo": [
-     "China",
-     "Tokio",
-     "Paris",
-     "New York"
-    ]
-   },
-   {
     "name": "Skinwalker",
     "wo": [
      "China",
@@ -341,10 +333,10 @@
     ]
    },
    {
-    "name": "Nebel",
+    "name": "Polarlicht",
     "wo": [
      "Indien",
-     "Paris"
+     "Tokio"
     ]
    },
    {
@@ -355,31 +347,25 @@
     ]
    },
    {
+    "name": "Liminal Spaces",
+    "wo": [
+     "China"
+    ]
+   },
+   {
     "name": "Analog Horror",
     "wo": [
      "China"
     ]
    },
    {
-    "name": "Nahtoderfahrung",
-    "wo": [
-     "China"
-    ]
-   },
-   {
-    "name": "Wendigo",
-    "wo": [
-     "China"
-    ]
-   },
-   {
-    "name": "Polarlicht",
-    "wo": [
-     "Indien"
-    ]
-   },
-   {
     "name": "Mothman",
+    "wo": [
+     "Tokio"
+    ]
+   },
+   {
+    "name": "Zeitschleife",
     "wo": [
      "Tokio"
     ]
@@ -391,9 +377,33 @@
     ]
    },
    {
-    "name": "Slender Man",
+    "name": "Nebel",
     "wo": [
      "Paris"
+    ]
+   },
+   {
+    "name": "Friedhof",
+    "wo": [
+     "Paris"
+    ]
+   },
+   {
+    "name": "Moderne Sagen",
+    "wo": [
+     "Paris"
+    ]
+   },
+   {
+    "name": "Vollmond",
+    "wo": [
+     "New York"
+    ]
+   },
+   {
+    "name": "Wendigo",
+    "wo": [
+     "New York"
     ]
    }
   ]
