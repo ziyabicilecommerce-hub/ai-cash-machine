@@ -1,0 +1,42 @@
+name: "🎬 Kino-Autopilot (nachts je Konto der nächste 3D-Film)"
+
+# 28.12. (Nutzer: "du postest ab sofort solche Videos"): nimmt nachts je Konto den nächsten fertig gerenderten Film aus
+# automations/kino/plan.json und stößt kino-posten.yml an. Höchstens ein Film je Konto und Tag, nie derselbe zweimal.
+# Ist der Vorrat leer, passiert hier nichts und die anderen Bots posten wie bisher.
+on:
+  schedule:
+    - cron: '23,53 23,0,1,2 * * *'
+  workflow_run:  # GitHub lässt Zeitpläne oft aus - diese Bots laufen nachweislich rund um die Uhr
+    workflows: ["System-Wächter", "103 · TikTok-Viral-Zentrale"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: kino-autopilot
+  cancel-in-progress: false
+
+jobs:
+  starten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            automations/lib
+            automations/kino
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Fällige Filme anstoßen
+        run: |
+          STUNDE=$(TZ=Europe/Berlin date +%H)
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && ! echo " 00 01 02 03 04 " | grep -q " $STUNDE "; then
+            echo "Nur nachts ($STUNDE Uhr Berlin) - übersprungen."; exit 0
+          fi
+          node automations/lib/kinoPlan.mjs --starten | tee -a "$GITHUB_STEP_SUMMARY"

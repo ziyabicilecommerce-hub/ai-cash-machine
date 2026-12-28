@@ -22,7 +22,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: kino-posten
+  group: kino-posten-${{ inputs.konto }}
   cancel-in-progress: false
 
 jobs:

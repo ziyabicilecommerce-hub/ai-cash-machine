@@ -16,6 +16,7 @@ import { naechsterKurzHorror, kurzHeuteSchon } from './schatten/kurzHorror.mjs';
 import { schlagzeile } from './schatten/schlagzeilen.mjs';
 import { remakeKandidat, zuletztRemake } from './schatten/ytHits.mjs';
 import { ideeFuer, hookNachIdee } from './lib/ideenLabor.mjs';
+import { kinoPause } from './lib/kinoPlan.mjs';
 
 const TOKEN = (process.env.BUFFER_ACCESS_TOKEN || '').trim();
 const STAND = 'buffer-verteiler/stand.json';
@@ -115,6 +116,8 @@ async function vorbereiten() {
   for (const k of guteStunde(stundeJetzt) ? KANAELE : []) {
     const { heute, letzter } = zaehlenMitStand(zaehlen(posts, k.id), stand[k.id], heuteBerlin());
     if (!postenJetzt(heute, letzter, Date.now(), { ziel: k.ziel ?? ZIEL_PRO_TAG })) { bericht(`- ${k.name}: heute ${heute} Posts - jetzt nicht (Abstand/Ziel)`); continue; }
+    const film = await kinoPause(k.name);  // 28.12.: 3D-Filme haben Vorrang vor den alten Videos
+    if (film) { bericht(`- 🎬 ${k.name}: ${film} - alter Look setzt aus`); continue; }
     // Mix-Kanal: diesmal Deutsch oder Englisch (Sprach-Test)
     let quelle = k.quelle === 'horror-mix' ? (Math.random() < enAnteilVon(k) ? 'horror-en' : 'horror') : k.quelle;
     // YouTube: abwechselnd ein Remake eines eigenen YouTube-Hits (ab 500 Aufrufen, mind. 5 Tage alt, je Hit einmal) - ytHits.mjs
