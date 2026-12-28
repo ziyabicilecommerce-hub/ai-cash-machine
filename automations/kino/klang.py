@@ -53,7 +53,22 @@ def grillen(d):
     return sum(np.sin(2 * np.pi * f * t) * (np.sin(2 * np.pi * 29 * t + i) > 0) * (np.sin(2 * np.pi * w * t + 2 * i) > .1) for i, (f, w) in enumerate(((4180, 1.15), (4460, .83), (3890, 1.42)))) * .014
 
 
-BETT = {'motor': motor, 'regen': regen, 'brumm': brumm, 'leere': leere, 'funk': funkrauschen, 'wind': wind, 'wasser': wasser, 'grillen': grillen}
+def leier(d):
+    """Verstimmte Drehorgel: eigene, ausgewuerfelte Tonfolge, die ungleichmaessig laeuft"""
+    x, t, i = np.zeros(int((d + 2) * R)), 0.0, 0
+    folge = Z.choice([392, 466, 523, 554, 622, 698], 16)
+    while t < d:
+        f, l = folge[i % 16] * (1 + .010 * np.sin(t * 1.9)), .75
+        q = zeit(l)
+        k = sum(np.sin(2 * np.pi * f * v * q + .25 * np.sin(2 * np.pi * 6.5 * q)) * p for v, p in ((1, 1), (2.01, .45), (3.02, .22), (.5, .30))) * huelle(l, .015, .22)
+        a = int(t * R)
+        x[a:a + len(k)] += k
+        t += .27 * (1 + .16 * np.sin(t * .8)) * (2 if i % 8 == 7 else 1)
+        i += 1
+    return filt(x[:int(d * R)], 'band', [300, 3400]) * .040
+
+
+BETT = {'leier': leier, 'motor': motor, 'regen': regen, 'brumm': brumm, 'leere': leere, 'funk': funkrauschen, 'wind': wind, 'wasser': wasser, 'grillen': grillen}
 
 
 def ton_kurz(f, s, ab):
@@ -102,7 +117,15 @@ def atemgeraet():
     return np.concatenate([ein * .45, np.zeros(int(.25 * R)), b / np.abs(b).max() * .8])
 
 
+def klopf():
+    """Schlag gegen ein langes Rohr: dumpf, mit wanderndem Nachhall"""
+    t = zeit(1.1)
+    rohr = sum(np.sin(2 * np.pi * f * t) * np.exp(-t / a) * p for f, a, p in ((112, .20, .8), (231, .16, .5), (389, .11, .35), (742, .05, .22)))
+    return einschlag(64, 1.1) * .8 + rohr + filt(rausch(1.1), 'band', [500, 2600]) * np.exp(-t / .012) * .8
+
+
 KLANG = {
+    'klopf': klopf,
     'donner': donner, 'zisch': lambda: filt(rausch(.9), 'high', 2300) * huelle(.9, .03, .22), 'schlag': lambda: einschlag(46, 1.6), 'tief': lambda: einschlag(33, 3),
     'piep': lambda: ton_kurz(988, .35, .07), 'cluster': lambda: cluster(1.5, [622, 659, 698, 932]) * huelle(1.5, .02, .5), 'gong': gong, 'schalter': schalter,
     'knirsch': lambda: filt(rausch(.4), 'band', [280, 2100]) * huelle(.4, .03, .08) * np.where(Z.random(int(.4 * R)) < .5, 1, .2), 'funk': lambda: funkrauschen(.6) * huelle(.6, .01, .25),
