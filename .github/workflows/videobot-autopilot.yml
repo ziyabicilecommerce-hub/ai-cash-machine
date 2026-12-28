@@ -52,6 +52,7 @@ jobs:
           sparse-checkout: |
             automations/schatten
             automations/lib
+            automations/kino
             automations-dashboard/tiktok
       - uses: actions/setup-node@v4
         with:
@@ -78,6 +79,12 @@ jobs:
           # TikTok spielt nur weniger aus) - dieses Konto postet nur noch nachts. Zurück: diesen Block löschen.
           if [ "$KONTO" = "futureflowxx" ] && echo " 18 19 20 21 22 " | grep -q " $STUNDE "; then
             echo "@futureflowxx postet nur nachts ($STUNDE Uhr Berlin) - übersprungen." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          # 28.12. (Nutzer: "du postest ab sofort solche Videos"): 3D-Filme haben Vorrang. Lief heute einer oder wartet einer,
+          # setzt der alte Look auf diesem Konto aus. Ohne neuen Film postet er weiter, damit der Kanal nicht leer bleibt.
+          if [ "${{ inputs.erzwingen }}" != "true" ]; then
+            GRUND=$(GITHUB_REPOSITORY="$REPO" node automations/lib/kinoPlan.mjs --pause "$KONTO" || true)
+            if [ -n "$GRUND" ]; then echo "🎬 @$KONTO: $GRUND - alter Look setzt aus." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
           fi
           # TikTok-Rettung (#116): Konten in Schonung posten nur das Abend-Video, bis sie Ø 50 Aufrufe schaffen
           if [ "${{ inputs.erzwingen }}" != "true" ]; then

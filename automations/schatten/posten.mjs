@@ -50,6 +50,8 @@ async function main() {
     console.log('[schatten] Posten fehlgeschlagen:', res.status, ergebnis?.message || JSON.stringify(daten.errors || daten).slice(0, 300));
     process.exit(1);
   }
+  // 28.12.: Buffer legt den Post an, lehnt ihn aber sofort ab (z. B. YouTube-Tageslimit) - das ist kein Erfolg
+  if (ergebnis.post.status === 'error') { console.log('[schatten] Von Buffer abgelehnt:', folge.titel, ergebnis.post.id); process.exit(1); }
   console.log('[schatten] gepostet:', folge.titel, ergebnis.post?.id, ergebnis.post?.status);
 }
 
