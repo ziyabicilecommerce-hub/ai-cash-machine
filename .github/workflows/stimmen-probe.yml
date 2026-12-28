@@ -4,6 +4,10 @@ name: "🎙️ Stimmen-Probe (postet nichts)"
 # Nur zum Anhören und Aussuchen - es wird nichts gepostet.
 on:
   workflow_dispatch:
+    inputs:
+      motoren:
+        description: 'Welche Stimmen (JSON-Liste)'
+        default: '["edge","pocket","chatterbox"]'
 
 permissions:
   contents: write
@@ -15,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        motor: [edge, pocket, chatterbox]
+        motor: ${{ fromJSON(inputs.motoren) }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -28,7 +32,7 @@ jobs:
           (sudo apt-get -qq update >/dev/null || true) && sudo apt-get -qq install -y ffmpeg >/dev/null
           case "${{ matrix.motor }}" in
             edge) pip install -q edge-tts ;;
-            pocket) pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q pocket-tts ;;
+            pocket) pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q pocket-tts 'tokenizers<0.22' ;;  # neuere tokenizers kennen get_vocab_size nicht mehr
             chatterbox) pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q setuptools chatterbox-tts soundfile ;;
           esac
       - name: Sprechen
