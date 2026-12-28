@@ -139,7 +139,9 @@ def einrichten(story, g):
             x.update({'text': x['sprich'].upper(), 'gelb': str(jahr), 'pause': 0.25, 'pov_text': ''})
         start = next((i + 1 for i, x in enumerate(szenen) if x['art'] == 'blitz'), 0)
         szenen[start:start] = neu
-    story['stimme'] = 'en-US-GuyNeural' if en else 'de-DE-ConradNeural'  # "mach ein Mann": immer ein Mann erzählt
+    # "mach ein Mann": immer ein Mann erzählt. 28.12. (Nutzer: "die Stimme muss anders sein"): Florian statt Conrad - Conrad kennt
+    # man von tausenden Videos als KI-Stimme. Übergang, bis die Wunschstimme aus der Stimmen-Probe (stimmen/) feststeht.
+    story['stimme'] = 'en-US-GuyNeural' if en else 'de-DE-FlorianMultilingualNeural'
     # 16.11. Akte-Universum: feste Fallnummer je Geschichte (skriptAkte.mjs fall_nr) - Zuschauer erkennen die Serie wieder
     fall = int(story.get('fall_nr') or 100 + zahl % 900)
     for i, sz in enumerate([x for x in szenen if x['art'] not in ('blitz', 'fratze', 'teil2', 'ende')]):
