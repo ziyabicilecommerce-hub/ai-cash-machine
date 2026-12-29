@@ -33,8 +33,11 @@ export function pauseGrund(plan, konto, releases, jetzt = Date.now()) {
   return wartet ? `3D-Film "${wartet.film}" ist heute dran` : '';
 }
 
-/** Welche Konten bekommen jetzt einen Film? Höchstens einer je Konto und Tag */
-export const faellig = (plan, releases, jetzt = Date.now()) => KONTEN.filter((k) => !zuletzt(plan, k, releases, jetzt)).map((konto) => ({ konto, ...naechsterFilm(plan, konto, releases) })).filter((x) => x.film);
+/** Lief auf dem Konto gerade schon irgendein Video (auch eins im alten Look)? */
+const liefSchon = (konto, releases, jetzt) => releases.some((r) => r.tag_name.startsWith('videobot-auto-') && r.tag_name.endsWith(`-${konto}`) && jetzt - Date.parse(r.created_at) < PAUSE_STUNDEN * 3600000);
+
+/** Welche Konten bekommen jetzt einen Film? Höchstens ein Video je Konto und Tag, egal in welchem Look */
+export const faellig = (plan, releases, jetzt = Date.now()) => KONTEN.filter((k) => !zuletzt(plan, k, releases, jetzt) && !liefSchon(k, releases, jetzt)).map((konto) => ({ konto, ...naechsterFilm(plan, konto, releases) })).filter((x) => x.film);
 
 async function github(pfad, mehr = {}) {
   const token = process.env.GH_TOKEN || process.env.GITHUB_TOKEN, repo = process.env.GITHUB_REPOSITORY || process.env.REPO;
@@ -48,7 +51,7 @@ async function github(pfad, mehr = {}) {
 export async function ladeReleases(plan) {
   const treffer = await Promise.all(plan.map(({ film, konto }) => github(`releases/tags/videobot-auto-${film}-${konto}`)
     .catch((e) => { if (/GitHub 404/.test(e.message)) return null; throw e; })));
-  const neu = (await Promise.all([1, 2, 3].map((s) => github(`releases?per_page=100&page=${s}`)))).flat().filter((r) => r.tag_name.startsWith('ki-test-kino-'));
+  const neu = (await Promise.all([1, 2, 3].map((s) => github(`releases?per_page=100&page=${s}`)))).flat().filter((r) => /^(ki-test-kino|videobot-auto)-/.test(r.tag_name));
   return [...treffer.filter(Boolean), ...neu];
 }
 
