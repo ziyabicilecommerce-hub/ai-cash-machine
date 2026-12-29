@@ -58,3 +58,10 @@ test('Kino-Plan: der pünktliche Radar-Lauf startet den Autopiloten jede Nacht m
   assert.ok(muster.length >= 4);
   for (const m of muster) assert.match(m, /^0[0-4]\d\[0-7\]$/, 'nur nachts, Fenster breiter als der 3-Minuten-Takt');
 });
+
+test('Kino-Plan: nach einem Video im alten Look wartet der Film bis zur nächsten Nacht', () => {
+  const r = [rel('ki-test-kino-20261228-0400-drei'), rel('videobot-auto-der-klempner-zyx_7851', 2)];
+  assert.deepEqual(faellig(plan, r, jetzt), []);
+  assert.deepEqual(faellig(plan, [r[0], rel('videobot-auto-der-klempner-zyx_7851', 22)], jetzt).map((x) => x.film), ['drei']);
+  assert.deepEqual(faellig(plan, [r[0], rel('videobot-auto-der-klempner-desk.rebel', 2)], jetzt).map((x) => x.film), ['drei'], 'anderes Konto zählt nicht');
+});
