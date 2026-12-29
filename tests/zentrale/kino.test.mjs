@@ -88,3 +88,17 @@ test('Kino: Posten geht nur von Hand, einmal pro Konto und mit KI-Hinweis', asyn
   assert.match(serienText(folge), /KI-generiert, frei erfundene Geschichte/);
   assert.match(serienText(folge), /#dasletztefenster/);
 });
+
+test('Kino: die Schlusskarte steht lange genug zum Lesen', () => {
+  let geprueft = 0;
+  for (const f of filme) {
+    const q = quelle(f), ende = q.match(/dauer = (m\.[\w.]+) \+ ([\d.]+)/), karte = q.match(/schluss: t > (m\.[\w.]+) \+ ([\d.]+)/);
+    if (!ende || !karte || ende[1] !== karte[1]) continue;
+    geprueft++; assert.ok(ende[2] - karte[2] >= 1.1, `${f}: nur ${(ende[2] - karte[2]).toFixed(2)} s`);
+  }
+  assert.ok(geprueft >= 4, String(geprueft));
+});
+
+test('Kino: der fertige Ton bleibt unter der Übersteuerungsgrenze', () => {
+  assert.match(lies('automations/kino/ton.py'), /loudnorm=[^']*alimiter=limit=0\.7/);
+});

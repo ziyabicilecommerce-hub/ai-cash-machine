@@ -67,6 +67,9 @@ jobs:
           if [ "$JETZT" -ge 1900 -a "$JETZT" -lt 1908 ] || [ "$JETZT" -ge 0200 -a "$JETZT" -lt 0208 ] || [ "$JETZT" -ge 0300 -a "$JETZT" -lt 0308 ] || [ "$JETZT" -ge 0400 -a "$JETZT" -lt 0408 ]; then
             gh workflow run videobot-autopilot.yml --ref main -R "$GITHUB_REPOSITORY" || true
           fi
+          # 29.12.: GitHub hat den Zeitplan vom Kino-Autopiloten eine ganze Nacht ausgelassen - deshalb auch ihn von hier starten.
+          # Doppelt posten geht nicht: Sperr-Release je Film und Konto, höchstens ein Film je Konto und Tag.
+          case "$JETZT" in 003[0-7]|013[0-7]|023[0-7]|033[0-7]|043[0-7]) gh workflow run kino-autopilot.yml --ref main -R "$GITHUB_REPOSITORY" || true;; esac
           # Buffer-Verteiler (Instagram + YouTube) 8x am Tag pünktlich anstoßen - seit 07.11. auch um 0 und 3 Uhr (nachts läuft es am besten)
           case "$JETZT" in 000[0-7]|030[0-7]|080[0-7]|110[0-7]|140[0-7]|170[0-7]|200[0-7]|220[0-7]) gh workflow run automation-113-buffer-verteiler.yml --ref main -R "$GITHUB_REPOSITORY" || true;; esac
           sleep 150

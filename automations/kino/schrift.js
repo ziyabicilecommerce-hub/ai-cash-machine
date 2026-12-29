@@ -27,7 +27,8 @@ export class Schrift {
       let l = (c.width - breite()) / 2; x.globalAlpha = auf;
       satz.forEach((w, k) => { const da = k < j, kern = kraft.has(w.toLowerCase()), jetzt = k === j - 1;
         x.shadowColor = 'rgba(0,0,0,.95)'; x.shadowBlur = 26 * f; x.shadowOffsetY = 4 * f; x.fillStyle = da ? (jetzt ? (kern ? '#ff4a26' : '#ffc46b') : '#f4f1ea') : 'rgba(244,241,234,.34)';
-        x.fillText(w, l, y); x.shadowBlur = 8 * f; x.fillText(w, l, y); l += x.measureText(w).width + luecke(); });
+        x.lineJoin = 'round'; x.lineWidth = 13 * f; x.strokeStyle = 'rgba(0,0,0,.62)'; x.strokeText(w, l, y); x.shadowBlur = 8 * f; x.fillText(w, l, y);   // dunkler Rand: lesbar auch auf Schnee und Weizen
+         l += x.measureText(w).width + luecke(); });
       x.globalAlpha = 1; x.shadowBlur = 0; x.shadowOffsetY = 0;
     }
     this.textur.needsUpdate = true;
