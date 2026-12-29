@@ -161,5 +161,5 @@ if __name__ == '__main__':
         import klang
         tonspur = klang.tonspur
     aus = tonspur(np.frombuffer(roh, np.float32).astype(float), film)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(R), '-ac', '2', '-i', '-', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', str(R), sys.argv[3]], input=aus.astype(np.float32).tobytes(), check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(R), '-ac', '2', '-i', '-', '-af', f'loudnorm=I=-14:TP=-1.5:LRA=11,aresample={R},alimiter=limit=0.72:level=disabled', '-ar', str(R), sys.argv[3]], input=aus.astype(np.float32).tobytes(), check=True)
     print(f'Ton: {len(aus) / R:.1f} s')

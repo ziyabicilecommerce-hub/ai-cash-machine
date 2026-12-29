@@ -51,3 +51,10 @@ test('Kino-Plan: beide alten Bots fragen nach, der Autopilot postet nicht selbst
   assert.ok(!/secrets\./.test(y) && /contents: read/.test(y));
   assert.match(lies('.github/workflows/kino-posten.yml'), /group: kino-posten-\$\{\{ inputs\.konto \}\}/);
 });
+
+test('Kino-Plan: der pünktliche Radar-Lauf startet den Autopiloten jede Nacht mit', () => {
+  const y = lies('.github/workflows/automation-112-reselling-radar.yml');
+  const muster = y.match(/case "\$JETZT" in ([^)]+)\) gh workflow run kino-autopilot\.yml/)?.[1].split('|') || [];
+  assert.ok(muster.length >= 4);
+  for (const m of muster) assert.match(m, /^0[0-4]\d\[0-7\]$/, 'nur nachts, Fenster breiter als der 3-Minuten-Takt');
+});

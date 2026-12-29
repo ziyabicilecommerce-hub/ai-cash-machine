@@ -7,7 +7,7 @@ on:
   schedule:
     - cron: '23,53 23,0,1,2 * * *'
   workflow_run:  # GitHub lässt Zeitpläne oft aus - diese Bots laufen nachweislich rund um die Uhr
-    workflows: ["System-Wächter", "103 · TikTok-Viral-Zentrale"]
+    workflows: ["System-Wächter", "103 · TikTok-Viral-Zentrale", "99 · Direkt-Poster", "Kommentar-Agent"]
     types: [completed]
   workflow_dispatch:
 

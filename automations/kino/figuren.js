@@ -67,9 +67,10 @@ function farbeFigur(p, q) {
   if (stil === 'anzug') { const vis = o[2] > 0.10 && Math.abs(o[1] - 0.02) < 0.070 && Math.abs(o[0]) < 0.090; return vis ? [0.010, 0.009, 0.007] : p[2] < g.brust[2] - 0.2 ? [0.42, 0.42, 0.43] : [0.66, 0.65, 0.62]; }
   if (stil === 'taucher') return o[2] > 0.085 && Math.abs(o[1] - 0.012) < 0.030 ? [0.085, 0.13, 0.15] : p[2] < g.brust[2] - 0.17 && p[1] < 1.6 ? [0.46, 0.17, 0.05] : [0.028, 0.032, 0.040];
   if (stil === 'nebel') return Math.hypot(...o) < 0.15 && o[2] > 0.02 ? [0.10, 0.115, 0.13] : [0.022, 0.028, 0.038];
-  if (Math.hypot(...o) < 0.16 && p[1] > g.hals[1]) return o[1] > 0.055 + o[2] * 0.4 || o[2] < -0.02 ? [0.05, 0.04, 0.035] : [0.46, 0.36, 0.31];
+  if (Math.hypot(...o) < 0.16 && p[1] > g.hals[1]) { const w = klemme((p[1] - g.hals[1]) / 0.045); return o[1] > 0.055 + o[2] * 0.4 || o[2] < -0.02 ? [0.05, 0.04, 0.035] : [0.46, 0.36, 0.31].map((x, i) => misch(f[i], x, w * w)); }   // weicher Kragen statt Zacken
   for (const h of [g.hl, g.hr]) if (Math.hypot(...minus(p, h)) < 0.10) return [0.46, 0.36, 0.31];
-  return p[1] < g.becken[1] - 0.02 ? [0.05, 0.05, 0.065] : f;
+  const arm = Math.min(kapsel(p, g.el, g.hl, 0.05, 0.05), kapsel(p, g.er, g.hr, 0.05, 0.05)), bein = Math.min(kapsel(p, g.kl, g.fl, 0.07, 0.07), kapsel(p, g.kr, g.fr, 0.07, 0.07), kapsel(p, g.becken, g.kl, 0.08, 0.08), kapsel(p, g.becken, g.kr, 0.08, 0.08));
+  return p[1] < g.becken[1] - 0.02 && bein < arm ? [0.05, 0.05, 0.065] : f;       // tief gehaltene Ärmel bleiben Jacke
 }
 
 /** Vogelscheuche: Sackkopf, Hut, zerfranster Mantel an der Stange. atem 0..1 hebt die Brust */
