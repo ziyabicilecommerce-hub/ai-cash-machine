@@ -1,0 +1,19 @@
+name: Kino-Baukasten Probe (Seite)
+on:
+  push:
+    branches: [claude/softsware-230g7x]
+permissions:
+  contents: read
+jobs:
+  seite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          U=https://ziyabicilecommerce-hub.github.io/ai-cash-machine/kino-baukasten
+          for f in "" film.yml werkstatt.js beispiel.jpg kino/leinwand.js kino/three.module.min.js kino/archivo.woff2 filme/zweimal.json; do echo "PRUEF $(curl -s -o /dev/null -w '%{http_code} %{content_type}' $U/$f) /$f"; done
+          curl -fsSL --retry 3 -o /tmp/baukasten.zip $U/kino-baukasten.zip
+          unzip -qn /tmp/baukasten.zip -d .
+          echo "PRUEF $(ls | tr '\n' ' ')"; echo "PRUEF $(ls kino | wc -l) Dateien in kino"
+          echo "PRUEF $(node kino/pruefen.mjs filme/zweimal.json)"
+          curl -s $U/film.yml | grep -c "kino-baukasten.zip" | sed 's/^/PRUEF Ablauf-Datei holt Paket: /'
