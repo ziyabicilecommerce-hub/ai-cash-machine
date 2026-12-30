@@ -1,0 +1,24 @@
+{
+  "titel": "Zweimal",
+  "beschreibung": "Er ist längst zu Hause. Wer ruft dann nachts im Wald? 🌲 Würdest du antworten?",
+  "sprache": "de",
+  "text": "Antworte im Wald nie, wenn dich jemand zweimal ruft. Ich suche meinen Bruder. Er ruft meinen Namen. Einmal. Zweimal. Da vorne steht er. Er winkt nicht. Ich rufe ihn auf dem Handy an. Er geht ran. Er sagt: Ich liege längst im Bett. Dann höre ich durchs Telefon, wie bei ihm die Tür aufgeht. Und jemand ruft seinen Namen. Mit meiner Stimme.",
+  "schluss": "Zweimal",
+  "klang": ["wind", "grillen"],
+  "betont": ["zweimal", "steht", "nicht", "bett", "tür", "meiner"],
+  "szenen": [
+    { "ort": "wald", "kamera": "ich" },
+    { "ab": "Ich", "ort": "wald", "kamera": "boden", "figuren": [{ "wer": "mensch", "haltung": "geht", "platz": "nah", "seite": 0.2, "blick": "her", "kommt": true }] },
+    { "ab": "Einmal", "ort": "wald", "kamera": "drehen", "licht": "flackern" },
+    { "ab": "Da", "ort": "wald", "kamera": "ran", "figuren": [{ "wer": "schatten", "platz": "mitte", "seite": 0.1, "augen": true, "erscheint": "steht" }] },
+    { "ab": "Ich#2", "ort": "wald", "kamera": "nah", "figuren": [{ "wer": "mensch", "platz": "nah", "seite": 0, "blick": "weg" }] },
+    { "ab": "Ich#3", "ort": "zimmer", "kamera": "oben" },
+    { "ab": "Dann", "ort": "zimmer", "kamera": "ran", "tuer": "geht auf", "licht": "flackern", "figuren": [{ "wer": "schatten", "platz": "weit", "seite": 0.28, "augen": true, "erscheint": "aufgeht" }] },
+    { "ab": "Mit", "ort": "zimmer", "kamera": "nah", "licht": "aus", "figuren": [{ "wer": "schatten", "platz": "mitte", "seite": 0.1, "augen": true, "kommt": true }] }
+  ],
+  "toene": [
+    { "bei": "Einmal", "ton": "knirsch", "laut": 0.5 },
+    { "bei": "Zweimal#2", "ton": "knirsch", "laut": 0.6 },
+    { "bei": "ran", "ton": "piep", "laut": 0.3 }
+  ]
+}

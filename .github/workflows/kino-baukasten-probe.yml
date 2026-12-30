@@ -1,0 +1,108 @@
+name: Kino-Baukasten Probe
+
+on:
+  push:
+    branches: [claude/softsware-230g7x]
+    paths: [".github/workflows/kino-baukasten-probe.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: film-zweimal
+
+env:
+  FILM: zweimal
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  stimme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baukasten holen (nur beim ersten Mal)
+        run: |
+          if [ ! -d kino ]; then
+            node scripts/kino-baukasten.mjs /tmp/kit && unzip -qn /tmp/kit/kino-baukasten.zip -d .
+          fi
+      - name: Film-Datei prüfen
+        run: |
+          [[ "$FILM" =~ ^[a-z0-9-]+$ ]] || { echo "❌ Der Dateiname darf nur kleine Buchstaben, Zahlen und - enthalten."; exit 1; }
+          [ -f "filme/$FILM.json" ] || { echo "❌ filme/$FILM.json gibt es nicht. Vorhanden: $(ls filme)"; exit 1; }
+          node kino/pruefen.mjs "filme/$FILM.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"
+      - name: Stimme sprechen lassen
+        env:
+          ELEVENLABS_API_KEY: ''
+          ELEVENLABS_STIMME: ${{ vars.ELEVENLABS_STIMME }}
+        run: |
+          if [ -n "$ELEVENLABS_API_KEY" ]; then
+            node -p 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).text' "filme/$FILM.json" > text.txt
+            if python3 kino/stimme.py text.txt stimme; then exit 0; fi
+            echo "⚠️ ElevenLabs ging nicht, es spricht die Gratis-Stimme." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+          python3 -m venv .v && .v/bin/pip install -q edge-tts==7.4.3
+          for i in 1 2 3; do .v/bin/python kino/stimme_gratis.py "filme/$FILM.json" stimme && exit 0; sleep $((i * 10)); done
+          exit 1
+      - uses: actions/upload-artifact@v4
+        with: { name: stimme, path: stimme, retention-days: 3 }
+
+  bilder:
+    needs: stimme
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      matrix:
+        teil: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ github.ref_name }}' }
+      - run: node scripts/kino-baukasten.mjs /tmp/kit && unzip -qn /tmp/kit/kino-baukasten.zip -d .
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/download-artifact@v4
+        with: { name: stimme, path: stimme }
+      - name: Werkzeuge
+        run: |
+          (sudo apt-get -qq update >/dev/null || true) && sudo apt-get -qq install -y ffmpeg >/dev/null
+          npm install --no-save --no-audit --no-fund playwright@1.63.0 >/dev/null
+          npx playwright install --with-deps chromium >/dev/null
+      - name: Rendern
+        run: node kino/rendern.mjs stimme/worte.json teile ${{ matrix.teil }} ${{ strategy.job-total }}
+      - uses: actions/upload-artifact@v4
+        with: { name: 'teil-${{ matrix.teil }}', path: teile, retention-days: 3 }
+
+  schnitt:
+    needs: bilder
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ github.ref_name }}' }
+      - run: node scripts/kino-baukasten.mjs /tmp/kit && unzip -qn /tmp/kit/kino-baukasten.zip -d .
+      - uses: actions/download-artifact@v4
+        with: { path: roh, merge-multiple: true }
+      - name: Ton mischen und schneiden
+        run: |
+          (sudo apt-get -qq update >/dev/null || true) && sudo apt-get -qq install -y ffmpeg >/dev/null
+          python3 -m venv .v && .v/bin/pip install -q numpy scipy
+          .v/bin/python kino/ton.py roh/stimme.mp3 roh/plan.json ton.wav
+          for f in roh/teil-*.mp4; do echo "file '$f'"; done | sort > liste.txt
+          mkdir -p out
+          ffmpeg -v error -y -f concat -safe 0 -i liste.txt -i ton.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 18 -maxrate 18M -bufsize 30M -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart out/film.mp4
+          ffmpeg -v error -y -ss "$(python3 -c "import json; print(json.load(open('roh/plan.json'))['cover'])")" -i out/film.mp4 -frames:v 1 -q:v 2 out/titelbild.jpg
+      - name: Film ablegen
+        run: |
+          TAG="ki-test-baukasten-$(date -u +%Y%m%d-%H%M)"
+          gh release create "$TAG" out/film.mp4 out/titelbild.jpg -R "$GITHUB_REPOSITORY" --prerelease --title "Baukasten-Probe: $FILM" --notes "3D-Kurzfilm, mit KI-Stimme."
+          echo "🎬 Fertig: https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "URL=https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/film.mp4" >> "$GITHUB_ENV"
+      - name: Posten (nur wenn angehakt)
+        if: false
+        env:
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          BUFFER_KONTO: ${{ vars.BUFFER_KONTO }}
+        run: |
+          node kino/posten.mjs "filme/$FILM.json" "$URL" | tee -a "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"

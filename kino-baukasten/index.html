@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1017">
+<title>Kino-Baukasten</title>
+<meta name="description" content="Baue eigene 3D-Gruselfilme fürs Handy: Geschichte schreiben, Szenen auswählen, ansehen, kostenlos rendern.">
+<script type="importmap">{"imports":{"three":"./kino/three.module.min.js"}}</script>
+<style>
+@font-face { font-family:KinoSchrift; src:url(kino/archivo.woff2) format('woff2'); font-weight:100 900; font-stretch:62% 125%; }
+:root { --nacht:#0a1017; --flaeche:#121b25; --feld:#0d151e; --linie:#26343f; --text:#eef3f6; --leise:#9db0bd; --lampe:#ffb35c; --kranz:#5fe0ea; --rot:#ff6a4d; }
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+body { margin:0; background:var(--nacht); color:var(--text); font:400 16px/1.5 KinoSchrift, system-ui, sans-serif; overflow-x:hidden; }
+main { max-width:760px; margin:0 auto; padding:0 16px 72px; }
+h1, h2 { font-weight:850; font-stretch:115%; line-height:1.08; margin:0; text-wrap:balance; }
+h1 { font-size:clamp(28px, 8.6vw, 58px); } h2 { font-size:clamp(23px, 6vw, 31px); margin:48px 0 6px; }
+.kopf { position:relative; margin:0 -16px 8px; padding:34vh 16px 20px; min-height:62vh; display:flex; flex-direction:column; justify-content:flex-end; background:linear-gradient(180deg, rgba(10,16,23,0) 35%, rgba(10,16,23,.86) 74%, var(--nacht)), url(beispiel.jpg) center 12%/cover; }
+.kopf p { max-width:34em; margin:10px 0 18px; }
+p { margin:8px 0; } .klein { color:var(--leise); font-size:14.5px; } a { color:var(--kranz); }
+button, .knopf { font:750 16px/1.15 KinoSchrift, system-ui, sans-serif; min-height:46px; padding:12px 18px; border:1px solid var(--linie); border-radius:10px; background:var(--flaeche); color:var(--text); cursor:pointer; text-decoration:none; text-align:center; display:inline-flex; align-items:center; justify-content:center; gap:8px; }
+.haupt { background:var(--lampe); border-color:var(--lampe); color:#1b1006; } button:disabled, .aus { opacity:.45; } button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline:3px solid var(--kranz); outline-offset:2px; }
+.leise { width:100%; border-style:dashed; background:none; color:var(--leise); } .weg { min-width:46px; padding:10px; color:var(--leise); background:none; }
+label { display:block; font-weight:650; font-size:14.5px; margin:12px 0 0; min-width:0; } input:not([type=checkbox]):not([type=range]), textarea, select { width:100%; font:450 16px/1.45 KinoSchrift, system-ui, sans-serif; color:var(--text); background:var(--feld); border:1px solid var(--linie); border-radius:9px; padding:11px 12px; margin-top:5px; min-height:46px; }
+textarea { resize:vertical; min-height:170px; } #beschreibung { min-height:76px; }
+.reihe { display:flex; gap:10px; align-items:flex-end; } .reihe > * { flex:1 1 0; min-width:0; } .reihe > .weg { flex:0 0 46px; }
+.hake { display:inline-flex; align-items:center; gap:7px; font-weight:450; margin:10px 16px 0 0; min-height:30px; } .hake input { width:20px; height:20px; accent-color:var(--lampe); }
+.szene { background:var(--flaeche); border:1px solid var(--linie); border-radius:12px; padding:14px; margin:12px 0; } .szene header { display:flex; justify-content:space-between; align-items:center; } .szene header span { display:flex; gap:8px; } .szene header button { min-height:40px; padding:8px 12px; font-size:14.5px; } .szene > .leise { margin-top:14px; }
+.figur { border-left:3px solid var(--kranz); padding:2px 0 4px 12px; margin:16px 0 0; }
+#fehler { background:var(--flaeche); border-radius:12px; padding:13px 15px; margin:16px 0; } #fehler ul { margin:6px 0 0; padding-left:20px; } .gut { color:#8fe3a8; }
+.taten { display:flex; flex-wrap:wrap; gap:10px; margin:14px 0; } .taten > * { flex:1 1 150px; }
+#buehne { background:#000; border-radius:14px; padding:12px; margin:16px 0; } #buehne[hidden] { display:none; } #bild canvas { display:block; width:min(100%, 340px, 60vh * 9 / 16); height:auto; margin:0 auto; border-radius:8px; } #zeit { width:100%; accent-color:var(--lampe); margin:12px 0 4px; } #lade { text-align:center; padding:60px 0; }
+ol { padding:0; margin:14px 0 0; list-style:none; counter-reset:s; } ol > li { counter-increment:s; position:relative; padding:0 0 22px 46px; } ol > li::before { content:counter(s); position:absolute; left:0; top:0; width:32px; height:32px; border-radius:50%; background:var(--lampe); color:#1b1006; font-weight:850; display:grid; place-items:center; } ol > li:not(:last-child)::after { content:''; position:absolute; left:15px; top:36px; bottom:4px; width:2px; background:var(--linie); } li b { font-weight:750; } li .knopf, li button { margin-top:10px; }
+code { font:14px/1.4 ui-monospace, monospace; background:var(--feld); border:1px solid var(--linie); border-radius:6px; padding:1px 6px; overflow-wrap:anywhere; } details { border-top:1px solid var(--linie); padding:14px 0; } summary { font-weight:700; cursor:pointer; min-height:30px; }
+@media (max-width:420px) { .reihe:has(> label) { flex-wrap:wrap; } .reihe > label { flex:1 1 140px; } }
+@media (prefers-reduced-motion:reduce) { * { scroll-behavior:auto !important; } }
+</style>
+</head>
+<body>
+<main>
+  <section class="kopf"><h1>Kino-Baukasten</h1>
+    <p>Bau deine eigenen 3D-Gruselfilme fürs Handy. Du schreibst die Geschichte und wählst die Szenen aus. Dein eigenes GitHub macht daraus kostenlos einen fertigen Film mit Stimme, Untertiteln und Sound.</p>
+    <div class="taten"><button class="haupt" id="abspielen" type="button">▶ Vorschau abspielen</button><a class="knopf" href="#einrichten">Einmal einrichten</a></div></section>
+
+  <div id="buehne" hidden><p id="lade" hidden>Szenen werden gebaut …</p><div id="bild"></div><input id="zeit" type="range" min="0" max="30" step="0.01" value="0" aria-label="Stelle im Film"><div class="taten"><button id="pause" type="button">⏸ Pause</button><button id="zu" type="button">Schließen</button></div><p class="klein">Vorschau ohne Ton. Der richtige Film ist schärfer, hat Stimme und Geräusche, und die Schnitte passen genau zur Stimme.</p></div>
+
+  <h2>1. Deine Geschichte</h2>
+  <p class="klein">Das Beispiel „Zweimal“ ist schon geladen. Schau es dir an und schreib dann deine eigene: Postet ihr alle dasselbe Video, zeigen es die Apps kaum noch jemandem.</p>
+  <label>Titel<input id="titel" maxlength="60" autocomplete="off"></label>
+  <label>Das spricht die Stimme<textarea id="text" maxlength="900"></textarea></label>
+  <p class="klein">Kurze Sätze. Der erste muss neugierig machen, der letzte ist der Schreck. 300 bis 500 Zeichen sind gut.</p>
+  <div class="reihe"><label>Sprache<select id="sprache"></select></label><label>Wort auf der Schlusskarte<input id="schluss" maxlength="18" autocomplete="off"></label></div>
+  <label>Text unter dem Post<textarea id="beschreibung" maxlength="600"></textarea></label>
+
+  <h2>2. Deine Szenen</h2>
+  <p class="klein">Jede Szene beginnt bei einem Wort aus deiner Geschichte. So passt das Bild immer zur Stimme.</p>
+  <div id="szenen"></div><button class="leise" id="szeneNeu" type="button">+ Szene</button>
+
+  <h2>3. Sound</h2>
+  <div id="klang" role="group" aria-label="Hintergrund"></div><div id="toene"></div><button class="leise" id="tonNeu" type="button" style="margin-top:14px">+ Geräusch bei einem Wort</button>
+  <div id="fehler" role="status"></div>
+  <div class="taten"><button class="haupt" id="speichern" type="button">Kopieren und in GitHub speichern</button><button id="kopieren" type="button">Nur kopieren</button></div>
+  <p class="klein">Es öffnet sich GitHub mit der neuen Datei <code id="name"></code>. Dort ins große Feld tippen, einfügen und auf <b>Commit changes</b>. Vorher musst du einmal einrichten.</p>
+  <div class="taten"><button class="leise" id="beispiel" type="button">Beispiel laden</button><button class="leise" id="leer" type="button">Leer anfangen</button></div>
+
+  <h2 id="einrichten">Einmal einrichten</h2>
+  <p>Du brauchst nur ein kostenloses GitHub-Konto. Öffne die Links im Browser, nicht in der GitHub-App.</p>
+  <div class="reihe"><label>Dein GitHub-Name<input id="konto" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="z. B. max-kino"></label><label>Name fürs Projekt<input id="repo" autocapitalize="off" autocomplete="off" spellcheck="false"></label></div>
+  <p class="klein" id="kontoFehlt">Trag deinen Namen ein, dann führen die Knöpfe direkt an die richtige Stelle. Er bleibt nur auf deinem Gerät.</p>
+  <ol>
+    <li><b>Projekt anlegen.</b> Lass es auf <b>Public</b>, nur dann ist das Rendern kostenlos. Schalte <b>Add README</b> ein und tippe auf <b>Create repository</b>.<br><a class="knopf" id="neuRepo" target="_blank" rel="noopener">Projekt anlegen</a></li>
+    <li><b>Die eine Datei einfügen.</b> Erst kopieren, dann öffnen, ins große Feld einfügen und auf <b>Commit changes</b>.<br><button id="flowKopieren" type="button">Datei kopieren</button> <a class="knopf aus" id="neuFlow" target="_blank" rel="noopener">Stelle öffnen</a></li>
+    <li><b>Ersten Film machen.</b> Auf <b>Run workflow</b> tippen, <code>zweimal</code> stehen lassen und auf den grünen Knopf. Beim ersten Mal holt sich dein Projekt den ganzen Baukasten.<br><a class="knopf aus" id="start" target="_blank" rel="noopener">Film starten</a></li>
+    <li><b>Film abholen.</b> Nach etwa 15 Minuten liegt <code>film.mp4</code> bereit. Laden, posten, fertig.<br><a class="knopf aus" id="fertig" target="_blank" rel="noopener">Fertige Filme</a></li>
+  </ol>
+  <p>Ab dann reicht: Film oben bauen, speichern und unter „Film starten“ den Namen eintragen, für deinen jetzigen Film also <code id="name2"></code>.</p>
+
+  <h2>Wenn du mehr willst</h2>
+  <details><summary>Bessere Stimme mit ElevenLabs</summary><p>Ohne Schlüssel spricht eine kostenlose Computerstimme von Microsoft. Mit eigenem ElevenLabs-Konto klingt es echter. Leg dort einen Schlüssel an und speichere ihn in deinem GitHub als Secret mit dem Namen <code>ELEVENLABS_API_KEY</code>. Im Gratis-Plan darfst du mit den Videos kein Geld verdienen.</p></details>
+  <details><summary>Automatisch posten mit Buffer</summary><p>Verbinde dein TikTok, Instagram oder YouTube mit einem eigenen Buffer-Konto. Speichere den Schlüssel als Secret <code>BUFFER_ACCESS_TOKEN</code> und den Namen deines Kontos als Variable <code>BUFFER_KONTO</code>. Dann beim Starten das Häkchen <b>posten</b> setzen. Die KI-Kennzeichnung ist immer an.</p></details>
+  <details><summary>Wo trage ich Schlüssel ein?</summary><p>In deinem GitHub-Projekt unter Settings, Secrets and variables, Actions. Schreib einen Schlüssel nie in eine Datei, einen Chat oder auf diese Seite, denn dein Projekt ist öffentlich.</p><a class="knopf aus" id="geheim" target="_blank" rel="noopener">Schlüssel eintragen</a></details>
+  <details><summary>Regeln, damit dein Konto sicher bleibt</summary><p>Nur eigene, erfundene Geschichten. Keine fremden Figuren, Texte oder Lieder. Höchstens ein Film pro Tag und Konto. Reichweite kann dir niemand versprechen.</p></details>
+  <a id="speichernLink" hidden></a>
+</main>
+<script type="module" src="werkstatt.js"></script>
+</body>
+</html>

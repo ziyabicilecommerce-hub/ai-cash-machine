@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><title>Kino</title>
+<style>@font-face{font-family:KinoSchrift;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%}html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
+<script type="module">
+import { leinwand } from './leinwand.js';
+window.starten = async (b, h, worte, name) => {
+  if (!/^[a-z0-9-]+$/.test(name)) throw new Error('Filmname');
+  const film = await (await fetch(`../filme/${name}.json`)).json(), { f, r } = await leinwand(b, h, worte, film); document.body.append(r.domElement);
+  window.bildJpeg = (t) => { f.bild(t); return r.domElement.toDataURL('image/jpeg', 0.94).slice(23); };
+  return { dauer: f.dauer, schnitt: f.schnitt, marken: f.marken, klang: f.klang, cover: f.cover };
+};
+window.bereit = true;
+</script>
