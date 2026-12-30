@@ -3,7 +3,6 @@ name: Kino-Baukasten Probe
 on:
   push:
     branches: [claude/softsware-230g7x]
-    paths: [".github/workflows/kino-baukasten-probe.yml"]
 
 permissions:
   contents: write
