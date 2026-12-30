@@ -13,6 +13,9 @@ on:
       - 'deutsch-arena/**'
       - 'luegen-detektor/**'
       - 'koran/**'
+      - 'kino-baukasten/**'
+      - 'scripts/kino-baukasten.mjs'
+      - 'automations/kino/*'
       - 'stimmen/**'
       - 'kiez-kart/**'
       - 'flitz-quaki/**'
@@ -139,6 +142,7 @@ jobs:
           cp -r stimmen _site/stimmen
           cp -r kiez-kart _site/kiez-kart
           cp -r flitz-quaki _site/flitz-quaki
+          node scripts/kino-baukasten.mjs _site/kino-baukasten
           mkdir -p _site/trading-bot-worker
           cp -r trading-bot-worker/lib _site/trading-bot-worker/lib
 
