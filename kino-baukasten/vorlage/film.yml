@@ -1,8 +1,11 @@
 name: 🎬 Film machen
 
 # Rendert eine Film-Datei aus dem Ordner "filme" als 3D-Kurzfilm (1080x1920). Kostenlos in einem öffentlichen Repository.
+# Startet von Hand oder von selbst, sobald eine neue oder geänderte Film-Datei hochgeladen wird (gepostet wird dabei nie).
 # Beim ersten Start holt sich der Workflow den Baukasten einmal und legt ihn hier im Repository ab.
 on:
+  push:
+    paths: ['filme/*.json']
   workflow_dispatch:
     inputs:
       film:
@@ -18,18 +21,21 @@ permissions:
   contents: write
 
 concurrency:
-  group: film-${{ inputs.film }}
+  group: film-${{ inputs.film || github.sha }}
 
 env:
-  FILM: ${{ inputs.film }}
   GH_TOKEN: ${{ github.token }}
 
 jobs:
   stimme:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      film: ${{ steps.wahl.outputs.film }}
+      kurz: ${{ steps.wahl.outputs.kurz }}
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - name: Baukasten holen (nur beim ersten Mal)
         run: |
           if [ ! -d kino ]; then
@@ -37,15 +43,35 @@ jobs:
             unzip -qn /tmp/baukasten.zip -d .
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add kino filme ANLEITUNG.md && git commit -qm "Kino-Baukasten eingerichtet" && git push -q
+            git add kino filme ANLEITUNG.md CLAUDE.md .gitignore && git commit -qm "Kino-Baukasten eingerichtet" && git push -q
           fi
-      - name: Film-Datei prüfen
+      - name: Welcher Film?
+        id: wahl
+        env:
+          WAHL: ${{ inputs.film }}
+          VORHER: ${{ github.event.before }}
+          STAMM: ${{ github.event.repository.default_branch }}
         run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then FILM="$WAHL"; else
+            git cat-file -e "$VORHER^{commit}" 2>/dev/null || VORHER=$(git merge-base "origin/$STAMM" HEAD)
+            FILM=$(git diff --name-only --diff-filter=AMR "$VORHER" HEAD -- filme | sed -n 's|^filme/\([^/]*\)\.json$|\1|p' | head -1)
+            [ -n "$FILM" ] || { echo "Keine neue Film-Datei, nichts zu tun." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; }
+          fi
           [[ "$FILM" =~ ^[a-z0-9-]+$ ]] || { echo "❌ Der Dateiname darf nur kleine Buchstaben, Zahlen und - enthalten."; exit 1; }
           [ -f "filme/$FILM.json" ] || { echo "❌ filme/$FILM.json gibt es nicht. Vorhanden: $(ls filme)"; exit 1; }
+          KURZ=$(sha256sum "filme/$FILM.json" | cut -c1-8)
+          if [ "$GITHUB_EVENT_NAME" = push ] && gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[].tag_name' | grep -q -- "^film-$FILM-.*-$KURZ$"; then
+            echo "$FILM ist schon fertig gerendert, siehe Releases." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          echo "FILM=$FILM" >> "$GITHUB_ENV"
+          { echo "film=$FILM"; echo "kurz=$KURZ"; } >> "$GITHUB_OUTPUT"
+      - name: Film-Datei prüfen
+        if: steps.wahl.outputs.film != ''
+        run: |
           node kino/pruefen.mjs "filme/$FILM.json" | tee -a "$GITHUB_STEP_SUMMARY"
           exit "${PIPESTATUS[0]}"
       - name: Stimme sprechen lassen
+        if: steps.wahl.outputs.film != ''
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_STIMME: ${{ vars.ELEVENLABS_STIMME }}
@@ -59,12 +85,16 @@ jobs:
           for i in 1 2 3; do .v/bin/python kino/stimme_gratis.py "filme/$FILM.json" stimme && exit 0; sleep $((i * 10)); done
           exit 1
       - uses: actions/upload-artifact@v4
+        if: steps.wahl.outputs.film != ''
         with: { name: stimme, path: stimme, retention-days: 3 }
 
   bilder:
     needs: stimme
+    if: needs.stimme.outputs.film != ''
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    env:
+      FILM: ${{ needs.stimme.outputs.film }}
     strategy:
       matrix:
         teil: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
@@ -86,9 +116,12 @@ jobs:
         with: { name: 'teil-${{ matrix.teil }}', path: teile, retention-days: 3 }
 
   schnitt:
-    needs: bilder
+    needs: [stimme, bilder]
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      FILM: ${{ needs.stimme.outputs.film }}
+      KURZ: ${{ needs.stimme.outputs.kurz }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: '${{ github.ref_name }}' }
@@ -105,12 +138,12 @@ jobs:
           ffmpeg -v error -y -ss "$(python3 -c "import json; print(json.load(open('roh/plan.json'))['cover'])")" -i out/film.mp4 -frames:v 1 -q:v 2 out/titelbild.jpg
       - name: Film ablegen
         run: |
-          TAG="film-$FILM-$(date -u +%Y%m%d-%H%M)"
+          TAG="film-$FILM-$(date -u +%Y%m%d-%H%M)-$KURZ"
           gh release create "$TAG" out/film.mp4 out/titelbild.jpg -R "$GITHUB_REPOSITORY" --title "🎬 $FILM" --notes "3D-Kurzfilm, mit KI-Stimme."
           echo "🎬 Fertig: https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG" | tee -a "$GITHUB_STEP_SUMMARY"
           echo "URL=https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/film.mp4" >> "$GITHUB_ENV"
       - name: Posten (nur wenn angehakt)
-        if: inputs.posten
+        if: github.event_name == 'workflow_dispatch' && inputs.posten
         env:
           BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
           BUFFER_KONTO: ${{ vars.BUFFER_KONTO }}

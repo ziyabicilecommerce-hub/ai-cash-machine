@@ -2,11 +2,13 @@
 
 Aus einer kleinen Datei wird ein 3D-Gruselfilm für TikTok, Reels und Shorts: mit Stimme, Untertiteln, Musik und Geräuschen.
 
-**Am einfachsten geht es mit der Werkstatt im Browser:** https://ziyabicilecommerce-hub.github.io/ai-cash-machine/kino-baukasten/
+**Mit Claude:** Öffne dieses Projekt in Claude Code und schreib: „Mach mir einen neuen Film.“ Claude liest dafür die Datei `CLAUDE.md`.
+
+**Oder selbst in der Werkstatt im Browser:** https://ziyabicilecommerce-hub.github.io/ai-cash-machine/kino-baukasten/
 
 1. Geschichte schreiben und Szenen auswählen, die Vorschau läuft sofort.
 2. Datei im Ordner `filme` speichern, zum Beispiel `filme/mein-film.json`.
-3. Unter **Actions** auf **🎬 Film machen**, dann **Run workflow**, und den Namen ohne `.json` eintragen.
+3. GitHub rendert den Film jetzt von selbst. Nochmal starten: **Actions**, **🎬 Film machen**, **Run workflow**.
 4. Nach etwa 15 Minuten liegt der Film unter **Releases**.
 
 ## Eigene Schlüssel (freiwillig)
