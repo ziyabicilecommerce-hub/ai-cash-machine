@@ -1,10 +1,19 @@
 {
- "stand": "2026-12-30T08:21:36.823Z",
+ "stand": "2026-12-30T08:24:40.998Z",
  "budget": 40,
  "push": {
   "thema": "reselling-radar-hattersheim"
  },
  "alarme": [
+  {
+   "schluessel": "drop:Kobe Air Force 1 Low Schuh (ältere Kinder):2026-12-30T08:23:00.000Z",
+   "art": "Drop",
+   "titel": "⏰ Drop gleich: Kobe Air Force 1 Low Schuh (ältere Kinder)",
+   "bild": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/9c030692-b442-4354-840b-5e6f044ef22a/air-force%C2%A01-low-protro-black-and-venom-green-iv4920-001-%C2%A0%E2%80%93-erscheinungsdatum.jpg",
+   "link": "https://www.nike.com/de/launch/t/air-force-1-low-protro-black-and-venom-green-snkrs",
+   "text": "Schwarz/Multi-Color · 104,99 € · Start 09:23 Uhr",
+   "zeit": "2026-12-30T08:24:40.998Z"
+  },
   {
    "schluessel": "drop:Nike Shox R419 x Corteiz Schuh (Herren):2026-12-30T08:00:00.000Z",
    "art": "Drop",
@@ -175,15 +184,6 @@
    "link": "https://www.cardmarket.com/de/Pokemon/Products/Search?searchString=Johnson",
    "text": "Kaufen ab 7,50 € · Ziel 15,33 € · +5,56 € nach Gebühren (ROI 74 %)",
    "zeit": "2026-12-29T10:05:04.188Z"
-  },
-  {
-   "schluessel": "deal:https://afew-store.com/products/air-jordan-wmns-11-retro-lt-british-tan-off-noir-metallic-silver",
-   "art": "Deal",
-   "titel": "💰 Deal: Magic: The Gathering Collector Booster für 219,99 €",
-   "bild": "https://cdn.shopify.com/s/files/1/2718/4356/files/air-jordan-wmns-11-retro-lt-british-tan-off-noir-metallic-silver-iz1800-200-footwear_20_3E_20sneaker.jpg?v=1798511654",
-   "link": "https://afew-store.com/products/air-jordan-wmns-11-retro-lt-british-tan-off-noir-metallic-silver",
-   "text": "afew-store.com · Air Jordan x Space Jam WMNS 11 Retro 'Magic Ball'\nVerkauf ca. 260–400 € → Gewinn ca. +72,01 € (ROI 33 %)\nGröße prüfen, vorher verkaufte Preise checken.",
-   "zeit": "2026-12-29T09:24:20.919Z"
   }
  ],
  "filial": {
@@ -237,17 +237,6 @@
    "kat": "Sneaker"
   },
   {
-   "titel": "Kobe Air Force 1 Low Schuh (ältere Kinder)",
-   "farbe": "Schwarz/Multi-Color",
-   "preis": 104.99,
-   "bild": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/9c030692-b442-4354-840b-5e6f044ef22a/air-force%C2%A01-low-protro-black-and-venom-green-iv4920-001-%C2%A0%E2%80%93-erscheinungsdatum.jpg",
-   "zeit": "2026-12-30T08:00:00.000Z",
-   "art": "LEO",
-   "link": "https://www.nike.com/de/launch/t/air-force-1-low-protro-black-and-venom-green-snkrs",
-   "marke": "Nike",
-   "kat": "Sneaker"
-  },
-  {
    "titel": "Nike Air Force 1 Low Protro Schuh (Herren)",
    "farbe": "Schwarz/Multi-Color",
    "preis": 149.99,
@@ -266,6 +255,17 @@
    "zeit": "2026-12-30T08:00:00.000Z",
    "art": "LEO",
    "link": "https://www.nike.com/de/launch/t/air-jordan-4-bin-23-wild-wild-west",
+   "marke": "Nike",
+   "kat": "Sneaker"
+  },
+  {
+   "titel": "Kobe Air Force 1 Low Schuh (ältere Kinder)",
+   "farbe": "Schwarz/Multi-Color",
+   "preis": 104.99,
+   "bild": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/9c030692-b442-4354-840b-5e6f044ef22a/air-force%C2%A01-low-protro-black-and-venom-green-iv4920-001-%C2%A0%E2%80%93-erscheinungsdatum.jpg",
+   "zeit": "2026-12-30T08:23:00.000Z",
+   "art": "",
+   "link": "https://www.nike.com/de/launch/t/air-force-1-low-protro-black-and-venom-green-snkrs",
    "marke": "Nike",
    "kat": "Sneaker"
   }
@@ -5158,6 +5158,10 @@
   "ware": [],
   "top": [
    {
+    "titel": "baurecht",
+    "menge": "100+"
+   },
+   {
     "titel": "leichnam",
     "menge": "200+"
    },
@@ -5167,11 +5171,11 @@
    },
    {
     "titel": "hagen",
-    "menge": "200+"
+    "menge": "500+"
    },
    {
     "titel": "cedric teuchert",
-    "menge": "200+"
+    "menge": "500+"
    },
    {
     "titel": "fc erzgebirge aue",
@@ -5182,20 +5186,16 @@
     "menge": "200+"
    },
    {
-    "titel": "stefano marino",
-    "menge": "500+"
-   },
-   {
     "titel": "kailum graves",
     "menge": "100+"
    },
    {
-    "titel": "emmendingen",
-    "menge": "100+"
+    "titel": "stefano marino",
+    "menge": "500+"
    },
    {
-    "titel": "polizeieinsatz",
-    "menge": "500+"
+    "titel": "emmendingen",
+    "menge": "100+"
    }
   ]
  },
