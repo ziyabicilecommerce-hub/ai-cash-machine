@@ -51,7 +51,7 @@ print(json.dumps(s.zuordnen('Er ruft: „Komm, Ali!“ – um 3 Uhr.', [('Er', .
 test('Das Paket ist vollständig, ohne eigene Filme, Konten oder Schlüssel', (t) => {
   if (spawnSync('zip', ['-v']).error) { t.skip('zip fehlt'); return; }
   const z = mkdtempSync(join(tmpdir(), 'kino-kit-')); bauen(z);
-  for (const f of ['kino-baukasten.zip', 'index.html', 'werkstatt.js', 'beispiel.jpg', 'film.yml', 'ANLEITUNG.md', 'filme/zweimal.json', 'kino/THREE-LICENSE.txt', 'kino/ARCHIVO-LIZENZ.txt', ...TECHNIK.map((x) => `kino/${x}`)]) assert.ok(existsSync(join(z, f)), f);
+  for (const f of ['kino-baukasten.zip', 'index.html', 'werkstatt.js', 'beispiel.jpg', 'film.yml', 'ANLEITUNG.md', 'CLAUDE.md', '.gitignore', 'kino/vorschau.mjs', 'filme/zweimal.json', 'kino/THREE-LICENSE.txt', 'kino/ARCHIVO-LIZENZ.txt', ...TECHNIK.map((x) => `kino/${x}`)]) assert.ok(existsSync(join(z, f)), f);
   assert.deepEqual(readdirSync(join(z, 'filme')), ['zweimal.json']); assert.ok(!existsSync(join(z, 'kino/film.js')) && !existsSync(join(z, 'kino/filme')) && !existsSync(join(z, 'kino/plan.json')));
   const alles = [...readdirSync(join(z, 'kino')).filter((f) => /\.(js|mjs|py|html)$/.test(f) && !f.startsWith('three')).map((f) => join(z, 'kino', f)), join(z, 'film.yml'), join(z, 'index.html'), join(z, 'werkstatt.js'), join(z, 'ANLEITUNG.md')].map((f) => readFileSync(f, 'utf8')).join('\n');
   assert.doesNotMatch(alles, /futureflow|zyx_7851|desk\.rebel|purivelle|giyuuu|6a[ce]\w{22}|sk_[a-z0-9]{20}/i);
@@ -61,6 +61,6 @@ test('Das Paket ist vollständig, ohne eigene Filme, Konten oder Schlüssel', (t
 
 test('Arbeitsablauf und Seite passen zusammen', () => {
   const y = readFileSync('kino-baukasten/vorlage/film.yml', 'utf8'), p = readFileSync('.github/workflows/jarvis-pages.yml', 'utf8'), h = readFileSync('kino-baukasten/index.html', 'utf8'), w = readFileSync('kino-baukasten/werkstatt.js', 'utf8');
-  assert.match(y, /if: inputs\.posten/); assert.match(y, /default: false/); assert.doesNotMatch(y, /run:[^\n]*\$\{\{ inputs/); assert.match(p, /node scripts\/kino-baukasten\.mjs _site\/kino-baukasten/); assert.match(p, /- 'kino-baukasten\/\*\*'/);
+  assert.match(y, /if: github\.event_name == 'workflow_dispatch' && inputs\.posten/); assert.match(y, /push:\n    paths: \['filme\/\*\.json'\]/); for (const f of ['CLAUDE.md', '.gitignore', 'ANLEITUNG.md']) assert.ok(y.includes(f), f); assert.match(y, /default: false/); assert.doesNotMatch(y, /run:[^\n]*\$\{\{ inputs/); assert.match(p, /node scripts\/kino-baukasten\.mjs _site\/kino-baukasten/); assert.match(p, /- 'kino-baukasten\/\*\*'/);
   for (const [, id] of w.matchAll(/\$\('#([a-zA-Z0-9]+)'\)/g)) assert.match(h, new RegExp(`id="${id}"`), id);
 });

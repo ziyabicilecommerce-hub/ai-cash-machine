@@ -17,7 +17,7 @@ export function bauen(ziel) {
   for (const [a, b] of [["'../..'", "'..'"], ['/automations/kino/film.html', '/kino/film.html'], ["|| 'das-letzte-fenster'", "|| 'zweimal'"], ["'.woff2': 'font/woff2'", "'.woff2': 'font/woff2', '.json': 'application/json'"]]) { if (r.split(a).length !== 2) throw new Error(`rendern.mjs hat sich geändert: ${a}`); r = r.replace(a, b); }
   writeFileSync(join(ziel, 'kino/rendern.mjs'), r);
   cpSync(join(quelle, 'vorlage'), ziel, { recursive: true });
-  execFileSync('zip', ['-qrX', 'kino-baukasten.zip', 'kino', 'filme', 'ANLEITUNG.md'], { cwd: ziel });
+  execFileSync('zip', ['-qrX', 'kino-baukasten.zip', 'kino', 'filme', 'ANLEITUNG.md', 'CLAUDE.md', '.gitignore'], { cwd: ziel });
   for (const f of ['index.html', 'werkstatt.js', 'beispiel.jpg']) cpSync(join(quelle, f), join(ziel, f));
 }
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) { bauen(resolve(process.argv[2] || '_site/kino-baukasten')); console.log('Kino-Baukasten gebaut'); }
