@@ -38,8 +38,8 @@ jobs:
         include:
           # 26.11. Strategie-Umbau (Wochenbericht): futureflowx3 war mit Ø 588 der stärkste Horror-Kanal - zurück zu Storys.
           # zyx_7851 (gedeckelt bei ~224) bekommt dafür die Serie "100 Tage KI-Firma" (serie-100-tage.yml).
-          - { nr: 0, konto: futureflowx3, kanal: 6ac7cb606a5c39ccb6535fab }
-          - { nr: 2, konto: futureflowxx, kanal: 6ac7ca226a5c39ccb65356a5 }
+          - { nr: 0, konto: futureflowx3, kanal: 6b35835dff36e1dda24b5933 }
+          - { nr: 2, konto: futureflowxx, kanal: 6b358788ff36e1dda24b8f54 }
     env:
       GH_TOKEN: ${{ github.token }}
       REPO: ${{ github.repository }}
@@ -86,6 +86,9 @@ jobs:
             GRUND=$(GITHUB_REPOSITORY="$REPO" node automations/lib/kinoPlan.mjs --pause "$KONTO" || true)
             if [ -n "$GRUND" ]; then echo "🎬 @$KONTO: $GRUND - alter Look setzt aus." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
           fi
+          # 31.12. (Nutzer: "nicht zu viel"): Post-Bremse - höchstens ein Video je Kanal in 20 Stunden, egal von welchem Bot
+          GRUND=$(node automations/lib/postbremse.mjs --frei "$KANAL")
+          if [ -n "$GRUND" ]; then echo "⏳ $GRUND" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
           # TikTok-Rettung (#116): Konten in Schonung posten nur das Abend-Video, bis sie Ø 50 Aufrufe schaffen
           if [ "${{ inputs.erzwingen }}" != "true" ]; then
             node automations/116-tiktok-rettung.mjs "$KONTO" > /tmp/rettung.txt; cat /tmp/rettung.txt
@@ -169,8 +172,12 @@ jobs:
           gh release create "$TAG" "out/$DATEI" out/cover.jpg -R "$REPO" --prerelease --title "Videobot Autopilot: $SLUG (@$KONTO)" \
             --notes "KI-generiertes Horror-Video (frei erfundene Geschichte)."
           URL="https://github.com/$REPO/releases/download/$TAG/$DATEI"
-          if node automations/schatten/posten.mjs out/folge.json "$URL" "$KANAL"; then
-            echo "✅ $SLUG auf @$KONTO gepostet: $URL" >> "$GITHUB_STEP_SUMMARY"
+          RC=0; AB_MIN=$(( ${{ matrix.nr }} * 17 )) node automations/schatten/posten.mjs out/folge.json "$URL" "$KANAL" || RC=$?
+          if [ $RC = 0 ]; then
+            echo "✅ $SLUG für @$KONTO in Buffer eingeplant: $URL" >> "$GITHUB_STEP_SUMMARY"
+          elif [ $RC = 3 ]; then
+            gh release delete "$TAG" -R "$REPO" --yes --cleanup-tag
+            echo "⏳ @$KONTO hatte heute schon ein Video - $SLUG kommt morgen." >> "$GITHUB_STEP_SUMMARY"
           else
             gh release delete "$TAG" -R "$REPO" --yes --cleanup-tag
             echo "❌ $SLUG nicht gepostet - kommt morgen nochmal." >> "$GITHUB_STEP_SUMMARY"

@@ -57,6 +57,7 @@ async function main() {
   // Jedes Video gehört zu einem Konto (Name steht im Video): es kommt auf genau diesen TikTok-Kanal.
   // Bis zu BUFFER_JE_KANAL Videos pro Konto und Lauf (mehr Posts = mehr Chancen auf einen Viral-Treffer).
   const plan = zuordnen(neu, kanaele, { jeKanal: Number(env('BUFFER_JE_KANAL', '2')) || 2 });
+  if (!plan.length) { console.log('[101-buffer-poster] kein Kanal für diese Videos (alle Konten sind jetzt Horror-Kanäle) - nichts gepostet.'); return; }
   // Feste Prime-Time-Uhrzeiten (BUFFER_ZEITEN, deutsche Zeit) statt "sofort" - GitHub startet Läufe oft Stunden zu spät.
   // Schon geplante Posts werden ausgelassen, damit sich nichts überschneidet.
   let belegt = [];

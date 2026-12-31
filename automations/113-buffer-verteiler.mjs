@@ -6,6 +6,7 @@
 // Zwei Schritte (dazwischen rendert der Workflow das Horror-Video):
 //   node 113-buffer-verteiler.mjs --vorbereiten -> out/verteiler-plan.json (+ out/folge-<kanal>.json je Horror-Kanal)
 //   node 113-buffer-verteiler.mjs --posten      -> postet laut Plan, Video-Links aus out/horror-urls.json
+import { ladePosts, naechsterPlatz } from './lib/postbremse.mjs';
 import { readFileSync, writeFileSync, mkdirSync, appendFileSync } from 'node:fs';
 import { API, POST_MUTATION } from './lib/bufferPoster.mjs';
 import { KANAELE, TIKTOK, ZIEL_PRO_TAG, passend, naechstes, postenJetzt, beitrag, heuteBerlin, zaehlen, zaehlenMitStand, storyEingabe, abVariante, abGewichte, abGewichteAufrufe, AB_FEATURES, abSchluessel, sprachAnteil, formatWerte, guteStunde } from './lib/bufferVerteiler.mjs';
@@ -21,6 +22,7 @@ import { kinoPause } from './lib/kinoPlan.mjs';
 const TOKEN = (process.env.BUFFER_ACCESS_TOKEN || '').trim();
 const STAND = 'buffer-verteiler/stand.json';
 const PLAN = 'out/verteiler-plan.json';
+const KURZ_STORIES = false;  // 31.12. (Nutzer: "nicht zu viel"): die zusätzlichen 2-Satz-Stories sind aus
 const VARIANTEN = 'buffer-verteiler/varianten.json';  // A/B-Test: welches Video hatte welche Features
 const json = (p, d) => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch { return d; } };
 const bericht = (z) => { console.log(z); if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${z}\n`); };
@@ -95,6 +97,7 @@ async function ytRemake(gepostet) {
 
 async function vorbereiten() {
   const posts = await postsHeute([...KANAELE, ...TIKTOK].map((k) => k.id));
+  const letzte = await ladePosts(TOKEN);  // Post-Bremse: höchstens ein Video je Kanal in 20 Stunden
   const videos = json('video-feed/videos.json', { videos: [] }).videos || [];
   const stand = json(STAND, {});
   const plan = [], horrorKanaele = [];
@@ -116,6 +119,8 @@ async function vorbereiten() {
   for (const k of guteStunde(stundeJetzt) ? KANAELE : []) {
     const { heute, letzter } = zaehlenMitStand(zaehlen(posts, k.id), stand[k.id], heuteBerlin());
     if (!postenJetzt(heute, letzter, Date.now(), { ziel: k.ziel ?? ZIEL_PRO_TAG })) { bericht(`- ${k.name}: heute ${heute} Posts - jetzt nicht (Abstand/Ziel)`); continue; }
+    const platz = naechsterPlatz([...letzte, ...(letzter ? [{ channelId: k.id, sentAt: letzter }] : [])], k.id);
+    if (!platz.ok) { bericht(`- ⏳ ${platz.grund}`); continue; }
     const film = await kinoPause(k.name);  // 28.12.: 3D-Filme haben Vorrang vor den alten Videos
     if (film) { bericht(`- 🎬 ${k.name}: ${film} - alter Look setzt aus`); continue; }
     // Mix-Kanal: diesmal Deutsch oder Englisch (Sprach-Test)
@@ -166,7 +171,7 @@ async function vorbereiten() {
       horrorKanaele.push(k.id);
       // Instagram (Deutsch): einmal am Tag zwei Story-Kacheln mit einer 2-Satz-Gruselgeschichte vor dem "Neues Video"-Hinweis
       let kurz = null;
-      if (k.dienst === 'instagram' && quelle === 'horror' && !kurzHeuteSchon(stand[k.id], heuteBerlin())) {
+      if (KURZ_STORIES && k.dienst === 'instagram' && quelle === 'horror' && !kurzHeuteSchon(stand[k.id], heuteBerlin())) {
         const g = naechsterKurzHorror([...Object.values(stand).flatMap((x) => Object.keys(x || {})), ...plan.map((x) => x.kurz).filter(Boolean)]);
         if (g) { kurz = `kurz:${slug(g.titel)}`; writeFileSync(`out/kurz-${k.id}.json`, JSON.stringify(g)); }
       }
@@ -199,8 +204,11 @@ async function posten() {
   const urls = json('out/horror-urls.json', {});
   const stand = json(STAND, {});
   const varianten = json(VARIANTEN, {});
+  const letzte = plan.length ? await ladePosts(TOKEN) : [];
   for (const p of plan) {
     const k = KANAELE.find((x) => x.id === p.kanal);
+    const platz = naechsterPlatz(letzte, k.id);
+    if (!platz.ok) { bericht(`- ⏳ ${platz.grund}`); continue; }
     let v = p.video;
     if (p.horror) {
       const horrorUrl = urls[k.id];
@@ -212,13 +220,15 @@ async function posten() {
     try {
       // Horror: Titelbild = Bild bei 0,35 s (Hook steht schon da) - so sieht das Profil einheitlich aus
       const video = p.horror ? { url: v.url, metadata: { thumbnailOffset: 350 } } : { url: v.url };
-      const d = await gql(POST_MUTATION, { input: { channelId: k.id, text, schedulingType: 'automatic', mode: 'shareNow', assets: [{ video }], metadata } });
+      const d = await gql(POST_MUTATION, { input: { channelId: k.id, text, schedulingType: 'automatic', mode: 'customScheduled', dueAt: platz.dueAt, assets: [{ video }], metadata } });
       const r = d.createPost;
       if (r.__typename !== 'PostActionSuccess') throw new Error(r.message || r.__typename);
-      (stand[k.id] ||= {})[p.schluessel] = new Date().toISOString();
+      if (r.post?.status === 'error') throw new Error('von Buffer abgelehnt');
+      letzte.push({ channelId: k.id, dueAt: platz.dueAt, status: 'scheduled' });
+      (stand[k.id] ||= {})[p.schluessel] = platz.dueAt;
       if (p.variante) varianten[abSchluessel(p.hook)] = { kanal: k.name, zeit: new Date().toISOString(), ...p.variante };
       const ab = (p.quelle === 'horror-en' && k.quelle === 'horror-mix' ? ' [EN]' : p.quelle === 'horror' && k.quelle === 'horror-mix' ? ' [DE]' : '') + (p.variante ? ` [ohne: ${Object.entries(p.variante).filter(([, an]) => !an).map(([f]) => f).join(', ') || '–'}]` : '');
-      bericht(`- ✅ ${k.name}: „${String(p.titel).slice(0, 60)}“${p.herkunft ? ` (${p.herkunft})` : ''}${ab} gepostet (heute dann ${p.heute + 1})`);
+      bericht(`- ✅ ${k.name}: „${String(p.titel).slice(0, 60)}“${p.herkunft ? ` (${p.herkunft})` : ''}${ab} eingeplant für ${platz.dueAt}`);
       const k1 = urls[`${k.id}_kachel1`], k2 = urls[`${k.id}_kachel2v`] || urls[`${k.id}_kachel2`];  // Video-Kachel bevorzugt
       if (p.kurz && /^https:\/\//.test(k1 || '') && /^https:\/\//.test(k2 || '')) {
         try {  // 2-Satz-Horror: Satz 1, dann Satz 2 mit Frage - danach folgt die Story zum neuen Reel
@@ -235,7 +245,7 @@ async function posten() {
       const cover = urls[`${k.id}_cover`];
       if (p.horror && k.dienst === 'instagram' && /^https:\/\//.test(cover || '')) {
         try {  // Story ist nur ein Anstoß - schlägt sie fehl, bleibt das Reel trotzdem
-          const st = (await gql(POST_MUTATION, { input: storyEingabe(k.id, cover, (p.quelle || k.quelle) === 'horror-en') })).createPost;
+          const st = (await gql(POST_MUTATION, { input: { ...storyEingabe(k.id, cover, (p.quelle || k.quelle) === 'horror-en'), mode: 'customScheduled', dueAt: new Date(Date.parse(platz.dueAt) + 15 * 60000).toISOString().replace('.000Z', 'Z') } })).createPost;
           bericht(st.__typename === 'PostActionSuccess' ? `  - 📲 Story dazu gepostet` : `  - ⚠️ Story nicht gepostet: ${st.message || st.__typename}`);
         } catch (e) { bericht(`  - ⚠️ Story nicht gepostet: ${String(e.message).slice(0, 150)}`); }
       }

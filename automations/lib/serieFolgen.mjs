@@ -9,13 +9,13 @@ export const POST_ZEIT = '18:30';   // deutsche Zeit, abends ist auf TikTok am m
 // Buffer-Kanal-ID als Repo-Variable SERIE_TIKTOK_KANAL eintragen - dann postet die Serie nur noch dort.
 // 26.11. Strategie-Umbau (Wochenbericht): futureflowx3 war mit Ø 588 der stärkste Horror-Kanal, die Serie holte dort ~200,
 // auf YouTube nur 2-20. Deshalb läuft die Serie jetzt auf zyx_7851 (gedeckelt bei ~224) und nicht mehr auf YouTube.
-export const STANDARD_TIKTOK = '6ac7cae66a5c39ccb6535c40';
+export const STANDARD_TIKTOK = '6b358848ff36e1dda24b9892';
 const TIKTOK_KANAL = /^[a-f\d]{24}$/.test(process.env.SERIE_TIKTOK_KANAL || '') ? process.env.SERIE_TIKTOK_KANAL : STANDARD_TIKTOK;
 export const KANAELE = [
   { id: TIKTOK_KANAL, name: TIKTOK_KANAL === STANDARD_TIKTOK ? 'zyx_7851' : 'serie-tiktok', dienst: 'tiktok', sprache: 'de' },
 ];
 // Englische Fassung bleibt im Code (serieFolgenEn.mjs) - für einen späteren eigenen englischen Kanal
-export const YOUTUBE_EN = { id: '6ae8f39ae29c69a1713e3f33', name: 'giyuuu sama', dienst: 'youtube', sprache: 'en' };
+export const YOUTUBE_EN = { id: '6b35b979ff36e1dda24f9faf', name: 'giyuuu sama', dienst: 'youtube', sprache: 'en' };
 
 const berlinDatum = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin' }).format(d);
 

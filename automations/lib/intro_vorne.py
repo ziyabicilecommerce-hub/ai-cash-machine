@@ -12,9 +12,9 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 ORDNER = os.path.join(REPO, 'docs', 'intro')
 MAX_SEK = 3.5
 # Buffer-Kanal-IDs -> Kontoname (der Verteiler kennt nur die IDs)
-NAMEN = {'6ac7cb606a5c39ccb6535fab': 'futureflowx3', '6ac7cae66a5c39ccb6535c40': 'zyx_7851',
-         '6ac7ca226a5c39ccb65356a5': 'futureflowxx', '6ae8f441e29c69a1713e44f3': 'desk.rebel',
-         '6ae8f3dbe29c69a1713e416a': 'purivelle.785', '6ae8f39ae29c69a1713e3f33': 'giyuuu-sama'}
+NAMEN = {'6b35835dff36e1dda24b5933': 'futureflowx3', '6b358848ff36e1dda24b9892': 'zyx_7851',
+         '6b358788ff36e1dda24b8f54': 'futureflowxx', '6b35b313ff36e1dda24f40d7': 'desk.rebel',
+         '6b35b3cdff36e1dda24f47b8': 'purivelle.785', '6b35b979ff36e1dda24f9faf': 'giyuuu-sama'}
 
 
 def clip_fuer(schluessel):

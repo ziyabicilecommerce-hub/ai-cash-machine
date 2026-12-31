@@ -66,6 +66,8 @@ jobs:
             echo "Tag ${{ steps.folge.outputs.tag }} ist schon draußen ($TAG) - nichts zu tun." | tee -a "$GITHUB_STEP_SUMMARY"
             echo "weiter=nein" >> "$GITHUB_OUTPUT"
           else
+            GRUND=""; [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || GRUND=$(node automations/119-serie-tag.mjs --frei)
+            if [ -n "$GRUND" ]; then echo "⏳ $GRUND" | tee -a "$GITHUB_STEP_SUMMARY"; echo "weiter=nein" >> "$GITHUB_OUTPUT"; exit 0; fi
             echo "weiter=ja" >> "$GITHUB_OUTPUT"
           fi
       # Ersatz-Stimme (Piper, offline), falls die Microsoft-Stimme einmal nicht erreichbar ist

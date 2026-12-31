@@ -1,6 +1,7 @@
 // Ideen-Labor (#118): läuft jeden Tag. Liest die Zahlen aller Horror-Kanäle (TikTok, Instagram, YouTube), sucht die
 // Fehler, und wechselt nach 2 Tagen die Idee eines Kanals, wenn sie nicht besser als normal läuft (Jackpot = bleibt).
 // Stand: automations-dashboard/tiktok/ideen.json (die Video-Bots lesen daraus die laufende Idee je Kanal).
+import { schluesselFuer } from './lib/kanaele.mjs';
 import { readFileSync, writeFileSync, appendFileSync } from 'node:fs';
 import { IDEEN, KANAELE, tagAuswerten, ausBuffer, zusammenfuehren } from './lib/ideenLabor.mjs';
 import { API } from './lib/bufferPoster.mjs';
@@ -20,7 +21,7 @@ async function frischAusBuffer() {
   try {
     const orgId = (await gql('{ account { organizations { id } } }')).account.organizations[0]?.id;
     const { channels } = await gql('query($i: ChannelsInput!) { channels(input: $i) { id name service } }', { i: { organizationId: orgId } });
-    const kanaele = channels.filter((c) => ['tiktok', 'instagram', 'youtube'].includes(c.service));
+    const kanaele = channels.filter((c) => ['tiktok', 'instagram', 'youtube'].includes(c.service)).map((c) => ({ ...c, name: schluesselFuer(c.id, c.name) }));
     const posts = [];
     let after = null;
     for (let seite = 0; seite < 6; seite++) {

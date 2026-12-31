@@ -1,5 +1,6 @@
 // TikTok-Viral-Zentrale (#103): holt TikTok-Posts samt Zahlen aus Buffer und schreibt die Daten fürs Dashboard
 // (automations-dashboard/tiktok/daten.json). Braucht BUFFER_ACCESS_TOKEN.
+import { schluesselFuer } from './lib/kanaele.mjs';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { API } from './lib/bufferPoster.mjs';
 import { nischenAus, STANDARD_NISCHEN } from './lib/faktenKonten.mjs';
@@ -23,7 +24,7 @@ async function main() {
   const orgId = env('BUFFER_ORGANISATION') || konto.account.organizations[0]?.id;
   const { channels } = await gql('query($i: ChannelsInput!) { channels(input: $i) { id name service } }', { i: { organizationId: orgId } });
   // alle Video-Kanäle: TikTok, Instagram (Reels) und YouTube (Shorts) - so sieht das Viral-Labor, was wo zieht
-  const kanaele = channels.filter((c) => ['tiktok', 'instagram', 'youtube'].includes(c.service)).map(({ id, name, service }) => ({ id, name, dienst: service }));
+  const kanaele = channels.filter((c) => ['tiktok', 'instagram', 'youtube'].includes(c.service)).map(({ id, name, service }) => ({ id, name: schluesselFuer(id, name), dienst: service }));
   const seit = new Date(Date.now() - 30 * 86400000).toISOString();
   const posts = [];
   let after = null;
