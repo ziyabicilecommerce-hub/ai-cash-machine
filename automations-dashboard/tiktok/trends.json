@@ -1,23 +1,22 @@
 {
- "stand": "2026-12-30T10:34:44.866Z",
+ "stand": "2026-12-31T10:33:32.421Z",
  "themen": [
   {
    "thema": "Nebel auf der Landstraße",
    "quelle": "wikipedia",
-   "anstieg": 1.82,
+   "anstieg": 1.65,
    "inspiration": ""
   },
   {
    "thema": "Leeres Einkaufszentrum um 3 Uhr nachts",
    "quelle": "wikipedia",
-   "anstieg": 1.26,
+   "anstieg": 1.24,
    "inspiration": ""
   },
   {
-   "thema": "Derselbe Anruf jede Nacht um 3:12 Uhr",
-   "quelle": "wikipedia",
-   "anstieg": 1.21,
-   "inspiration": ""
+   "thema": "Adventskalender mit einem Türchen zu viel",
+   "inspiration": "",
+   "quelle": "saison"
   }
  ],
  "radar": {
@@ -25,67 +24,67 @@
    {
     "name": "Nebel",
     "thema": "Nebel auf der Landstraße",
-    "anstieg": 1.82,
-    "proTag": 697
+    "anstieg": 1.65,
+    "proTag": 667
    },
    {
     "name": "Liminal Spaces",
     "thema": "Leeres Einkaufszentrum um 3 Uhr nachts",
-    "anstieg": 1.26,
-    "proTag": 406
-   },
-   {
-    "name": "Zeitschleife",
-    "thema": "Derselbe Anruf jede Nacht um 3:12 Uhr",
-    "anstieg": 1.21,
-    "proTag": 232
+    "anstieg": 1.24,
+    "proTag": 407
    },
    {
     "name": "Polarlicht",
     "thema": "Polarlicht über Deutschland - und etwas darin",
-    "anstieg": 1.2,
-    "proTag": 3029
+    "anstieg": 1.19,
+    "proTag": 3057
    },
    {
     "name": "Backrooms",
     "thema": "Endlose gelbe Flure hinter einer normalen Tür",
-    "anstieg": 1.19,
-    "proTag": 4627
+    "anstieg": 1.13,
+    "proTag": 4461
    },
    {
-    "name": "Ouija",
-    "thema": "Das Brett bewegt sich ohne Finger",
-    "anstieg": 1.15,
-    "proTag": 767
-   },
-   {
-    "name": "Wendigo",
-    "thema": "Hunger im verschneiten Wald",
-    "anstieg": 1.15,
-    "proTag": 1962
+    "name": "Schattenmenschen",
+    "thema": "Ein Schatten ohne Menschen dazu",
+    "anstieg": 1.13,
+    "proTag": 442
    },
    {
     "name": "SCP",
     "thema": "Ein Gegenstand, den man nicht ansehen darf",
-    "anstieg": 1.15,
-    "proTag": 1961
-   },
-   {
-    "name": "Black-eyed Children",
-    "thema": "Zwei Kinder wollen nachts rein",
-    "anstieg": 1.14,
-    "proTag": 215
+    "anstieg": 1.13,
+    "proTag": 1944
    },
    {
     "name": "Schlafparalyse",
     "thema": "Schlafparalyse: jemand sitzt nachts auf meiner Brust",
-    "anstieg": 1.13,
-    "proTag": 981
+    "anstieg": 1.12,
+    "proTag": 983
+   },
+   {
+    "name": "Klartraum",
+    "thema": "Ich wache auf - im Traum",
+    "anstieg": 1.11,
+    "proTag": 633
+   },
+   {
+    "name": "Creepypasta",
+    "thema": "Eine Gruselgeschichte aus dem Internet wird wahr",
+    "anstieg": 1.1,
+    "proTag": 1802
+   },
+   {
+    "name": "Exorzismus",
+    "thema": "Eine Stimme, die nicht zu meinem Mund passt",
+    "anstieg": 1.1,
+    "proTag": 465
    }
   ],
   "himmel": {
    "vollmond": false,
-   "kp": 3.33,
+   "kp": 2.33,
    "polarlicht": false,
    "nasa": ""
   },
@@ -95,28 +94,28 @@
    "en": []
   },
   "trendsDE": [
-   "nick woltemade",
-   "könig charles iii.",
-   "bvb news",
-   "digitale brieftasche",
-   "stefan effenberg",
-   "welpe",
-   "carlo masala",
-   "31. dezember",
-   "dave ramsey",
-   "femizid"
+   "alexandra palace",
+   "steuerreform",
+   "fabian reese",
+   "boston celtics",
+   "türkei",
+   "lichtblick",
+   "dinner for one heute",
+   "brüninghoff gmbh &amp; co. kg",
+   "trump",
+   "national hockey league"
   ],
   "trendsUS": [
-   "dina ruiz",
-   "snowfall",
-   "princess kate",
-   "furious",
-   "brisbane bullets",
-   "jena sims",
-   "defense rankings week 17",
-   "南大碎尸案",
-   "ronda rousey",
-   "blueface"
+   "marvel rivals",
+   "harlem karen",
+   "china invades taiwan",
+   "new zealand breakers",
+   "ubisoft",
+   "malam tahun baru",
+   "kids soccer",
+   "youth soccer",
+   "石油",
+   "score"
   ],
   "welt": [
    {
@@ -125,80 +124,75 @@
     "horror": [
      {
       "name": "Liminal Spaces",
-      "anstieg": 7.44,
-      "proTag": 205
+      "anstieg": 1.9,
+      "proTag": 96
      },
      {
-      "name": "Klartraum",
+      "name": "Doppelgänger",
+      "anstieg": 1.41,
+      "proTag": 21
+     },
+     {
+      "name": "Nebel",
+      "anstieg": 1.4,
+      "proTag": 28
+     },
+     {
+      "name": "Polarlicht",
+      "anstieg": 1.15,
+      "proTag": 105
+     },
+     {
+      "name": "Geister",
       "anstieg": 1.1,
-      "proTag": 25
-     },
-     {
-      "name": "Backrooms",
-      "anstieg": 1.09,
-      "proTag": 108
-     },
-     {
-      "name": "Schlafparalyse",
-      "anstieg": 1.05,
-      "proTag": 88
-     },
-     {
-      "name": "Uncanny Valley",
-      "anstieg": 1.03,
-      "proTag": 73
+      "proTag": 46
      }
     ],
     "trends": [
-     "2026总书记治国理政的难忘瞬间",
-     "2027年员工工资发放时间规定",
-     "美团外卖、淘宝闪购、京东外卖被约谈",
-     "2026刷屏海外的“China+”",
-     "福建省纪委原书记魏晓奎被查"
+     "新年贺词里的中国",
+     "习近平将发表二〇二七年新年贺词",
+     "跨年晚会节目单",
+     "中国人的文化生活蒸蒸日上",
+     "国防部：藏南地区是中国领土"
     ],
     "quelle": [
      "wikipedia-zh",
      "baidu"
     ],
-    "gemessen": 10
+    "gemessen": 13
    },
    {
     "name": "Indien",
     "flagge": "🇮🇳",
     "horror": [
      {
+      "name": "Exorzismus",
+      "anstieg": 1.63,
+      "proTag": 7
+     },
+     {
       "name": "Nebel",
-      "anstieg": 1.34,
-      "proTag": 13
+      "anstieg": 1.23,
+      "proTag": 12
      },
      {
       "name": "Geister",
-      "anstieg": 1.32,
-      "proTag": 41
-     },
-     {
-      "name": "Exorzismus",
-      "anstieg": 1.22,
-      "proTag": 5
-     },
-     {
-      "name": "Polarlicht",
-      "anstieg": 0.72,
-      "proTag": 5
+      "anstieg": 1.19,
+      "proTag": 38
      }
     ],
     "trends": [
-     "yes bank news",
-     "புருஷன்",
-     "अनिल अग्रवाल",
-     "dl84",
-     "dilip cherian"
+     "मुद्रा",
+     "haryana governor",
+     "બીબીસી",
+     "stock market holidays 2027",
+     "हैप्पी न्यू ईयर 2027"
     ],
     "quelle": [
      "wikipedia-hi",
      "google-trends"
     ],
-    "gemessen": 4
+    "gemessen": 3
    },
    {
     "name": "Tokio",
@@ -206,36 +200,36 @@
     "horror": [
      {
       "name": "Klartraum",
-      "anstieg": 2.93,
-      "proTag": 243
-     },
-     {
-      "name": "Polarlicht",
-      "anstieg": 2.21,
-      "proTag": 445
+      "anstieg": 3.83,
+      "proTag": 315
      },
      {
       "name": "Slender Man",
-      "anstieg": 1.57,
-      "proTag": 65
+      "anstieg": 1.73,
+      "proTag": 73
      },
      {
-      "name": "Zeitschleife",
-      "anstieg": 1.46,
-      "proTag": 46
+      "name": "Polarlicht",
+      "anstieg": 1.73,
+      "proTag": 384
      },
      {
       "name": "Schattenmenschen",
-      "anstieg": 1.22,
-      "proTag": 23
+      "anstieg": 1.44,
+      "proTag": 26
+     },
+     {
+      "name": "Ouija",
+      "anstieg": 1.14,
+      "proTag": 41
      }
     ],
     "trends": [
-     "安住アナ",
-     "トルコ",
-     "レコ大 最優秀賞",
-     "戸崎圭太",
-     "vivant 興行 収入"
+     "芦田愛菜",
+     "坂本九",
+     "yoasobi 紅白",
+     "ちゃんみな 紅白",
+     "半沢直樹"
     ],
     "quelle": [
      "wikipedia-ja",
@@ -248,37 +242,37 @@
     "flagge": "🇫🇷",
     "horror": [
      {
-      "name": "Exorzismus",
-      "anstieg": 1.68,
-      "proTag": 52
-     },
-     {
       "name": "Mothman",
-      "anstieg": 1.49,
-      "proTag": 33
+      "anstieg": 1.31,
+      "proTag": 29
      },
      {
-      "name": "Moderne Sagen",
-      "anstieg": 1.32,
-      "proTag": 33
+      "name": "Polarlicht",
+      "anstieg": 1.22,
+      "proTag": 181
      },
      {
-      "name": "Friedhof",
-      "anstieg": 1.27,
-      "proTag": 38
+      "name": "Bloody Mary",
+      "anstieg": 1.19,
+      "proTag": 23
      },
      {
       "name": "Backrooms",
-      "anstieg": 1.23,
-      "proTag": 175
+      "anstieg": 1.11,
+      "proTag": 161
+     },
+     {
+      "name": "Skinwalker",
+      "anstieg": 1.06,
+      "proTag": 48
      }
     ],
     "trends": [
-     "épargne",
-     "nagui",
-     "s-400",
-     "abattoir",
-     "eliesse ben seghir"
+     "american airlines",
+     "ian brossat",
+     "grégory lorenzi",
+     "qui est meghan markle",
+     "battue"
     ],
     "quelle": [
      "wikipedia-fr",
@@ -292,36 +286,36 @@
     "horror": [
      {
       "name": "Nebel",
-      "anstieg": 2.08,
-      "proTag": 652
+      "anstieg": 1.87,
+      "proTag": 628
      },
      {
       "name": "Liminal Spaces",
       "anstieg": 1.26,
-      "proTag": 370
+      "proTag": 374
      },
      {
       "name": "Polarlicht",
-      "anstieg": 1.2,
-      "proTag": 2654
+      "anstieg": 1.18,
+      "proTag": 2661
      },
      {
-      "name": "Backrooms",
-      "anstieg": 1.19,
-      "proTag": 4618
+      "name": "Schlafparalyse",
+      "anstieg": 1.15,
+      "proTag": 903
      },
      {
-      "name": "Zeitschleife",
-      "anstieg": 1.17,
-      "proTag": 208
+      "name": "Exorzismus",
+      "anstieg": 1.14,
+      "proTag": 360
      }
     ],
     "trends": [
-     "gas prices",
-     "wendy&apos;s",
-     "tom holland",
-     "jean grey mcu age confirmed",
-     "ella purnell"
+     "lottery",
+     "houston rockets vs golden state warriors",
+     "white",
+     "nba standings",
+     "when is new years"
     ],
     "quelle": [
      "wikipedia-en",
@@ -332,6 +326,14 @@
   ],
   "weltweit": [
    {
+    "name": "Nebel",
+    "wo": [
+     "China",
+     "Indien",
+     "New York"
+    ]
+   },
+   {
     "name": "Liminal Spaces",
     "wo": [
      "China",
@@ -339,28 +341,20 @@
     ]
    },
    {
-    "name": "Nebel",
+    "name": "Polarlicht",
     "wo": [
-     "Indien",
-     "New York"
-    ]
-   },
-   {
-    "name": "Exorzismus",
-    "wo": [
-     "Indien",
+     "Tokio",
      "Paris"
     ]
    },
    {
-    "name": "Polarlicht",
+    "name": "Doppelgänger",
     "wo": [
-     "Tokio",
-     "New York"
+     "China"
     ]
    },
    {
-    "name": "Geister",
+    "name": "Exorzismus",
     "wo": [
      "Indien"
     ]
@@ -378,12 +372,6 @@
     ]
    },
    {
-    "name": "Zeitschleife",
-    "wo": [
-     "Tokio"
-    ]
-   },
-   {
     "name": "Schattenmenschen",
     "wo": [
      "Tokio"
@@ -391,24 +379,6 @@
    },
    {
     "name": "Mothman",
-    "wo": [
-     "Paris"
-    ]
-   },
-   {
-    "name": "Moderne Sagen",
-    "wo": [
-     "Paris"
-    ]
-   },
-   {
-    "name": "Friedhof",
-    "wo": [
-     "Paris"
-    ]
-   },
-   {
-    "name": "Backrooms",
     "wo": [
      "Paris"
     ]
