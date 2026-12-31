@@ -68,7 +68,24 @@ def leier(d):
     return filt(x[:int(d * R)], 'band', [300, 3400]) * .040
 
 
-BETT = {'leier': leier, 'motor': motor, 'regen': regen, 'brumm': brumm, 'leere': leere, 'funk': funkrauschen, 'wind': wind, 'wasser': wasser, 'grillen': grillen}
+def feuerwerk(d):
+    """Fernes Silvester: viele dumpfe Schlaege und Knistern, ungleichmaessig verteilt"""
+    x = np.zeros(int((d + 2) * R))
+    for a in np.sort(Z.uniform(0, d, int(d * 5))):
+        l = Z.uniform(.35, .9)
+        k = (filt(rausch(l), 'low', Z.uniform(140, 420)) * 1.6 + filt(rausch(l), 'band', [1800, 6000]) * .10 * (Z.random(int(l * R)) < .02) * 5) * huelle(l, .006, Z.uniform(.08, .22)) * Z.uniform(.15, 1)
+        x[int(a * R):int(a * R) + len(k)] += k
+    return x[:int(d * R)] * .30
+
+
+def wunderkerze(d):
+    """Zischen und Prasseln direkt vor dem Gesicht"""
+    funken = np.zeros(int(d * R))
+    funken[Z.integers(0, len(funken) - 9, int(d * 90))] = Z.uniform(.2, 1, int(d * 90))
+    return filt(rausch(d), 'high', 4200) * .040 * langsam(d, .12, .5, 1) + filt(funken, 'band', [2200, 9000]) * 1.3
+
+
+BETT = {'feuerwerk': feuerwerk, 'wunderkerze': wunderkerze, 'leier': leier, 'motor': motor, 'regen': regen, 'brumm': brumm, 'leere': leere, 'funk': funkrauschen, 'wind': wind, 'wasser': wasser, 'grillen': grillen}
 
 
 def ton_kurz(f, s, ab):
@@ -124,7 +141,22 @@ def klopf():
     return einschlag(64, 1.1) * .8 + rohr + filt(rausch(1.1), 'band', [500, 2600]) * np.exp(-t / .012) * .8
 
 
+def rakete():
+    """Pfeifend nach oben, wird leiser und duenner"""
+    t = zeit(1.0)
+    ph = 2 * np.pi * np.cumsum(900 + 1500 * (t / 1.0) ** .7 + 40 * np.sin(2 * np.pi * 31 * t)) / R
+    return (np.sin(ph) * .35 + filt(rausch(1.0), 'high', 2600)) * huelle(1.0, .03, .38)
+
+
+def knall():
+    """Rakete platzt: Druck, dann Knistern, das herunterrieselt"""
+    t = zeit(1.8)
+    riesel = filt(rausch(1.8) * (Z.random(len(t)) < .012) * 9, 'band', [2000, 9000]) * np.exp(-((t - .55) / .38) ** 2)
+    return einschlag(52, 1.8) + filt(rausch(1.8), 'low', 900) * np.exp(-t / .07) * 1.4 + riesel * .5
+
+
 KLANG = {
+    'rakete': rakete, 'knall': knall,
     'klopf': klopf,
     'donner': donner, 'zisch': lambda: filt(rausch(.9), 'high', 2300) * huelle(.9, .03, .22), 'schlag': lambda: einschlag(46, 1.6), 'tief': lambda: einschlag(33, 3),
     'piep': lambda: ton_kurz(988, .35, .07), 'cluster': lambda: cluster(1.5, [622, 659, 698, 932]) * huelle(1.5, .02, .5), 'gong': gong, 'schalter': schalter,
