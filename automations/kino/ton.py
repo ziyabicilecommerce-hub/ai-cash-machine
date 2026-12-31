@@ -1,6 +1,7 @@
 """Tonspur fuer den Kurzfilm: Regen, Grollen, Schalter, Herzschlag, Glocke - alles berechnet, keine fremde Musik.
 ton.py stimme.mp3 plan.json ziel.wav   (plan.json kommt vom Film: dauer, schnitt, marken)"""
 import json
+import os
 import subprocess
 import sys
 
@@ -133,6 +134,22 @@ def tonspur(stimme, plan):
     return abmischen(b, stimme, d, c['hinter'])
 
 
+def mit_pausen(x, pausen):
+    """Kunstpausen: an jeder Stelle weich ausblenden, Stille einfuegen, weich einblenden"""
+    teile, vorher, k = [], 0, int(.012 * R)
+    for z, d in pausen:
+        i = int(z * R)
+        s = x[vorher:i].copy()
+        if len(s) > k:
+            s[-k:] *= np.linspace(1, 0, k)
+        teile += [s, np.zeros(int(round(d * R)))]
+        vorher = i
+    rest = x[vorher:].copy()
+    if teile and len(rest) > k:
+        rest[:k] *= np.linspace(0, 1, k)
+    return np.concatenate([*teile, rest])
+
+
 def abmischen(b, stimme, d, nah):
     """Hall, Pegel, Stimme: ab `nah` steht die Stimme in einem groesseren Raum."""
     n, t = b.n, np.arange(b.n) / R
@@ -160,6 +177,9 @@ if __name__ == '__main__':
     if film.get('klang'):                         # neue Filme bringen ihre Geraeusch-Liste selbst mit
         import klang
         tonspur = klang.tonspur
-    aus = tonspur(np.frombuffer(roh, np.float32).astype(float), film)
+    sprache, pausen = np.frombuffer(roh, np.float32).astype(float), os.path.join(os.path.dirname(sys.argv[1]), 'pausen.json')
+    if os.path.exists(pausen):
+        sprache = mit_pausen(sprache, json.load(open(pausen, encoding='utf8')))
+    aus = tonspur(sprache, film)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(R), '-ac', '2', '-i', '-', '-af', f'loudnorm=I=-14:TP=-1.5:LRA=11,aresample={R},alimiter=limit=0.72:level=disabled', '-ar', str(R), sys.argv[3]], input=aus.astype(np.float32).tobytes(), check=True)
     print(f'Ton: {len(aus) / R:.1f} s')

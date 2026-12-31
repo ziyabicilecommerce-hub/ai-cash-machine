@@ -1,12 +1,32 @@
-"""Laesst Anton (ElevenLabs) den Text sprechen und speichert die Zeit jedes Wortes: stimme.py text.txt ziel/"""
+"""Laesst Anton (ElevenLabs) den Text sprechen und speichert die Zeit jedes Wortes: stimme.py text.txt ziel/
+[pause 0.8] im Text ist eine Kunstpause: sie geht nicht an ElevenLabs, ton.py fuegt dort Stille ein."""
 import base64
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.request
 
 ANTON = 'Ay1WwRHxUsu3hEeAp8JZ'
+
+
+def pausen_aus(text):
+    """Trennt Kunstpausen vom Text: (sauberer Text, [[Worte davor, Sekunden], ...])"""
+    pausen, sauber = [], ''
+    for i, teil in enumerate(re.split(r'\[pause ([0-9.]+)\]\s*', text)):
+        if i % 2:
+            pausen.append([len(re.sub(r'\[[^\]]*\]', ' ', sauber).split()), float(teil)])
+        else:
+            sauber += teil
+    return sauber.strip(), pausen
+
+
+def verschieben(worte, pausen):
+    """Wort-Zeiten nach den Pausen; dazu die Schnittstellen in der Aufnahme: [[Sekunde, Dauer], ...]"""
+    stellen = [[round((worte[n - 1][2] + worte[n][1]) / 2, 3), d] for n, d in pausen if 0 < n < len(worte)]
+    dazu = lambda i: sum(d for n, d in pausen if 0 < n <= i)
+    return [[w, round(a + dazu(i), 3), round(b + dazu(i), 3)] for i, (w, a, b) in enumerate(worte)], stellen
 
 
 def worte_aus(zeichen, an, aus):
@@ -49,8 +69,11 @@ if __name__ == '__main__':
     schluessel = os.environ.get('ELEVENLABS_API_KEY', '').strip()
     if not schluessel:
         raise SystemExit('ELEVENLABS_API_KEY fehlt')
+    text, pausen = pausen_aus(text)
     ton, worte = sprechen(text, schluessel, os.environ.get('ELEVENLABS_STIMME') or ANTON)
+    worte, stellen = verschieben(worte, pausen)
     os.makedirs(ziel, exist_ok=True)
+    json.dump(stellen, open(f'{ziel}/pausen.json', 'w', encoding='utf8'))
     open(f'{ziel}/stimme.mp3', 'wb').write(ton)
     json.dump(worte, open(f'{ziel}/worte.json', 'w', encoding='utf8'), ensure_ascii=False)
     print(f'{len(worte)} Worte, {worte[-1][2]:.1f} s, {len(text)} Zeichen')
