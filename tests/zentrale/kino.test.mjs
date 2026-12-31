@@ -27,6 +27,7 @@ test('Kino: jedes Geräusch und jedes Klangbett der Filme gibt es wirklich', () 
     const arten = [...teil.slice(teil.indexOf('ereignisse:')).matchAll(/, '([a-z]+)', [\d.m]/g)].map((x) => x[1]);
     assert.ok(arten.length > 10, f);
     for (const a of arten) assert.ok(klaenge.has(a), `${f}: ${a}`);
+    assert.match(q, /herz: \[[^,[\]]+, [^,[\]]+\]/, `${f}: herz braucht genau [von, bis]`);
     for (const [, a] of teil.slice(teil.indexOf('bett:'), teil.indexOf('steig:')).matchAll(/([a-z]+): \[\[/g)) assert.ok(betten.has(a), `${f}: Bett ${a}`);
   }
 });
