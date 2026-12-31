@@ -162,7 +162,13 @@ def stich():
     return filt(x, 'band', [600, 5200]) * .16 * np.exp(-t / .42) + einschlag(41, 1.5) * 1.2 + filt(rausch(1.5), 'band', [900, 6000]) * np.exp(-t / .05)
 
 
+def kirchenglocke():
+    """Schwere, leicht verstimmte Glocke: Anschlag, tiefer Unterton, langes Nachschwingen"""
+    return glocke(104, 4.5) + .5 * glocke(105.3, 4.5) + .35 * einschlag(52, 4.5) + filt(rausch(4.5), 'band', [900, 4200]) * np.exp(-zeit(4.5) / .018) * .5
+
+
 KLANG = {
+    'kirchenglocke': kirchenglocke,
     'stich': stich,
     'rakete': rakete, 'knall': knall,
     'klopf': klopf,
@@ -196,6 +202,8 @@ def tonspur(stimme, plan):
         else:
             x = KLANG[art]()
         b.rein(z, x / (np.abs(x).max() + 1e-9), laut, seite)
+    for a, e in k.get('totenstill', []):                   # schneidet auch jeden Nachhall ab
+        b.x *= np.interp(t, [a - .012, a, e, e + .03], [1, 0, 0, 1])[:, None]
     a, e = k['herz']
     z = a
     while z < e:                                           # Herz wird lauter und schneller

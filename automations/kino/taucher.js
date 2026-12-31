@@ -8,7 +8,7 @@ export const SOHLE = -8.75;
 const V = (x, y, z) => new THREE.Vector3(x, y, z), stein = (color, roughness = 0.95) => new THREE.MeshStandardMaterial({ color, roughness });
 export function giebel(b, h, t) { const s = new THREE.Shape(); s.moveTo(-b / 2, 0); s.lineTo(0, h); s.lineTo(b / 2, 0); const g = new THREE.ExtrudeGeometry(s, { depth: t, bevelEnabled: false }); g.translate(0, 0, -t / 2); return g; }
 /** Bronze mit Gruenspan */
-const bronze = (rep, gruen) => { const k = oberflaeche(512, 91, (h, x, y, r) => { const g = weich(0.50, 0.66, h) * gruen, d = 0.72 + h * 0.5 + (r - 0.5) * 0.06; return [misch(0.46 * d, 0.10, g), misch(0.27 * d, 0.36 * d, g), misch(0.12 * d, 0.30 * d, g)]; }, (h) => h);
+export const bronze = (rep, gruen) => { const k = oberflaeche(512, 91, (h, x, y, r) => { const g = weich(0.50, 0.66, h) * gruen, d = 0.72 + h * 0.5 + (r - 0.5) * 0.06; return [misch(0.46 * d, 0.10, g), misch(0.27 * d, 0.36 * d, g), misch(0.12 * d, 0.30 * d, g)]; }, (h) => h);
   for (const t of Object.values(k)) t.repeat.set(rep, rep); return new THREE.MeshStandardMaterial({ ...k, bumpScale: 3.5, metalness: 0.82, roughness: 0.42 }); };
 /** Spiegelwelt fuer das Metall: dunkles Wasser mit Licht von oben und zwei Kanten */
 export function wasserglanz(renderer) {
