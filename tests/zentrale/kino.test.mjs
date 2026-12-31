@@ -36,7 +36,7 @@ test('Kino: jeder Film hat Titel, Frage und einen kurzen Text; jedes Konto genau
   const titel = new Set();
   for (const f of ['das-letzte-fenster', ...filme]) {
     const j = JSON.parse(lies(`automations/kino/${f}.json`)), text = lies(`automations/kino/${f}.txt`);
-    titel.add(j.titel); assert.match(j.caption, /\?$/, f); assert.ok(text.length > 300 && text.length < 560, `${f}: ${text.length} Zeichen`);
+    titel.add(j.titel); assert.match(j.caption, /\?$/, f); { const n = text.replace(/\[pause [0-9.]+\]\s*/g, '').length; assert.ok(n > 300 && n < 560, `${f}: ${n} Zeichen`); }
   }
   assert.equal(titel.size, filme.length + 1);
   const y = lies('.github/workflows/kino-posten.yml'), konten = y.match(/options: \[([^\]]+)\]/)[1].split(', '), kanaele = konten.map((k) => y.match(new RegExp(`${k.replace('.', '\\.')}\\) KANAL=([a-f\\d]{24})`))?.[1]);
@@ -102,4 +102,17 @@ test('Kino: die Schlusskarte steht lange genug zum Lesen', () => {
 
 test('Kino: der fertige Ton bleibt unter der Übersteuerungsgrenze', () => {
   assert.match(lies('automations/kino/ton.py'), /loudnorm=[^']*alimiter=limit=0\.7/);
+});
+
+test('Kino: Kunstpausen gehen nicht an ElevenLabs, verschieben aber alle Wörter danach', () => {
+  const aus = execFileSync('python3', ['-c', `
+import json, sys
+sys.path.insert(0, sys.argv[1])
+from stimme import pausen_aus, verschieben
+t, p = pausen_aus('Es klopft. [pause 1.5] [whispering] Von unten. [pause 0.5] Er kommt.')
+w, s = verschieben([['Es', 0, .2], ['klopft.', .3, .6], ['Von', .8, 1], ['unten.', 1.1, 1.4], ['Er', 1.6, 1.7], ['kommt.', 1.8, 2]], p)
+print(json.dumps([t, p, w, s]))`, kino], { encoding: 'utf8', env: { ...process.env, PYTHONDONTWRITEBYTECODE: '1' } });
+  const [text, pausen, w, stellen] = JSON.parse(aus);
+  assert.equal(text, 'Es klopft. [whispering] Von unten. Er kommt.'); assert.deepEqual(pausen, [[2, 1.5], [4, 0.5]]);
+  assert.deepEqual(w.map((x) => x[1]), [0, 0.3, 2.3, 2.6, 3.6, 3.8]); assert.deepEqual(stellen, [[0.7, 1.5], [1.5, 0.5]]);
 });

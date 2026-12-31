@@ -155,7 +155,15 @@ def knall():
     return einschlag(52, 1.8) + filt(rausch(1.8), 'low', 900) * np.exp(-t / .07) * 1.4 + riesel * .5
 
 
+def stich():
+    """Der Schreck: schriller Missklang mit hartem Anschlag, dazu ein Druck im Bauch"""
+    t = zeit(1.5)
+    x = sum(np.sign(np.sin(2 * np.pi * f * (1 + .006 * np.sin(2 * np.pi * 7 * t + i)) * t)) for i, f in enumerate((739, 784, 831, 1109, 1175, 1568)))
+    return filt(x, 'band', [600, 5200]) * .16 * np.exp(-t / .42) + einschlag(41, 1.5) * 1.2 + filt(rausch(1.5), 'band', [900, 6000]) * np.exp(-t / .05)
+
+
 KLANG = {
+    'stich': stich,
     'rakete': rakete, 'knall': knall,
     'klopf': klopf,
     'donner': donner, 'zisch': lambda: filt(rausch(.9), 'high', 2300) * huelle(.9, .03, .22), 'schlag': lambda: einschlag(46, 1.6), 'tief': lambda: einschlag(33, 3),
