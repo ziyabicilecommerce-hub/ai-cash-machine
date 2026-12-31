@@ -92,6 +92,6 @@ test('Serie: eigener TikTok-Account per SERIE_TIKTOK_KANAL', async () => {
   assert.equal(mit.KANAELE[0].id, 'abcdefabcdefabcdefabcdef');
   process.env.SERIE_TIKTOK_KANAL = 'kaputt';
   const ohne = await import(`../../automations/lib/serieFolgen.mjs?kanal2=${Date.now()}`);
-  assert.equal(ohne.KANAELE[0].id, '6ac7cae66a5c39ccb6535c40');  // Standard seit 26.11.: zyx_7851
+  assert.equal(ohne.KANAELE[0].id, '6b358848ff36e1dda24b9892');  // Standard seit 26.11.: zyx_7851
   delete process.env.SERIE_TIKTOK_KANAL;
 });

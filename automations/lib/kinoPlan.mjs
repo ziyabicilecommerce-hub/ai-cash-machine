@@ -65,8 +65,8 @@ async function starten() {
   const { workflow_runs: laeufe } = await github('actions/workflows/kino-posten.yml/runs?per_page=10');
   if (laeufe.some((l) => l.status !== 'completed')) { console.log('Es wird gerade schon ein Film gepostet - der nächste Lauf macht weiter.'); return; }
   if (!liste.length) console.log('Kein neuer 3D-Film im Vorrat - heute posten die anderen Bots.');
-  for (const { konto, film, release } of liste) {
-    await github('actions/workflows/kino-posten.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { release, film, konto } }) });
+  for (const [i, { konto, film, release }] of liste.entries()) {
+    await github('actions/workflows/kino-posten.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { release, film, konto, ab_min: String(i * 35) } }) });
     console.log(`🎬 ${film} -> @${konto} (${release})`);
   }
 }

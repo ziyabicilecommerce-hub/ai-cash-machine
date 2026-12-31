@@ -14,9 +14,13 @@ on:
         type: string
         default: 'das-letzte-fenster'
       konto:
-        description: 'Konto (TikTok: futureflow…, zyx - Instagram: desk, purivelle - YouTube: giyuuu)'
+        description: 'Alter interner Name: futureflowx3 = lichtsammler1, futureflowxx = totenstill2, zyx_7851 = nachtfrass (TikTok), desk.rebel = lichtsammler2, purivelle.785 = nachtfrass (Instagram), giyuuu-sama = YouTube'
         type: choice
         options: [futureflowx3, futureflowxx, zyx_7851, desk.rebel, purivelle.785, giyuuu-sama]
+      ab_min:
+        description: 'Frühestens in so vielen Minuten posten (Abstand zwischen den Kanälen)'
+        type: string
+        default: '0'
 
 permissions:
   contents: write
@@ -35,6 +39,7 @@ jobs:
       RELEASE: ${{ inputs.release }}
       FILM: ${{ inputs.film }}
       KONTO: ${{ inputs.konto }}
+      AB_MIN: ${{ inputs.ab_min }}
       BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
     steps:
       - uses: actions/checkout@v4
@@ -46,22 +51,24 @@ jobs:
           [[ "$FILM" =~ ^[a-z0-9-]+$ ]] || { echo "Ungültiger Filmname"; exit 1; }
           [[ "$RELEASE" == *"-$FILM" || "$RELEASE" =~ -[0-9]{4}$ ]] || { echo "Release gehört nicht zu diesem Film"; exit 1; }
           case "$KONTO" in
-            futureflowx3) KANAL=6ac7cb606a5c39ccb6535fab ;;
-            futureflowxx) KANAL=6ac7ca226a5c39ccb65356a5 ;;
-            zyx_7851) KANAL=6ac7cae66a5c39ccb6535c40 ;;
-            desk.rebel) KANAL=6ae8f441e29c69a1713e44f3 ;;
-            purivelle.785) KANAL=6ae8f3dbe29c69a1713e416a ;;
-            giyuuu-sama) KANAL=6ae8f39ae29c69a1713e3f33 ;;
+            futureflowx3) KANAL=6b35835dff36e1dda24b5933 ;;
+            futureflowxx) KANAL=6b358788ff36e1dda24b8f54 ;;
+            zyx_7851) KANAL=6b358848ff36e1dda24b9892 ;;
+            desk.rebel) KANAL=6b35b313ff36e1dda24f40d7 ;;
+            purivelle.785) KANAL=6b35b3cdff36e1dda24f47b8 ;;
+            giyuuu-sama) KANAL=6b35b979ff36e1dda24f9faf ;;
             *) echo "Unbekanntes Konto"; exit 1 ;;
           esac
           TAG="videobot-auto-$FILM-$KONTO"
           if gh release view "$TAG" -R "$REPO" >/dev/null 2>&1; then echo "Schon auf @$KONTO gepostet: $TAG"; exit 1; fi
+          GRUND=$(node automations/lib/postbremse.mjs --frei "$KANAL")
+          if [ -n "$GRUND" ]; then echo "⏳ $GRUND - der Film wartet bis zur nächsten Nacht." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
           mkdir -p out && gh release download "$RELEASE" -R "$REPO" -D out
           cp out/video.mp4 "out/$FILM.mp4"
           gh release create "$TAG" "out/$FILM.mp4" out/cover.jpg -R "$REPO" --prerelease --title "Kino: $FILM (@$KONTO)" --notes "KI-generiertes Horror-Video (frei erfundene Geschichte)."
           URL="https://github.com/$REPO/releases/download/$TAG/$FILM.mp4"
           if node automations/schatten/posten.mjs "automations/kino/$FILM.json" "$URL" "$KANAL"; then
-            echo "✅ $FILM auf @$KONTO gepostet: $URL" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "✅ $FILM für @$KONTO in Buffer eingeplant: $URL" | tee -a "$GITHUB_STEP_SUMMARY"
           else
             gh release delete "$TAG" -R "$REPO" --yes --cleanup-tag
             echo "❌ $FILM nicht gepostet." | tee -a "$GITHUB_STEP_SUMMARY"; exit 1

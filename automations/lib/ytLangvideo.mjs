@@ -4,7 +4,7 @@
 import { SKRIPTE_EN } from '../schatten/skripteEn.mjs';
 import { slug } from '../schatten/videobot.mjs';
 
-export const YT_KANAL = '6ae8f39ae29c69a1713e3f33';
+export const YT_KANAL = '6b35b979ff36e1dda24f9faf';
 const TAG = 864e5;
 
 // Welche Shorts kommen rein: YouTube-Releases der letzten 8 Tage, älteste zuerst, höchstens max.

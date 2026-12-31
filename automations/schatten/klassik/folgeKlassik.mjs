@@ -6,7 +6,7 @@ import { dirname, join } from 'node:path';
 
 export const ORTE = ['zug', 'flugzeug', 'haus', 'wald', 'aufzug'];
 export const BOESE = ['schatten', 'gremlin', 'frau', 'hirsch'];
-export const KONTEN = { futureflowx3: '6ac7cb606a5c39ccb6535fab', zyx_7851: '6ac7cae66a5c39ccb6535c40', futureflowxx: '6ac7ca226a5c39ccb65356a5' };
+export const KONTEN = { futureflowx3: '6b35835dff36e1dda24b5933', zyx_7851: '6b358848ff36e1dda24b9892', futureflowxx: '6b358788ff36e1dda24b8f54' };
 const STIMMEN = { mann: 'de-DE-FlorianMultilingualNeural', frau: 'de-DE-SeraphinaMultilingualNeural' };
 const STIMMEN_EN = { mann: 'en-US-ChristopherNeural', frau: 'en-US-AriaNeural' };
 // Texte, die der Videobot selbst einsetzt - Deutsch ist Standard, sprache: 'en' für den englischen Kanal

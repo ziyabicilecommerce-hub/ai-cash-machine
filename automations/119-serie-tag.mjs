@@ -4,6 +4,8 @@
 // Dazwischen rendert automations/serie/render.py das Video (Bildschirmfotos, Stimme, Beat).
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, appendFileSync } from 'node:fs';
 import { API, POST_MUTATION, berlinZeitpunkt } from './lib/bufferPoster.mjs';
+import { ladePosts, naechsterPlatz } from './lib/postbremse.mjs';
+import { kinoPause } from './lib/kinoPlan.mjs';
 import { tagNummer, folgeFuer, beitragFuer, KANAELE, POST_ZEIT, ZIEL_TAGE } from './lib/serieFolgen.mjs';
 
 const json = (p, d) => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch { return d; } };
@@ -33,6 +35,18 @@ if (process.argv.includes('--vorbereiten')) {
     bericht(`🎬 Serie Tag ${tag} (${sprache}): „${folge.hook.join(' ')}“`);
   }
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `tag=${tag}\n`);
+}
+
+// 31.12.: Horror-Filme gehen vor, und jeder Kanal bekommt höchstens ein Video in 20 Stunden. Schreibt den Grund, wenn die Folge heute ausfällt.
+if (process.argv.includes('--frei')) {
+  const stunde = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Berlin', hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
+  const k = KANAELE[0];
+  let grund = stunde < 13 || stunde > 18 ? 'Die Folge wird erst zwischen 13 und 19 Uhr eingeplant' : await kinoPause(k.name);
+  if (!grund) {
+    const heute = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin' }).format(new Date());
+    try { grund = naechsterPlatz(await ladePosts(), k.id, { abMin: (berlinZeitpunkt(heute, POST_ZEIT) - Date.now()) / 60000 }).grund || ''; } catch (e) { grund = String(e.message).slice(0, 150); }
+  }
+  if (grund) console.log(grund);
 }
 
 if (process.argv.includes('--posten')) {

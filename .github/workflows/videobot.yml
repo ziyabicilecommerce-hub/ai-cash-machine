@@ -67,7 +67,7 @@ jobs:
           URL="https://github.com/$REPO/releases/download/$TAG/videobot-$NR.mp4"
           TEXT="✅ **Dein Video ist fertig!**\n\n▶️ Video: $URL\n🖼️ Titelbild: https://github.com/$REPO/releases/download/$TAG/cover.jpg"
           if [ -n "$KANAL" ]; then
-            if node automations/schatten/posten.mjs out/folge.json "$URL" "$KANAL"; then TEXT="$TEXT\n\n📲 Auf TikTok gepostet: @$KONTO (über Buffer, mit KI-Hinweis)."
+            if OHNE_BREMSE=1 node automations/schatten/posten.mjs out/folge.json "$URL" "$KANAL"; then TEXT="$TEXT\n\n📲 Auf TikTok gepostet: @$KONTO (über Buffer, mit KI-Hinweis)."
             else TEXT="$TEXT\n\n⚠️ Posten auf @$KONTO hat nicht geklappt - Video selbst hochladen."; fi
           else
             TEXT="$TEXT\n\nZum Posten: Video runterladen, in TikTok hochladen, als KI-generiert kennzeichnen."
