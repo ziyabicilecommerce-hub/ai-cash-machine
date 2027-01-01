@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-31T12:41:48.207Z",
+ "stand": "2027-01-01T13:10:14.806Z",
  "shops": [
   {
    "name": "DeskRebel",
    "url": "https://www.deskrebel.store",
-   "ladezeitMs": 123,
+   "ladezeitMs": 2,
    "produkte": [],
    "befunde": [
     {
@@ -60,7 +60,7 @@
   {
    "name": "Purivelle",
    "url": "https://purivelle.store",
-   "ladezeitMs": 90,
+   "ladezeitMs": 2,
    "produkte": [],
    "befunde": [
     {
@@ -129,11 +129,6 @@
   }
  },
  "verlauf": [
-  {
-   "datum": "2026-11-01",
-   "DeskRebel": 0,
-   "Purivelle": 0
-  },
   {
    "datum": "2026-11-02",
    "DeskRebel": 0,
@@ -426,6 +421,11 @@
   },
   {
    "datum": "2026-12-31",
+   "DeskRebel": 0,
+   "Purivelle": 0
+  },
+  {
+   "datum": "2027-01-01",
    "DeskRebel": 0,
    "Purivelle": 0
   }
