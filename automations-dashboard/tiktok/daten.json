@@ -1,13 +1,13 @@
 {
- "stand": "2027-01-01T07:34:18.825Z",
+ "stand": "2027-01-01T17:41:03.117Z",
  "gesamt": {
   "posts": 11,
-  "aufrufe": 44,
-  "likes": 2,
+  "aufrufe": 1054,
+  "likes": 10,
   "kommentare": 2,
   "shares": 0,
-  "sehdauer": 6.4,
-  "aufrufe7": 44,
+  "sehdauer": 3.2,
+  "aufrufe7": 1054,
   "aufrufeVor7": 0
  },
  "konten": [
@@ -17,12 +17,22 @@
    "nische": [],
    "serie": 0,
    "posts": 2,
-   "aufrufe": 0,
-   "likes": 0,
+   "aufrufe": 1010,
+   "likes": 8,
    "kommentare": 0,
    "shares": 0,
    "sehdauer": 0,
-   "bester": null
+   "bester": {
+    "zeit": "2026-12-31T04:11:32.265Z",
+    "konto": "@giyuuu sama",
+    "text": "He has been standing on the bottom of our lake since 1931. This winter he is looking up. \ud83e",
+    "link": "https://www.youtube.com/shorts/hhRlOhPN-G0",
+    "format": "quiz",
+    "aufrufe": 1009,
+    "sehdauer": 0,
+    "likes": 8,
+    "kommentare": 0
+   }
   },
   {
    "name": "@purivelle.785",
@@ -129,7 +139,7 @@
    "text": "If you get a text alone in the woods at night, do not read it. 👀 His eyes are hidden 3 ti",
    "link": "https://www.youtube.com/shorts/zg6u2Imq1rM",
    "format": "quiz",
-   "aufrufe": 0,
+   "aufrufe": 1,
    "sehdauer": 0,
    "likes": 0,
    "kommentare": 0
@@ -217,9 +227,9 @@
    "text": "He has been standing on the bottom of our lake since 1931. This winter he is looking up. \ud83e",
    "link": "https://www.youtube.com/shorts/hhRlOhPN-G0",
    "format": "quiz",
-   "aufrufe": 0,
+   "aufrufe": 1009,
    "sehdauer": 0,
-   "likes": 0,
+   "likes": 8,
    "kommentare": 0
   },
   {
@@ -248,7 +258,7 @@
  "fehler": 0,
  "ohneZahlen": 0,
  "lernen": {
-  "stand": "2027-01-01T07:34:18.525Z",
+  "stand": "2027-01-01T17:41:02.768Z",
   "posts": 5,
   "quiz": {
    "n": 0,
@@ -269,7 +279,23 @@
  "tipps": [
   {
    "stufe": "warn",
-   "text": "Sehdauer nur 6.4 s: die Leute wischen früh weg. Frage noch schneller, Videos kürzer."
+   "text": "Sehdauer nur 3.2 s: die Leute wischen früh weg. Frage noch schneller, Videos kürzer."
+  },
+  {
+   "stufe": "warn",
+   "text": "Unter 1 Kommentar pro 100 Aufrufe: mehr Fragen, bei denen jeder mitreden will (Schätzen, Streit-Fragen)."
+  },
+  {
+   "stufe": "gut",
+   "text": "@giyuuu sama läuft stark (505 Aufrufe/Post) - mehr in diese Richtung."
+  },
+  {
+   "stufe": "warn",
+   "text": "@purivelle.785 läuft deutlich schwächer (8 Aufrufe/Post): Thema - prüfen."
+  },
+  {
+   "stufe": "warn",
+   "text": "@desk.rebel läuft deutlich schwächer (15 Aufrufe/Post): Thema - prüfen."
   },
   {
    "stufe": "warn",
