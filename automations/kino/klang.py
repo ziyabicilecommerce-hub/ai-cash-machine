@@ -167,7 +167,17 @@ def kirchenglocke():
     return glocke(104, 4.5) + .5 * glocke(105.3, 4.5) + .35 * einschlag(52, 4.5) + filt(rausch(4.5), 'band', [900, 4200]) * np.exp(-zeit(4.5) / .018) * .5
 
 
+def haps():
+    """Ein riesiger Biss: erst Knacken und Splittern, dann der Schlag der Kiefer"""
+    x = einschlag(38, 2.2) * .9
+    for a in np.sort(Z.random(16)) * .34:
+        n = int(.05 * R)
+        x[int(a * R):int(a * R) + n] += filt(rausch(.05), 'band', [500, 5200])[:n] * np.exp(-np.arange(n) / R / .010) * (.35 + .5 * Z.random())
+    return x
+
+
 KLANG = {
+    'haps': haps,
     'kirchenglocke': kirchenglocke,
     'stich': stich,
     'rakete': rakete, 'knall': knall,
