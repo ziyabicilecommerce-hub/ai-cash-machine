@@ -1,0 +1,30 @@
+{
+  "name": "Wickhaven",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$properties": { "StreamingEnabled": true, "StreamingMinRadius": 160, "StreamingTargetRadius": 1024, "StreamOutBehavior": "Opportunistic", "StreamingIntegrityMode": "MinimumRadiusPause", "FallenPartsDestroyHeight": -400 },
+      "Karte": { "$path": "gebaut/Karte.rbxmx" }
+    },
+    "Lighting": {
+      "$properties": {
+        "LightingStyle": "Soft", "PrioritizeLightingQuality": true, "ClockTime": 18.1, "GeographicLatitude": 24, "Brightness": 2.1, "ExposureCompensation": 0.18, "GlobalShadows": true,
+        "Ambient": [0.4, 0.37, 0.56], "OutdoorAmbient": [0.5, 0.47, 0.68], "ColorShift_Top": [0.16, 0.08, 0.02], "EnvironmentDiffuseScale": 0.45, "EnvironmentSpecularScale": 0.3
+      },
+      "Luft": { "$className": "Atmosphere", "$properties": { "Density": 0.3, "Offset": 0.1, "Haze": 1.4, "Glare": 0.25, "Color": [0.53, 0.47, 0.78], "Decay": [0.95, 0.6, 0.55] } },
+      "Farbe": { "$className": "ColorCorrectionEffect", "$properties": { "Saturation": 0.2, "Contrast": 0.08, "TintColor": [1, 0.97, 0.95] } },
+      "Leuchten": { "$className": "BloomEffect", "$properties": { "Intensity": 0.55, "Size": 26, "Threshold": 1.5 } }
+    },
+    "ReplicatedStorage": {
+      "Wickhaven": { "$path": "src/shared" },
+      "Netz": { "$className": "Folder", "Aktion": { "$className": "RemoteEvent" }, "Stand": { "$className": "RemoteEvent" }, "Meldung": { "$className": "RemoteEvent" } },
+      "Welt": { "$className": "Folder" }
+    },
+    "ServerScriptService": { "Spiel": { "$path": "src/server" } },
+    "StarterPlayer": {
+      "$properties": { "CameraMaxZoomDistance": 45, "CharacterUseJumpPower": false, "CharacterJumpHeight": 7.6, "CharacterWalkSpeed": 16, "CharacterMaxSlopeAngle": 89 },
+      "StarterPlayerScripts": { "Spiel": { "$path": "src/client" } }
+    },
+    "StarterGui": { "$properties": { "ScreenOrientation": "LandscapeSensor", "ShowDevelopmentGui": true } }
+  }
+}
