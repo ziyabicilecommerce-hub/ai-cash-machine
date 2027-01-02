@@ -8,24 +8,22 @@ local Werte = {}
 -- DEINE NUMMERN (0 = noch nicht angelegt, dann wird es im Spiel nicht angeboten)
 ----------------------------------------------------------------------
 Werte.PASS = {
-	doppelt = 0, -- „Doppeltes Licht“: dauerhaft 2x Münzen
-	vip = 0, -- „Leuchtturm-VIP“: +20 % Münzen, goldene Laterne, VIP-Schild
-	laterne = 0, -- „Große Laterne“: 50 % mehr Platz für Licht
-	magnet = 0, -- „Licht-Magnet“: 6 Studs mehr Reichweite
-	platz = 0, -- „Vierter Irrlicht-Platz“
+	doppelt = 0, -- Vorschlag 249 Robux: „Doppeltes Licht“: dauerhaft 2x Münzen
+	vip = 0, -- Vorschlag 199 Robux: „Leuchtturm-VIP“: +20 % Münzen, goldene Laterne, VIP-Schild
+	laterne = 0, -- Vorschlag 149 Robux: „Große Laterne“: 50 % mehr Platz für Licht
+	magnet = 0, -- Vorschlag 99 Robux: „Licht-Magnet“: 6 Studs mehr Reichweite
+	platz = 0, -- Vorschlag 129 Robux: „Vierter Irrlicht-Platz“
 }
 Werte.PRODUKT = {
-	start = 0, -- „Starterpaket“ (einmal pro Spieler)
-	muenzenS = 0, -- kleines Münzpaket
-	muenzenM = 0, -- mittleres Münzpaket
-	muenzenL = 0, -- großes Münzpaket
-	schub = 0, -- 2x Münzen für 15 Minuten
-	hell = 0, -- „Helle Stunde“ für den ganzen Server
+	start = 0, -- Vorschlag 49 Robux: „Starterpaket“ (einmal pro Spieler)
+	muenzenS = 0, -- Vorschlag 25 Robux: kleines Münzpaket
+	muenzenM = 0, -- Vorschlag 79 Robux: mittleres Münzpaket
+	muenzenL = 0, -- Vorschlag 199 Robux: großes Münzpaket
+	schub = 0, -- Vorschlag 39 Robux: 2x Münzen für 15 Minuten
+	hell = 0, -- Vorschlag 79 Robux: „Helle Stunde“ für den ganzen Server
 }
 Werte.MUSIK = 0 -- Audio-Nummer aus der Roblox-Toolbox, 0 = keine Musik
 
--- Vorschlag für die Preise in Robux (die echten Preise stellst du bei Roblox ein)
-Werte.PREISVORSCHLAG = { doppelt = 249, vip = 199, laterne = 149, magnet = 99, platz = 129, start = 49, muenzenS = 25, muenzenM = 79, muenzenL = 199, schub = 39, hell = 79 }
 
 ----------------------------------------------------------------------
 -- SAMMELN UND LATERNE
@@ -37,7 +35,7 @@ Werte.LICHTWERT = { [0] = 1, 1, 4, 16, 62, 240, 920 } -- Wert eines Lichts je In
 
 Werte.STUFEN = {
 	laterne = { basis = 12, wachstum = 1.42, hoechst = 35 },
-	kraft = { basis = 10, wachstum = 1.21, hoechst = 250 },
+	kraft = { basis = 8, wachstum = 1.21, hoechst = 250 },
 	tempo = { basis = 60, wachstum = 1.62, hoechst = 20 },
 	magnet = { basis = 90, wachstum = 1.66, hoechst = 20 },
 }

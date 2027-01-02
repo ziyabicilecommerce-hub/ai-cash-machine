@@ -120,7 +120,7 @@ function Aktion.irrlicht(p, id)
 	if not w or w.art ~= "kauf" or w.zone > p.daten.zone or p.daten.irrlichter[id] then
 		return
 	end
-	if Lohn.nimm(p, Formeln.irrlichtPreis(id, p.daten.glut)) then
+	if Lohn.nimm(p, Formeln.irrlichtPreis(id)) then
 		Sammeln.irrlicht(p, id)
 	else
 		Netz.Meldung:FireClient(p.player, "hinweis", { text = "zuWenig" })

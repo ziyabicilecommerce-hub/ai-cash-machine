@@ -87,7 +87,8 @@ end
 --- Liest den Stand und setzt die Sperre in einem Schritt. Rückgabe: daten, grund
 local function hole(player)
 	local gesperrt, neuer = false, false
-	local ok, daten = mitWiederholung(5, function()
+	-- Im Studio ohne API-Zugriff scheitert jeder Versuch: dann nicht 15 Sekunden warten lassen
+	local ok, daten = mitWiederholung(if RunService:IsStudio() then 1 else 5, function()
 		return speicher:UpdateAsync(schluessel(player), function(alt)
 			gesperrt, neuer = false, false
 			local d = alt or vorlage()

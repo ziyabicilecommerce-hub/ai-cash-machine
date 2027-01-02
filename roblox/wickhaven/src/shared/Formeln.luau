@@ -37,7 +37,7 @@ function Formeln.glutPreis(glut: number): number
 	return math.floor(Werte.GLUTPREIS * teurer(glut))
 end
 
-function Formeln.irrlichtPreis(id: string, glut: number): number?
+function Formeln.irrlichtPreis(id: string): number?
 	local w = nachId[id]
 	return if w and w.preis then math.floor(w.preis) else nil
 end

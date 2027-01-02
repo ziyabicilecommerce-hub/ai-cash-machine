@@ -39,6 +39,7 @@ return {
 	},
 	dreh = {
 		muehle = Vector3.new(33.76, 42, 267.94),
+		muehleVorn = Vector3.new(33.11, 42, 267.18),
 		ringe = Vector3.new(-247.36, 61, 103.56),
 	},
 	versteck = {

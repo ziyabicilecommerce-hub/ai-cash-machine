@@ -133,11 +133,13 @@ local function ausfall()
 end
 M.DataStoreService = {
 	GetDataStore = function(_, n)
+		assert(not A.unveroeffentlicht, "You must publish this place to the web to access DataStore. (simuliert)")
 		local o = A.neu("DataStore")
 		innen[o].lager = lager(n)
 		return o
 	end,
 	GetOrderedDataStore = function(_, n)
+		assert(not A.unveroeffentlicht, "You must publish this place to the web to access DataStore. (simuliert)")
 		local o = A.neu("OrderedDataStore")
 		innen[o].lager = lager(n)
 		return o
@@ -229,6 +231,13 @@ M.AnalyticsService = { LogOnboardingFunnelStepEvent = function(_, s, schritt, na
 	assert(innen[s] and type(schritt) == "number" and type(name) == "string")
 	A.trichter = A.trichter or {}
 	table.insert(A.trichter, schritt .. ":" .. name)
+end }
+M.WorldRoot = { BulkMoveTo = function(_, teile, lagen, art)
+	assert(#teile == #lagen and typeof(art) == "EnumItem", "BulkMoveTo: Listen ungleich lang")
+	for i, t in teile do
+		assert(innen[t] and typeof(lagen[i]) == "CFrame", "BulkMoveTo: CFrame erwartet")
+		innen[t].e.CFrame = lagen[i]
+	end
 end }
 M.Workspace = { GetServerTimeNow = function()
 	return A.start + A.zeit

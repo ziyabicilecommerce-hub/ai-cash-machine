@@ -79,8 +79,8 @@ function Bau.knopf(eig, fn)
 	eig.TextSize = eig.TextSize or 20
 	eig.TextColor3 = eig.TextColor3 or Bau.FARBE.dunkel
 	eig.AutoLocalize = false
-	local k = neu("TextButton", eig, { Bau.ecke(12), neu("UITextSizeConstraint", { MaxTextSize = eig.TextSize, MinTextSize = 9 }) })
-	k.TextScaled = eig.TextScaled == true
+	eig.TextScaled = true -- lange Wörter schrumpfen, statt abgeschnitten zu werden
+	local k = neu("TextButton", eig, { Bau.ecke(12), Bau.innen(8, 4), neu("UITextSizeConstraint", { MaxTextSize = eig.TextSize, MinTextSize = 9 }) })
 	return Bau.druck(k, fn)
 end
 

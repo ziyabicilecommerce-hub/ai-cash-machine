@@ -3,22 +3,31 @@
 -- und lässt Zeit künstlich schnell laufen. Physik und Grafik gibt es hier nicht.
 local fs, serde, luau, R = require("@lune/fs"), require("@lune/serde"), require("@lune/luau"), require("@lune/roblox")
 
-local A = { zeit = 0, start = 1798900000, fehler = {}, warnungen = {}, speicher = {}, speicherAus = false, kaeufe = {}, paesse = {}, tempo = 1 / 30 }
+local A = { zeit = 0, start = 1798900000, fehler = {}, warnungen = {}, speicher = {}, speicherAus = false, kaeufe = {}, paesse = {}, tempo = 1 / 20 }
 -- zweites Argument der Tests: Pfad zur api.json (aus Robloxs API-Dump erzeugt)
 local api = serde.decode("json", fs.readFile(require("@lune/process").args[2]))
 
+local gemerkt = {}
 local function mitglied(klasse, name)
-	while klasse do
-		local k = api.klassen[klasse]
-		if not k then
-			return nil
-		end
-		if k.m[name] then
-			return k.m[name]
-		end
-		klasse = k.s
+	local g = gemerkt[klasse]
+	if not g then
+		g = {}
+		gemerkt[klasse] = g
 	end
-	return nil
+	local d = g[name]
+	if d == nil then
+		local kl = klasse
+		d = false
+		while kl and api.klassen[kl] do
+			if api.klassen[kl].m[name] then
+				d = api.klassen[kl].m[name]
+				break
+			end
+			kl = api.klassen[kl].s
+		end
+		g[name] = d
+	end
+	return d or nil
 end
 local function istA(klasse, ziel)
 	while klasse do
@@ -221,7 +230,7 @@ Inst.__index = function(o, name)
 			table.insert(A.warnungen, "veraltet: " .. i.klasse .. "." .. name)
 		end
 		if d[1] == "F" then
-			local f = (M[i.klasse] and M[i.klasse][name]) or M["*"][name]
+			local f = (M[i.klasse] and M[i.klasse][name]) or M["*"][name] or d.f
 			if not f then
 				for k, l in M do
 					if istA(i.klasse, k) and l[name] then
@@ -232,6 +241,7 @@ Inst.__index = function(o, name)
 			if not f then
 				error("Attrappe kennt " .. i.klasse .. ":" .. name .. " noch nicht")
 			end
+			d.f = f
 			return f
 		elseif d[1] == "E" then
 			return sig(o, name)
@@ -456,21 +466,14 @@ function A.dienst(name)
 end
 
 ---------------------------------------------------------------- Zeit laufen lassen
-function A.lauf(sekunden, jeBild)
+function A.lauf(sekunden)
 	local ende = A.zeit + sekunden
 	local rs = A.dienst("RunService")
 	while A.zeit < ende do
 		A.zeit += A.tempo
-		if jeBild then
-			jeBild(A.tempo)
-		end
 		for _, n in { "PreRender", "RenderStepped", "Stepped", "Heartbeat", "PostSimulation", "PreSimulation" } do
 			if innen[rs].sig[n] then
-				if n == "Stepped" then
-					innen[rs].sig[n].feuer(A.zeit, A.tempo)
-				else
-					innen[rs].sig[n].feuer(A.tempo)
-				end
+				innen[rs].sig[n].feuer(if n == "Stepped" then A.zeit else A.tempo, A.tempo)
 			end
 		end
 		for _, b in innen[rs].bind or {} do
